@@ -1998,9 +1998,9 @@ if (global.myfight == 3) {
 		if (datecount == 3) {
 			msgset(0, susnoeffectstring);
 			scr_battletext_default();
-			actingral = 0;
+			actingsus = 0;
 			actcon = 1;
-			actconral = 0;
+			actconsus = 0;
 		} else {
 			var _r_actstring = stringsetloc("* Susie flirted hard!", "obj_pink_enemy_slash_Step_0_gml_778_0");
 

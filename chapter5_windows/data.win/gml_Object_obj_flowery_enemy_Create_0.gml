@@ -20,6 +20,7 @@ orange_jump_con = 0;
 orange_jump_timer = 0;
 aqua_phase_balloon_order = 1;
 orange_phase_balloon_order = 1;
+moar_tension = 1;
 introcon = 1;
 global.tempflag[65]++;
 global.flag[1865] = global.tempflag[65];
@@ -27,6 +28,7 @@ global.flag[1865] = global.tempflag[65];
 if (global.flag[1865] > 1)
 	introcon = 3;
 
+global.tempflag[74]++;
 hold_it_objection = false;
 global.flag[1894] = global.tempflag[70];
 global.flag[1874] = global.tempflag[73];

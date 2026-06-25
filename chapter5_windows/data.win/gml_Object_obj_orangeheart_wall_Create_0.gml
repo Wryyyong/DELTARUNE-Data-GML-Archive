@@ -83,7 +83,9 @@ do_hit_event = function() {
 	var hit_length = obj_orangeheart.y - y;
 	var a1 = hit_length;
 	var a2 = image_yscale - a1;
-	scr_tensionheal(3.75);
+
+	if (i_ex(obj_flowery_enemy))
+		scr_tensionheal(3.75 * obj_flowery_enemy.moar_tension);
 
 	with (instance_create(x, y, obj_marker)) {
 		hspeed = 7 + random(2);

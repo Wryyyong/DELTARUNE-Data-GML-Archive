@@ -20,7 +20,10 @@ on_pickup = function() {
 		glowup = 1;
 
 	snd_play(snd_power);
-	scr_tensionheal(10);
+
+	if (i_ex(obj_flowery_enemy))
+		scr_tensionheal(10 * obj_flowery_enemy.moar_tension);
+
 	instance_destroy();
 };
 

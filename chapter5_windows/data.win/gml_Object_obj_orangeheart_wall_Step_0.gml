@@ -45,7 +45,10 @@ if (deathcon == 0 && !controller.hitstop) {
 				if (obj_orangeheart.dashing && breakable) {
 					do_hit_event();
 					do_hitstop(1);
-					scr_tensionheal(tensionvalue);
+
+					if (i_ex(obj_flowery_enemy))
+						scr_tensionheal(tensionvalue * obj_flowery_enemy.moar_tension);
+
 					deathcon = 1;
 					deathtimer = 0;
 

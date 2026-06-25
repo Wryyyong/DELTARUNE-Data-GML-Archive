@@ -97,4 +97,6 @@ function scr_gamestart_chapter_override() {
 
 	if (global.flag[852] == 1)
 		scr_get_shadow_crystal(4);
+
+	global.darkzone = 0;
 }

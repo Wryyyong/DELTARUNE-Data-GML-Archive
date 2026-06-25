@@ -1,0 +1,14 @@
+init = 0;
+type = 0;
+timer = 0;
+attackcon = 0;
+siner = 0;
+radiusoffset = 0;
+side = 0;
+type = 0;
+whip = true;
+extend = false;
+knifeqty = 8;
+rotatespeed = 20;
+truemaxradius = 400;
+kniferotateamount = 2.5;

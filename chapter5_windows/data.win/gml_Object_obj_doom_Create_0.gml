@@ -1,0 +1,1 @@
+respects_platmode = true;

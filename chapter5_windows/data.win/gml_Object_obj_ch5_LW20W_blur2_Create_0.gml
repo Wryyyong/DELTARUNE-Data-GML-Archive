@@ -1,0 +1,10 @@
+depth = -1000;
+bluramt = 0;
+sample_count = 8;
+blursurf = -4;
+blursurf2 = -4;
+siner = 0;
+blurstrength = 1;
+baseblur = 0;
+blurspeed = 60;
+ind = 0;

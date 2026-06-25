@@ -1,0 +1,10 @@
+event_inherited();
+can_cut_down = true;
+max_y_offset = 20;
+can_hook = true;
+has_message = false;
+airborne = false;
+pitch = 0;
+horizontal_range = 0;
+horizontal_amp = 0;
+can_be_overwhelmed = false;

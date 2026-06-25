@@ -1,0 +1,12 @@
+con = 0;
+timer = 0;
+susie = -4;
+ralsei = -4;
+image_speed = 0;
+tangible = true;
+target_alpha = 0;
+scr_depth();
+scr_platswap_init();
+leafstorm = instance_create(x, y, obj_petal_whirlwind);
+leafstorm.depth = depth;
+leafstorm.active = false;

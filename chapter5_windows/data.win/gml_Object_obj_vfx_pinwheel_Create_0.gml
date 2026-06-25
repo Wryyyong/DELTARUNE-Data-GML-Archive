@@ -1,0 +1,13 @@
+shader = 36;
+surf = -4;
+u_angle = shader_get_uniform(shader, "BaseAngle");
+u_time = shader_get_uniform(shader, "Time");
+u_wave = shader_get_uniform(shader, "Wavyness");
+time = 0;
+angle = 0;
+alpha_1 = 0;
+alpha_2 = 0;
+alpha_3 = 0;
+w1 = -3;
+w2 = -4;
+w3 = -5;

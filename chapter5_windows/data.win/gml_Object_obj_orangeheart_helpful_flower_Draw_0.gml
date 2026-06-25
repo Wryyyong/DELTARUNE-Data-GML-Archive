@@ -1,0 +1,15 @@
+var _halign = draw_get_halign();
+var _valign = draw_get_valign();
+draw_set_halign(fa_left);
+draw_set_valign(fa_middle);
+draw_set_color(c_white);
+scr_84_set_draw_font("mainbig");
+var _length = string_width(word);
+var _height = string_height(word);
+var aaa_x = x + (-24 * dsin(image_angle) * image_yscale) + (-48 * dcos(image_angle) * image_xscale);
+var aaa_y = (y + (-24 * dcos(image_angle) * image_yscale)) - (-48 * dsin(image_angle) * image_xscale);
+draw_set_color(image_blend);
+draw_text_ext_transformed(aaa_x, aaa_y, word, 0, 140, (87.875 * image_xscale) / _length, (38 * image_yscale) / _height, image_angle);
+draw_set_color(c_white);
+draw_set_halign(_halign);
+draw_set_valign(_valign);

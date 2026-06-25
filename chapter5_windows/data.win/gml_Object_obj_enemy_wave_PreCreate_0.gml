@@ -1,0 +1,11 @@
+event_inherited();
+active = false;
+extflag = "";
+time_limit = -1;
+clear_flag = -1;
+clear_flag_value = 1;
+camera_x_move_on_clear = 0;
+camera_y_move_on_clear = 0;
+trigger_activated = "";
+spawn_delay = 12;
+concurrent_enemy_limit = 99;

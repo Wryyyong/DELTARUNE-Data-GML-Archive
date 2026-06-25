@@ -1,0 +1,11 @@
+open_door = false;
+close_door = false;
+is_open = false;
+depth = 96710;
+image_speed = 0;
+image_index = 2;
+xsin = 0;
+siner = 0;
+ht = 0;
+wt = 0;
+draw_func = -1;

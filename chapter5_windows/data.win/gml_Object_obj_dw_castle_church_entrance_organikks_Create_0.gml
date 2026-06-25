@@ -1,0 +1,10 @@
+organikk1 = scr_makenpc_fromasset(findsprite(spr_npc_organik, "NPCs"));
+organikk2 = scr_makenpc_fromasset(findsprite(spr_npc_organik_blue, "NPCs"));
+scr_depth(organikk1.marker);
+depth = organikk1.marker.depth;
+organikk1.marker.visible = false;
+organikk2.marker.visible = false;
+o1red = 1;
+o2red = 0;
+con = 0;
+timer = 0;

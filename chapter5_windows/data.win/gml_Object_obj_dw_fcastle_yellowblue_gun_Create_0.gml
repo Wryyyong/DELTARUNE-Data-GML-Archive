@@ -1,0 +1,9 @@
+con = 0;
+timer = 0;
+init = 0;
+image_speed = 0;
+image_index = 0;
+orbsize = 0;
+mycolor = c_white;
+orbs = [];
+lastx = 0;

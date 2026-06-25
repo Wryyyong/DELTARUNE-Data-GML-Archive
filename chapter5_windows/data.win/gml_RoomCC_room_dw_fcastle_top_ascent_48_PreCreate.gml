@@ -1,0 +1,1 @@
+extflag = "can_reset";

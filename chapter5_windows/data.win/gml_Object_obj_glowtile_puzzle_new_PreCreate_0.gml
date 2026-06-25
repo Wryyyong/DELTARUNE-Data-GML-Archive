@@ -1,0 +1,12 @@
+event_inherited();
+puzzle_win_phase = 1;
+failtimer_max_frames = 150;
+flag_on_completion = -1;
+plot_on_completion = -1;
+phase_time_bonuses = [60, 60, 60, 60];
+puzzle_id = 0;
+follow_mode = false;
+reuse_switches = false;
+takeoff_mode = false;
+simple_mode = false;
+intro_cutscene_variant = 0;

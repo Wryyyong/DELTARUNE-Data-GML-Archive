@@ -1,0 +1,12 @@
+event_inherited();
+patterntype = 0;
+pattern_var_1 = 0;
+pattern_var_2 = 0;
+attackspeed = 5;
+bulletspeed = 6;
+bullet_burst = 1;
+bulletlifetime = 60;
+active = true;
+red_bullet_mod = 2;
+red_bullet_equals = -1;
+red_bullet_count_divide = 1;

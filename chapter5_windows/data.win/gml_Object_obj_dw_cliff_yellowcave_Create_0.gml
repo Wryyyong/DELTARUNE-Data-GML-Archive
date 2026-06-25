@@ -1,0 +1,16 @@
+layer_set_visible("NPCs", 0);
+con = 0;
+timer = 0;
+init = 0;
+global.flag[20] = 0;
+npc_yellow = -4;
+npc_floradinn = -4;
+npc_umbrella = -4;
+npc_speechthing_left = -4;
+npc_speechthing_right = -4;
+npc_tail = -4;
+yellowframe = 0;
+last_tail_message = -1;
+currentmsg = -1;
+event_user(0);
+umbrellacon = 0;

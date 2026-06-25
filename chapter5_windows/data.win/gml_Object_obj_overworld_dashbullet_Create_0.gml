@@ -1,0 +1,13 @@
+event_inherited();
+con = 0;
+timer = 0;
+init = 0;
+timermax = 30;
+active = 1;
+target = 3;
+hspeed_start = 0;
+vspeed_start = 0;
+target_vspeed = -999;
+target_hspeed = -999;
+targeting_delay = -1;
+targeting_lerp = 0;

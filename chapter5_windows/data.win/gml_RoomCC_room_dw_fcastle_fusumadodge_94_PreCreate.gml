@@ -1,0 +1,1 @@
+extflag = "open_door";

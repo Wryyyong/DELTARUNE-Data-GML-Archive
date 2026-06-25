@@ -1,0 +1,11 @@
+size = 4;
+max_size = 32;
+time = 32;
+t = 0;
+width = 4;
+owner = -1;
+init = 0;
+additive = false;
+_lerptype = 1;
+_lerpease = "out";
+invert = false;

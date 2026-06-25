@@ -1,0 +1,5 @@
+confetti_amount = 40;
+wind_speed = 150;
+zen_mode = false;
+wind_direction = -135;
+red_mode = true;

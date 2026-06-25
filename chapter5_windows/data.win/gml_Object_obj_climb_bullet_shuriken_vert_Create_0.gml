@@ -1,0 +1,12 @@
+damage = 30;
+target = 1;
+permanent = 1;
+falseloop = 1;
+vsp = 4;
+hsp = 0;
+die = false;
+xp = [x];
+yp = [y];
+image_xscale = 2;
+image_yscale = 2;
+timer = 0;

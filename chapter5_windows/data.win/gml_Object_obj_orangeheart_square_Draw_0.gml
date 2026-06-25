@@ -1,0 +1,15 @@
+var _thicc = 4;
+var _toff = _thicc * 0.5;
+var _c1 = merge_color(c_green, c_lime, 0.5);
+var _c2 = merge_color(c_blue, c_aqua, 0.425);
+draw_set_alpha(0.1);
+d_rectangle_color(x + bbox.x1, y + bbox.y1, x + bbox.x2, y + bbox.y2, _c2, _c2, _c2, _c2, false);
+draw_set_alpha(1);
+d_line_width_color(x + bbox.x1, y + bbox.y1, x + bbox.x1, y + bbox.y2, _thicc, _c2, _c2);
+d_line_width_color(x + bbox.x2, y + bbox.y1, x + bbox.x2, y + bbox.y2, _thicc, _c2, _c2);
+d_line_width_color((x + bbox.x1) - _toff, y + bbox.y1, x + bbox.x2 + _toff, y + bbox.y1, _thicc, _c1, _c1);
+d_line_width_color((x + bbox.x1) - _toff, y + bbox.y2, x + bbox.x2 + _toff, y + bbox.y2, _thicc, _c1, _c1);
+splash_index = scr_approach(splash_index, 7, 1);
+splash_index_in = scr_approach(splash_index_in, 7, 1);
+draw_sprite_ext(spr_flowery_splash, splash_index, x + bbox.x2 + _toff, splash_y, 1, 1, 0, c_white, 1);
+draw_sprite_ext(spr_flowery_splash, splash_index_in, (x + bbox.x1) - _toff, splash_y, -1, 1, 0, c_white, 1);

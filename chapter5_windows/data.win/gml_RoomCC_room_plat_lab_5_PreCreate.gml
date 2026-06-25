@@ -1,0 +1,3 @@
+enemy_wave_extflags = ["wave1", "wave2"];
+hostile = true;
+victoryflagbit = 1;

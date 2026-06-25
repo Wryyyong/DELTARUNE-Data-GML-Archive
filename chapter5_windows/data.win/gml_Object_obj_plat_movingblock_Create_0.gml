@@ -1,0 +1,11 @@
+event_inherited();
+moving_platform = true;
+dif_x = 0;
+dif_y = 0;
+dif_type = 0;
+movetype = 1;
+ax = 50;
+ay = 40;
+fx = 0.0825;
+fy = 0.08;
+t = 0;

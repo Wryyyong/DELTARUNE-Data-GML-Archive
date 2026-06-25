@@ -1,0 +1,11 @@
+timer = 0;
+rate = 4;
+max_rate = rate;
+maximum = 40;
+count = 0;
+active = false;
+wind = false;
+siner = 0;
+leaves = [];
+init = false;
+spawner = 0;

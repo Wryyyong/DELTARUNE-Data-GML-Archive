@@ -1,0 +1,9 @@
+timer = 0;
+itemnumber = 1;
+spd = 26;
+heartcount = 1;
+direction = 30;
+image_speed = 0.25;
+image_index = 0;
+image_xscale = 2.5;
+image_yscale = 2.5;

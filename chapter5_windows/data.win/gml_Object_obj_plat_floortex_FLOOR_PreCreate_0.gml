@@ -1,0 +1,13 @@
+event_inherited();
+floor_layers = ["TILES_Grass", "TILES_Grass2", "TILES_Vines"];
+wall_layers = ["TILES_Bricks", "TILES_Vines"];
+frames = 1;
+blend = c_white;
+can_render_grass = true;
+depthbonus = 0;
+render_in_front = false;
+darken_mode = 0;
+depthcast_ignore = false;
+front_sprite = [];
+sprite = [];
+back_sprite = [];

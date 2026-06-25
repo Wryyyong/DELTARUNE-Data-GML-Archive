@@ -1,0 +1,11 @@
+timer = random_range(0, 300);
+timerend = timer + 200;
+winddir = 0;
+i_wave = shader_get_uniform(shd_windwave, "iWave");
+i_wave_mod = shader_get_uniform(shd_windwave, "iWaveModifier");
+image_yscale = max(room_width, room_height) / 17;
+image_alpha = 0;
+alpha = 0.1;
+depth = 49000;
+speed = 25;
+last_speed = -4;

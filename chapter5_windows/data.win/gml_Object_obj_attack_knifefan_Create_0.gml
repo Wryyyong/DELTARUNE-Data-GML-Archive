@@ -1,0 +1,10 @@
+init = 0;
+type = 0;
+timer = 0;
+attackcon = 0;
+siner = 0;
+radiusoffset = 0;
+side = 0;
+type = 0;
+knifecount = 5;
+knifetimer = 999;

@@ -1,0 +1,10 @@
+init = false;
+timer = 10;
+angler = random_range(0, 360);
+target = -4;
+rate = 10;
+sprite = -4;
+xoffset = 0;
+yoffset = 0;
+debug = false;
+volume = 0;

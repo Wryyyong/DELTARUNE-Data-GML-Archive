@@ -1,0 +1,1 @@
+extflag = "shuri_1";

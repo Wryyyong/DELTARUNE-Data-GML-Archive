@@ -1,0 +1,12 @@
+target = obj_move_to_point;
+moved = 0;
+movetimer = 0;
+movex = 0;
+movey = 0;
+movemax = 10;
+animate = false;
+animate_sprite = -1;
+animate_sprite_return = -1;
+animate_sprite_speed = 0.25;
+animate_sprite_return_speed = 0;
+charmarker = 0;

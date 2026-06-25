@@ -1,0 +1,18 @@
+event_inherited();
+touchsprite = spr_leafling_hurt;
+myencounter = 201;
+scr_setup_wind();
+con = -1;
+timer = 0;
+startphase = 80;
+stored_y = ystart;
+targetwind = 0;
+dodraw = 1;
+drawx = 0;
+drawsiner = 0;
+tempx = x;
+specialspritecase = 0;
+superscalex = 0;
+superdrawx = 0;
+superscalexb = 1;
+drawoffscreen = false;

@@ -1,0 +1,10 @@
+init = 0;
+scr_platswap_init();
+scr_depth();
+image_speed = 0;
+image_index = 1;
+slashes = 0;
+siner = 0;
+darker = 0;
+enhanced = false;
+y_plat = 0;

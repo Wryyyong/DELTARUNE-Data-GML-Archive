@@ -1,0 +1,11 @@
+u_time = shader_get_uniform(shd_plat_dashblend, "iTime");
+timer = 0;
+owner = -4;
+xx = 0;
+yy = 0;
+xspeed = -15;
+image_xscale = 2;
+image_yscale = 2;
+fadespeed = 0.2;
+depth = 1605;
+image_alpha = 0;

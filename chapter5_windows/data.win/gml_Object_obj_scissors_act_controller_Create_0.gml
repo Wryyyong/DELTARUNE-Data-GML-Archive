@@ -1,0 +1,11 @@
+timer = 0;
+con = 0;
+init = 0;
+type = 0;
+acttimerstart = false;
+acttimer = 0;
+acttimermax = 390;
+mercy = 0;
+saloncut = false;
+valuecut = false;
+hypercut = false;

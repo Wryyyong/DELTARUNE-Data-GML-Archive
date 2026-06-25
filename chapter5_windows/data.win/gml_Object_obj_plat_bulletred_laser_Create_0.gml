@@ -1,0 +1,16 @@
+event_inherited();
+neutralizable = true;
+init = false;
+mycolor = c_white;
+damage = 0;
+stick = true;
+image_angle_offset = 180;
+base_yscale = 0;
+timer = 0;
+scr_lerpvar("base_yscale", 0, 8, 18, -1, "out");
+image_xscale = 600;
+image_yscale = 4;
+scr_doom(self, 60);
+friendly = false;
+fancy_visuals = false;
+base_damage = 15;

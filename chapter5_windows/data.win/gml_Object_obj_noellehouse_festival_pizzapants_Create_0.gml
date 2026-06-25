@@ -1,0 +1,12 @@
+state = 0;
+current_state = state;
+state_loaded = false;
+state_init = false;
+current_sprite_index = spr_burgerpants_mic_base;
+anim_index = 0;
+anim_speed = 0;
+anim_timer = 0;
+mic_offset_x = 0;
+mic_offset_y = 0;
+pause_anim = false;
+depth = 96802;

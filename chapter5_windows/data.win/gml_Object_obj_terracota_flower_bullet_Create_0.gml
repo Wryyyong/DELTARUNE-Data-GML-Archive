@@ -1,0 +1,13 @@
+scr_bullet_init();
+timer = 0;
+con = 0;
+siner = 0;
+active = 0;
+stemscale = 1;
+timermax = 30;
+destroyonhit = 0;
+target = 4;
+damage = 92;
+fastspawn = false;
+image_xscale = 0;
+image_yscale = 0;

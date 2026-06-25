@@ -1,0 +1,10 @@
+size = 20;
+max_size = 50;
+time = 8;
+t = 0;
+width = 20;
+r = 255;
+g = 0;
+b = 0;
+owner = -1;
+init = 0;

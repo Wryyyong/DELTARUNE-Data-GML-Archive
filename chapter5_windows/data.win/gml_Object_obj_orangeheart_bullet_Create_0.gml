@@ -1,0 +1,15 @@
+scr_bullet_init();
+event_inherited();
+orangeheartControlled = true;
+mem_x = x;
+mem_y = y;
+mem_speed = speed;
+active = true;
+drawprevious = true;
+breakable = false;
+deflected = false;
+left_kill = true;
+up_kill = true;
+graze = -1;
+grazepoints = 3;
+timepoints = 3;

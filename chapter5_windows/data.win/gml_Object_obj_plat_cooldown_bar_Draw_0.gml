@@ -1,0 +1,14 @@
+draw_set_color(image_blend);
+draw_set_alpha(image_alpha);
+draw_set_font(scr_84_get_font("main"));
+draw_set_halign(fa_center);
+draw_set_valign(fa_bottom);
+draw_text(x, y, text);
+var totalwidth = 60;
+draw_set_alpha(1);
+draw_sprite_ext(spr_pxwhite, 0, x - (0.5 * totalwidth), y, totalwidth, 12, 0, image_blend, image_alpha);
+draw_sprite_ext(spr_pxwhite, 0, (x - (0.5 * totalwidth)) + 2, y + 2, totalwidth - 4, 8, 0, c_black, image_alpha);
+draw_sprite_ext(spr_pxwhite, 0, (x - (0.5 * totalwidth)) + 4, y + 4, lerp(0, totalwidth - 8, cooldown_timer / cooldown_timer_max), 4, 0, image_blend, image_alpha);
+draw_set_color(c_white);
+draw_set_halign(fa_left);
+draw_set_valign(fa_top);

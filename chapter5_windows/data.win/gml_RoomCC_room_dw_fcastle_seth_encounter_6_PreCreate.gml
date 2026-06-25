@@ -1,0 +1,1 @@
+extflag = "shino2activate";

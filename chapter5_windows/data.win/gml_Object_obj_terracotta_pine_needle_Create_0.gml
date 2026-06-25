@@ -1,0 +1,9 @@
+image_xscale = 2 + random(2);
+image_yscale = 0.5;
+timer = 0;
+dir = 0;
+angle_speed = 3 + random(7);
+image_blend = c_gray;
+gravity = 0.3;
+gravity_direction = 270;
+image_angle = irandom(360);

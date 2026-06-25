@@ -1,0 +1,13 @@
+spin_dir = choose(1, -1);
+timer = irandom(10);
+image_blend = c_aqua;
+gravity_direction = 180;
+x_offset = 0;
+xx = x;
+yy = y;
+ss = 0;
+dd = 0;
+image_xscale = 1;
+image_yscale = 1;
+alarm[0] = 1;
+act = 0;

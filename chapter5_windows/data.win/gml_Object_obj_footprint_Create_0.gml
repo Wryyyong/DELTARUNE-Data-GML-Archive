@@ -1,0 +1,11 @@
+timer = 0;
+lifetime = 30;
+fadetime = 40;
+image_alpha = 0.5;
+image_xscale = 2;
+image_yscale = 2;
+image_blend = #C09186;
+fancy = false;
+dark_col = 8819136;
+fade_col = 7437742;
+outline_col = 10267098;

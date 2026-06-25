@@ -1,0 +1,9 @@
+x = camerax() + 530;
+y = cameray() + 146;
+sprite_index = spr_blue_cloud;
+image_xscale = 0;
+image_yscale = 0;
+visible = true;
+timer = 0;
+con = 0;
+heal_lerp = -1;

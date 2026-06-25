@@ -1,0 +1,6 @@
+pendulum_angle = 25;
+pendulum_freq = 0.07;
+stem_ease_x = ease_in_sine;
+stem_ease_y = ease_linear;
+pendulum_offset = 90;
+index = 1;

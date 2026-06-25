@@ -1,0 +1,15 @@
+variable = 0;
+varname = "variable";
+pointa = 0;
+pointb = 0;
+channel = 0;
+animcurve = 0;
+channelname = 0;
+time = 0;
+maxtime = 30;
+target = -1;
+init = 0;
+respectglobalinteract = false;
+iscolor = false;
+loop = false;
+loopcount = -1;

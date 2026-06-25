@@ -1,0 +1,10 @@
+event_inherited();
+startdirection = 0;
+startspeed = 2;
+encounterno = 0;
+encounterflag = 0;
+remainafterreturn = false;
+walltype = 1;
+special = 0;
+specialmod = 0;
+specialmod2 = 0;

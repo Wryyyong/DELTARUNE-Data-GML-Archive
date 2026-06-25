@@ -1,0 +1,18 @@
+event_inherited();
+eraser = 1;
+ignoresolid = true;
+con = 0;
+timer = 0;
+accel = 0.05;
+interval = 60;
+image_yscale = 2;
+image_speed = 0.25;
+touchsprite = sprite_index;
+frozensprite = 0;
+drawoffscreen = 0;
+dodraw = 1;
+drawsiner = 0;
+walk_index = 0;
+mymidx = 0;
+mymidy = 0;
+facing = 0;

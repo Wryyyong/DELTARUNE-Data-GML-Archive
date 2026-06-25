@@ -1,0 +1,1 @@
+regenerate_bullets = true;

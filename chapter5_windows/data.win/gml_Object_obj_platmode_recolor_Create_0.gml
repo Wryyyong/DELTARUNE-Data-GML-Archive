@@ -1,0 +1,9 @@
+screensurface = -4;
+depth = depthset;
+i_pal = shader_get_uniform(shd_palettemapper_simple, "iPalette");
+i_idx = shader_get_uniform(shd_palettemapper_simple, "paletteIdx");
+i_width = shader_get_uniform(shd_palettemapper_simple, "paletteWidth");
+i_height = shader_get_uniform(shd_palettemapper_simple, "paletteHeight");
+i_uvs = shader_get_uniform(shd_palettemapper_simple, "iUVs");
+i_blend = shader_get_uniform(shd_palettemapper_simple, "iBlend");
+init = 0;

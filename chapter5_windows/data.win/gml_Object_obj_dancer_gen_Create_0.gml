@@ -1,0 +1,1 @@
+battlealpha = 0;

@@ -1,0 +1,1 @@
+myattackchoice = 0;

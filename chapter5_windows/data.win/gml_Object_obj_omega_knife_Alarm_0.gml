@@ -1,0 +1,2 @@
+if (!looplocked)
+	active = true;

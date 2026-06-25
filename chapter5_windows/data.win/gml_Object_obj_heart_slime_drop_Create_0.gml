@@ -1,0 +1,15 @@
+maxsize = 8;
+sizer = 2;
+size = 2;
+done = false;
+delay = 0;
+inverse = false;
+timer = 0;
+time = 10;
+init = false;
+height = 1;
+width = 1;
+floorhit = false;
+wallhit = false;
+lastx = [];
+lasty = [];

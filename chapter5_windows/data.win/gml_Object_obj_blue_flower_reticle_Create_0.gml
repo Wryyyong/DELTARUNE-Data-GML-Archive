@@ -1,0 +1,14 @@
+r = 128;
+g = 128;
+b = 255;
+image_xscale = 2;
+image_yscale = 2;
+xgoal = x;
+ygoal = y;
+xspeed = 0;
+yspeed = 0;
+spindir = choose(1, -1);
+stop = false;
+reticle_color = 16777215;
+approach = true;
+depth = obj_growtangle.depth - 1;

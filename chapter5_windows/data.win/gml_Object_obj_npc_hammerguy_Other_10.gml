@@ -1,0 +1,10 @@
+global.msc = 0;
+global.typer = 6;
+global.fc = 0;
+global.fe = 0;
+global.interact = 1;
+image_speed = 0.2;
+global.flag[20] = 0;
+myinteract = 3;
+talk_con = 0;
+talked += 1;

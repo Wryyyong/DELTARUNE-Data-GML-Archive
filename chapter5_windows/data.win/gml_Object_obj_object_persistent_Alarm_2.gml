@@ -1,0 +1,1 @@
+alarm2_func();

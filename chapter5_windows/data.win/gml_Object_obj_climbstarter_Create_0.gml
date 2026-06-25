@@ -1,0 +1,13 @@
+con = 0;
+timer = 0;
+image_alpha = 0.1;
+jumpmarker = 0;
+endtime = 999;
+jumpmarker = 0;
+camx = -4;
+camy = -4;
+mysolid = -4;
+amsolid = false;
+forcetoclimb = false;
+susieball = -4;
+susietimer = 0;

@@ -1,0 +1,13 @@
+timer = 0;
+timer_on = true;
+sintimer = random(100);
+hero = 0;
+con = 0;
+sprite_index = spr_flowery_floating_flower1;
+image_xscale = 2;
+image_yscale = 2;
+_y = 0;
+hsp = 0;
+krisflowercolor = make_color_rgb(0, 162, 232);
+susieflowercolor = make_color_rgb(136, 23, 106);
+ralseiflowercolor = make_color_rgb(17, 102, 79);

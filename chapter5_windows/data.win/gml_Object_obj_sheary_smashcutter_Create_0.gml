@@ -1,0 +1,14 @@
+scr_bullet_init();
+master = noone;
+timer = 15;
+con = 0;
+angle = 0;
+surf_size = 180;
+half = surf_size / 2;
+my_surface = surface_create(surf_size, surf_size);
+xscale = 0;
+yscale = 0;
+bladescale = 1;
+image_angle = 180;
+warp = 0;
+shake = 0;

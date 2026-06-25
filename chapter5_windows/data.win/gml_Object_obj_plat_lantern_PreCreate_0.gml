@@ -1,0 +1,15 @@
+event_inherited();
+minigame = false;
+content_type = 0;
+content_modifier = 0;
+extflag = "";
+is_marker = false;
+x_amp = 0;
+x_freq = 1;
+y_amp = 0;
+y_freq = 1;
+z_amp = 0;
+z_freq = 1;
+special = 0;
+flag = -1;
+flagbit = 0;

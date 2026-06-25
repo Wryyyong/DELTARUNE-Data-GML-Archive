@@ -1,0 +1,12 @@
+timer = 0;
+rate = 3;
+active = false;
+strength = 1;
+plat_offset = 0;
+style = 0;
+lifetime = 60;
+count = irandom(24);
+ys = -4;
+momentum = 0;
+trail_strength = 0.01;
+trailcount = 0;

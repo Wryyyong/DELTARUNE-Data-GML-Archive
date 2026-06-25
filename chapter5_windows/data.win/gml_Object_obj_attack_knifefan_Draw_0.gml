@@ -1,0 +1,1 @@
+showval(x, y, "knifetimer");

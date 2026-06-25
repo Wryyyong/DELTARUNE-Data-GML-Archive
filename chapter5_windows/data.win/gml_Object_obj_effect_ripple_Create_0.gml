@@ -1,0 +1,12 @@
+r1 = 3;
+r2 = 3;
+r3 = 3;
+r1a = 1;
+r2a = 1;
+r3a = 1;
+colorrate = 0;
+mode = 1;
+timer = 0;
+colorrate1 = 0;
+colorrate2 = 0;
+colorrate3 = 0;

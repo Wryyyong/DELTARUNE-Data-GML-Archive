@@ -1,0 +1,3 @@
+doorRoom = room_dw_castle_town;
+doorEntrance = "S";
+doorFadeMusic = 1;

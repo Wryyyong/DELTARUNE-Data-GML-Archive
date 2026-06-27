@@ -66,6 +66,9 @@ if (cutscenecon == 1) {
 	var krdist = point_distance(kr_actor.x, kr_actor.y, krmarker[0], krmarker[1]) / 8;
 	var radist = point_distance(ra_actor.x, ra_actor.y, ramarker[0], ramarker[1]) / 8;
 	var sudist = point_distance(su_actor.x, su_actor.y, sumarker[0], sumarker[1]) / 8;
+	krdist = max(krdist, 1);
+	radist = max(radist, 1);
+	sudist = max(sudist, 1);
 	c_sel(kr);
 	c_walkdirect(krmarker[0], krmarker[1], krdist);
 	c_sel(su);
@@ -134,6 +137,9 @@ if (cutscenecon == 5) {
 	var krdist = point_distance(kr_actor.x, kr_actor.y, krmarker[0], krmarker[1]) / 8;
 	var radist = point_distance(ra_actor.x, ra_actor.y, ramarker[0], ramarker[1]) / 8;
 	var sudist = point_distance(su_actor.x, su_actor.y, sumarker[0], sumarker[1]) / 8;
+	krdist = max(krdist, 1);
+	radist = max(radist, 1);
+	sudist = max(sudist, 1);
 	c_sel(kr);
 	c_walkdirect(krmarker[0], krmarker[1], krdist);
 	c_sel(su);

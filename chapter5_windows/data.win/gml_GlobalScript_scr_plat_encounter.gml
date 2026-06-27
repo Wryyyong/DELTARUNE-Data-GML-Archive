@@ -9,6 +9,7 @@ function scr_plat_encounter(arg0, arg1 = -1, arg2 = false) {
 			mc.image_index = image_index;
 			mc.image_speed = 0;
 			mc.cutscene = 1;
+			mc.doorcooldown = 99999999;
 			mc.fun = 1;
 			mc.depth = depth;
 		}

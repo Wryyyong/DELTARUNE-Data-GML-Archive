@@ -1049,7 +1049,9 @@ switch (mode) {
 		var _box_yscale = _scale;
 
 		if (made == 0) {
-			surface_effect = surface_create(300, 300);
+			if (!surface_exists(surface_effect))
+				surface_effect = surface_create(300, 300);
+
 			pattern_list = ds_list_create();
 			rotate_speed = 12;
 			pattern_phase = -2;

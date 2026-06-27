@@ -28,9 +28,9 @@ if (!nubert_done && !nubert_reverse) {
 
 				if (collision_rectangle(_box[0], _box[1], _box[2], _box[3], id, true, false)) {
 					other.nubert_hooped = true;
-					scr_mercyadd(obj_trashy_trio.myself, 5);
+					scr_mercyadd(obj_trashy_trio.myself, min(5, 99 - global.mercymod[obj_trashy_trio.myself]));
 
-					if (global.mercymod[obj_trashy_trio.myself] >= 100) {
+					if (global.mercymod[obj_trashy_trio.myself] >= 99) {
 						with (obj_trashy_trio)
 							do_postturn = true;
 

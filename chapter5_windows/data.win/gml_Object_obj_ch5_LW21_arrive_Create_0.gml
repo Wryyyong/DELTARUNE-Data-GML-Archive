@@ -20,6 +20,7 @@ makecheckpoint = function(arg0 = false) {
 if (global.plot < 200) {
 	global.interact = 1;
 	con = 0;
+	scr_setparty(1, 0, 0);
 
 	if (scr_debug() && !i_ex(obj_dw_transition))
 		_manual_kris_set = true;

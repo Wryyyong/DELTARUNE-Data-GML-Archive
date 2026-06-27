@@ -1,5 +1,5 @@
-if (surface_exists(tower_surface[0])) {
-	for (var i = 0; i < layers; i++)
+for (var i = 0; i < array_length(tower_surface); i++) {
+	if (surface_exists(tower_surface[i]))
 		surface_free(tower_surface[i]);
 }
 

@@ -256,16 +256,18 @@ if (guncon == 1) {
 
 	with (obj_plat_player) {
 		if (grounded) {
-			if (ground != other.last_ground && ground.sprite_width < 200) {
-				var xx = camerax() + 320 + (480 * gunside);
+			if (instance_exists(ground)) {
+				if (ground != other.last_ground && ground.sprite_width < 200) {
+					var xx = camerax() + 320 + (480 * gunside);
 
-				with (instance_create(xx, obj_plat_player.ground.y + 20, obj_dw_fcastle_yellowblue_gun)) {
-					scr_darksize();
-					image_xscale = -2 * gunside;
-					depth = 50000;
+					with (instance_create(xx, obj_plat_player.ground.y + 20, obj_dw_fcastle_yellowblue_gun)) {
+						scr_darksize();
+						image_xscale = -2 * gunside;
+						depth = 50000;
+					}
+
+					other.next_gun_side *= -1;
 				}
-
-				other.next_gun_side *= -1;
 			}
 
 			other.last_ground = ground;

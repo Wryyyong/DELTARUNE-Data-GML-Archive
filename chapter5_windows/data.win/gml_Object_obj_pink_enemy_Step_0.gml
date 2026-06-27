@@ -69,6 +69,9 @@ if (scr_debug() && keyboard_check_pressed(ord("I"))) {
 		global.actsimul[myself][1] = 0;
 		global.actsimulsus[myself][0] = 0;
 		global.actsimulral[myself][0] = 0;
+		global.actsimul[myself][2] = 0;
+		global.actsimulsus[myself][1] = 0;
+		global.actsimulral[myself][1] = 0;
 	}
 }
 
@@ -418,6 +421,9 @@ if (global.monster[myself] == 1) {
 			}
 
 			if (datecount == 3) {
+				if (phaseturns > 2)
+					phaseturns = 2;
+
 				if (phaseturns == 2) {
 					doki = 20;
 
@@ -441,11 +447,6 @@ if (global.monster[myself] == 1) {
 					_who_is_talking = "ghost";
 				}
 			}
-		} else if (datecount == 3) {
-			msgset(0, pink_battle_dialogue61);
-			ballooncon = 0;
-			balloonend = 1;
-			_who_is_talking = "ghost";
 		} else if (datecount == 2) {
 			var _rr = choose(0, 1, 2, 3, 4, 5, 6, 7);
 
@@ -1349,7 +1350,7 @@ if (global.monster[myself] == 1) {
 	if (scr_isphase("bullets") && attacked == 0) {
 		rtimer += 1;
 
-		if (datecount == 3 && phaseturns != 3)
+		if (datecount == 3 && phaseturns < 3)
 			rtimer = 12;
 
 		if (rtimer == 5) {
@@ -1375,7 +1376,7 @@ if (global.monster[myself] == 1) {
 		}
 
 		if ((rtimer == 12 && doki < dokimax) || (doki >= dokimax && rtimer == 15)) {
-			if (doki >= dokimax || (datecount == 3 && phaseturns == 3)) {
+			if (doki >= dokimax || (datecount == 3 && phaseturns >= 3)) {
 				datecount++;
 
 				if ((datecount == 1 && i_ex(obj_writer)) || datecount > 1)
@@ -1945,14 +1946,14 @@ if (global.myfight == 3) {
 			actcon = 1;
 			actconsus = 0;
 		} else {
-			var _r_actstring = stringsetloc("* Susie flirted!", "obj_pink_enemy_slash_Step_0_gml_757_0");
+			var _s_actstring = stringsetloc("* Susie flirted!", "obj_pink_enemy_slash_Step_0_gml_757_0");
 
 			if (simultotal == 1) {
-				msgset(0, _r_actstring + "/%");
+				msgset(0, _s_actstring + "/%");
 				scr_battletext_default();
 				actconsus = 20;
 			} else {
-				msgset(0, _r_actstring);
+				msgset(0, _s_actstring);
 				scr_simultext("susie");
 
 				if (simulordersus == 0)
@@ -2002,14 +2003,14 @@ if (global.myfight == 3) {
 			actcon = 1;
 			actconsus = 0;
 		} else {
-			var _r_actstring = stringsetloc("* Susie flirted hard!", "obj_pink_enemy_slash_Step_0_gml_778_0");
+			var _s_actstring = stringsetloc("* Susie flirted hard!", "obj_pink_enemy_slash_Step_0_gml_778_0");
 
 			if (simultotal == 1) {
-				msgset(0, _r_actstring + "/%");
+				msgset(0, _s_actstring + "/%");
 				scr_battletext_default();
 				actconsus = 20;
 			} else {
-				msgset(0, _r_actstring);
+				msgset(0, _s_actstring);
 				scr_simultext("susie");
 
 				if (simulordersus == 0)
@@ -2444,6 +2445,9 @@ if (explosioncon == 1) {
 			global.actsimul[myself][1] = 0;
 			global.actsimulsus[myself][0] = 0;
 			global.actsimulral[myself][0] = 0;
+			global.actsimul[myself][2] = 0;
+			global.actsimulsus[myself][1] = 0;
+			global.actsimulral[myself][1] = 0;
 		}
 	}
 }

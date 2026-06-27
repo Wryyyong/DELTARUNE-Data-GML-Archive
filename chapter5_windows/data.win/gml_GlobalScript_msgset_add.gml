@@ -89,3 +89,8 @@ function msgset_add_func(arg0 = -1) {
 function msgset_insert_func(arg0 = -1, arg1 = 0) {
 	msgset_insert("", 0, 0, -1, 50, arg0, arg1);
 }
+
+function msgset_clear() {
+	with (obj_balloon_queue)
+		instance_destroy();
+}

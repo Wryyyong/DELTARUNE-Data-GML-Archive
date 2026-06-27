@@ -33,11 +33,11 @@ do_mercy = function(arg0 = 3) {
 			damagemessage = "+" + string(damage) + "%";
 			var _pitch = 1.4;
 			snd_play_x(snd_mercyadd, 0.8, _pitch);
-			global.mercymod[obj_trashy_trio.myself] = scr_approach(global.mercymod[obj_trashy_trio.myself], 100, arg0);
+			global.mercymod[obj_trashy_trio.myself] = scr_approach(global.mercymod[obj_trashy_trio.myself], 99, arg0);
 		}
 	}
 
-	if (global.mercymod[obj_trashy_trio.myself] >= 100) {
+	if (global.mercymod[obj_trashy_trio.myself] >= 99) {
 		with (obj_trashy_trio)
 			do_postturn = true;
 

@@ -104,7 +104,9 @@ get_hurt = function(arg0) {
 		}
 
 		timer = 0;
-		hit_angle = point_direction(obj_plat_player.x, obj_plat_player.y, x, y);
+
+		if (instance_exists(obj_plat_player))
+			hit_angle = point_direction(obj_plat_player.x, obj_plat_player.y, x, y);
 
 		if (con == 2) {
 			timer = 2;

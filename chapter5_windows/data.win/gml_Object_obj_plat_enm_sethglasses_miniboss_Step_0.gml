@@ -320,7 +320,7 @@ if (!global.pause_plat) {
 			if (timer >= 320) {
 				con = 0;
 				su_act.blocked = false;
-				scr_lerpvar("auraalph", 1, 0, 15);
+				scr_lerpvar("auraalph", auraalph, 0, 15);
 			}
 		}
 

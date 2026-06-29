@@ -212,7 +212,7 @@ if (con == 25 && global.choice != -1) {
 	d_make();
 }
 
-if (con == 28 && global.choice != -1) {
+if (con == 28 && !d_ex()) {
 	con = 100;
 	customcon = 0;
 	scr_speaker("no_name");

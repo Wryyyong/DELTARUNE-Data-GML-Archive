@@ -1,3 +1,8 @@
+failsafe_timer++;
+
+if (failsafe_timer >= 900)
+	acttimerstart = true;
+
 if (acttimerstart)
 	acttimer++;
 

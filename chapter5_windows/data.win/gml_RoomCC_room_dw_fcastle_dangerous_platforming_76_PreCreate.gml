@@ -1,1 +1,1 @@
-extflag = "cutysu1";
+extflag = "cutykr1";

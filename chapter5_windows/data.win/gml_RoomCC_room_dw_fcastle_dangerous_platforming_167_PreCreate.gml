@@ -1,1 +1,1 @@
-extflag = "p6_shi";
+extflag = "p6_seth";

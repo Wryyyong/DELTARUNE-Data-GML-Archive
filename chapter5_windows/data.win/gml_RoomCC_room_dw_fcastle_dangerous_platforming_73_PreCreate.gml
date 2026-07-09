@@ -1,1 +1,1 @@
-extflag = "blue_rails";
+extflag = "blue_punish";

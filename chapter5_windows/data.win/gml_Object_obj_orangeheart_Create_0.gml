@@ -80,6 +80,10 @@ hurt = function(arg0 = -4) {
 		}
 	}
 
-	if (global.inv > 24)
+	if (global.chararmor1[1] == 35 || global.chararmor2[1] == 35 || global.chararmor1[2] == 35 || global.chararmor2[2] == 35 || global.chararmor1[3] == 35 || global.chararmor2[3] == 35) {
+		if (global.inv > 29)
+			global.inv = 29;
+	} else if (global.inv > 24) {
 		global.inv = 24;
+	}
 };

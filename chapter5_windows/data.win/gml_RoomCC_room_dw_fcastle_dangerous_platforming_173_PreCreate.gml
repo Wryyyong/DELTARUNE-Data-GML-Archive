@@ -1,1 +1,1 @@
-appear_condition = global.flag[1454] == 100;
+extflag = "p6_shi";

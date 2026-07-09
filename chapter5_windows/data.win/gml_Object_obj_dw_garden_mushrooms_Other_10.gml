@@ -75,6 +75,7 @@ scr_setnpclogic(npc_cutscene_sign, {}, function(arg0) {
 		scr_speaker("no_name");
 		msgsetloc(0, "* (The theaters sold out.)/%", "obj_dw_garden_mushrooms_slash_Other_10_gml_78_0");
 		scr_flag_set(1319, scr_flag_get(1319) + 1);
+		scr_flag_set(7, 1);
 
 		with (obj_dw_garden_mushrooms)
 			cutscenecon = 1;

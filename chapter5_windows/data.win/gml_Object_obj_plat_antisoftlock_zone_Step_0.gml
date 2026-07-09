@@ -28,7 +28,6 @@ var debug = false;
 if (debug)
 	markerdelay = 0;
 
-var memlist = ds_list_create();
 var ground = obj_plat_player.bbox_bottom;
 var groundorig = ground;
 var dm = debugmarker;

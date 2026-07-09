@@ -160,7 +160,7 @@ function scr_monstersetup() {
 	}
 
 	if (global.monstertype[myself] == 74) {
-		global.monstername[myself] = stringsetloc("KawKaw", "scr_monstersetup_slash_scr_monstersetup_gml_1991_0_b");
+		global.monstername[myself] = stringsetloc("Kawkaw", "scr_monstersetup_slash_scr_monstersetup_gml_1991_0_b");
 		global.monstermaxhp[myself] = 515;
 		global.monsterhp[myself] = 515;
 		global.monsterat[myself] = 16;

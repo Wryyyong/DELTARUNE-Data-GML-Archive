@@ -373,6 +373,8 @@ if (cutscenecon == 2) {
 	global.interact = 1;
 
 	if (!i_ex(cutscene_master)) {
+		scr_flag_set(7, 0);
+
 		with (yellow_marker)
 			instance_destroy();
 

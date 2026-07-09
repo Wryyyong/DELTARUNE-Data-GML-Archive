@@ -116,7 +116,7 @@ function scr_get_secret_boss_flag(arg0) {
 			break;
 
 		case 4:
-			fought_flag = 1629;
+			fought_flag = 852;
 			break;
 
 		case 5:
@@ -211,6 +211,245 @@ function scr_store_ura_result(arg0, arg1, arg2) {
 		new_result = 3;
 
 	scr_set_ura_value(arg0, slot, new_result);
+}
+
+function scr_get_chapter_flag(arg0, arg1, arg2) {
+	var flag_value = 0;
+	var file_name = "filech" + string(arg0) + "_" + string(arg1 + 3);
+
+	if (ossafe_file_exists(file_name)) {
+		var file = file_name;
+		var myfileid = ossafe_file_text_open_read(file);
+		ossafe_file_text_read_string(myfileid);
+		ossafe_file_text_readln(myfileid);
+
+		if (!global.is_console) {
+			for (var i = 0; i < 6; i += 1) {
+				ossafe_file_text_read_string(myfileid);
+				ossafe_file_text_readln(myfileid);
+			}
+		} else {
+			var othername_list = scr_ds_list_read(myfileid);
+			ds_list_destroy(othername_list);
+			ossafe_file_text_readln(myfileid);
+		}
+
+		ossafe_file_text_read_real(myfileid);
+		ossafe_file_text_readln(myfileid);
+		ossafe_file_text_read_real(myfileid);
+		ossafe_file_text_readln(myfileid);
+		ossafe_file_text_read_real(myfileid);
+		ossafe_file_text_readln(myfileid);
+		ossafe_file_text_read_real(myfileid);
+		ossafe_file_text_readln(myfileid);
+		ossafe_file_text_read_real(myfileid);
+		ossafe_file_text_readln(myfileid);
+		ossafe_file_text_read_real(myfileid);
+		ossafe_file_text_readln(myfileid);
+		ossafe_file_text_read_real(myfileid);
+		ossafe_file_text_readln(myfileid);
+		ossafe_file_text_read_real(myfileid);
+		ossafe_file_text_readln(myfileid);
+		ossafe_file_text_read_real(myfileid);
+		ossafe_file_text_readln(myfileid);
+
+		if (global.is_console) {
+			var hp_list = scr_ds_list_read(myfileid);
+			ds_list_destroy(hp_list);
+			ossafe_file_text_readln(myfileid);
+			var maxhp_list = scr_ds_list_read(myfileid);
+			ds_list_destroy(maxhp_list);
+			ossafe_file_text_readln(myfileid);
+			var at_list = scr_ds_list_read(myfileid);
+			ds_list_destroy(at_list);
+			ossafe_file_text_readln(myfileid);
+			var df_list = scr_ds_list_read(myfileid);
+			ds_list_destroy(df_list);
+			ossafe_file_text_readln(myfileid);
+			var mag_list = scr_ds_list_read(myfileid);
+			ds_list_destroy(mag_list);
+			ossafe_file_text_readln(myfileid);
+			var guts_list = scr_ds_list_read(myfileid);
+			ds_list_destroy(guts_list);
+			ossafe_file_text_readln(myfileid);
+			var charweapon_list = scr_ds_list_read(myfileid);
+			ds_list_destroy(charweapon_list);
+			ossafe_file_text_readln(myfileid);
+			var chararmor1_list = scr_ds_list_read(myfileid);
+			ds_list_destroy(chararmor1_list);
+			ossafe_file_text_readln(myfileid);
+			var chararmor2_list = scr_ds_list_read(myfileid);
+			ds_list_destroy(chararmor2_list);
+			ossafe_file_text_readln(myfileid);
+			var weaponstyle_list = scr_ds_list_read(myfileid);
+			ds_list_destroy(weaponstyle_list);
+			ossafe_file_text_readln(myfileid);
+		}
+
+		for (var i = 0; i < 5; i += 1) {
+			if (!global.is_console) {
+				file_text_read_real(myfileid);
+				file_text_readln(myfileid);
+				file_text_read_real(myfileid);
+				file_text_readln(myfileid);
+				file_text_read_real(myfileid);
+				file_text_readln(myfileid);
+				file_text_read_real(myfileid);
+				file_text_readln(myfileid);
+				file_text_read_real(myfileid);
+				file_text_readln(myfileid);
+				file_text_read_real(myfileid);
+				file_text_readln(myfileid);
+				file_text_read_real(myfileid);
+				file_text_readln(myfileid);
+				file_text_read_real(myfileid);
+				file_text_readln(myfileid);
+				file_text_read_real(myfileid);
+				file_text_readln(myfileid);
+				file_text_read_real(myfileid);
+				file_text_readln(myfileid);
+			}
+
+			for (var q = 0; q < 4; q += 1) {
+				ossafe_file_text_read_real(myfileid);
+				ossafe_file_text_readln(myfileid);
+				ossafe_file_text_read_real(myfileid);
+				ossafe_file_text_readln(myfileid);
+				ossafe_file_text_read_real(myfileid);
+				ossafe_file_text_readln(myfileid);
+				ossafe_file_text_read_real(myfileid);
+				ossafe_file_text_readln(myfileid);
+				ossafe_file_text_read_real(myfileid);
+				ossafe_file_text_readln(myfileid);
+				ossafe_file_text_read_real(myfileid);
+				ossafe_file_text_readln(myfileid);
+				ossafe_file_text_read_real(myfileid);
+				ossafe_file_text_readln(myfileid);
+				ossafe_file_text_read_real(myfileid);
+				ossafe_file_text_readln(myfileid);
+				ossafe_file_text_read_real(myfileid);
+				ossafe_file_text_readln(myfileid);
+				ossafe_file_text_read_real(myfileid);
+				ossafe_file_text_readln(myfileid);
+			}
+
+			for (var j = 0; j < 12; j += 1) {
+				ossafe_file_text_read_real(myfileid);
+				ossafe_file_text_readln(myfileid);
+			}
+		}
+
+		ossafe_file_text_read_real(myfileid);
+		ossafe_file_text_readln(myfileid);
+		ossafe_file_text_read_real(myfileid);
+		ossafe_file_text_readln(myfileid);
+		ossafe_file_text_read_real(myfileid);
+		ossafe_file_text_readln(myfileid);
+
+		if (global.is_console) {
+			var item_list = scr_ds_list_read(myfileid);
+			ds_list_destroy(item_list);
+			ossafe_file_text_readln(myfileid);
+			var keyitem_list = scr_ds_list_read(myfileid);
+			ds_list_destroy(keyitem_list);
+			ossafe_file_text_readln(myfileid);
+			var weapon_list = scr_ds_list_read(myfileid);
+			ds_list_destroy(weapon_list);
+			ossafe_file_text_readln(myfileid);
+			var armor_list = scr_ds_list_read(myfileid);
+			ds_list_destroy(armor_list);
+			ossafe_file_text_readln(myfileid);
+			var pocket_list = scr_ds_list_read(myfileid);
+			ds_list_destroy(pocket_list);
+			ossafe_file_text_readln(myfileid);
+		} else {
+			for (var j = 0; j < 13; j += 1) {
+				file_text_read_real(myfileid);
+				file_text_readln(myfileid);
+				file_text_read_real(myfileid);
+				file_text_readln(myfileid);
+			}
+
+			for (var j = 0; j < 48; j += 1) {
+				file_text_read_real(myfileid);
+				file_text_readln(myfileid);
+				file_text_read_real(myfileid);
+				file_text_readln(myfileid);
+			}
+
+			for (var j = 0; j < 72; j += 1) {
+				file_text_read_real(myfileid);
+				file_text_readln(myfileid);
+			}
+		}
+
+		ossafe_file_text_read_real(myfileid);
+		ossafe_file_text_readln(myfileid);
+		ossafe_file_text_read_real(myfileid);
+		ossafe_file_text_readln(myfileid);
+		ossafe_file_text_read_real(myfileid);
+		ossafe_file_text_readln(myfileid);
+		ossafe_file_text_read_real(myfileid);
+		ossafe_file_text_readln(myfileid);
+		ossafe_file_text_read_real(myfileid);
+		ossafe_file_text_readln(myfileid);
+		ossafe_file_text_read_real(myfileid);
+		ossafe_file_text_readln(myfileid);
+		ossafe_file_text_read_real(myfileid);
+		ossafe_file_text_readln(myfileid);
+		ossafe_file_text_read_real(myfileid);
+		ossafe_file_text_readln(myfileid);
+		ossafe_file_text_read_real(myfileid);
+		ossafe_file_text_readln(myfileid);
+		ossafe_file_text_read_real(myfileid);
+		ossafe_file_text_readln(myfileid);
+		ossafe_file_text_read_real(myfileid);
+		ossafe_file_text_readln(myfileid);
+		ossafe_file_text_read_real(myfileid);
+		ossafe_file_text_readln(myfileid);
+		ossafe_file_text_read_real(myfileid);
+		ossafe_file_text_readln(myfileid);
+
+		if (global.is_console) {
+			var litem_list = scr_ds_list_read(myfileid);
+			ds_list_destroy(litem_list);
+			ossafe_file_text_readln(myfileid);
+			var phone_list = scr_ds_list_read(myfileid);
+			ds_list_destroy(phone_list);
+			ossafe_file_text_readln(myfileid);
+			var flag_list = scr_ds_list_read(myfileid);
+			flag_value = ds_list_find_value(flag_list, arg2);
+
+			for (var i = 0; i < (arg2 + 1); i += 1) {
+				if (i == arg2)
+					flag_value = ds_list_find_value(flag_list, i);
+			}
+
+			ds_list_destroy(flag_list);
+			ossafe_file_text_readln(myfileid);
+		} else {
+			for (var i = 0; i < 8; i += 1) {
+				file_text_read_real(myfileid);
+				file_text_readln(myfileid);
+				file_text_read_real(myfileid);
+				file_text_readln(myfileid);
+			}
+
+			for (var i = 0; i < (arg2 + 1); i += 1) {
+				if (i == arg2) {
+					flag_value = file_text_read_real(myfileid);
+					file_text_readln(myfileid);
+				} else {
+					file_text_read_real(myfileid);
+					file_text_readln(myfileid);
+				}
+			}
+		}
+
+		ossafe_file_text_close(myfileid);
+	}
+
+	return flag_value;
 }
 
 function scr_get_video_ini_value() {

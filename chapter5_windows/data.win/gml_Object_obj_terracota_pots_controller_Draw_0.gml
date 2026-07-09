@@ -2,7 +2,13 @@ if (i_ex(obj_terracota_enemy) && obj_terracota_enemy.bonsaicon == 0) {
 	if ((pot1.hp < 1 && pot2.hp < 1 && pot3.hp < 1 && pot4.hp < 1 && pot5.hp < 1) || global.mercymod[obj_terracota_enemy.myself] >= 100) {
 		global.turntimer = 3;
 		obj_terracota_enemy.bonsaicon = 1;
+
+		with (obj_battlecontroller)
+			bonsai_stop = true;
 	}
+} else if (global.turntimer <= 5) {
+	global.turntimer = 0;
+	exit;
 }
 
 timer++;

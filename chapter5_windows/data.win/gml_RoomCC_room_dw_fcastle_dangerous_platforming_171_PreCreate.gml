@@ -1,1 +1,1 @@
-extflag = "p6_flora";
+extflag = "p6_shi";

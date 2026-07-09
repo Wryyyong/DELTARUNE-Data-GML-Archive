@@ -703,7 +703,7 @@ function scr_weaponinfo(arg0) {
 			weaponchar1temp = 1;
 			weaponchar2temp = 0;
 			weaponchar3temp = 0;
-			weaponchar4temp = 1;
+			weaponchar4temp = 0;
 			weaponicontemp = 27;
 			weaponabilityicontemp = 7;
 			weaponabilitytemp = stringsetloc("Critical", "scr_weaponinfo_slash_scr_weaponinfo_gml_716_0");
@@ -749,7 +749,7 @@ function scr_weaponinfo(arg0) {
 			weaponchar1temp = 0;
 			weaponchar2temp = 0;
 			weaponchar3temp = 1;
-			weaponchar4temp = 1;
+			weaponchar4temp = 0;
 			weaponicontemp = 3;
 			weaponabilityicontemp = 0;
 			weaponabilitytemp = "";

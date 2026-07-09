@@ -49,10 +49,11 @@ if (timer_state == 1 || timer_showfinaltime > 0 || timer_cutscene_mode == 1) {
 }
 
 if (best_time > 0 && count_up) {
-	var ss = floor(best_time / 30);
-	var msms = floor(((best_time % 30) / 30) * 1000);
+	var real_length = string_length(floor(best_time / 30));
+	var decimal_length = string_length(floor(((best_time % 30) / 30) * 1000));
+	var timestring = string_format(best_time / 30, real_length, max(3, decimal_length));
 	draw_set_color(c_white);
 	draw_set_alpha(1);
 	draw_set_font(scr_84_get_font("mainbig"));
-	draw_text(xx, yy + 80, stringsetloc("BEST: ", "obj_plat_bread_manager_slash_Draw_0_gml_64_0") + string(ss) + "." + string(msms));
+	draw_text(xx, yy + 80, stringsetloc("BEST: ", "obj_plat_bread_manager_slash_Draw_0_gml_64_0") + timestring);
 }

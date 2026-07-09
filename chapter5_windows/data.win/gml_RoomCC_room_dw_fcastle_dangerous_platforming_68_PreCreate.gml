@@ -1,1 +1,1 @@
-extflag = "punishmentgun";
+extflag = "initiate_combatscene";

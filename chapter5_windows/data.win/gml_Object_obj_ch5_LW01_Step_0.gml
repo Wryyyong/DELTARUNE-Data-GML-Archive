@@ -40,6 +40,9 @@ if (_skip_enabled) {
 				with (cutscene_master)
 					instance_destroy();
 
+				with (cage_fallen_marker)
+					instance_destroy();
+
 				con = 100;
 				cutscene_master = scr_cutscene_make();
 				scr_maincharacters_actors();

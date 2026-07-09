@@ -2997,6 +2997,7 @@ if (type == 301) {
 		made = true;
 		var d = instance_create(camerax() + 434, cameray() + 181, obj_blue_guidelines);
 		scr_bullet_inherit(d);
+		d.grazepoints = 12;
 	}
 }
 
@@ -3005,6 +3006,7 @@ if (type == 302) {
 		var d = instance_create(obj_blue_enemy.x, obj_blue_enemy.y, obj_enemy_blue_boxspin);
 		d.mode = 1;
 		scr_bullet_inherit(d);
+		d.grazepoints = 8;
 		made = true;
 	}
 }
@@ -3028,6 +3030,7 @@ if (type == 304) {
 		}
 
 		scr_bullet_inherit(d);
+		d.grazepoints = 6;
 	}
 }
 

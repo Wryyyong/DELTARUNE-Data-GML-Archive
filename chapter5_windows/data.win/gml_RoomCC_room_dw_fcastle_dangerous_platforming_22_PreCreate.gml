@@ -1,1 +1,1 @@
-extflag = "yellow_rail_scene";
+extflag = "yellow_pan_scene";

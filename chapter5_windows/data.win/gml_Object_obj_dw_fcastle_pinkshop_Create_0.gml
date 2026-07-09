@@ -234,9 +234,11 @@ menupopup = function(arg0 = 3, arg1 = 100, arg2 = 3) {
 					goahead = true;
 
 				with (obj_dialoguer) {
-					with (writer) {
-						if (msgno >= targetmessagenumber)
-							goahead = true;
+					if (i_ex(writer)) {
+						with (writer) {
+							if (msgno >= targetmessagenumber)
+								goahead = true;
+						}
 					}
 				}
 

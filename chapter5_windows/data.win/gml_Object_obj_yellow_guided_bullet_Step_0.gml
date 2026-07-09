@@ -5,6 +5,7 @@ with (obj_blue_guidelines) {
 		if (ds_list_find_value(line_list, 0).sprite_index == spr_enemy_blue_flower_reticle) {
 			snd_play_pitch(snd_bump, 1.35);
 			var randangle = choose(0, 22.5, -22.5);
+			grazepoints = 12;
 
 			for (var a = 0; a < 8; a++) {
 				with (scr_fire_bullet(ds_list_find_value(line_list, 0).x, ds_list_find_value(line_list, 0).y, obj_regularbullet, (45 * a) + randangle, 9, spr_enemy_blue_bullet_petal, 0, true)) {

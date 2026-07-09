@@ -1,2 +1,5 @@
-doorRoom = room_dw_fcastle_bounce_3;
-doorEntrance = 3;
+index = 20;
+strength = 5.7;
+stem_ease_y = ease_in_quad;
+stem_ease_x = ease_out_back;
+orb_col = 4289901234;

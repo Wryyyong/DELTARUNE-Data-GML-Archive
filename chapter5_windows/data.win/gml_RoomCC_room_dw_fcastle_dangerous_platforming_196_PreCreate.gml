@@ -1,7 +1,5 @@
-depthcast_ignore = true;
-wall_layers = ["TILES_backlayer"];
-floor_layers = [];
-depthbonus = 20000;
-front_sprite = [834];
-sprite = [];
-back_sprite = [];
+index = 11;
+strength = 5.9;
+stem_ease_y = ease_in_quad;
+stem_ease_x = ease_out_quad;
+orb_col = 4289901234;

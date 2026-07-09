@@ -1,5 +1,4 @@
-index = 11;
-strength = 5.9;
-stem_ease_y = ease_in_quad;
-stem_ease_x = ease_out_quad;
-orb_col = 4289901234;
+confetti_amount = 18;
+wind_speed = 60;
+zen_mode = true;
+wind_direction = -135;

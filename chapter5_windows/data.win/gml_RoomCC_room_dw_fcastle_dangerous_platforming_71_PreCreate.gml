@@ -1,1 +1,1 @@
-extflag = "blue_platform";
+extflag = "dbg_returnpath";

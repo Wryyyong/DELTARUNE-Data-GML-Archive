@@ -158,7 +158,7 @@ if (victoried == 1) {
 	}
 }
 
-if (i_ex(obj_flowery_enemy) && obj_flowery_enemy.introcon == 2) {
+if ((i_ex(obj_flowery_enemy) && obj_flowery_enemy.introcon == 2) || bonsai_stop == true) {
 } else if (global.myfight == 0) {
 	if (global.bmenuno == 0) {
 		if (!i_ex(battlewriter) || (global.chapter == 2 && !i_ex(battlewriter))) {

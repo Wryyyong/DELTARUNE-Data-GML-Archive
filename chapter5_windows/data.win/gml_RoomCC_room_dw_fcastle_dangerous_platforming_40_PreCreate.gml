@@ -1,3 +1,5 @@
-front_sprite = [7177];
-sprite = [2900];
-back_sprite = [];
+index = 25;
+strength = 8.9;
+stem_ease_y = ease_in_quad;
+stem_ease_x = ease_out_back;
+orb_col = 4289901234;

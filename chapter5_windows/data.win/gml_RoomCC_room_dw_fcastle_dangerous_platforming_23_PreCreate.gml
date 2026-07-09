@@ -1,3 +1,1 @@
-front_sprite = [4117];
-sprite = [6078];
-back_sprite = [];
+extflag = "yellow_rail_scene";

@@ -6,3 +6,6 @@ state = 0;
 layer_depth("TILES_BATTLEBORDER_ANIM", 777777);
 layer_script_begin("TILES_BATTLEBORDER_ANIM", scr_layer_alpha_begin);
 layer_script_end("TILES_BATTLEBORDER_ANIM", scr_layer_alpha_end);
+
+if (!layer_exists("TILES_BATTLEBORDER_ANIM") && !layer_exists("TILES_BATTLEBORDER"))
+	instance_destroy(id, false);

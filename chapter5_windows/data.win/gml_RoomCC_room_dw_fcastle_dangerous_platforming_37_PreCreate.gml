@@ -1,5 +1,5 @@
-index = 22;
-strength = 7;
-stem_ease_y = ease_in_quad;
-stem_ease_x = ease_out_quad;
+index = 12;
+strength = 5.9;
+stem_ease_y = ease_linear;
+stem_ease_x = ease_inout_back;
 orb_col = 4289901234;

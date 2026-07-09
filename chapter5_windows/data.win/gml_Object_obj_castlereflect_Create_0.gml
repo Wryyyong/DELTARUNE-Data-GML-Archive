@@ -10,7 +10,6 @@ u_uvs = shader_get_uniform(shd_castlereflect_layerblend, "u_object_surface_uvs")
 u_uvs2 = shader_get_uniform(shd_castlereflect_layerblend, "u_tile_surface_uvs");
 u_uvs3 = shader_get_uniform(shd_castlereflect_layerblend, "u_mask_surface_uvs");
 u_bounds = shader_get_uniform(shd_castlereflect_layerblend, "u_bounds");
-cachelist = ds_list_create();
 
 generate_tiles = function() {
 	if (tilesurf == undefined || !surface_exists(tilesurf))

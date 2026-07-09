@@ -1,1 +1,1 @@
-extflag = "dbg_returnpath";
+extflag = "dbg_boss_shortcut";

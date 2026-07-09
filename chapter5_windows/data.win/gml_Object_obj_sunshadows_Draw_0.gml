@@ -66,7 +66,9 @@ if (resize_mode) {
 
 surface_set_target(surf_dyna_shadows);
 draw_clear_alpha(c_black, 0);
-draw_surface(surf_static_shadows, -cx, -cy);
+
+if (surface_exists(surf_static_shadows))
+	draw_surface(surf_static_shadows, -cx, -cy);
 
 if (resize_mode) {
 	draw_surface_ext(surf_resize, 0, 0, 2, 2, 0, c_white, 1);
@@ -110,7 +112,9 @@ with (obj_dynamicshadowmask_slope)
 
 cast_shadow_self(827);
 gpu_set_blendmode(bm_subtract);
-draw_surface(surf_static_cutout, -cx, -cy);
+
+if (surface_exists(surf_static_cutout))
+	draw_surface(surf_static_cutout, -cx, -cy);
 
 if (!skip_main_characters) {
 	cast_shadow_self(1198, true);
@@ -195,8 +199,13 @@ if (global.darkzone) {
 
 	if (subtract_highlights) {
 		gpu_set_blendmode(bm_subtract);
-		draw_surface(surf_static_cutout, -cx, -cy);
-		draw_surface(surf_static_hcutout, -cx, -cy);
+
+		if (surface_exists(surf_static_cutout))
+			draw_surface(surf_static_cutout, -cx, -cy);
+
+		if (surface_exists(surf_static_hcutout))
+			draw_surface(surf_static_hcutout, -cx, -cy);
+
 		gpu_set_blendmode(bm_normal);
 	}
 

@@ -5,6 +5,21 @@ function scr_get_cliff_items() {
 		var chapter = i + 1;
 		var boss_result = scr_get_ura_value(chapter, global.filechoice);
 
+		if (chapter == 4 && boss_result == 1) {
+			boss_result = scr_get_secret_boss_result(chapter);
+
+			if (boss_result == 0 && scr_completed_chapter(4)) {
+				var prev_flag = scr_get_chapter_flag(4, global.filechoice, scr_get_secret_boss_flag(4));
+				boss_result = prev_flag;
+			}
+
+			if (boss_result == 1)
+				boss_result = 2;
+
+			scr_set_ura_value(chapter, global.filechoice, boss_result);
+			scr_set_ini_value(chapter, global.filechoice, "UraBoss", boss_result);
+		}
+
 		if (boss_result > 0) {
 			var boss_data = [];
 
@@ -75,6 +90,7 @@ function scr_get_boss_item_id(arg0, arg1) {
 			break;
 
 		case 4:
+			_item_type = "weapon";
 			_item_id = 52;
 			break;
 

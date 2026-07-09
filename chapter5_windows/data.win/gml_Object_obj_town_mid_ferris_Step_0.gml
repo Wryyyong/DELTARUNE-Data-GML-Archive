@@ -485,7 +485,7 @@ if (con == 32 && global.choice != -1 && customcon == 1) {
 		c_msgnextloc("* Sure^1, that's a cool pose^1. I'll match./", "obj_town_mid_ferris_slash_Step_0_gml_685_0");
 		c_msgnextloc("* Hey Noelle^1! Look at our cool pose!/", "obj_town_mid_ferris_slash_Step_0_gml_686_0");
 		c_msgnextloc("* .../", "obj_town_mid_ferris_slash_Step_0_gml_687_0");
-		c_msgnextloc("* Huh..^1. I dunno if know she likes it./%", "obj_town_mid_ferris_slash_Step_0_gml_688_0");
+		c_msgnextloc("* Huh..^1. I dunno if she likes it./%", "obj_town_mid_ferris_slash_Step_0_gml_688_0");
 		c_talk_wait();
 		c_wait(30);
 		c_sel(kr);

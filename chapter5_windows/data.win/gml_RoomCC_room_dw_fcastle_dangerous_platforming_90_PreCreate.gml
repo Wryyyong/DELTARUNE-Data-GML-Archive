@@ -1,1 +1,1 @@
-ymax = 840;
+extflag = "cutblu2";

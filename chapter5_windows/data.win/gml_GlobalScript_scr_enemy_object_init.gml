@@ -22,9 +22,13 @@ function scr_enemy_object_init() {
 	mytarget = 0;
 	ambushed = 0;
 	firststrike = 0;
-	damage = -1;
-	grazepoints = -1;
-	timepoints = -1;
+	damage = 1;
+	grazepoints = 0;
+	timepoints = 0;
+
+	if (object_index == obj_aqua_enemy)
+		timepoints = 1;
+
 	inv = -1;
 	target = -1;
 	grazed = -1;

@@ -157,6 +157,17 @@ if (con == 1 && instance_exists(obj_plat_player) && obj_plat_player.grounded) {
 		}
 	}
 
+	with (obj_plat_floor) {
+		if (extflag == "becomesolid") {
+			var block = instance_create(x, y, obj_plat_block);
+			block.image_xscale = image_xscale;
+			block.image_yscale = image_yscale;
+			block.visible = false;
+			instance_destroy();
+			break;
+		}
+	}
+
 	cutscene_master = scr_cutscene_make();
 	scr_maincharacters_actors();
 

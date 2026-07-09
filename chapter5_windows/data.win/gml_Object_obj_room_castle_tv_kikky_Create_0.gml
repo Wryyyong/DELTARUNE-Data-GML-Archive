@@ -11,6 +11,7 @@ with (obj_caterpillarchara) {
 snd_stop_all();
 global.currentsong[0] = snd_init("kikky_upgrade.ogg");
 global.currentsong[1] = mus_loop_ext(global.currentsong[0], 1, 1);
+scr_flag_set(1771, 4);
 is_tigerbomb = (irandom(19) == 0) ? 1 : 0;
 bomb_marker = scr_dark_marker(500, 310, (irandom(is_tigerbomb) == 0) ? spr_kikky_bomb : spr_tigerbomb);
 bomb_interact = instance_create(500, 310, obj_readable_room1);

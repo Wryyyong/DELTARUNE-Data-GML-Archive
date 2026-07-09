@@ -1,2 +1,2 @@
-xmin = 3320;
-ymax = 2840;
+doorRoom = room_dw_fcastle_bounce_3;
+doorEntrance = 3;

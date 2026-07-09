@@ -1,1 +1,1 @@
-extflag = "cutbkr1";
+extflag = "blue_platform_2";

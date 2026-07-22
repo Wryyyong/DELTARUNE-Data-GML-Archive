@@ -418,7 +418,7 @@ if (con == __IDLE) {
 				}
 			}
 
-			scr_plat_vfx(3352);
+			scr_plat_vfx(3353);
 			var _pull_a = audio_sound_set_track_position(snd_play(snd_weaponpull, 1, 2), 0.06);
 			var _pull_b = audio_sound_set_track_position(snd_play(snd_weaponpull, 1, 0.8), 0.06);
 

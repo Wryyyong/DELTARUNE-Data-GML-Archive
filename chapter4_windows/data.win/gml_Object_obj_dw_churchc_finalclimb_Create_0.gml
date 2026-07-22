@@ -101,67 +101,67 @@ if (global.plot < 245) {
 		var _glass_depth = layer_get_depth(layer_get_element_layer(arg0));
 		var _shatter_sprite = -1;
 
-		if (_glass_sprite == 2782) {
+		if (_glass_sprite == 2783) {
 			switch (_glass_index) {
 				case 0:
 				case 5:
 				default:
-					_shatter_sprite = 5308;
+					_shatter_sprite = 5309;
 					break;
 
 				case 1:
 				case 6:
-					_shatter_sprite = 1685;
+					_shatter_sprite = 1686;
 					break;
 
 				case 2:
 				case 7:
-					_shatter_sprite = 4500;
+					_shatter_sprite = 4501;
 					break;
 
 				case 3:
 				case 8:
-					_shatter_sprite = 4901;
+					_shatter_sprite = 4902;
 					break;
 
 				case 4:
 				case 9:
-					_shatter_sprite = 4156;
+					_shatter_sprite = 4157;
 					break;
 			}
 		}
 
-		if (_glass_sprite == 4989) {
+		if (_glass_sprite == 4990) {
 			switch (_glass_index) {
 				case 0:
 				case 6:
 				default:
-					_shatter_sprite = 586;
+					_shatter_sprite = 587;
 					break;
 
 				case 1:
 				case 7:
-					_shatter_sprite = 4275;
+					_shatter_sprite = 4276;
 					break;
 
 				case 2:
 				case 8:
-					_shatter_sprite = 5388;
+					_shatter_sprite = 5389;
 					break;
 
 				case 3:
 				case 9:
-					_shatter_sprite = 2969;
+					_shatter_sprite = 2970;
 					break;
 
 				case 4:
 				case 10:
-					_shatter_sprite = 2349;
+					_shatter_sprite = 2350;
 					break;
 
 				case 5:
 				case 11:
-					_shatter_sprite = 1739;
+					_shatter_sprite = 1740;
 					break;
 			}
 		}

@@ -861,7 +861,7 @@ if (dashing || jumping == 3 || fallen_in_pit) {
 	}
 
 	if (grounded && (t % 2) == 0) {
-		with (scr_vfx_above(5966)) {
+		with (scr_vfx_above(5967)) {
 			depth = other.depth + 2;
 			y = other.bbox_bottom;
 			image_xscale = other.image_xscale;

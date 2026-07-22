@@ -39,19 +39,19 @@ roomstart = 15;
 var spritesArray = layer_get_all_elements("DEBUG_ASSETS");
 
 for (var i = 0; i < array_length(spritesArray); i++) {
-	if (layer_sprite_get_sprite(spritesArray[i]) == 2270)
+	if (layer_sprite_get_sprite(spritesArray[i]) == 2271)
 		npc[0] = scr_makenpc_fromasset(spritesArray[i]);
 
-	if (layer_sprite_get_sprite(spritesArray[i]) == 2095)
+	if (layer_sprite_get_sprite(spritesArray[i]) == 2096)
 		npc[1] = scr_makenpc_fromasset(spritesArray[i]);
 
-	if (layer_sprite_get_sprite(spritesArray[i]) == 3021)
+	if (layer_sprite_get_sprite(spritesArray[i]) == 3022)
 		npc[2] = scr_makenpc_fromasset(spritesArray[i]);
 
-	if (layer_sprite_get_sprite(spritesArray[i]) == 1615)
+	if (layer_sprite_get_sprite(spritesArray[i]) == 1616)
 		npc[3] = scr_makenpc_fromasset(spritesArray[i]);
 
-	if (layer_sprite_get_sprite(spritesArray[i]) == 1511)
+	if (layer_sprite_get_sprite(spritesArray[i]) == 1512)
 		moss = scr_makenpc_fromasset(spritesArray[i]);
 }
 

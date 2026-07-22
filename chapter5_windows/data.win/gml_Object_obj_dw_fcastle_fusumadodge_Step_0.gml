@@ -14,7 +14,7 @@ if (!init) {
 
 	if (sethaqua_state == 0) {
 		with (npc_seth_beginning) {
-			force_animation(8201);
+			force_animation(8202);
 			scr_delay_var("image_speed", 0, 2);
 			sprite_image_index = 0;
 			scr_delay_var("sprite_image_index", 1, 60);
@@ -82,7 +82,7 @@ if (!init) {
 						wallcollision = true;
 						gravity = 0.5;
 						entity_gravity = 0.5;
-						force_animation(4411);
+						force_animation(4412);
 						sprite_image_index = 0;
 						image_speed = 0;
 					}
@@ -92,7 +92,7 @@ if (!init) {
 
 					if (animstatetimer > 90 && grounded) {
 						if (image_speed == 0) {
-							force_animation(4543);
+							force_animation(4544);
 							image_speed = 0.5;
 						}
 
@@ -140,7 +140,7 @@ if (!init) {
 					animstatetimer++;
 
 					if (animstatetimer == 30) {
-						force_animation(3476);
+						force_animation(3477);
 						scr_doom(self, 80);
 						animstate = 2;
 						animstatetimer = 0;
@@ -179,7 +179,7 @@ if (!init) {
 		hspeed = 0;
 		gravity = 0;
 		image_speed = 0.25;
-		force_animation(3476);
+		force_animation(3477);
 		animstate = 0;
 		animstatetimer = 0;
 		y_anchor = y;
@@ -260,7 +260,7 @@ if (!init) {
 		animstatetimer = 0;
 		scr_delay_var("image_speed", 0, 1);
 		sprite_image_index = 0;
-		force_animation(8256);
+		force_animation(8257);
 		head_marker = -4;
 		arms_marker = scr_marker(x, y, spr_seth_hiding_arms);
 		collar_marker = scr_marker(x, y, spr_seth_hiding_collar);
@@ -352,7 +352,7 @@ if (!init) {
 							instance_destroy();
 
 						timer = 0;
-						force_animation(4543);
+						force_animation(4544);
 					}
 				} else if (animstate == 3) {
 					hspeed = -10 - (0.05 * timer);
@@ -390,7 +390,7 @@ if (!init) {
 		entity_gravity = 0;
 		timer = 0;
 		se = other.npc_seth;
-		force_animation(3476);
+		force_animation(3477);
 
 		if (other.sethaqua_state <= 3) {
 			knives = [];
@@ -465,7 +465,7 @@ if (!init) {
 
 						if (pirouette_timer == 720) {
 							pirouette_timer = -1;
-							force_animation(3476);
+							force_animation(3477);
 							scr_lerpvar("hspeed", 0, 16, 90, 1, "in");
 							scr_lerpvar("ystart", ystart, ystart - 480, 90, -1, "in");
 							scr_script_delayed(function() {
@@ -500,7 +500,7 @@ if (!init) {
 							scr_plat_makecoins(x, y, 5, 90, 45, 8, 4);
 							pirouette_timer = 1;
 							scr_lerpvar("pirouette_timer", 1, 720, 75, 3, "out");
-							force_animation(4551);
+							force_animation(4552);
 							global.flag[1455] = 3;
 
 							with (obj_plat_sinerbullet) {
@@ -640,7 +640,7 @@ if (sethaqua_state == 0 && scr_trigcheck("show_beginning_message")) {
 	}
 
 	with (npc_aqua_beginning) {
-		force_animation(5691);
+		force_animation(5692);
 		animstate = 1;
 		animstatetimer = 0;
 	}

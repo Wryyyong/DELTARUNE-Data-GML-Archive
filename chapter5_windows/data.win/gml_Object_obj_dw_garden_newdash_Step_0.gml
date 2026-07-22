@@ -44,7 +44,7 @@ with (obj_treasure_fox) {
 if (con <= 3 && scr_trigcheck_ext("tea", 1660)) {
 	con = 4;
 	timer = 0;
-	var sprites = findsprite_all(4139);
+	var sprites = findsprite_all(4140);
 
 	for (var i = 0; i < array_length(sprites); i++)
 		layer_sprite_change(sprites[i], spr_enemy_floradin_spared);

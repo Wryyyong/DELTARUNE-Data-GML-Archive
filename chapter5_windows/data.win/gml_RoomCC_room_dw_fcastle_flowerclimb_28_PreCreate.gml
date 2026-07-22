@@ -1,2 +1,2 @@
-prebake_sprite = 6210;
+prebake_sprite = 6211;
 extflag = "area_3";

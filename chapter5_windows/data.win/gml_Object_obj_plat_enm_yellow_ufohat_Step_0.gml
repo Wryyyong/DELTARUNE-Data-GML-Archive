@@ -1,5 +1,4 @@
 event_inherited();
-update_depth = false;
 
 if (!instance_exists(obj_plat_player)) {
 	scr_flower_despwn();
@@ -11,6 +10,7 @@ if (global.pause_plat) {
 	exit;
 }
 
+update_depth = false;
 effecttimer++;
 
 if (is_stunned)

@@ -51,13 +51,13 @@ if (room == room_dw_3d_tower_test) {
 if (room == room_dw_titan_tower_test)
 	wide_tower = true;
 
-var _towersprite = 5715;
+var _towersprite = 5716;
 
 if (tower_type == 2)
-	_towersprite = 4169;
+	_towersprite = 4170;
 
 if (wide_tower == true)
-	_towersprite = 861;
+	_towersprite = 862;
 
 for (i = 0; i < towerpiececount; i++) {
 	tower_piece_sprite[i] = _towersprite;
@@ -159,16 +159,16 @@ if (wide_tower)
 	piecemaxdistance = 110;
 
 _tower_angle = tower_angle;
-laddersprite = 5086;
-stepssprite = 5716;
-rocksprite = 1903;
-eyesprite = 5372;
-eyedripsprite = 2655;
+laddersprite = 5087;
+stepssprite = 5717;
+rocksprite = 1904;
+eyesprite = 5373;
+eyedripsprite = 2656;
 
 if (wide_tower) {
-	laddersprite = 4786;
-	stepssprite = 1309;
-	rocksprite = 4831;
-	eyesprite = 5132;
-	eyedripsprite = 4975;
+	laddersprite = 4787;
+	stepssprite = 1310;
+	rocksprite = 4832;
+	eyesprite = 5133;
+	eyedripsprite = 4976;
 }

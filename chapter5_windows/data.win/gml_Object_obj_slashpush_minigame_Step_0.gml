@@ -2,13 +2,13 @@ with (obj_slashpusher) {
 	if (minigame_tag != 0) {
 		if (minigame_pos == 1) {
 			sprite_index = spr_plat_slashpusher_circle;
-			petal_sprite = 8462;
+			petal_sprite = 8463;
 		} else if (minigame_pos == 2) {
 			sprite_index = spr_plat_slashpusher_semiclosed_yellow;
-			petal_sprite = 4904;
+			petal_sprite = 4905;
 		} else {
 			sprite_index = spr_plat_slashpusher_closed_yellow;
-			petal_sprite = 3390;
+			petal_sprite = 3391;
 		}
 	}
 }

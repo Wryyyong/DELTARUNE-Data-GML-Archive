@@ -1,10 +1,10 @@
 var names = ["mauswheel", "winglade", "poppup"];
-var sprites = [294, 6765, 5698];
+var sprites = [294, 6766, 5699];
 var speed_range = [new Vector2(6, 11), new Vector2(5, 9), new Vector2(3, 7)];
 
 if (scr_flag_get(462) < 3 && scr_flag_get(465) == 1) {
 	array_insert(names, 2, "car");
-	array_insert(sprites, 2, 5596);
+	array_insert(sprites, 2, 5597);
 	array_insert(speed_range, 2, new Vector2(4, 13));
 }
 

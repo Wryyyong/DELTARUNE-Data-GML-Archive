@@ -366,6 +366,9 @@ if (finishattacktimer > 0) {
 			if (global.chapter == 5 && i_ex(obj_pink_enemy))
 				dm.damage = 0;
 
+			if (global.chapter == 5 && i_ex(obj_flowery_enemy))
+				dm.depth = obj_flowery_enemy.depth - 100;
+
 			global.hittarget[global.chartarget[myself]] += 1;
 
 			if (!i_ex(obj_trashy_trio))

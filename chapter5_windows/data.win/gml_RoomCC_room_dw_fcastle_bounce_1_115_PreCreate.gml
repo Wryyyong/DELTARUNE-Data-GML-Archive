@@ -1,5 +1,5 @@
 wall_layers = ["TILES_Bricks3"];
 depthbonus = 18000;
-front_sprite = [7941];
+front_sprite = [7942];
 sprite = [];
 back_sprite = [];

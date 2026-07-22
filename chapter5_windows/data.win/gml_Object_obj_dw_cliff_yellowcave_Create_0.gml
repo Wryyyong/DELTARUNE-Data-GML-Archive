@@ -3,6 +3,7 @@ con = 0;
 timer = 0;
 init = 0;
 global.flag[20] = 0;
+queue_tail = false;
 npc_yellow = -4;
 npc_floradinn = -4;
 npc_umbrella = -4;

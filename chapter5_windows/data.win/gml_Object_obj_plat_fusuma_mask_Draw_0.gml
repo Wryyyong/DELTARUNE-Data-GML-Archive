@@ -124,7 +124,7 @@ with (obj_terracotta_overworld) {
 	if (!visible || depth > other.depth)
 		continue;
 
-	if (__silhouette != 5450)
+	if (__silhouette != 5451)
 		draw_sprite_ext(__silhouette, image_index, x - _camerax, y - clip_y, image_xscale, image_yscale, image_angle, c_black, 1);
 	else
 		draw_sprite_ext(sprite_index, image_index, x - _camerax, y - _cameray, image_xscale, image_yscale, image_angle, c_black, 1);
@@ -273,7 +273,7 @@ with (obj_dw_garden_secretfox) {
 	if (!visible)
 		continue;
 
-	if (__silhouette != 5450) {
+	if (__silhouette != 5451) {
 		__sil_image_index += __sil_image_speed;
 		draw_sprite_ext(__silhouette, __sil_image_index, x - _camerax, y - _cameray, image_xscale, image_yscale, image_angle, c_black, 1);
 	} else {
@@ -285,7 +285,7 @@ with (obj_overworld_foxbullet) {
 	if (!visible)
 		continue;
 
-	if (__silhouette != 5450) {
+	if (__silhouette != 5451) {
 		__sil_image_index += __sil_image_speed;
 		draw_sprite_ext(__silhouette, __sil_image_index, x - _camerax, y - _cameray, image_xscale, image_yscale, image_angle, c_black, 1);
 	} else if (!reveal_fox) {
@@ -299,7 +299,7 @@ with (obj_overworldbulletparent) {
 	if (!visible)
 		continue;
 
-	if (__silhouette != 5450) {
+	if (__silhouette != 5451) {
 		__sil_image_index += __sil_image_speed;
 		draw_sprite_ext(__silhouette, __sil_image_index, ((x - _camerax) + (0.5 * sprite_width)) - (0.5 * (sprite_get_width(__silhouette) - (2 * sprite_get_xoffset(__silhouette))) * image_xscale), bbox_bottom - ((sprite_get_height(__silhouette) - sprite_get_yoffset(__silhouette)) * image_yscale) - clip_y, 2, 2, image_angle, c_black, 1);
 	} else {
@@ -311,7 +311,7 @@ with (obj_terracotta_stationary_overworld) {
 	if (!visible)
 		continue;
 
-	if (__silhouette != 5450)
+	if (__silhouette != 5451)
 		draw_sprite_ext(__silhouette, image_index, ((x - _camerax) + (0.5 * sprite_width)) - (0.5 * (sprite_get_width(__silhouette) - (2 * sprite_get_xoffset(__silhouette))) * image_xscale), bbox_bottom - ((sprite_get_height(__silhouette) - sprite_get_yoffset(__silhouette)) * image_yscale) - clip_y, image_xscale, image_yscale, image_angle, c_black, 1);
 	else
 		draw_sprite_ext(sprite_index, image_index, x - _camerax, y - _cameray, image_xscale, image_yscale, image_angle, c_black, 1);

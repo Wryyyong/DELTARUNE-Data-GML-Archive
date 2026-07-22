@@ -15,7 +15,7 @@ if (!init) {
 
 	with (obj_castlereflect_manager) {
 		add_reflection(other.marker_table);
-		substitute_sprite(4689, 688);
+		substitute_sprite(4690, 688);
 
 		if (other.npc_aqua != -4) {
 			if (other.npc_terakota != -4) {
@@ -23,13 +23,13 @@ if (!init) {
 				add_reflection(other.npc_archer.marker);
 				add_sprite_offset(6530, 0, -18);
 				add_sprite_offset(752, -4, 0);
-				add_sprite_offset(7119, 10, 0);
+				add_sprite_offset(7120, 10, 0);
 			}
 
 			add_reflection(other.npc_aqua.marker);
 			add_reflection(other.npc_mantis_left.marker);
 			add_reflection(other.npc_mantis_right.marker);
-			add_sprite_offset(3476, 0, 4);
+			add_sprite_offset(3477, 0, 4);
 			add_sprite_offset(2645, -1, 0);
 		}
 	}

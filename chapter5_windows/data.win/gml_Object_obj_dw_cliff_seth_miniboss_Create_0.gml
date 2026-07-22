@@ -25,7 +25,7 @@ npc_seth.target_y = false;
 npc_aqua.target_y = false;
 npc_seth.is_peeking = false;
 npc_aqua.is_peeking = false;
-npc_aqua.force_animation(7709);
+npc_aqua.force_animation(7710);
 npc_seth.image_xscale = -2;
 layer_set_visible("NPCs", 0);
 
@@ -143,7 +143,7 @@ for (var i = 0; i <= 2; i++) {
 				}
 
 				if (height_percent < 1)
-					scr_vfxsprite(choose(4018, 4016), random_range(bbox_left, bbox_right), bbox_bottom, depth - 5, 0.5, random(1), -1, 0.02);
+					scr_vfxsprite(choose(4019, 4017), random_range(bbox_left, bbox_right), bbox_bottom, depth - 5, 0.5, random(1), -1, 0.02);
 			};
 		}
 	}

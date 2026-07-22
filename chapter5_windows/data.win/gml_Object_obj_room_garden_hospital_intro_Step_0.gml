@@ -10,8 +10,8 @@ if (con == 0 && global.interact == 0) {
 
 if (con == 2) {
 	con = 100;
-	var ralsei_sleep_sprite = (scr_flag_get(307) == 1) ? 3411 : 6053;
-	var ralsei_wake_sprite = (scr_flag_get(307) == 1) ? 7640 : 1141;
+	var ralsei_sleep_sprite = (scr_flag_get(307) == 1) ? 3412 : 6054;
+	var ralsei_wake_sprite = (scr_flag_get(307) == 1) ? 7641 : 1141;
 	cutscene_master = scr_cutscene_make();
 	scr_maincharacters_actors();
 	fl = actor_count + 1;
@@ -46,7 +46,7 @@ if (con == 2) {
 		susie_snore_stop();
 	});
 	c_sel(ra);
-	c_sprite(spr_flowerbed_ralsei_wake);
+	c_sprite(ralsei_wake_sprite);
 	c_sel(su);
 	c_sprite(spr_flowerbed_susie_wake);
 	c_halt();

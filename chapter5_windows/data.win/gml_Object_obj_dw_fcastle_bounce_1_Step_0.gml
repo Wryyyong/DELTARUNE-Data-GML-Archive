@@ -259,16 +259,27 @@ if (concon == 2) {
 	}
 
 	c_msgside("top");
-	c_sel(left);
-	var walktime_left = scr_calculate_move_distance(left_actor.x, left_actor.y, markerL[0], markerL[1], 4);
-	c_walkdirect(markerL[0], markerL[1], walktime_left, "u");
+	var walktime_left = 0;
+
+	if (left_actor.x < markerL[0]) {
+		c_sel(left);
+		walktime_left = c_walkto_straight(left_actor, {
+			x: markerL[0],
+			y: markerL[1]
+		}, 4, 1, "u");
+	} else {
+		c_sel(left);
+		walktime_left = scr_calculate_move_distance(left_actor.x, left_actor.y, markerL[0], markerL[1], 4);
+		c_walkdirect(markerL[0], markerL[1], walktime_left, "u");
+	}
+
 	c_sel(mid);
 	var walktime_mid = scr_calculate_move_distance(mid_actor.x, mid_actor.y, markerM[0], markerM[1], 4);
 	c_walkdirect(markerM[0], markerM[1], walktime_mid, "u");
 	c_sel(right);
 	var walktime_right = scr_calculate_move_distance(right_actor.x, right_actor.y, markerR[0], markerR[1], 4);
 	c_walkdirect(markerR[0], markerR[1], walktime_right, "u");
-	c_wait(max(walktime_left, walktime_mid, walktime_right));
+	c_wait(max(walktime_left, walktime_mid, walktime_right) + 1);
 	c_sel(kr);
 	c_facing("u");
 	c_sel(su);

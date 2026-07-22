@@ -27,6 +27,7 @@ if (con == 15 && global.choice != -1) {
 		_blush.image_xscale = 2;
 		_blush.image_yscale = 2;
 		_blush.image_alpha = 3;
+		_blush.depth = _jack_marker.depth - 1;
 	} else {
 		scr_speaker("jackenstein");
 		msgsetloc(0, "* JACK TRY MAKING SPINNING CAIKE/", "obj_npc_castle_bakery_jackenstein_slash_Step_0_gml_47_0");

@@ -24,9 +24,9 @@ with (obj_dw_church_remotepianomove) {
 		draw_set_alpha(1);
 		var sprangle = 0;
 		var scale = 2;
-		var spr = 2664;
-		var circlespr = 4060;
-		var arrowspr = 5253;
+		var spr = 2665;
+		var circlespr = 4061;
+		var arrowspr = 5254;
 		var _space = 28;
 		var sinstrength = 3;
 		var sintimevar = 15;

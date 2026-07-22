@@ -15,17 +15,17 @@ if (!init) {
 	}
 
 	with (obj_castlereflect_manager) {
-		add_sprite_offset(6055, 5, 0);
-		add_sprite_offset(3603, 8, 0);
+		add_sprite_offset(6056, 5, 0);
+		add_sprite_offset(3604, 8, 0);
 		add_sprite_offset(3, 0, -8);
-		substitute_sprite(3, 7036);
+		substitute_sprite(3, 7037);
 
 		with (obj_dw_fcastle_pinkroom_ferrol) {
 			if (instance_exists(ferrol)) {
 				other.add_reflection(ferrol.marker);
-				other.add_sprite_offset(3234, 3, 0);
+				other.add_sprite_offset(3235, 3, 0);
 				other.add_sprite_offset(543, -3, 0);
-				other.add_sprite_offset(6017, 5, 0);
+				other.add_sprite_offset(6018, 5, 0);
 			}
 		}
 	}
@@ -125,7 +125,7 @@ if (cutscenecon == 0.1) {
 	c_facenext("susie", "6");
 	c_msgnextloc("\\E6* Shhh^1, I hear someone!/%", "obj_dw_fcastle_pinkroom_slash_Step_0_gml_112_0");
 	c_sel(su);
-	c_spritenext(3204);
+	c_spritenext(3205);
 	c_msgfunc(function() {
 		snd_play(snd_wing);
 	});
@@ -197,7 +197,7 @@ if (cutscenecon == 0.1) {
 		orange_jump = 0;
 	});
 	c_sel(ora);
-	c_spritenext(3603, 0, 0.25);
+	c_spritenext(3604, 0, 0.25);
 	c_facenext("orange", 0);
 	c_msgnextsubloc("~1* Or I^1, I^1, I^1, I.../%", (global.lang == "ja") ? "\\m2\t\t\t" : "\\m2\t\t", (global.lang == "ja") ? "&\t\t\t\t" : "&\t\t", "obj_dw_fcastle_pinkroom_slash_Step_0_gml_209_0");
 	c_spritenext(1617, 0, 0.25);

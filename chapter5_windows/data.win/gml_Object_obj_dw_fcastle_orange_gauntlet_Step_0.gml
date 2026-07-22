@@ -25,7 +25,7 @@ if (!init) {
 
 				if (jumpheight > 0) {
 					jumpheight = 0;
-					force_animation(3854);
+					force_animation(3855);
 					image_xscale = -2;
 				}
 			}
@@ -171,14 +171,14 @@ if (cutscenecon == 0 && scr_trigcheck_ext("gauntlet_start", 910)) {
 		scr_plat_barrier_enable();
 
 		with (npc_orange)
-			force_animation(5124);
+			force_animation(5125);
 	});
 	c_talk_wait();
 	c_wait(15);
 	c_customfunc(function() {
 		with (npc_orange) {
 			depth = other.npc_aqua.depth;
-			force_animation(6055);
+			force_animation(6056);
 			scr_lerpvar("important_blend", important_blend, 0, 15);
 		}
 
@@ -186,7 +186,7 @@ if (cutscenecon == 0 && scr_trigcheck_ext("gauntlet_start", 910)) {
 			depth = other.npc_aqua.depth;
 			x = camerax() + 660;
 			hspeed = -8;
-			force_animation(4543);
+			force_animation(4544);
 			wallcollision = 0;
 			physics = 0;
 			entity_gravity = 0;
@@ -250,7 +250,7 @@ if (cutscenecon == 6) {
 		snd_play(snd_whack_absurdlyloud, 0.2, 1);
 
 		with (npc_orange) {
-			force_animation(7620);
+			force_animation(7621);
 			hspeed = 4;
 			vspeed = 2;
 		}
@@ -331,7 +331,7 @@ if (cutscenecon == 6) {
 
 	if (timer == (_delay + 105)) {
 		with (npc_orange)
-			force_animation(6055);
+			force_animation(6056);
 
 		cutscenecon = 1;
 	}
@@ -343,7 +343,7 @@ if (cutscenecon == 7) {
 		snd_play(snd_whack_absurdlyloud, 0.2, 1);
 
 		with (npc_orange) {
-			force_animation(7620);
+			force_animation(7621);
 			hspeed = 4;
 			vspeed = 2;
 		}
@@ -363,7 +363,7 @@ if (cutscenecon == 7) {
 
 	if (timer == _delay) {
 		with (npc_orange)
-			force_animation(6055);
+			force_animation(6056);
 
 		with (obj_plat_camera)
 			scr_lerpvar("y", y, y + 40, 30, 2, "inout");
@@ -403,7 +403,7 @@ if (cutscenecon == 8) {
 			important_blend = 0;
 			physics = false;
 			wallcollision = false;
-			force_animation(7454);
+			force_animation(7455);
 			scr_lerpvar("x", x, x - 160, 30);
 			image_speed = 0.25;
 		}
@@ -422,7 +422,7 @@ if (cutscenecon == 8) {
 if (cutscenecon == 10) {
 	if (timer == 11) {
 		with (npc_green) {
-			force_animation(7237);
+			force_animation(7238);
 			x += 2;
 			snd_play(snd_xylophone_blink, undefined, 1.375);
 			snd_play_delayed(383, 8);

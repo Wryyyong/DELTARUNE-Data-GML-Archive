@@ -1,4 +1,4 @@
-if (hattimer > 0 && i_ex(npc_yellow) && npc_yellow.sprite_draw == 7282) {
+if (hattimer > 0 && i_ex(npc_yellow) && npc_yellow.sprite_draw == 7283) {
 	var yy = -sin(min(hattimer / 8, pi)) * 64;
 
 	if (supershock)

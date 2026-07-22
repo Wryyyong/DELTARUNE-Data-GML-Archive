@@ -147,7 +147,7 @@ if (cutscene == 1) {
 		if (layer_sprite_get_sprite(spritesArray[i]) == 3109)
 			rapos1 = scr_assetgetinfo(spritesArray[i]);
 
-		if (layer_sprite_get_sprite(spritesArray[i]) == 7451)
+		if (layer_sprite_get_sprite(spritesArray[i]) == 7452)
 			rapos2 = scr_assetgetinfo(spritesArray[i]);
 	}
 

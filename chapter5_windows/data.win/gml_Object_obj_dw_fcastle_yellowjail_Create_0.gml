@@ -44,14 +44,14 @@ if (global.flag[1454] >= 100) {
 					image_index = 0;
 
 					with (obj_castlereflect_manager)
-						add_sprite_offset(8344, 14, 14 - (7 * other.image_yscale));
+						add_sprite_offset(8345, 14, 14 - (7 * other.image_yscale));
 				}
 			} else {
 				eyemarker.image_xscale = max(eyemarker.image_xscale - 0.1, -4);
 				eyemarker.image_yscale = min(eyemarker.image_yscale + 0.1, 4);
 
 				with (obj_castlereflect_manager)
-					add_sprite_offset(8344, 14, 14 - (7 * other.eyemarker.image_yscale));
+					add_sprite_offset(8345, 14, 14 - (7 * other.eyemarker.image_yscale));
 			}
 
 			nyons++;

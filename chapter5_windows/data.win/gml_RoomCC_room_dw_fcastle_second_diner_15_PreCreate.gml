@@ -1,1 +1,1 @@
-painting_sprite = 8478;
+painting_sprite = 8479;

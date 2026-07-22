@@ -7,5 +7,5 @@ if (activated) {
 	}
 
 	if (height_percent < 1)
-		scr_vfxsprite(choose(4018, 4016), random_range(bbox_left, bbox_right), bbox_bottom, depth - 5, 0.5, random(1), -1, 0.02);
+		scr_vfxsprite(choose(4019, 4017), random_range(bbox_left, bbox_right), bbox_bottom, depth - 5, 0.5, random(1), -1, 0.02);
 }

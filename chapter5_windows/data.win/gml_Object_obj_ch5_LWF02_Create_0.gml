@@ -33,7 +33,7 @@ _door_marker = instance_create(1232, 61, obj_marker_palette);
 
 with (_door_marker) {
 	sprite_index = spr_flowershop_door_close;
-	current_palette = 3316;
+	current_palette = 3317;
 	palette_index = 1;
 	depth = 950000;
 	visible = 0;

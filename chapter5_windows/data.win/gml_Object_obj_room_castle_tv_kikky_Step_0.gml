@@ -64,7 +64,7 @@ if (con == 4) {
 		with (bomb_marker) {
 			snd_play(snd_badexplosion);
 
-			with (scr_marker_fancy(room_width / 2, room_height / 2, 4209)) {
+			with (scr_marker_fancy(room_width / 2, room_height / 2, 4210)) {
 				depth = -1000;
 				image_speed = 1;
 				image_xscale = 15;

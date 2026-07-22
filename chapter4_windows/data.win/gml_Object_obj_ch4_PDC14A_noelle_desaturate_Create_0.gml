@@ -1,7 +1,7 @@
 con = -1;
 marker_objects = [];
 marker_sprites = [];
-marker_exceptions = [3596, 5118, 2242, 1416];
+marker_exceptions = [3597, 5119, 2243, 1417];
 snowflakes = [];
 snowflakes_start = false;
 snowflakes_stop = false;

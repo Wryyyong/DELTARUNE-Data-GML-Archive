@@ -95,7 +95,7 @@ if (con == 1) {
 	c_var_instance(darkness, "visible", true);
 	c_var_instance(darkness, "image_alpha", 0.9);
 	c_wait(8);
-	c_sel_sprite(ra, 7196);
+	c_sel_sprite(ra, 7197);
 	c_shakeobj();
 	c_sel_sprite(su, 1026);
 	c_shakeobj();
@@ -146,7 +146,7 @@ if (con == 1) {
 	c_mus("free");
 	c_mus2("initloop", "blue_flower.ogg", 0);
 	c_mus2("volume", 1, 0);
-	c_sel_sprite(ra, 3749);
+	c_sel_sprite(ra, 3750);
 	c_sel_sprite(su, 584);
 	c_speaker("bluef");
 	c_msgsetloc(0, "\\E1* Though^1, sometimes I prefer the face./", "obj_ch5_DWCL02_slash_Step_0_gml_211_0");
@@ -203,9 +203,9 @@ if (con == 1) {
 	c_customfunc(function() {
 		var _rain = snd_loop(snd_rain_short);
 	});
-	c_sel_sprite(kr, 4842);
-	c_sel_sprite(su, 5007);
-	c_sel_sprite(ra, 7736);
+	c_sel_sprite(kr, 4843);
+	c_sel_sprite(su, 5008);
+	c_sel_sprite(ra, 7737);
 	c_wait(26);
 	c_customfunc(function() {
 		var _rain = snd_stop(snd_rain_short);
@@ -254,9 +254,9 @@ if (con == 1) {
 	c_wait(30);
 	c_sel_spriteimage(kr, 1966, 0, 1);
 	c_autowalk(false);
-	c_sel_spriteimage(su, 7471, 0, 1);
+	c_sel_spriteimage(su, 7472, 0, 1);
 	c_autowalk(false);
-	c_sel_spriteimage(ra, 4488, 0, 1);
+	c_sel_spriteimage(ra, 4489, 0, 1);
 	c_autowalk(false);
 	c_wait(20);
 	c_sel_facing(kr, "d");
@@ -289,10 +289,10 @@ if (con == 1) {
 	c_facenext("bluef", "1");
 	c_msgnextloc("\\E1* Blu hu hu hu^1. Flowery may have directed me so./", "obj_ch5_DWCL02_slash_Step_0_gml_366_0");
 	c_sel(bl);
-	c_spritenext(8355, 0, 0.2);
+	c_spritenext(8356, 0, 0.2);
 	c_msgnextloc("\\E1* But in the margins of my role^1, I plead comedy^1, not tragedy./", "obj_ch5_DWCL02_slash_Step_0_gml_369_0");
 	c_msgnextloc("\\E1* As Mr. Butterfly says^1, Flowers be not weapons of war./", "obj_ch5_DWCL02_slash_Step_0_gml_370_0");
-	c_msgsprite(bl, 5498);
+	c_msgsprite(bl, 5499);
 	c_msgnextloc("\\E1* We are mere messengers^1. Messengers of love./", "obj_ch5_DWCL02_slash_Step_0_gml_373_0");
 	c_msgnextloc("\\E1* And each of you.../", "obj_ch5_DWCL02_slash_Step_0_gml_374_0");
 	c_spritenext(1288, 0, 0);
@@ -308,7 +308,7 @@ if (con == 1) {
 	c_sel_spritenext(bl, 1288, 4);
 	c_facenext("susie", "M");
 	c_msgnextloc("\\EM* Hey.../", "obj_ch5_DWCL02_slash_Step_0_gml_398_0");
-	c_sel_spritenext(su, 5739);
+	c_sel_spritenext(su, 5740);
 	c_facenext("bluef", "1");
 	c_msgnextloc("\\E1* Ralsei^1, whose every step is followed in love./", "obj_ch5_DWCL02_slash_Step_0_gml_401_0");
 	c_sel_spritenext(bl, 1288, 3);
@@ -348,7 +348,7 @@ if (con == 1) {
 	c_msgsetloc(0, "\\EA* Well..^1. you seem like a nice guy^1, I guess./", "obj_ch5_DWCL02_slash_Step_0_gml_434_0");
 	c_facenext("ralsei", "2");
 	c_msgnextloc("\\E2* You're one of the nicer flowers^1, that's for certain.../", "obj_ch5_DWCL02_slash_Step_0_gml_436_0");
-	c_msgsprite(ra, 4452);
+	c_msgsprite(ra, 4453);
 	c_sel(bl);
 	c_msgstay(3);
 	c_customfunc(function() {
@@ -357,12 +357,12 @@ if (con == 1) {
 	});
 	c_facenext("bluef", "w");
 	c_msgnextloc("\\Ew* Oh^1, thank you^1, thank you^1. Mr. Butterfly is blushing./", "obj_ch5_DWCL02_slash_Step_0_gml_441_0");
-	c_msgsprite(bl, 5498, 0, 0.25);
+	c_msgsprite(bl, 5499, 0, 0.25);
 	c_msgnextloc("\\E1* Now^1, I shall hold you no longer^1. Here is my blessing./", "obj_ch5_DWCL02_slash_Step_0_gml_443_0");
 	c_msgsprite(ra, 513);
-	c_msgsprite(bl, 8400, 0, 0);
+	c_msgsprite(bl, 8401, 0, 0);
 	c_msgnextloc("\\E1* With the key-keeper Yellow's blessing.../", "obj_ch5_DWCL02_slash_Step_0_gml_445_0");
-	c_spritenext(8400, 0, 0.25);
+	c_spritenext(8401, 0, 0.25);
 	c_msgvar_instance(id, "spin_wait", 3);
 	c_msgnextloc("\\E1* I would like to bequeath upon you my Blue Key./", "obj_ch5_DWCL02_slash_Step_0_gml_448_0");
 	c_msgnextloc("\\E1* Past the Blue door^1, lies a way to your love.../", "obj_ch5_DWCL02_slash_Step_0_gml_449_0");
@@ -375,7 +375,7 @@ if (con == 1) {
 	});
 	c_msgstay(0);
 	c_speaker("bluef");
-	c_spriteimage(5810, 0);
+	c_spriteimage(5811, 0);
 	c_msgsetloc(0, "\\E1* Yellow!/", "obj_ch5_DWCL02_slash_Step_0_gml_457_0");
 	c_msgvar_instance(id, "spin_wait", 0);
 	c_msgvar_instance(id, "jump_time", 20);
@@ -430,14 +430,14 @@ if (con == 1) {
 	c_sel_sprite(bl, 2023);
 	c_facenext("ralsei", "U");
 	c_msgnextloc("\\EU* Um.../", "obj_ch5_DWCL02_slash_Step_0_gml_533_0");
-	c_sel_spritenext(ra, 7118, 0, 0.16666666666666666);
+	c_sel_spritenext(ra, 7119, 0, 0.16666666666666666);
 	c_msgcmd("autowalk", false);
 	c_facenext("susie", "E");
 	c_msgnextloc("\\EE* We dunno./%", "obj_ch5_DWCL02_slash_Step_0_gml_537_0");
-	c_sel_spritenext(su, 7220);
+	c_sel_spritenext(su, 7221);
 	c_talk_wait();
 	c_wait(18);
-	c_sel_sprite(ra, 8395);
+	c_sel_sprite(ra, 8396);
 	c_autowalk(true);
 	c_sel_sprite(su, 2573);
 	c_sel(bl);

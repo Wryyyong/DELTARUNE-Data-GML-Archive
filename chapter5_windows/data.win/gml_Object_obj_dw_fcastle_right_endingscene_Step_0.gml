@@ -35,12 +35,12 @@ if (con == 0) {
 
 if (con == 1) {
 	with (obj_castlereflect_manager) {
-		add_sprite_offset(7634, -2, 0);
+		add_sprite_offset(7635, -2, 0);
 		add_sprite_offset(122, -7, 0);
 		add_sprite_offset(884, -11, 0);
 		add_sprite_offset(2523, -11, 0);
-		add_sprite_offset(5634, -1, 0);
-		substitute_sprite(3343, 7098);
+		add_sprite_offset(5635, -1, 0);
+		substitute_sprite(3344, 7099);
 	}
 
 	cutscene_master = scr_cutscene_make();
@@ -93,7 +93,7 @@ if (con == 1) {
 	var _walkdist = abs(kr_actor.x - kr_pos1.x);
 	c_sel(ra);
 	c_autodepth(true);
-	c_markerwalkdirect(green_marker, gr_pos1.x - _walkdist, gr_pos1.y, _walktime, 7454, 0.3);
+	c_markerwalkdirect(green_marker, gr_pos1.x - _walkdist, gr_pos1.y, _walktime, 7455, 0.3);
 	c_sel_walkdirect(kr, kr_pos1.x, kr_pos1.y, _walktime);
 	c_sel_walkdirect(su, su_pos1.x, su_pos1.y, _walktime);
 	c_sel_walkdirect(ra, ra_pos1.x, ra_pos1.y, _walktime);
@@ -124,7 +124,7 @@ if (con == 1) {
 	c_speaker("susie");
 	c_msgsetloc(0, "\\E6* ..^1. huh^1? You wanted to tell me a recipe.../", "obj_dw_fcastle_right_endingscene_slash_Step_0_gml_133_0");
 	c_msgnextloc("\\Ew* ..^1. for some really yummy holiday cookies...?/%", "obj_dw_fcastle_right_endingscene_slash_Step_0_gml_134_0");
-	c_sel_spritenext(su, 7432);
+	c_sel_spritenext(su, 7433);
 	c_talk_wait();
 	c_var_instance(green_marker, "sprite_index", spr_green_nods_left);
 	c_var_instance(green_marker, "image_speed", 0.25);
@@ -146,7 +146,7 @@ if (con == 1) {
 	c_wait(30);
 	c_speaker("ralsei");
 	c_msgsetloc(0, "\\EI* .../", "obj_dw_fcastle_right_endingscene_slash_Step_0_gml_162_0");
-	c_sel_spritenext(ra, 7634);
+	c_sel_spritenext(ra, 7635);
 	c_msgnextloc("\\E0* I suppose we should..^1. give her some space./%", "obj_dw_fcastle_right_endingscene_slash_Step_0_gml_164_0");
 	c_talk_wait();
 	global.msc = -99;
@@ -185,9 +185,9 @@ if (con == 1.1 && customcon == 1 && global.choice != -1) {
 	}
 
 	c_msgnextloc("\\EI* .../", "obj_dw_fcastle_right_endingscene_slash_Step_0_gml_208_0");
-	c_sel_spritenext(ra, 7634);
+	c_sel_spritenext(ra, 7635);
 	c_msgnextloc("\\E1* I.../", "obj_dw_fcastle_right_endingscene_slash_Step_0_gml_210_0");
-	c_sel_spritenext(ra, 7634);
+	c_sel_spritenext(ra, 7635);
 	c_msgnextloc("\\E2* Maybe^1, I'll go look for some flowers^1, too.../%", "obj_dw_fcastle_right_endingscene_slash_Step_0_gml_212_0");
 	c_sel_spritenext(ra, 513);
 	c_talk_wait();
@@ -297,7 +297,7 @@ if (con == 1.3) {
 	c_sel_walkdirect(su, kr_pos1.x + 22, kr_actor.y - 26, 15);
 	c_sel_facing(kr, "d");
 	c_wait(25);
-	c_sel_spriteimage(kr, 3343, 0, 0.125);
+	c_sel_spriteimage(kr, 3344, 0, 0.125);
 	c_snd_play(snd_noise);
 	c_sel(su);
 	c_visible(false);
@@ -437,13 +437,13 @@ if (con == 2) {
 	c_facenext("flowery", "0");
 	c_msgnextloc("\\E0* Heh^1. You've got a kind and loving heart^1, Raly./", "obj_dw_fcastle_right_endingscene_slash_Step_0_gml_534_0");
 	c_msgcmd("imageindex", 3);
-	c_msgcmd("var", flowery_marker, "sprite_index", 3835);
+	c_msgcmd("var", flowery_marker, "sprite_index", 3836);
 	c_facenext("ralsei", "m");
 	c_msgnextloc("\\Em* Thanks./", "obj_dw_fcastle_right_endingscene_slash_Step_0_gml_539_0");
 	c_msgcmd("imageindex", 9);
 	c_facenext("flowery", "3");
 	c_msgnextloc("\\E3* ..^1. how much you think doing that helps?/", "obj_dw_fcastle_right_endingscene_slash_Step_0_gml_542_0");
-	c_msgcmd("var", flowery_marker, "sprite_index", 7865);
+	c_msgcmd("var", flowery_marker, "sprite_index", 7866);
 	c_msgcmd("imageindex", 1);
 	c_facenext("ralsei", "c");
 	c_msgnextloc("\\Ec* I.../", "obj_dw_fcastle_right_endingscene_slash_Step_0_gml_546_0");
@@ -452,7 +452,7 @@ if (con == 2) {
 	c_msgcmd("imageindex", 5);
 	c_facenext("flowery", "2");
 	c_msgnextloc("\\E2* You sure^1? Maybe you already have everything you need./", "obj_dw_fcastle_right_endingscene_slash_Step_0_gml_551_0");
-	c_msgcmd("var", flowery_marker, "sprite_index", 3835);
+	c_msgcmd("var", flowery_marker, "sprite_index", 3836);
 	c_msgcmd("imageindex", 1);
 	c_msgnextloc("\\E3* Why not just put your faith..^1. in yourself?/", "obj_dw_fcastle_right_endingscene_slash_Step_0_gml_554_0");
 	c_msgcmd("imageindex", 10);
@@ -471,14 +471,14 @@ if (con == 2) {
 	c_msgcmd("imageindex", 8);
 	c_facenext("flowery", "2");
 	c_msgnextloc("\\E2* ..^1. but you haven't./", "obj_dw_fcastle_right_endingscene_slash_Step_0_gml_570_0");
-	c_msgcmd("var", flowery_marker, "sprite_index", 3927);
+	c_msgcmd("var", flowery_marker, "sprite_index", 3928);
 	c_msgcmd("imageindex", 10);
 	c_facenext("ralsei", "8");
 	c_msgnextloc("\\E8* ..^1. only because it would make everything worse./", "obj_dw_fcastle_right_endingscene_slash_Step_0_gml_574_0");
 	c_msgcmd("imageindex", 6);
 	c_facenext("flowery", "2");
 	c_msgnextloc("\\E2* It's because you wanna see if I can win^1, right?/", "obj_dw_fcastle_right_endingscene_slash_Step_0_gml_577_0");
-	c_msgcmd("var", flowery_marker, "sprite_index", 3835);
+	c_msgcmd("var", flowery_marker, "sprite_index", 3836);
 	c_msgcmd("imageindex", 10);
 	c_msgnextloc("\\E0* If I can stop you..^1. and defy fate./", "obj_dw_fcastle_right_endingscene_slash_Step_0_gml_580_0");
 	c_facenext("ralsei", "l");
@@ -556,7 +556,7 @@ if (con == 2) {
 	c_msgnextloc("\\El* .../", "obj_dw_fcastle_right_endingscene_slash_Step_0_gml_668_0");
 	c_facenext("flowery", "0");
 	c_msgnextloc("\\E0* Ciao!/%", "obj_dw_fcastle_right_endingscene_slash_Step_0_gml_670_0");
-	c_msgcmd("var", flowery_marker, "sprite_index", 8217);
+	c_msgcmd("var", flowery_marker, "sprite_index", 8218);
 	c_msgcmd("var", flowery_marker, "image_index", 0);
 	c_msgcmd("var", flowery_marker, "visible", true);
 	c_msgcmd("var", flowery_marker, "visible", true);
@@ -597,7 +597,7 @@ if (con == 2) {
 	c_sel(kr);
 	c_setxy(kr_pos1.x, kr_pos1.y);
 	c_facing("d");
-	c_sel_spriteimage(kr, 3343, 0, 0.125);
+	c_sel_spriteimage(kr, 3344, 0, 0.125);
 	c_sel(su);
 	c_setxy(kr_pos1.x + 22, kr_actor.y - 26);
 	c_facing("l");
@@ -619,7 +619,7 @@ if (con == 3) {
 	var _rawalktime = ceil(abs(ra_pos2.x - (ra_pos2.x + 100)) / 4);
 	c_walkdirect(ra_pos2.x + 100, kr_actor.y - 12, _rawalktime);
 	c_wait(_rawalktime);
-	c_spriteimage(4521, 0);
+	c_spriteimage(4522, 0);
 	c_wait(30);
 	c_speaker("ralsei");
 	c_msgsetloc(0, "\\ED* What are you two doing?/", "obj_dw_fcastle_right_endingscene_slash_Step_0_gml_742_0");
@@ -631,7 +631,7 @@ if (con == 3) {
 	c_msgsetloc(0, "\\E2* Idiot./", "obj_dw_fcastle_right_endingscene_slash_Step_0_gml_750_0");
 	c_facenext("ralsei", "K");
 	c_msgnextloc("\\EK* Umm^1, find any?/", "obj_dw_fcastle_right_endingscene_slash_Step_0_gml_752_0");
-	c_spritenext(4762, 0);
+	c_spritenext(4763, 0);
 	c_facenext("susie", "K");
 	c_msgnextloc("\\EK* Ugh..^1. not yet./%", "obj_dw_fcastle_right_endingscene_slash_Step_0_gml_755_0");
 	c_talk_wait();
@@ -660,7 +660,7 @@ if (con == 3) {
 	c_speaker("ralsei");
 	c_msgsetloc(0, "\\E2* Susie^1, you can have the purple one!/", "obj_dw_fcastle_right_endingscene_slash_Step_0_gml_777_0");
 	c_msgnextloc("\\E1* And^1, um^1, Kris.../%", "obj_dw_fcastle_right_endingscene_slash_Step_0_gml_778_0");
-	c_spritenext(8517);
+	c_spritenext(8518);
 	c_talk_wait();
 	global.msc = -99;
 	global.choice = -1;
@@ -682,7 +682,7 @@ if (con == 3.1 && customcon == 1 && global.choice != -1) {
 
 	if (global.choice == 0) {
 		scr_flag_set(1850, 1);
-		c_sel_spriteimage(ra, 4762, 0);
+		c_sel_spriteimage(ra, 4763, 0);
 		c_speaker("ralsei");
 		c_msgsetloc(0, "\\ED* Umm^1, of course^1, Kris...!/", "obj_dw_fcastle_right_endingscene_slash_Step_0_gml_808_0");
 		c_msgnextloc("\\E2* Great^1! Then^1, I'll take the blue-and-pink one...!/", "obj_dw_fcastle_right_endingscene_slash_Step_0_gml_809_0");

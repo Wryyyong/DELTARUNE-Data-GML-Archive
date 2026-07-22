@@ -4,7 +4,7 @@ _curtains = instance_create(146, 0, obj_marker_palette);
 
 with (_curtains) {
 	sprite_index = spr_dw_castle_cafe_curtain;
-	current_palette = 6804;
+	current_palette = 6805;
 }
 
 _curtains.depth = 98590;
@@ -12,7 +12,7 @@ _cafe_counter = instance_create(665, 110, obj_marker_palette);
 
 with (_cafe_counter) {
 	sprite_index = bg_dw_castle_cafe_counter;
-	current_palette = 6804;
+	current_palette = 6805;
 }
 
 _cafe_counter.depth = 98450;
@@ -20,7 +20,7 @@ _icecream = instance_create(140, 245, obj_marker_palette);
 
 with (_icecream) {
 	sprite_index = spr_dw_castle_cafe_icecream;
-	current_palette = 6804;
+	current_palette = 6805;
 	scr_depth();
 }
 

@@ -1,5 +1,5 @@
 event_inherited();
-__silhouette = 5450;
+__silhouette = 5451;
 performs_culling_checks = true;
 refl_idx = instance_count;
 cull_buffer = 40;

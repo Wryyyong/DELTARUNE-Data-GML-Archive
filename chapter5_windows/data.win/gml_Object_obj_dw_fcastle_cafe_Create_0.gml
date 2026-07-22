@@ -8,7 +8,7 @@ turnofflayers("CUT");
 turnofflayers("DEBUG");
 turnofflayers("NPC");
 turnofflayers("TABLES");
-var tab = findsprite_all(7384, "TABLES");
+var tab = findsprite_all(7385, "TABLES");
 
 for (var i = 0; i < array_length(tab); i++)
 	scr_marker_fromasset(tab[i], undefined, 1);
@@ -655,13 +655,13 @@ resetMainCharacters = function() {
 };
 
 setTable = function(arg0) {
-	var aqua = 7709;
+	var aqua = 7710;
 	var seth = 2001;
-	var blue = 5810;
-	var orange = 8247;
-	var yellow = 5820;
-	var green = 7454;
-	var pink = 4979;
+	var blue = 5811;
+	var orange = 8248;
+	var yellow = 5821;
+	var green = 7455;
+	var pink = 4980;
 	var leftLay = "NPC_TABLEFLOWERS_LEFT";
 	var rightLay = "NPC_TABLEFLOWERS_RIGHT";
 	var moveGreen = false;

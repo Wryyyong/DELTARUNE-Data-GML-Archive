@@ -3,7 +3,7 @@ if (init == 0) {
 
 	with (obj_castlereflect_manager) {
 		add_reflection(1245);
-		substitute_sprite(1114, 6814);
+		substitute_sprite(1114, 6815);
 		substitute_sprite(2142, 1487);
 		add_sprite_offset(2142, 2, 0);
 	}
@@ -87,7 +87,7 @@ if (con == 1) {
 			if (other.sockspeed < 20)
 				__sil_image_speed += 0.02;
 
-			scr_delay_var("sprite_index", 8075, restoretime - closetime);
+			scr_delay_var("sprite_index", 8076, restoretime - closetime);
 			scr_delay_var("image_index", 0, restoretime - closetime);
 		}
 

@@ -40,9 +40,9 @@ makearrayfromStack = function(arg0) {
 
 	with (arg0) {
 		for (var i = 0; i < array_length(stack); i++) {
-			if (stack[i] == 6840)
+			if (stack[i] == 6841)
 				arr[i] = 2;
-			else if (stack[i] == 8100)
+			else if (stack[i] == 8101)
 				arr[i] = 1;
 		}
 	}

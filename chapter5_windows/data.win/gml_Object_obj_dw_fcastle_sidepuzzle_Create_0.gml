@@ -1,4 +1,4 @@
-fusuma_bg = scr_parallax_background_distance_vtile(6139, 0, 0, 0, 0.5, 16043000, 70);
+fusuma_bg = scr_parallax_background_distance_vtile(6140, 0, 0, 0, 0.5, 16043000, 70);
 layer_set_visible("DEBUG_ASSETS", 0);
 layer_set_visible("NPCs", 0);
 scr_plat_assetlayer("FLOOR_HIGHLIGHT", true);
@@ -58,6 +58,7 @@ scr_setnpclogic(npc_sign_right, {}, function(arg0) {
 		scr_anyface_next("ralsei", "n");
 		msgnextloc("\\En* Well^1, they didn't./%", "obj_dw_fcastle_sidepuzzle_slash_Create_0_gml_64_0");
 		obj_dw_fcastle_sidepuzzle.explode = true;
+		global.flag[7] = 1;
 	} else {
 		msgnextloc("* (It's a Boy's Treat for a guy like him.)/%", "obj_dw_fcastle_sidepuzzle_slash_Create_0_gml_49_0");
 	}

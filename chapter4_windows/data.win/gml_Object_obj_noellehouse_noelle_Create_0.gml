@@ -1,5 +1,5 @@
 var side_b = scr_sideb_active();
-curtains_sprite = side_b ? 5238 : 1416;
+curtains_sprite = side_b ? 5239 : 1417;
 curtain_marker = scr_marker(132, 62, curtains_sprite);
 
 with (curtain_marker)

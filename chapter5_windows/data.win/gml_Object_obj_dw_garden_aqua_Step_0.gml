@@ -201,7 +201,7 @@ if (con == 1) {
 			scr_lerpvar("x", x, targ.x, dist);
 			sprite_index = spr_aqua_walk_left;
 			image_speed = 0.25;
-			scr_delay_var("sprite_index", 7752, dist + 1);
+			scr_delay_var("sprite_index", 7753, dist + 1);
 			scr_delay_var("image_speed", 0, dist + 1);
 			scr_delay_var("image_index", 0, dist + 1);
 		}
@@ -810,7 +810,7 @@ if (con == 9 && !instance_exists(obj_battleback)) {
 	c_msgsetloc(0, "\\E8* She seemed like a nice girl after all./", "obj_dw_garden_aqua_slash_Step_0_gml_907_0");
 	c_facenext("susie", "0");
 
-	if (scr_flag_get(1819) == 1)
+	if (scr_flag_get(1889) == 2)
 		c_msgnextloc("\\E0* ..^1. wonder if that feather can really get us through?/%", "obj_dw_garden_aqua_slash_Step_0_gml_911_0");
 	else
 		c_msgnextloc("\\E0* ..^1. wonder what the deal with that feather thing is?/%", "obj_dw_garden_aqua_slash_Step_0_gml_915_0");

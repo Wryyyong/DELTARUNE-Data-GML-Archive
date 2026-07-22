@@ -298,7 +298,7 @@ if (con == 0.5) {
 	c_talk_wait();
 	c_speaker("ralsei");
 	c_msgsetsubloc(0, "\\EM* Hmm.../", (global.lang == "ja") ? stringset("&\t\t\t") : stringset("&"), "obj_dw_fcastle_orange_puppet_introduction_slash_Step_0_gml_277_0");
-	c_msgcmd("plat_animate", ra_actor, 8395);
+	c_msgcmd("plat_animate", ra_actor, 8396);
 	c_msgcmd("plat_turn", ra_actor, true);
 	c_msgnextsubloc("\\EL* Sounded like someone was talking behind a paper wall./", (global.lang == "ja") ? stringset("&\t\t\t") : stringset("&"), "obj_dw_fcastle_orange_puppet_introduction_slash_Step_0_gml_280_0");
 	c_msgnextsubloc("\\E2* ..^1. but maybe it was nothing?/%", (global.lang == "ja") ? stringset("&\t\t\t") : stringset("&"), "obj_dw_fcastle_orange_puppet_introduction_slash_Step_0_gml_282_0");
@@ -478,14 +478,14 @@ if (con == 2) {
 		c_plat_goal_reached(su_actor);
 		c_plat_goal_reached(ra_actor);
 		c_sndplay(snd_swing);
-		c_plat_animate(su_actor, 8084);
+		c_plat_animate(su_actor, 8085);
 		c_plat_animate(ra_actor, 2415);
-		c_plat_animate(kr_actor, 5475);
+		c_plat_animate(kr_actor, 5476);
 		c_wait(15);
 		c_sndplay(snd_feather_get);
-		c_plat_animate(su_actor, 6035);
-		c_plat_animate(ra_actor, 7808);
-		c_plat_animate(kr_actor, 6176);
+		c_plat_animate(su_actor, 6036);
+		c_plat_animate(ra_actor, 7809);
+		c_plat_animate(kr_actor, 6177);
 		c_wait(45);
 		c_speaker("no_name");
 		c_msgsetsubloc(0, "* Defeated Orange's BULLET PATTERN!/%", (global.lang == "ja") ? stringset("&\t\t\t") : stringset("&"), "obj_dw_fcastle_orange_puppet_introduction_slash_Step_0_gml_467_0");

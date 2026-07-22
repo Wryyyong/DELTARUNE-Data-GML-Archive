@@ -430,7 +430,7 @@ if (global.mercymod[myself] >= 40 && global.mercymod[myself] < 50 && phase == 4)
 		scr_delay_var("visible", false, 13);
 
 	with (orange_marker)
-		scr_delay_var("sprite_index", 5450, 13);
+		scr_delay_var("sprite_index", 5451, 13);
 
 	orange_fixibility_fix = 13;
 	NOOO_MERCY = true;
@@ -1370,8 +1370,17 @@ if (global.myfight == 3) {
 			}
 
 			if (kawkaw_recruited) {
-				with (kawkaw_marker)
+				with (kawkaw_marker) {
+					if (sprite_index == spr_kakaw_tongue)
+						sprite_index = spr_kawkaw_blow_wind;
+
+					if (image_xscale == -2) {
+						image_xscale = 2;
+						x -= 82;
+					}
+
 					scr_move_to_point_over_time(camerax() + 180, y, 8);
+				}
 			}
 		}
 
@@ -2816,8 +2825,7 @@ if (global.myfight == 3) {
 					}
 				}
 
-				if (NOOO_MERCY == false)
-					scr_mercyadd(myself, 5);
+				scr_mercyadd(myself, 5);
 			} else if (global.hp[1] < 1 || global.hp[2] < 1) {
 				if (NOOO_MERCY == false) {
 					if (phase == 3) {
@@ -2857,8 +2865,7 @@ if (global.myfight == 3) {
 					}
 				}
 
-				if (NOOO_MERCY == false)
-					scr_mercyadd(myself, 3);
+				scr_mercyadd(myself, 3);
 			}
 
 			mercyaddcon = 1;
@@ -3615,7 +3622,7 @@ if (aqua_and_purple_enter == 1) {
 		scr_lerpvar("x", x, camerax() + 543, 15, 2, "out");
 
 	with (aqua_marker)
-		scr_delay_var("sprite_index", 6096, 22);
+		scr_delay_var("sprite_index", 6097, 22);
 
 	with (aqua_marker)
 		scr_delay_var("image_speed", 0.16666666666666666, 22);
@@ -3786,6 +3793,9 @@ if (make_orange_visible_con == 1) {
 
 with (yellow_marker) {
 	depth = other.depth - 60;
+
+	if (global.mnfight == 0)
+		depth = other.depth - 1;
 
 	if (i_ex(obj_yellow_trial_manager))
 		depth = obj_yellow_trial_manager.depth + 60;

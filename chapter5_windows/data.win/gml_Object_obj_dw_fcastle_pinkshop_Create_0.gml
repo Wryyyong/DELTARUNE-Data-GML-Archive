@@ -198,7 +198,7 @@ showflowerypodium = function(arg0 = false) {
 		}
 	}
 
-	var walls = findspriteinfo_all(5506, "DEBUG_SOLID2");
+	var walls = findspriteinfo_all(5507, "DEBUG_SOLID2");
 
 	for (var i = 0; i < array_length(walls); i++) {
 		var t = walls[i];

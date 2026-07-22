@@ -1,5 +1,5 @@
 depthcast_ignore = true;
 wall_layers = ["Tiles_Backbricks"];
-front_sprite = [8316];
+front_sprite = [8317];
 sprite = [];
 back_sprite = [];

@@ -68,6 +68,12 @@ function scr_gamestart_chapter_override() {
 		global.at[2] = 22;
 		global.mag[2] = 3;
 		global.spell[2][2] = 13;
+
+		if (global.flag[1569] == 1 && global.flag[1915] == 0) {
+			global.flag[1915] = 1;
+			global.mag[2] += 4;
+		}
+
 		global.maxhp[3] = 210;
 		global.hp[3] = global.maxhp[3];
 		global.at[3] = 15;

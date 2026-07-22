@@ -48,7 +48,7 @@ if (!_init) {
 	_asgore_marker = instance_create(438, 208, obj_ch5_DW45_marker);
 
 	with (_asgore_marker) {
-		init(3318);
+		init(3319);
 		scr_depth();
 	}
 

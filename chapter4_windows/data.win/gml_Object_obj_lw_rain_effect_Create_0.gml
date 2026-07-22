@@ -1,11 +1,11 @@
 rain_style = 1;
 rain_letters = "ABCDEF";
-rain_sprite[0] = 627;
-rain_sprite[1] = 4517;
-rain_sprite[2] = 1875;
-rain_sprite[3] = 3148;
-rain_sprite[4] = 847;
-rain_sprite[5] = 2913;
+rain_sprite[0] = 628;
+rain_sprite[1] = 4518;
+rain_sprite[2] = 1876;
+rain_sprite[3] = 3149;
+rain_sprite[4] = 848;
+rain_sprite[5] = 2914;
 xdir = -1;
 xspeed = 1;
 yspeed = 2;

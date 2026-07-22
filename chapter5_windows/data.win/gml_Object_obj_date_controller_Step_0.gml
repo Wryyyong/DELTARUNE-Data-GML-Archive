@@ -113,7 +113,7 @@ if (con == 1 && i_ex(obj_pink_enemy)) {
 
 			if (draw_box_timer == 151) {
 				portraitshakecon = 1;
-				pinkportrait = 5428;
+				pinkportrait = 5429;
 				date_text_char_number = 0;
 				date_text2_char_number = 0;
 				first_text = stringsetloc("I don't... I don't even go to school anymore...", "obj_date_controller_slash_Step_0_gml_74_0");
@@ -132,7 +132,7 @@ if (con == 1 && i_ex(obj_pink_enemy)) {
 			}
 
 			if (draw_box_timer == 221) {
-				pinkportrait = 7004;
+				pinkportrait = 7005;
 				date_text_char_number = 0;
 				date_text2_char_number = 0;
 				first_text = stringsetloc("And you wanna WALK\nME HOME!?", "obj_date_controller_slash_Step_0_gml_83_0");
@@ -209,7 +209,7 @@ if (con == 1 && i_ex(obj_pink_enemy)) {
 			datetimeleftmax = 240;
 			datetimeleft = datetimeleftmax;
 			portraitshakecon = 1;
-			pinkportrait = 7004;
+			pinkportrait = 7005;
 			first_text = stringsetloc("You... wish you never met me, right...?", "obj_date_controller_slash_Step_0_gml_121_0");
 			snd_play(snd_pink_throw);
 			talktimer = 0;
@@ -299,7 +299,7 @@ if (con == 1 && i_ex(obj_pink_enemy)) {
 
 			if (draw_box_timer == 231) {
 				portraitshakecon = 1;
-				pinkportrait = 6742;
+				pinkportrait = 6743;
 				date_text_char_number = 0;
 				date_text_char_number = 0;
 				first_text = stringsetloc("Let's date, mew!!!", "obj_date_controller_slash_Step_0_gml_192_0");
@@ -352,7 +352,7 @@ if (con == 1 && i_ex(obj_pink_enemy)) {
 						date_text_char_number = 0;
 						first_text = stringsetloc("I'M! NOT! DOING! THIS!!!", "obj_date_controller_slash_Step_0_gml_227_0");
 					} else {
-						pinkportrait = 5218;
+						pinkportrait = 5219;
 						snd_stop(snd_pink_mew);
 						snd_stop(snd_pink_throw);
 						snd_play(snd_pink_mew);
@@ -375,7 +375,7 @@ if (con == 1 && i_ex(obj_pink_enemy)) {
 				shaketext_x = 0;
 				first_text = "";
 				pinkportrait = 6552;
-				pinkportrait2 = 7274;
+				pinkportrait2 = 7275;
 				portraitscon = 1;
 				pinkportraitalpha = 0.5;
 				pinkportraitalpha2 = 0.5;
@@ -401,7 +401,7 @@ if (con == 1 && i_ex(obj_pink_enemy)) {
 				sprite_set_offset(spr_pinkghost_shock_full, 31, 0);
 				sprite_set_offset(spr_pinkspeaker_shocked_origin_adjusted, 33, 10);
 				pinkportrait = 982;
-				pinkportrait2 = 5407;
+				pinkportrait2 = 5408;
 				date_text_char_number = 0;
 				date_text2_char_number = 0;
 				first_text = stringsetloc("H-Hey, we\nsplit!!", "obj_date_controller_slash_Step_0_gml_271_0");
@@ -417,8 +417,8 @@ if (con == 1 && i_ex(obj_pink_enemy)) {
 			if (draw_box_timer == 610) {
 				sprite_set_offset(spr_pinkspeaker_shocked_origin_adjusted, 26, 10);
 				portraitshakecon = 1;
-				pinkportrait = 8327;
-				pinkportrait2 = 7274;
+				pinkportrait = 8328;
+				pinkportrait2 = 7275;
 				date_text_char_number = 0;
 				date_text2_char_number = 0;
 				first_text = stringsetloc("Now we can BOTH\ndate, mew!", "obj_date_controller_slash_Step_0_gml_283_0");
@@ -434,7 +434,7 @@ if (con == 1 && i_ex(obj_pink_enemy)) {
 
 			if (draw_box_timer == 670) {
 				portraitshakecon = 1;
-				pinkportrait = 6742;
+				pinkportrait = 6743;
 				date_text_char_number = 0;
 				date_text2_char_number = 0;
 				first_text = stringsetloc("Will you say something\nnice to us?", "obj_date_controller_slash_Step_0_gml_295_0");
@@ -450,7 +450,7 @@ if (con == 1 && i_ex(obj_pink_enemy)) {
 
 			if (draw_box_timer == 730) {
 				portraitshakecon2 = 1;
-				pinkportrait2 = 7504;
+				pinkportrait2 = 7505;
 				date_text_char_number = 0;
 				date_text2_char_number = 0;
 				first_text = "";
@@ -472,7 +472,7 @@ if (con == 1 && i_ex(obj_pink_enemy)) {
 				portraitshakecon = 1;
 				portraitshakecon2 = 1;
 				pinkportrait = 200;
-				pinkportrait2 = 7274;
+				pinkportrait2 = 7275;
 				first_text = "";
 				second_text = "";
 				multi_color_text_con = 1;
@@ -586,7 +586,7 @@ if (con == 1 && i_ex(obj_pink_enemy)) {
 
 			if (draw_box_timer == 342) {
 				pinkportrait = 1103;
-				pinkportrait2 = 5450;
+				pinkportrait2 = 5451;
 				snd_play_x(snd_ghostappear, 1, 0.6);
 				portrait2_xscale = -2;
 				pinkportrait_x = 100;
@@ -693,7 +693,7 @@ if (con == 1 && i_ex(obj_pink_enemy)) {
 
 			if (draw_box_timer == 43) {
 				pinkportrait = 2588;
-				pinkportrait2 = 3412;
+				pinkportrait2 = 3413;
 				date_text_char_number = 0;
 				date_text2_char_number = 0;
 				second_text = stringsetloc("Body! I...\nI admit it.", "obj_date_controller_slash_Step_0_gml_422_0");
@@ -708,7 +708,7 @@ if (con == 1 && i_ex(obj_pink_enemy)) {
 				draw_box_timer = 133;
 
 			if (draw_box_timer == 133) {
-				pinkportrait2 = 3412;
+				pinkportrait2 = 3413;
 
 				with (obj_writer)
 					instance_destroy();
@@ -770,7 +770,7 @@ if (con == 1 && i_ex(obj_pink_enemy)) {
 			if (draw_box_timer == 1) {
 				pinkportrait = 2588;
 				portraitshakecon = 1;
-				pinkportrait2 = 3412;
+				pinkportrait2 = 3413;
 				portraitshakecon2 = 1;
 				date_text_char_number = 0;
 				date_text2_char_number = 0;
@@ -784,7 +784,7 @@ if (con == 1 && i_ex(obj_pink_enemy)) {
 				draw_box_timer = 90;
 
 			if (draw_box_timer == 90) {
-				pinkportrait2 = 3412;
+				pinkportrait2 = 3413;
 				portraitshakecon2 = 1;
 				date_text_char_number = 0;
 				date_text2_char_number = 0;
@@ -798,7 +798,7 @@ if (con == 1 && i_ex(obj_pink_enemy)) {
 				draw_box_timer = 180;
 
 			if (draw_box_timer == 180) {
-				pinkportrait2 = 3412;
+				pinkportrait2 = 3413;
 				portraitshakecon2 = 1;
 				date_text_char_number = 0;
 				date_text2_char_number = 0;
@@ -812,7 +812,7 @@ if (con == 1 && i_ex(obj_pink_enemy)) {
 				draw_box_timer = 270;
 
 			if (draw_box_timer == 270) {
-				pinkportrait2 = 3412;
+				pinkportrait2 = 3413;
 				portraitshakecon2 = 1;
 				date_text_char_number = 0;
 				date_text2_char_number = 0;
@@ -835,7 +835,7 @@ if (con == 1 && i_ex(obj_pink_enemy)) {
 			if (draw_box_timer == 1) {
 				pinkportrait = 2588;
 				portraitshakecon = 1;
-				pinkportrait2 = 6060;
+				pinkportrait2 = 6061;
 				portraitshakecon2 = 1;
 				date_text_char_number = 0;
 				date_text2_char_number = 0;
@@ -849,7 +849,7 @@ if (con == 1 && i_ex(obj_pink_enemy)) {
 				draw_box_timer = 90;
 
 			if (draw_box_timer == 90) {
-				pinkportrait2 = 6060;
+				pinkportrait2 = 6061;
 				portraitshakecon2 = 1;
 				date_text_char_number = 0;
 				date_text2_char_number = 0;
@@ -863,7 +863,7 @@ if (con == 1 && i_ex(obj_pink_enemy)) {
 				draw_box_timer = 180;
 
 			if (draw_box_timer == 180) {
-				pinkportrait2 = 6060;
+				pinkportrait2 = 6061;
 				portraitshakecon2 = 1;
 				date_text_char_number = 0;
 				date_text2_char_number = 0;
@@ -877,7 +877,7 @@ if (con == 1 && i_ex(obj_pink_enemy)) {
 				draw_box_timer = 270;
 
 			if (draw_box_timer == 270) {
-				pinkportrait2 = 6060;
+				pinkportrait2 = 6061;
 				portraitshakecon2 = 1;
 				date_text_char_number = 0;
 				date_text2_char_number = 0;
@@ -891,7 +891,7 @@ if (con == 1 && i_ex(obj_pink_enemy)) {
 				draw_box_timer = 360;
 
 			if (draw_box_timer == 360) {
-				pinkportrait2 = 3412;
+				pinkportrait2 = 3413;
 				portraitshakecon2 = 1;
 				date_text_char_number = 0;
 				date_text2_char_number = 0;
@@ -905,7 +905,7 @@ if (con == 1 && i_ex(obj_pink_enemy)) {
 				draw_box_timer = 450;
 
 			if (draw_box_timer == 450) {
-				pinkportrait2 = 3412;
+				pinkportrait2 = 3413;
 				portraitshakecon2 = 1;
 				date_text_char_number = 0;
 				date_text2_char_number = 0;
@@ -919,7 +919,7 @@ if (con == 1 && i_ex(obj_pink_enemy)) {
 				draw_box_timer = 540;
 
 			if (draw_box_timer == 540) {
-				pinkportrait2 = 8463;
+				pinkportrait2 = 8464;
 				portraitshakecon2 = 1;
 				date_text_char_number = 0;
 				date_text2_char_number = 0;
@@ -933,7 +933,7 @@ if (con == 1 && i_ex(obj_pink_enemy)) {
 				draw_box_timer = 630;
 
 			if (draw_box_timer == 630) {
-				pinkportrait2 = 8463;
+				pinkportrait2 = 8464;
 				portraitshakecon2 = 1;
 				date_text_char_number = 0;
 				date_text2_char_number = 0;
@@ -949,14 +949,14 @@ if (con == 1 && i_ex(obj_pink_enemy)) {
 			if (draw_box_timer == 720) {
 				datetimeleftmax = 240;
 				datetimeleft = datetimeleftmax;
-				pinkportrait2 = 8463;
+				pinkportrait2 = 8464;
 				event_user(1);
 				con = 2;
 			}
 		} else if (questioncount == 3) {
 			if (draw_box_timer == 1) {
 				ghost_fade_con = 1;
-				pinkportrait = 7435;
+				pinkportrait = 7436;
 				date_text_char_number = 0;
 				date_text2_char_number = 0;
 				first_text = stringsetloc("I want to be with\nyou too, mew!", "obj_date_controller_slash_Step_0_gml_575_0");
@@ -1169,13 +1169,13 @@ if (con == 2) {
 		if (choiceiscorrect[choiceselected] == 1) {
 			con = 3;
 			timer = 0;
-			pinkportrait = choose(6742, 677, 2036);
-			pinkportrait2 = choose(4851, 2077);
+			pinkportrait = choose(6743, 677, 2036);
+			pinkportrait2 = choose(4852, 2077);
 
 			if (obj_pink_enemy.datecount == 4) {
 				sprite_set_offset(spr_pinkspeaker_shocked_origin_adjusted, 33, 10);
 				pinkportrait = 1086;
-				pinkportrait2 = 8463;
+				pinkportrait2 = 8464;
 			}
 
 			heartpathpos = 0;
@@ -1186,7 +1186,7 @@ if (con == 2) {
 		} else if (choiceiscorrect[choiceselected] == 2) {
 			con = 5;
 			timer = 0;
-			pinkportrait = choose(6742, 677, 2036);
+			pinkportrait = choose(6743, 677, 2036);
 			portraitshakecon = 1;
 			heartpathpos = 0;
 			sideselected = -1;
@@ -1196,7 +1196,7 @@ if (con == 2) {
 		} else if (choiceiscorrect[choiceselected] == 3) {
 			con = 6;
 			timer = 0;
-			pinkportrait2 = choose(4851, 2077);
+			pinkportrait2 = choose(4852, 2077);
 			portraitshakecon2 = 1;
 			heartpathpos = 0;
 			sideselected = -1;
@@ -1222,7 +1222,7 @@ if (con == 2) {
 			instance_destroy();
 
 		portraitshakecon = 1;
-		pinkportrait = 5428;
+		pinkportrait = 5429;
 		date_text_char_number = 0;
 		date_text2_char_number = 0;
 		snd_play_x(snd_pink_throw, 1, 1);
@@ -1234,7 +1234,7 @@ if (con == 2) {
 			instance_destroy();
 
 		portraitshakecon = 1;
-		pinkportrait = 5428;
+		pinkportrait = 5429;
 		date_text_char_number = 0;
 		date_text2_char_number = 0;
 		snd_play_x(snd_pink_throw, 1, 1);
@@ -1283,8 +1283,8 @@ if (con == 3) {
 	}
 
 	if (timer == (10 + questiondowntime)) {
-		pinkportrait = 5218;
-		pinkportrait2 = 7274;
+		pinkportrait = 5219;
+		pinkportrait2 = 7275;
 		timer = 0;
 		con = 1;
 		questioncount++;
@@ -1306,10 +1306,10 @@ if (con == 3) {
 
 		if (obj_pink_enemy.datecount == 4) {
 			pinkportrait = 2588;
-			pinkportrait2 = 3412;
+			pinkportrait2 = 3413;
 
 			if (questioncount == 3)
-				pinkportrait2 = 6060;
+				pinkportrait2 = 6061;
 		}
 
 		heart.x = 319;
@@ -1354,16 +1354,16 @@ if (con == 3) {
 		snd_play(snd_pink_throw2);
 
 	if (timer == 10)
-		pinkportrait = 5428;
+		pinkportrait = 5429;
 
 	if (timer == 10)
-		pinkportrait2 = 7504;
+		pinkportrait2 = 7505;
 
 	if (timer == 10 && obj_pink_enemy.datecount >= 2)
-		pinkportrait = 5428;
+		pinkportrait = 5429;
 
 	if (timer == 10 && obj_pink_enemy.datecount >= 2)
-		pinkportrait2 = 7504;
+		pinkportrait2 = 7505;
 
 	if (timer == 10) {
 		portraitshakecon = 1;
@@ -1407,8 +1407,8 @@ if (con == 3) {
 		timer = 0;
 		con = 1;
 		choiceselected = -1;
-		pinkportrait = 5218;
-		pinkportrait2 = 7274;
+		pinkportrait = 5219;
+		pinkportrait2 = 7275;
 		datetimeleft = datetimeleftmax;
 
 		if (obj_pink_enemy.datecount == 4) {
@@ -1464,7 +1464,7 @@ if (con == 3) {
 		snd_play(snd_pink_throw2);
 
 	if (timer == 10)
-		pinkportrait2 = 7504;
+		pinkportrait2 = 7505;
 
 	if (timer == 10) {
 		portraitshakecon2 = 1;
@@ -1488,8 +1488,8 @@ if (con == 3) {
 		timer = 0;
 		con = 1;
 		choiceselected = -1;
-		pinkportrait = 5218;
-		pinkportrait2 = 7504;
+		pinkportrait = 5219;
+		pinkportrait2 = 7505;
 		idiottext_x = camx + 320;
 		idiottext_y = camy + 140;
 
@@ -1553,7 +1553,7 @@ if (con == 3) {
 		snd_play(snd_pink_throw2);
 
 	if (timer == 10)
-		pinkportrait = 5428;
+		pinkportrait = 5429;
 
 	if (timer == 10) {
 		portraitshakecon = 1;
@@ -1577,8 +1577,8 @@ if (con == 3) {
 		timer = 0;
 		con = 1;
 		choiceselected = -1;
-		pinkportrait = 5218;
-		pinkportrait2 = 7274;
+		pinkportrait = 5219;
+		pinkportrait2 = 7275;
 		idiottext2_x = camx + 320;
 		idiottext2_y = camy + 140;
 

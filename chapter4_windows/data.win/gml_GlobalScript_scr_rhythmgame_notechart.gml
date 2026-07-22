@@ -4687,7 +4687,7 @@ function scr_rhythmgame_notechart_lyrics(arg0 = 0) {
 
 		if (!_ja) {
 			scr_rhythmgame_add_lyric(129.76, stringsetloc("Which shall guide you the way,", "scr_rhythmgame_notechart_slash_scr_rhythmgame_notechart_gml_1560_0"));
-			scr_rhythmgame_add_lyric(132.34, stringsetloc("through the waves", "scr_rhythmgame_notechart_slash_scr_rhythmgame_notechart_gml_1561_0"));
+			scr_rhythmgame_add_lyric(132.37, stringsetloc("through the waves", "scr_rhythmgame_notechart_slash_scr_rhythmgame_notechart_gml_1561_0"));
 		}
 
 		scr_rhythmgame_clear_lyric(133.81);

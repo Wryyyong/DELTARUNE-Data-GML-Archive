@@ -3,13 +3,13 @@ if (!init) {
 
 	with (obj_castlereflect_manager) {
 		add_sprite_offset(828, -2, 0);
-		add_sprite_offset(7295, -2, 0);
-		add_sprite_offset(4884, -8, 0);
+		add_sprite_offset(7296, -2, 0);
+		add_sprite_offset(4885, -8, 0);
 		add_sprite_offset(984, -8, 0);
-		add_sprite_offset(7633, -6, 0);
+		add_sprite_offset(7634, -6, 0);
 		add_sprite_offset(863, 268, 0);
-		add_sprite_offset(4142, 268, 0);
-		add_sprite_offset(8097, -2, 0);
+		add_sprite_offset(4143, 268, 0);
+		add_sprite_offset(8098, -2, 0);
 	}
 }
 
@@ -28,8 +28,8 @@ if (con == 1) {
 	cutscene_master = scr_cutscene_make();
 	scr_maincharacters_actors();
 	scr_miniface_init_flowers();
-	blue_marker = scr_custom_dark_marker(1496, bl_pos1.x - 300, bl_pos1.y, 4884);
-	yellow_marker = scr_custom_dark_marker(1496, yl_pos1.x - 120, yl_pos1.y, 5196);
+	blue_marker = scr_custom_dark_marker(1496, bl_pos1.x - 300, bl_pos1.y, 4885);
+	yellow_marker = scr_custom_dark_marker(1496, yl_pos1.x - 120, yl_pos1.y, 5197);
 	flowery_marker = scr_custom_dark_marker(1496, su_pos1.x, -140, 863);
 
 	with (obj_castlereflect_manager) {
@@ -198,25 +198,25 @@ if (con == 21) {
 	c_speaker("blue");
 	c_msgsetsubloc(0, "~1* Susie^1, all flowers can be~2messengers of love./", (global.lang == "ja") ? "\\m5\t\t\t" : "\\m5\t\t", (global.lang == "ja") ? "&\t\t\t\t" : "&\t\t", "obj_ch5_DWC_Onsen_slash_Step_0_gml_253_0");
 	c_msgnextsubloc("~1* Think..^1. which flower^1,~2represents a memory which~2unites you two./", (global.lang == "ja") ? "\\m5\t\t\t" : "\\m5\t\t", (global.lang == "ja") ? "&\t\t\t\t" : "&\t\t", "obj_ch5_DWC_Onsen_slash_Step_0_gml_254_0");
-	c_sel_spritenext(su, 8054);
+	c_sel_spritenext(su, 8055);
 	c_msgnextsubloc("~1* A language^1, only the two of~2you understand./%", (global.lang == "ja") ? "\\m5\t\t\t" : "\\m5\t\t", (global.lang == "ja") ? "&\t\t\t\t" : "&\t\t", "obj_ch5_DWC_Onsen_slash_Step_0_gml_256_0");
 	c_talk_wait();
 	c_facing("u");
 	c_wait(20);
 	c_speaker("susie");
 	c_msgsetloc(0, "\\EN* So^1, like..^1. uhh..^1. that pink one could be good?/", "obj_ch5_DWC_Onsen_slash_Step_0_gml_269_0");
-	c_sel_spritenext(su, 7070);
+	c_sel_spritenext(su, 7071);
 	c_msgnextloc("\\EK* 'Cause it's like..^1. the one I ate in front of her house./", "obj_ch5_DWC_Onsen_slash_Step_0_gml_271_0");
 	c_msgcmd("facing", "r");
 	c_msgnextloc("\\ED* I could say like^1, hey..^1. sorry about last time./", "obj_ch5_DWC_Onsen_slash_Step_0_gml_273_0");
-	c_spritenext(8097, 0);
+	c_spritenext(8098, 0);
 	c_msgcmd("var", blue_marker, "sprite_index", 984);
 	c_msgnextloc("\\E7* I^1, uh^1, brought seconds./", "obj_ch5_DWC_Onsen_slash_Step_0_gml_276_0");
 	c_spritenext(587, 0);
 	c_facenext("blue", 0);
 	c_msgnextsubloc("~1* Oh^1, just perfect!/%", (global.lang == "ja") ? "\\m5\t\t\t" : "\\m5\t\t", (global.lang == "ja") ? "&\t\t\t\t" : "&\t\t", "obj_ch5_DWC_Onsen_slash_Step_0_gml_279_0");
 	c_talk_wait();
-	c_markerwalkdirect(yellow_marker, yl_pos1.x, yl_pos1.y, 20, 5196, 0.35);
+	c_markerwalkdirect(yellow_marker, yl_pos1.x, yl_pos1.y, 20, 5197, 0.35);
 	c_wait(20);
 	c_var_instance(yellow_marker, "image_index", 0);
 	c_var_instance(blue_marker, "sprite_index", spr_blue_walk_l);
@@ -230,17 +230,17 @@ if (con == 21) {
 	c_wait(31);
 	c_speaker("blue");
 	c_msgsetsubloc(0, "~1* Susie^1, you have grasped the~2nuances now..^1. adieu!/%", (global.lang == "ja") ? "\\m5\t\t\t" : "\\m5\t\t", (global.lang == "ja") ? "&\t\t\t\t" : "&\t\t", "obj_ch5_DWC_Onsen_slash_Step_0_gml_299_0");
-	c_msgcmd("var", blue_marker, "sprite_index", 4884);
+	c_msgcmd("var", blue_marker, "sprite_index", 4885);
 	c_talk_wait();
 	c_markerwalkdirect(blue_marker, -100, bl_pos3.y, 60, 984, 0.25);
-	c_markerwalkdirect(yellow_marker, -180, yl_pos1.y, 60, 5346, 0.25);
+	c_markerwalkdirect(yellow_marker, -180, yl_pos1.y, 60, 5347, 0.25);
 	c_sel_walk(kr, "l", 5, 15);
 	c_wait(20);
 	c_sel(su);
 	var _suwalktime = c_walkto_straight(su_posB1, su_posB2, 5, 1, "u");
 	c_wait(_suwalktime);
 	c_wait(15);
-	c_spriteimage(4340, 2, 0);
+	c_spriteimage(4341, 2, 0);
 	c_wait(10);
 	c_sndplay(snd_noise);
 	c_var_instance(flowers_marker, "image_index", 1);
@@ -272,7 +272,7 @@ if (con == 21) {
 	thrown_flower_marker.visible = false;
 	thrown_flower_marker.depth = su_actor.depth - 1000;
 	c_autowalk(false);
-	c_spriteimage(8496, 0, 0.5);
+	c_spriteimage(8497, 0, 0.5);
 	c_sndplay(snd_swing);
 	c_wait(3);
 	c_var_instance(thrown_flower_marker, "visible", true);
@@ -318,7 +318,7 @@ if (con == 21) {
 	c_mus2("initloop", "running_water.ogg", 0);
 	c_mus2("volume", 0, 0);
 	c_mus2("volume", 1, 30);
-	c_spriteimage(3978, 0);
+	c_spriteimage(3979, 0);
 	c_autowalk(false);
 	c_wait(40);
 	c_sel(su);
@@ -327,44 +327,44 @@ if (con == 21) {
 	c_speaker("susie");
 	c_msgsetloc(0, "\\ED* .../", "obj_ch5_DWC_Onsen_slash_Step_0_gml_448_0");
 	c_msgnextloc("\\EN* Hey^1, earlier^1, at the beach with Noelle.../", "obj_ch5_DWC_Onsen_slash_Step_0_gml_449_0");
-	c_sel_spritenext(su, 4994);
+	c_sel_spritenext(su, 4995);
 	c_msgnextloc("\\ED* I guess..^1. you were asleep^1, right?/", "obj_ch5_DWC_Onsen_slash_Step_0_gml_452_0");
 	c_sel_spritenext(su, 2517);
 	c_msgnextloc("\\EN* I dunno how much you overheard^1, but.../", "obj_ch5_DWC_Onsen_slash_Step_0_gml_454_0");
 	c_msgnextloc("\\Eu* I think.../", "obj_ch5_DWC_Onsen_slash_Step_0_gml_455_0");
-	c_sel_spritenext(kr, 3978, 3);
+	c_sel_spritenext(kr, 3979, 3);
 	c_msgnextloc("\\Eo* ..^1. ahh^1, why's it so hard to say?/", "obj_ch5_DWC_Onsen_slash_Step_0_gml_457_0");
-	c_sel_spritenext(su, 8112);
+	c_sel_spritenext(su, 8113);
 	c_msgnextloc("\\Eu* Me and Noelle..^1. maybe.../", "obj_ch5_DWC_Onsen_slash_Step_0_gml_459_0");
 	c_msgnextloc("\\Ev* ..^1. we kinda like each other./", "obj_ch5_DWC_Onsen_slash_Step_0_gml_460_0");
 	c_msgnextloc("\\Eu* ..^1. yeah./", "obj_ch5_DWC_Onsen_slash_Step_0_gml_461_0");
-	c_sel_spritenext(kr, 3978, 0);
+	c_sel_spritenext(kr, 3979, 0);
 	c_sel_spritenext(su, 2517);
 	c_msgnextloc("\\EV* I know^1. I shouldn't be concentrating on that^1. But.../", "obj_ch5_DWC_Onsen_slash_Step_0_gml_464_0");
 	c_msgnextloc("\\Eu* All I can think about..^1. is her./", "obj_ch5_DWC_Onsen_slash_Step_0_gml_465_0");
 	c_msgnextloc("\\Eu* Her smile./", "obj_ch5_DWC_Onsen_slash_Step_0_gml_466_0");
-	c_sel_spritenext(kr, 3978, 1);
+	c_sel_spritenext(kr, 3979, 1);
 	c_msgnextloc("\\Eu* Her laugh./", "obj_ch5_DWC_Onsen_slash_Step_0_gml_468_0");
 	c_msgnextloc("\\Eu* Her..^1. heartbeat./", "obj_ch5_DWC_Onsen_slash_Step_0_gml_469_0");
-	c_sel_spritenext(kr, 3978, 3);
-	c_sel_spritenext(su, 8112);
+	c_sel_spritenext(kr, 3979, 3);
+	c_sel_spritenext(su, 8113);
 	c_msgnextloc("\\EV* I.../", "obj_ch5_DWC_Onsen_slash_Step_0_gml_472_0");
 	c_msgnextloc("\\EN* Kris^1, I guess you were sleeping^1, but I.../", "obj_ch5_DWC_Onsen_slash_Step_0_gml_473_0");
-	c_sel_spritenext(kr, 3978, 0);
+	c_sel_spritenext(kr, 3979, 0);
 	c_sel_spritenext(su, 2517);
 	c_msgnextloc("\\ED* At the beach^1, when I carried her..^1. into the water./", "obj_ch5_DWC_Onsen_slash_Step_0_gml_476_0");
 	c_msgnextloc("\\Eu* It felt like.../", "obj_ch5_DWC_Onsen_slash_Step_0_gml_477_0");
 	c_msgnextloc("\\EV* I.../", "obj_ch5_DWC_Onsen_slash_Step_0_gml_478_0");
 	c_msgnextloc("\\Ex* I could've kept holding her^1, forever./", "obj_ch5_DWC_Onsen_slash_Step_0_gml_479_0");
-	c_sel_spritenext(kr, 3978, 3);
-	c_sel_spritenext(su, 4994);
+	c_sel_spritenext(kr, 3979, 3);
+	c_sel_spritenext(su, 4995);
 	c_msgnextloc("\\EV* .../", "obj_ch5_DWC_Onsen_slash_Step_0_gml_482_0");
 	c_sel_spritenext(su, 2517);
 	c_msgnextloc("\\EV* What am I saying^1? This is all stupid.../", "obj_ch5_DWC_Onsen_slash_Step_0_gml_484_0");
-	c_sel_spritenext(kr, 3978, 0);
+	c_sel_spritenext(kr, 3979, 0);
 	c_msgnextloc("\\EV* I can't..^1. someone like me..^1. it's not gonna work^1, right?/", "obj_ch5_DWC_Onsen_slash_Step_0_gml_486_0");
 	c_msgnextloc("\\ES* ..^1. Kris^1, be honest^1. What do you think?/%", "obj_ch5_DWC_Onsen_slash_Step_0_gml_487_0");
-	c_sel_spritenext(su, 4994);
+	c_sel_spritenext(su, 4995);
 	c_talk_wait();
 	global.msc = -99;
 	global.choice = -1;
@@ -385,8 +385,8 @@ if (con == 22 && customcon == 1 && global.choice != -1) {
 	k_d(3);
 
 	if (global.choice == 0) {
-		c_sel_spriteimage(kr, 3978, 1);
-		c_sel_spriteimage(su, 4570, 0);
+		c_sel_spriteimage(kr, 3979, 1);
+		c_sel_spriteimage(su, 4571, 0);
 		c_wait(30);
 		c_speaker("susie");
 		c_msgsetloc(0, "\\EK* ..^1. dude^1, when you mumble^1, I can't hear you./", "obj_ch5_DWC_Onsen_slash_Step_0_gml_526_0");
@@ -409,8 +409,8 @@ if (con == 22 && customcon == 1 && global.choice != -1) {
 	if (global.choice == 1) {
 		c_speaker("susie");
 		c_msgsetloc(0, "\\EH* Th-that's not the point^1, dumbass!/", "obj_ch5_DWC_Onsen_slash_Step_0_gml_546_0");
-		c_sel_spritenext(kr, 3978, 3);
-		c_sel_spritenext(su, 7159);
+		c_sel_spritenext(kr, 3979, 3);
+		c_sel_spritenext(su, 7160);
 		c_msgnextloc("\\E6* .../%", "obj_ch5_DWC_Onsen_slash_Step_0_gml_549_0");
 		c_sel_spritenext(su, 2517);
 		c_talk_wait();
@@ -424,7 +424,7 @@ if (con == 23 && customcon == 1 && global.choice != -1) {
 	k_d(3);
 
 	if (global.choice == 0) {
-		c_sel_spritenext(kr, 3978, 3);
+		c_sel_spritenext(kr, 3979, 3);
 		c_speaker("susie");
 		c_msgsetloc(0, "\\EK* Okay^1, okay^1, you don't gotta yell./%", "obj_ch5_DWC_Onsen_slash_Step_0_gml_567_0");
 		c_sel_spritenext(su, 2517);
@@ -433,10 +433,10 @@ if (con == 23 && customcon == 1 && global.choice != -1) {
 	}
 
 	if (global.choice == 1) {
-		c_sel_spriteimage(kr, 3978, 2);
+		c_sel_spriteimage(kr, 3979, 2);
 		c_shakeobj();
 		c_snd_play(snd_wing);
-		c_sel_spriteimage(su, 4570, 0);
+		c_sel_spriteimage(su, 4571, 0);
 		c_wait(30);
 		c_speaker("susie");
 		c_msgsetloc(0, "\\E6* ?/", "obj_ch5_DWC_Onsen_slash_Step_0_gml_581_0");
@@ -463,10 +463,10 @@ if (con == 24 && customcon == 1 && global.choice != -1) {
 	k_d(3);
 
 	if (global.choice == 0) {
-		c_sel_spriteimage(kr, 3978, 2);
+		c_sel_spriteimage(kr, 3979, 2);
 		c_shakeobj();
 		c_snd_play(snd_wing);
-		c_sel_spriteimage(su, 4570, 0);
+		c_sel_spriteimage(su, 4571, 0);
 		c_wait(30);
 		c_speaker("susie");
 		c_msgsetloc(0, "\\EK* ??^1? Okay???/%", "obj_ch5_DWC_Onsen_slash_Step_0_gml_614_0");
@@ -478,7 +478,7 @@ if (con == 24 && customcon == 1 && global.choice != -1) {
 		c_speaker("susie");
 		c_msgsetloc(0, "\\ES* ..^1. yeah^1. Thanks./%", "obj_ch5_DWC_Onsen_slash_Step_0_gml_622_0");
 		c_sel_spritenext(su, 2517);
-		c_sel_spritenext(kr, 3978, 0);
+		c_sel_spritenext(kr, 3979, 0);
 		c_talk_wait();
 		con = 26;
 	}
@@ -490,15 +490,15 @@ if (con == 26) {
 	c_msgsetloc(0, "\\ER* I guess I just..^1. I already.../", "obj_ch5_DWC_Onsen_slash_Step_0_gml_634_0");
 	c_sel_spritenext(su, 2517);
 	c_msgnextloc("\\ES* I was already..^1. just excited^1, to be her friend./", "obj_ch5_DWC_Onsen_slash_Step_0_gml_636_0");
-	c_sel_spritenext(kr, 3978, 3);
+	c_sel_spritenext(kr, 3979, 3);
 	c_msgnextloc("\\Eu* ..^1. being more than that..^1. I want to^1, I'm just.../", "obj_ch5_DWC_Onsen_slash_Step_0_gml_638_0");
 	c_msgnextloc("\\EV* .../%", "obj_ch5_DWC_Onsen_slash_Step_0_gml_639_0");
 	c_talk_wait();
-	c_sel_spriteimage(su, 7748, 0);
+	c_sel_spriteimage(su, 7749, 0);
 	c_wait(30);
 	c_speaker("susie");
 	c_msgsetloc(0, "\\ET* Kris^1, did you ever..^1. like anybody?/%", "obj_ch5_DWC_Onsen_slash_Step_0_gml_646_0");
-	c_sel_spritenext(kr, 3978, 2);
+	c_sel_spritenext(kr, 3979, 2);
 	c_talk_wait();
 	global.msc = -99;
 	global.choice = -1;
@@ -519,23 +519,23 @@ if (con == 27 && customcon == 1 && global.choice != -1) {
 	k_d(3);
 
 	if (global.choice == 0) {
-		c_sel_spriteimage(su, 4570, 0);
+		c_sel_spriteimage(su, 4571, 0);
 		c_speaker("susie");
 		c_msgsetloc(0, "\\E9* Hey^1, don't be embarrassed^1. It's cool./", "obj_ch5_DWC_Onsen_slash_Step_0_gml_675_0");
 		c_msgnextloc("\\E6* ..^1. can't even imagine what your^1, uh^1, type is^1, though./", "obj_ch5_DWC_Onsen_slash_Step_0_gml_676_0");
 		c_sel_spritenext(su, 2517);
 		c_msgnextloc("\\E0* .../", "obj_ch5_DWC_Onsen_slash_Step_0_gml_678_0");
 		c_msgnextloc("\\E2* Human^1, or monster?/%", "obj_ch5_DWC_Onsen_slash_Step_0_gml_679_0");
-		c_sel_spritenext(su, 4994);
+		c_sel_spritenext(su, 4995);
 		c_talk_wait();
-		c_sel_spriteimage(kr, 3978, 3);
-		c_sel_spriteimage(su, 4570, 0);
+		c_sel_spriteimage(kr, 3979, 3);
+		c_sel_spriteimage(su, 4571, 0);
 		c_wait(80);
 		c_speaker("susie");
 		c_msgsetloc(0, "\\E5* Hey^1, don't stare at me like I'm stupid^1! Heheh./", "obj_ch5_DWC_Onsen_slash_Step_0_gml_687_0");
 		c_sel_spritenext(su, 2517);
 		c_msgnextloc("\\ED* .../", "obj_ch5_DWC_Onsen_slash_Step_0_gml_689_0");
-		c_sel_spritenext(kr, 3978, 0);
+		c_sel_spritenext(kr, 3979, 0);
 		c_msgnextloc("\\EN* Sometimes it's just nice knowing.../", "obj_ch5_DWC_Onsen_slash_Step_0_gml_691_0");
 		c_msgnextloc("\\ET* ..^1. you've gone through it^1, too./%", "obj_ch5_DWC_Onsen_slash_Step_0_gml_692_0");
 		c_talk_wait();
@@ -544,7 +544,7 @@ if (con == 27 && customcon == 1 && global.choice != -1) {
 
 	if (global.choice == 1) {
 		c_wait(30);
-		c_sel_spriteimage(su, 4570, 0);
+		c_sel_spriteimage(su, 4571, 0);
 		c_wait(45);
 		c_sel_spriteimage(su, 37, 0);
 		c_wait(15);
@@ -554,40 +554,40 @@ if (con == 27 && customcon == 1 && global.choice != -1) {
 		c_msgnextloc("\\EA* Meh^1. Not like you got much choice in this town./", "obj_ch5_DWC_Onsen_slash_Step_0_gml_708_0");
 		c_msgnextloc("\\ED* .../", "obj_ch5_DWC_Onsen_slash_Step_0_gml_709_0");
 		c_msgnextloc("\\ET* Though^1, like^1, if I can be^1, uh^1, weird here for a sec.../", "obj_ch5_DWC_Onsen_slash_Step_0_gml_710_0");
-		c_sel_spritenext(kr, 3978, 3);
+		c_sel_spritenext(kr, 3979, 3);
 		c_sel_spritenext(su, 37, 0);
 		c_msgnextloc("\\ER* ..^1. before I knew you^1, I/", "obj_ch5_DWC_Onsen_slash_Step_0_gml_713_0");
 		c_sel_spritenext(su, 6344);
 		c_msgnextloc("\\ES* I kinda/", "obj_ch5_DWC_Onsen_slash_Step_0_gml_715_0");
 		c_msgnextloc("\\ET* I kinda thought you and Noelle were a thing./", "obj_ch5_DWC_Onsen_slash_Step_0_gml_716_0");
-		c_sel_spritenext(kr, 3978, 0);
+		c_sel_spritenext(kr, 3979, 0);
 
 		if (scr_flag_get(1743) == 1) {
 			c_msgnextloc("\\ED* ..^1. and I know..^1. that's not true^1, right?/", "obj_ch5_DWC_Onsen_slash_Step_0_gml_721_0");
 			c_msgcmd("mus", "volume", 0, 30);
-			c_msgsprite(su, 8227, 0, 0);
-			c_msgsprite(kr, 3978, 1, 0);
+			c_msgsprite(su, 8228, 0, 0);
+			c_msgsprite(kr, 3979, 1, 0);
 			c_msgnextloc("\\ES* I mean^1, she likes..^1. me./", "obj_ch5_DWC_Onsen_slash_Step_0_gml_722_0");
-			c_msgsprite(su, 8227, 0, 0);
+			c_msgsprite(su, 8228, 0, 0);
 			c_msgnextloc("\\EV* ..^1. so why does she have to talk to you alone?/", "obj_ch5_DWC_Onsen_slash_Step_0_gml_723_0");
-			c_msgsprite(su, 7748, 0, 0);
+			c_msgsprite(su, 7749, 0, 0);
 			c_msgnextloc("\\EV* Why can't either of you tell me what it's about?/", "obj_ch5_DWC_Onsen_slash_Step_0_gml_724_0");
 			c_msgnextloc("\\EV* Why was she excited^1, and you were.../", "obj_ch5_DWC_Onsen_slash_Step_0_gml_725_0");
 			c_msgnextloc("\\EU* ..^1. but that's not all^1, right?/", "obj_ch5_DWC_Onsen_slash_Step_0_gml_726_0");
-			c_msgsprite(su, 8227, 0, 0);
+			c_msgsprite(su, 8228, 0, 0);
 			c_msgnextloc("\\ER* Why was your hair all wet?/", "obj_ch5_DWC_Onsen_slash_Step_0_gml_727_0");
-			c_msgsprite(su, 7748, 0, 0);
+			c_msgsprite(su, 7749, 0, 0);
 			c_msgnextloc("\\ES* Why did both of you seem so..^1. far away^1, after?/", "obj_ch5_DWC_Onsen_slash_Step_0_gml_728_0");
 			c_msgnextloc("\\ER* ..^1. I don't..^1. I don't get any of it.../", "obj_ch5_DWC_Onsen_slash_Step_0_gml_729_0");
-			c_msgsprite(su, 8227, 0, 0);
+			c_msgsprite(su, 8228, 0, 0);
 			c_msgnextloc("\\EV* .../", "obj_ch5_DWC_Onsen_slash_Step_0_gml_730_0");
-			c_msgsprite(su, 7748, 0, 0);
+			c_msgsprite(su, 7749, 0, 0);
 			c_msgnextloc("\\EV* Kris^1, I know this is stupid^1, but can you.../", "obj_ch5_DWC_Onsen_slash_Step_0_gml_731_0");
-			c_msgsprite(su, 8227, 0, 0);
+			c_msgsprite(su, 8228, 0, 0);
 			c_msgnextloc("\\ES* ..^1. just tell me if I've been.../", "obj_ch5_DWC_Onsen_slash_Step_0_gml_732_0");
-			c_msgsprite(su, 7748, 0, 0);
+			c_msgsprite(su, 7749, 0, 0);
 			c_msgnextloc("\\ET* Getting in the way of something?/%", "obj_ch5_DWC_Onsen_slash_Step_0_gml_733_0");
-			c_msgsprite(su, 4570, 0, 0);
+			c_msgsprite(su, 4571, 0, 0);
 			c_talk_wait();
 			global.msc = -99;
 			global.choice = -1;
@@ -608,7 +608,7 @@ if (con == 27 && customcon == 1 && global.choice != -1) {
 			c_msgnextloc("\\ES* ..^1. I was^1, heh.../", "obj_ch5_DWC_Onsen_slash_Step_0_gml_751_0");
 			c_sel_spritenext(su, 37);
 			c_msgnextloc("\\Eu* I was jealous./%", "obj_ch5_DWC_Onsen_slash_Step_0_gml_753_0");
-			c_sel_spritenext(kr, 3978, 3);
+			c_sel_spritenext(kr, 3979, 3);
 			c_sel_spritenext(su, 6344);
 			c_talk_wait();
 			c_wait(35);
@@ -617,7 +617,7 @@ if (con == 27 && customcon == 1 && global.choice != -1) {
 			c_sel_spritenext(su, 37);
 			c_msgnextloc("\\Eu* ..^1. still^1, I know you kind of..^1. know her./", "obj_ch5_DWC_Onsen_slash_Step_0_gml_763_0");
 			c_msgnextloc("\\Eo* So just..^1. tell me if you got any Noelle advice^1. Okay?/%", "obj_ch5_DWC_Onsen_slash_Step_0_gml_764_0");
-			c_sel_spritenext(kr, 3978, 0);
+			c_sel_spritenext(kr, 3979, 0);
 			c_talk_wait();
 			con = 30;
 		}
@@ -633,19 +633,19 @@ if (con == 28 && customcon == 1 && global.choice != -1) {
 		c_speaker("susie");
 		c_msgsetloc(0, "\\EM* Fine^1! You don't have to say it like that!/", "obj_ch5_DWC_Onsen_slash_Step_0_gml_785_0");
 		c_msgsprite(su, 1082, 0, 0);
-		c_msgsprite(kr, 3978, 3, 0);
+		c_msgsprite(kr, 3979, 3, 0);
 		c_msgnextloc("\\EQ* ..^1. heh^1, forgot who I was talking to./", "obj_ch5_DWC_Onsen_slash_Step_0_gml_786_0");
 		c_msgsprite(su, 37, 0, 0);
-		c_msgsprite(kr, 3978, 0, 0);
+		c_msgsprite(kr, 3979, 0, 0);
 		c_msgnextloc("\\ES* It's just good whatever's up with you two.../", "obj_ch5_DWC_Onsen_slash_Step_0_gml_787_0");
-		c_msgsprite(su, 4570, 0, 0);
-		c_msgsprite(kr, 3978, 1, 0);
+		c_msgsprite(su, 4571, 0, 0);
+		c_msgsprite(kr, 3979, 1, 0);
 		c_msgnextloc("\\ET* ..^1. it's over now^1, right?/", "obj_ch5_DWC_Onsen_slash_Step_0_gml_788_0");
 		c_msgsprite(su, 37, 0, 0);
-		c_msgsprite(kr, 3978, 0, 0);
+		c_msgsprite(kr, 3979, 0, 0);
 		c_msgnextloc("\\E9* Glad to have you back^1, Kris./%", "obj_ch5_DWC_Onsen_slash_Step_0_gml_789_0");
-		c_msgsprite(kr, 3978, 3, 0);
-		c_msgsprite(su, 4570, 0, 0);
+		c_msgsprite(kr, 3979, 3, 0);
+		c_msgsprite(su, 4571, 0, 0);
 		c_talk_wait();
 		con = 30;
 	}
@@ -676,15 +676,15 @@ if (con == 28 && customcon == 1 && global.choice != -1) {
 		c_wait(20);
 		c_sel(kr);
 		c_setxy(kr_posB2.x, kr_pos1.y);
-		c_spriteimage(4842, 0, 0);
+		c_spriteimage(4843, 0, 0);
 		c_visible(true);
 		c_sel(su);
 		c_setxy(su_posB3.x, su_pos1.y);
-		c_spriteimage(5007, 0, 0);
+		c_spriteimage(5008, 0, 0);
 		c_wait(1);
 		c_var_lerp_instance(blackall, "image_alpha", 1, 0, 45);
 		c_wait(45);
-		c_sel_spriteimage(su, 7471, 0, 1);
+		c_sel_spriteimage(su, 7472, 0, 1);
 		c_sel_spriteimage(kr, 1966, 0, 1);
 		c_wait(20);
 		c_sel_facing(kr, "d");
@@ -693,13 +693,13 @@ if (con == 28 && customcon == 1 && global.choice != -1) {
 		c_autowalk(true);
 		c_wait(20);
 		c_sel_facing(kr, "r");
-		c_sel_sprite(su, 5693);
+		c_sel_sprite(su, 5694);
 		c_speaker("susie");
 		c_msgsetloc(0, "\\ER* \"Don't.\"/", "obj_ch5_DWC_Onsen_slash_Step_0_gml_837_0");
 		c_msgnextloc("\\ES* Okay..^1. I get it^1. I was worrying too much./", "obj_ch5_DWC_Onsen_slash_Step_0_gml_838_0");
-		c_msgsprite(su, 5728, 0, 0);
+		c_msgsprite(su, 5729, 0, 0);
 		c_msgnextloc("\\ER* It's probably just..^1. family stuff or something./", "obj_ch5_DWC_Onsen_slash_Step_0_gml_839_0");
-		c_msgsprite(su, 5693, 0, 0);
+		c_msgsprite(su, 5694, 0, 0);
 		c_msgnextloc("\\ES* It's just good whatever's up with you two.../", "obj_ch5_DWC_Onsen_slash_Step_0_gml_840_0");
 		c_msgnextloc("\\ET* ..^1. it's over now^1, right?/", "obj_ch5_DWC_Onsen_slash_Step_0_gml_841_0");
 		c_msgsprite(su, 582, 0, 0);
@@ -725,7 +725,7 @@ if (con == 30) {
 	if (droppedinthewater)
 		c_msgsprite(su, 1026, 0, 0);
 	else
-		c_msgsprite(su, 7785, 0, 0);
+		c_msgsprite(su, 7786, 0, 0);
 
 	c_shaketarget(su_actor);
 	c_msgnextloc("\\EJ* We do need to go seal the Fountain.../", "obj_ch5_DWC_Onsen_slash_Step_0_gml_876_0");
@@ -754,7 +754,7 @@ if (con == 30) {
 	c_msgsetloc(0, "\\E2* C'mon^1, Kris^1. Let's go./%", "obj_ch5_DWC_Onsen_slash_Step_0_gml_899_0");
 
 	if (!droppedinthewater) {
-		c_sel_spritenext(kr, 3978, 3);
+		c_sel_spritenext(kr, 3979, 3);
 		c_talk_wait();
 		c_sprite(spr_kris_sit_water_getin);
 		c_autowalk(false);
@@ -798,7 +798,7 @@ if (con == 30) {
 	c_msgsetloc(0, "\\E2* Did you two have fun?/", "obj_ch5_DWC_Onsen_slash_Step_0_gml_954_0");
 	c_facenext("susie", "0");
 	c_msgnextloc("\\E0* ..^1. towel./", "obj_ch5_DWC_Onsen_slash_Step_0_gml_956_0");
-	c_sel_spritenext(su, 7432);
+	c_sel_spritenext(su, 7433);
 	c_facenext("ralsei", "L");
 	c_msgnextloc("\\EL* Oh!/%", "obj_ch5_DWC_Onsen_slash_Step_0_gml_959_0");
 	c_sel_spritenext(ra, 387);
@@ -913,9 +913,9 @@ if (con == 1.2) {
 	c_facenext("ralsei", "m");
 	c_msgnextloc("\\Em* ..^1. how can you still be messing around?/", "obj_ch5_DWC_Onsen_slash_Step_0_gml_1091_0");
 	c_sel(ra);
-	c_spritenext(8294, 0);
+	c_spritenext(8295, 0);
 	c_msgnextloc("\\Es* You know we're going to seal your Dark Fountain^1, right?/", "obj_ch5_DWC_Onsen_slash_Step_0_gml_1094_0");
-	c_spritenext(8132);
+	c_spritenext(8133);
 	c_facenext("flowery", "2");
 	c_msgnextloc("\\E2* Oh^1? Are we so bad for having a Dark Fountain?/", "obj_ch5_DWC_Onsen_slash_Step_0_gml_1097_0");
 	c_facenext("ralsei", "E");
@@ -947,7 +947,7 @@ if (con == 1.2) {
 	c_talk_wait();
 	c_var_lerp_to_instance(flowery_marker, "x", ra_pos1.x - 18, 15);
 	c_wait(15);
-	c_sel_sprite(ra, 6761);
+	c_sel_sprite(ra, 6762);
 	c_autowalk(false);
 	c_var_lerp_instance(ra_actor, "image_index", 0, 1, 8);
 	c_wait(8);
@@ -967,7 +967,7 @@ if (con == 1.2) {
 	c_speaker("ralsei");
 	c_msgsetloc(0, "\\Eq* I..^1. don't need to talk about this with you./", "obj_ch5_DWC_Onsen_slash_Step_0_gml_1158_0");
 	c_msgnextloc("\\El* Especially..^1. in that pose./", "obj_ch5_DWC_Onsen_slash_Step_0_gml_1159_0");
-	c_spritenext(7330);
+	c_spritenext(7331);
 	c_facenext("flowery", "0");
 	c_msgnextloc("\\E0* Whatever floats your flower./", "obj_ch5_DWC_Onsen_slash_Step_0_gml_1162_0");
 	c_msgcmd("var", flowery_marker, "sprite_index", 863);
@@ -1105,15 +1105,15 @@ if (con == 3 && customcon == 1 && global.choice != -1) {
 	if (global.choice == 0) {
 		show_debug_message_concat("Relaxing");
 		c_wait(30);
-		c_sel_spriteimage(kr, 6996, 0, 0.125);
+		c_sel_spriteimage(kr, 6997, 0, 0.125);
 		c_wait(31);
 		c_imagespeed(0);
 		c_wait(20);
-		c_sel_spriteimage(ra, 4118, 0, 0);
+		c_sel_spriteimage(ra, 4119, 0, 0);
 		c_wait(30);
 		c_sel_spriteimage(ra, 410, 0, 0);
 		c_wait(30);
-		c_sel_spriteimage(ra, 3534, 0, 0.125);
+		c_sel_spriteimage(ra, 3535, 0, 0.125);
 		c_wait(31);
 		c_imagespeed(0);
 		c_wait(30);
@@ -1121,18 +1121,19 @@ if (con == 3 && customcon == 1 && global.choice != -1) {
 		c_wait(23);
 		c_imagespeed(0);
 		c_wait(10);
-		c_sel_spriteimage(ra, 8360, 0, 0.25);
+		c_sel_spriteimage(ra, 8361, 0, 0.25);
 		c_wait(15);
 		c_imagespeed(0);
 		c_speaker("ralsei");
-		c_msgsetloc(0, "\\ED* Oh^1, my glasses are fogging up./%", "obj_ch5_DWC_Onsen_slash_Step_0_gml_1371_0");
+		c_fefc(99999, 2);
+		c_msgsetloc(0, "* Oh^1, my glasses are fogging up./%", "obj_ch5_DWC_Onsen_slash_Step_0_gml_1371_0");
 		c_talk_wait();
 		c_sel_spriteimage(ra, 2489, 0, 0.125);
 		c_sel_walkdirect(ra, ra_pos3.x + 40, ra_pos3.y + 100, 30);
 		c_wait(30);
 		c_imagespeed(0);
 		c_wait(5);
-		c_sel_spriteimage(ra, 8289, 0, 0.125);
+		c_sel_spriteimage(ra, 8290, 0, 0.125);
 		c_wait(24);
 		glasses_marker = scr_dark_marker(ra_pos3.x + 40 + 48, ra_pos3.y + 100 + 24 + 40, spr_ralsei_glasses);
 		glasses_marker.visible = false;
@@ -1149,31 +1150,31 @@ if (con == 3 && customcon == 1 && global.choice != -1) {
 		c_wait(48);
 		c_imagespeed(0);
 		c_wait(15);
-		c_sel_spriteimage(ra, 7281, 3, 0);
+		c_sel_spriteimage(ra, 7282, 3, 0);
 		c_wait(15);
 		c_speaker("ralsei");
 		c_msgsetloc(0, "\\Ex* Sorry^1, there was some water in my eyes!/%", "obj_ch5_DWC_Onsen_slash_Step_0_gml_1407_0");
 		c_talk_wait();
-		c_sel_spriteimage(ra, 4404, 0, 0.125);
+		c_sel_spriteimage(ra, 4405, 0, 0.125);
 		c_wait(12);
 		c_var_instance(glasses_marker, "visible", false);
 		c_wait(12);
 		c_imagespeed(0);
 		c_wait(20);
-		c_sel_spriteimage(ra, 4118, 0, 0.125);
+		c_sel_spriteimage(ra, 4119, 0, 0.125);
 		c_sel_walkdirect(ra, ra_pos3.x, ra_pos3.y + 100, 30);
 		c_wait(30);
 		c_imagespeed(0);
-		c_sel_spriteimage(ra, 3534, 0, 0);
+		c_sel_spriteimage(ra, 3535, 0, 0);
 		c_var_lerp_to("image_index", 3, 24);
 		c_wait(24);
 		c_wait(20);
 		c_speaker("ralsei");
 		c_msgsetloc(0, "\\Ed* .../", "obj_ch5_DWC_Onsen_slash_Step_0_gml_1428_0");
 		c_sel(ra);
-		c_spritenext(5625, 0);
+		c_spritenext(5626, 0);
 		c_msgnextloc("\\EQ* ..^1. was there anything..^1. you wanted to talk about?/%", "obj_ch5_DWC_Onsen_slash_Step_0_gml_1431_0");
-		c_spritenext(3534, 3);
+		c_spritenext(3535, 3);
 		c_talk_wait();
 		global.msc = -99;
 		global.choice = -1;
@@ -1205,59 +1206,59 @@ if (con == 4 && customcon == 1 && global.choice != -1) {
 		c_msgsetloc(0, "\\EQ* Right^1, um..^1. ha ha!/", "obj_ch5_DWC_Onsen_slash_Step_0_gml_1483_0");
 		c_msgnextloc("\\E8* .../", "obj_ch5_DWC_Onsen_slash_Step_0_gml_1484_0");
 		c_sel(ra);
-		c_spritenext(4957, 0);
+		c_spritenext(4958, 0);
 		c_msgnextloc("\\Ea* How do I..^1. say this./", "obj_ch5_DWC_Onsen_slash_Step_0_gml_1487_0");
-		c_spritenext(3534, 3);
+		c_spritenext(3535, 3);
 		c_msgnextloc("\\E8* I..^1. don't think there should be more Dark Fountains^1, Kris./", "obj_ch5_DWC_Onsen_slash_Step_0_gml_1489_0");
-		c_spritenext(4028, 0);
+		c_spritenext(4029, 0);
 		c_msgnextloc("\\ER* No^1, making them..^1. is bad^1. It's very bad./", "obj_ch5_DWC_Onsen_slash_Step_0_gml_1491_0");
-		c_spritenext(3534, 3);
+		c_spritenext(3535, 3);
 		c_msgnextloc("\\E8* The more darkness gets released^1, the closer.../", "obj_ch5_DWC_Onsen_slash_Step_0_gml_1493_0");
 		c_msgnextloc("\\ER* ..^1. the closer the Roaring becomes^1. And^1, if it happens.../", "obj_ch5_DWC_Onsen_slash_Step_0_gml_1494_0");
-		c_spritenext(5625, 0);
+		c_spritenext(5626, 0);
 		c_msgnextloc("\\E8* ..^1. I believe ..^1. it will mean.../", "obj_ch5_DWC_Onsen_slash_Step_0_gml_1496_0");
 		c_msgnextloc("\\Ef* The end..^1. of the story./", "obj_ch5_DWC_Onsen_slash_Step_0_gml_1497_0");
-		c_spritenext(4957, 0);
+		c_spritenext(4958, 0);
 		c_msgnextloc("\\Ef* .../", "obj_ch5_DWC_Onsen_slash_Step_0_gml_1499_0");
 		c_msgnextloc("\\Ed* ..^1. but.../", "obj_ch5_DWC_Onsen_slash_Step_0_gml_1500_0");
-		c_spritenext(3534, 3);
+		c_spritenext(3535, 3);
 		c_msgnextloc("\\E9* Kris^1, yesterday^1, when you played that giant piano.../", "obj_ch5_DWC_Onsen_slash_Step_0_gml_1502_0");
-		c_spritenext(4028, 0);
+		c_spritenext(4029, 0);
 		c_msgnextloc("\\EI* Your performance..^1. it had something beyond the notes./", "obj_ch5_DWC_Onsen_slash_Step_0_gml_1504_0");
-		c_spritenext(3534, 3);
+		c_spritenext(3535, 3);
 		c_msgnextloc("\\E0* .../", "obj_ch5_DWC_Onsen_slash_Step_0_gml_1506_0");
-		c_spritenext(4957, 0);
+		c_spritenext(4958, 0);
 		c_msgnextloc("\\EI* After you left for the Festival today.../", "obj_ch5_DWC_Onsen_slash_Step_0_gml_1508_0");
-		c_spritenext(3534, 3);
+		c_spritenext(3535, 3);
 		c_msgnextloc("\\EQ* I tried to play that song^1, too^1. On the piano in Castle Town./", "obj_ch5_DWC_Onsen_slash_Step_0_gml_1510_0");
 		c_msgnextloc("\\Ee* But I.../", "obj_ch5_DWC_Onsen_slash_Step_0_gml_1511_0");
 		c_msgnextloc("\\EI* I couldn't do it like you./", "obj_ch5_DWC_Onsen_slash_Step_0_gml_1512_0");
-		c_spritenext(4028, 0);
+		c_spritenext(4029, 0);
 		c_msgnextloc("\\E0* Even if we press the same keys/", "obj_ch5_DWC_Onsen_slash_Step_0_gml_1514_0");
-		c_spritenext(3534, 3);
+		c_spritenext(3535, 3);
 		c_msgnextloc("\\EQ* Your fingers just know something that mine don't./", "obj_ch5_DWC_Onsen_slash_Step_0_gml_1516_0");
 		c_msgnextloc("\\EQ* .../", "obj_ch5_DWC_Onsen_slash_Step_0_gml_1517_0");
-		c_spritenext(4957, 0);
+		c_spritenext(4958, 0);
 		c_msgnextloc("\\EB* You..^1. must be really special^1, Kris./", "obj_ch5_DWC_Onsen_slash_Step_0_gml_1519_0");
-		c_spritenext(3534, 3);
+		c_spritenext(3535, 3);
 		c_msgnextloc("\\E1* There's a reason why you're the hero./", "obj_ch5_DWC_Onsen_slash_Step_0_gml_1521_0");
 		c_msgnextloc("\\E2* And that's why..^1. I'm putting all my faith in you./", "obj_ch5_DWC_Onsen_slash_Step_0_gml_1522_0");
-		c_spritenext(4028, 0);
+		c_spritenext(4029, 0);
 		c_msgnextloc("\\EE* That no matter what path we take to get there/", "obj_ch5_DWC_Onsen_slash_Step_0_gml_1524_0");
-		c_spritenext(3534, 3);
+		c_spritenext(3535, 3);
 		c_msgnextloc("\\Ee* That even if you do something I disagree with/", "obj_ch5_DWC_Onsen_slash_Step_0_gml_1526_0");
-		c_spritenext(4957, 0);
+		c_spritenext(4958, 0);
 		c_msgnextloc("\\EJ* All it means is that I don't understand it yet./", "obj_ch5_DWC_Onsen_slash_Step_0_gml_1528_0");
-		c_spritenext(3534, 3);
+		c_spritenext(3535, 3);
 		c_msgnextloc("\\E2* ..^1. right?/", "obj_ch5_DWC_Onsen_slash_Step_0_gml_1530_0");
-		c_spritenext(4028, 0);
+		c_spritenext(4029, 0);
 		c_msgnextloc("\\EQ* .../", "obj_ch5_DWC_Onsen_slash_Step_0_gml_1532_0");
-		c_spritenext(3534, 3);
+		c_spritenext(3535, 3);
 		c_msgnextloc("\\E8* The end of the story..^1. we have to avoid it^1. We have to./", "obj_ch5_DWC_Onsen_slash_Step_0_gml_1534_0");
 		c_msgnextloc("\\ER* ..^1. but at the same time^1, I do believe/", "obj_ch5_DWC_Onsen_slash_Step_0_gml_1535_0");
 		c_msgnextloc("\\E1* If a happy ending does exist somehow/", "obj_ch5_DWC_Onsen_slash_Step_0_gml_1536_0");
 		c_msgnextloc("\\Ew* ..^1. it's with you^1, Kris./%", "obj_ch5_DWC_Onsen_slash_Step_0_gml_1537_0");
-		c_spritenext(4028, 0);
+		c_spritenext(4029, 0);
 		c_talk_wait();
 		global.msc = -99;
 		global.choice = -1;
@@ -1274,11 +1275,11 @@ if (con == 4 && customcon == 1 && global.choice != -1) {
 
 	if (global.choice == 1) {
 		show_debug_message_concat("susie swim choice...");
-		c_sel_spriteimage(ra, 3806, 0, 0.125);
+		c_sel_spriteimage(ra, 3807, 0, 0.125);
 		c_speaker("ralsei");
 		c_msgsetloc(0, "\\EP* Hahahah^1! er.../", "obj_ch5_DWC_Onsen_slash_Step_0_gml_1561_0");
 		c_msgnextloc("\\EJ* Maybe she would float like a crocodile...?/", "obj_ch5_DWC_Onsen_slash_Step_0_gml_1562_0");
-		c_sel_spriteimage(ra, 3806, 0, 0.125);
+		c_sel_spriteimage(ra, 3807, 0, 0.125);
 		c_msgnextloc("\\EK* Or^1, wouldn't it be silly.../", "obj_ch5_DWC_Onsen_slash_Step_0_gml_1564_0");
 		c_msgnextloc("\\EH* If she used her tail like a propeller?/", "obj_ch5_DWC_Onsen_slash_Step_0_gml_1565_0");
 		c_msgnextloc("\\EP* Hahaha!/%", "obj_ch5_DWC_Onsen_slash_Step_0_gml_1566_0");
@@ -1430,9 +1431,9 @@ if (con == 11 && customcon == 1 && global.choice != -1) {
 
 	if (global.choice == 0) {
 		c_sel_walkdirect(kr, kr_pos3.x + 44, kr_pos3.y + 100, 30);
-		c_sel_spriteimage(kr, 5550, 0, 0.125);
+		c_sel_spriteimage(kr, 5551, 0, 0.125);
 		c_wait(30);
-		c_sel_spriteimage(kr, 4268, 0, 0);
+		c_sel_spriteimage(kr, 4269, 0, 0);
 		c_imageindex(1);
 		c_wait(15);
 		c_imageindex(2);
@@ -1444,10 +1445,10 @@ if (con == 11 && customcon == 1 && global.choice != -1) {
 		c_var_lerp_to_instance(susienose_marker, "image_index", 5, 16);
 		c_wait(8);
 		c_snd_play(snd_swing);
-		c_sel_spriteimage(kr, 5550, 0, 0);
+		c_sel_spriteimage(kr, 5551, 0, 0);
 		c_var_lerp_to_instance(kr_actor, "x", kr_pos3.x, 15, "2", "out");
 		c_wait(15);
-		c_sel_spriteimage(ra, 8404, 0, 0.125);
+		c_sel_spriteimage(ra, 8405, 0, 0.125);
 		c_wait(45);
 	}
 
@@ -1523,7 +1524,7 @@ if (con == 11 && customcon == 1 && global.choice != -1) {
 	c_speaker("susie");
 	c_msgsetloc(0, "\\E0* Hey^1, let's get out./%", "obj_ch5_DWC_Onsen_slash_Step_0_gml_1887_0");
 	c_talk_wait();
-	c_sel_spriteimage(su, 7471, 0, 1);
+	c_sel_spriteimage(su, 7472, 0, 1);
 	c_var_instance(su_actor, "drip", false);
 	c_wait(20);
 	c_sel_facing(su, "d");
@@ -1536,23 +1537,23 @@ if (con == 11 && customcon == 1 && global.choice != -1) {
 	c_talk_wait();
 
 	if (!glasses) {
-		c_sel_spriteimage(ra, 5107, 0, 0.125);
+		c_sel_spriteimage(ra, 5108, 0, 0.125);
 		c_sel_walkdirect(ra, ra_pos3.x + 40, ra_pos3.y + 100, 20);
 		c_wait(20);
 		c_imagespeed(0);
 		c_wait(5);
-		c_sel_spriteimage(ra, 8289, 3.9, -0.125);
+		c_sel_spriteimage(ra, 8290, 3.9, -0.125);
 		c_wait(16);
 		c_var_instance(glasses_marker, "visible", false);
 		c_wait(8);
 		c_imagespeed(0);
 		c_wait(10);
-		c_sel_spriteimage(ra, 4118, 0, 0.125);
+		c_sel_spriteimage(ra, 4119, 0, 0.125);
 		c_sel_walkdirect(ra, ra_pos3.x, ra_pos3.y + 100, 20);
 		c_wait(20);
 		c_imagespeed(0);
 	} else {
-		c_sel_spriteimage(ra, 8289, 3.9, -0.125);
+		c_sel_spriteimage(ra, 8290, 3.9, -0.125);
 		c_wait(8);
 		c_var_instance(glasses_marker, "visible", false);
 		c_wait(16);
@@ -1560,12 +1561,12 @@ if (con == 11 && customcon == 1 && global.choice != -1) {
 	}
 
 	c_sel_spriteimage(kr, 2065, 0, 0.25);
-	c_sel_spriteimage(ra, 5930, 0, 0.25);
+	c_sel_spriteimage(ra, 5931, 0, 0.25);
 	c_sel_walkdirect(kr, kr_pos3.x, kr_pos3.y, 95);
 	c_sel_walkdirect(ra, ra_pos3.x, ra_pos3.y, 95);
 	c_wait(48);
-	c_sel_spriteimage(kr, 7830, 0, 0.25);
-	c_sel_spriteimage(ra, 6103, 0, 0.25);
+	c_sel_spriteimage(kr, 7831, 0, 0.25);
+	c_sel_spriteimage(ra, 6104, 0, 0.25);
 	c_wait(15);
 	c_sel(kr);
 	c_autowalk(true);
@@ -1636,15 +1637,15 @@ if (con == 50 && i_ex(obj_mainchara) && obj_mainchara.x > bbox_right) {
 	c_speaker("ralsei");
 	c_msgsetloc(0, "\\EC* Oh I..^1. I.../", "obj_ch5_DWC_Onsen_slash_Step_0_gml_2037_0");
 	c_sel(ra);
-	c_spritenext(5245);
+	c_spritenext(5246);
 	c_msgnextloc("\\E8* I'm sorry Susie^1, I forgot to tell you^1. They.../", "obj_ch5_DWC_Onsen_slash_Step_0_gml_2040_0");
-	c_spritenext(7295);
+	c_spritenext(7296);
 	c_msgnextloc("\\E7* The 7 flowers.../", "obj_ch5_DWC_Onsen_slash_Step_0_gml_2042_0");
 	c_msgnextloc("\\E8* They're very delicate^1, and if they don't get taken care of.../", "obj_ch5_DWC_Onsen_slash_Step_0_gml_2043_0");
 	c_facenext("susie", "S");
 	c_msgnextloc("\\ES* ..^1. ah^1. Okay./", "obj_ch5_DWC_Onsen_slash_Step_0_gml_2045_0");
 	c_sel(su);
-	c_spritenext(8097);
+	c_spritenext(8098);
 	c_facenext("ralsei", "Q");
 	c_msgnextloc("\\EQ* This is..^1. probably going to be their only Dark World./", "obj_ch5_DWC_Onsen_slash_Step_0_gml_2049_0");
 	c_facenext("susie", "R");

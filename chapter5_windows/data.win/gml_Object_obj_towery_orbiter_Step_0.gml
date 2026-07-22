@@ -59,13 +59,13 @@ if (con == 0) {
 		_burst.direction = 170;
 
 		if (hero == 0)
-			_burst.sprites = [7137, 5291, 276];
+			_burst.sprites = [7138, 5292, 276];
 
 		if (hero == 1)
-			_burst.sprites = [6602, 7776, 5154];
+			_burst.sprites = [6602, 7777, 5155];
 
 		if (hero == 2)
-			_burst.sprites = [2618, 4235, 4549];
+			_burst.sprites = [2618, 4236, 4550];
 
 		_burst.count = 10;
 		_burst.strength = 0.5;

@@ -32,7 +32,7 @@ if (plot_check_on == false || global.plot < plot_on_completion) {
 	}
 
 	wetsuit = findspriteinfo(spr_suit_wet, "CUTSCENE_ASSETS");
-	outfit_marker = scr_marker_centered(640, 195, 4907, 2, 2, undefined, undefined, undefined, 99999, undefined, undefined, 0.8);
+	outfit_marker = scr_marker_centered(640, 195, 4908, 2, 2, undefined, undefined, undefined, 99999, undefined, undefined, 0.8);
 }
 
 florone = findspriteinfo(spr_floradinn_sleeb, "CUTSCENE_ASSETS", c_white);

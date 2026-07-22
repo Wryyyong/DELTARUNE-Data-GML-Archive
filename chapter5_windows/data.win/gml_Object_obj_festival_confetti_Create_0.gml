@@ -10,7 +10,7 @@ depth = 5100;
 randomize_confetti = function() {
 	for (var c = 0; c < confetti_amount; c++) {
 		flip = (c % 2) * -1;
-		confetti_random[c] = [choose(3548, 7782, 2488, 5910, 3779, 8090, 6697, 3165, 4912, 1814, 3287, 3890), irandom(2), random(18) * flip, random(18) * flip];
+		confetti_random[c] = [choose(3549, 7783, 2488, 5911, 3780, 8091, 6697, 3165, 4913, 1814, 3288, 3891), irandom(2), random(18) * flip, random(18) * flip];
 	}
 };
 

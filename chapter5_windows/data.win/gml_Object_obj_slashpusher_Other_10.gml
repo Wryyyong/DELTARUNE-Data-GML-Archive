@@ -82,7 +82,7 @@ if (!yellow_bouncer) {
 	obj_plat_player.jump_boost = true;
 }
 
-with (scr_plat_vfx(3352)) {
+with (scr_plat_vfx(3353)) {
 	image_xscale = choose(1, -1) * 2;
 	image_yscale = choose(1, -1) * 2;
 	image_angle = irandom(360);

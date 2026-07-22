@@ -27,7 +27,7 @@ split = false;
 target_player = false;
 
 do_contact_kill = function() {
-	with (scr_plat_vfx(3607)) {
+	with (scr_plat_vfx(3608)) {
 		die_animend = 1;
 		depth -= 1;
 	}

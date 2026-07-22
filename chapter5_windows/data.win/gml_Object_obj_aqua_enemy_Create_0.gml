@@ -83,7 +83,7 @@ callback_on_damage = function(arg0 = -1) {
 		violence_end = true;
 
 		if (fight_type == "seth")
-			aqua_sprite(4551, 0, 0);
+			aqua_sprite(4552, 0, 0);
 	}
 };
 

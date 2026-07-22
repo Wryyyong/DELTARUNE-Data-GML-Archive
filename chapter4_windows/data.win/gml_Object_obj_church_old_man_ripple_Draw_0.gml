@@ -106,12 +106,12 @@ if ((timer > 0 || con > 2) && type < 2) {
 		if (timer <= 12)
 			shader_set(shd_linear_alpha);
 
-		var _underlight = 2973;
+		var _underlight = 2974;
 		var _stindex = step_index;
 		var _lightx = step_x - 50;
 
 		if (con == 1) {
-			_underlight = 1845;
+			_underlight = 1846;
 			_stindex = image_index;
 			step_index = image_index;
 			_lightx = _xx;
@@ -213,7 +213,7 @@ if (type == 2)
 
 if (type == 5) {
 	var _frame = 0;
-	var _crumbler = 4409;
+	var _crumbler = 4410;
 
 	if (punch == 0)
 		_frame = min(timer / 3, 6);

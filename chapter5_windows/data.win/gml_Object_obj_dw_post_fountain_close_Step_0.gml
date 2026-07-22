@@ -91,8 +91,8 @@ if (con == 2) {
 	c_sel_facing(kr, "u");
 	c_sel_facing(su, "u");
 	c_sel_facing(ra, "u");
-	c_sel_sprite(su, 7623);
-	c_sel_sprite(ra, 4095);
+	c_sel_sprite(su, 7624);
+	c_sel_sprite(ra, 4096);
 	c_var_instance(marker_flowery, "sprite_index", spr_flowery_upright_shocked);
 	c_var_instance(marker_asgore, "sprite_index", spr_asgore_armor_surprised_up);
 	c_wait(5);
@@ -116,7 +116,7 @@ if (con == 2) {
 	c_msgcmd("sprite", 517);
 	c_sel(su);
 	c_msgcmd("sprite", 2746);
-	c_msgcmd("var", marker_flowery, "sprite_index", 8512);
+	c_msgcmd("var", marker_flowery, "sprite_index", 8513);
 	c_msgcmd("var", marker_flowery, "image_index", 1);
 	c_talk_wait();
 	c_snd_play(snd_knight_jump);
@@ -124,7 +124,7 @@ if (con == 2) {
 	c_wait_if(knight, "bbox_right", ">", marker_flowery.bbox_right);
 	c_var_instance(marker_flowery, "sprite_index", spr_flowery_brave_shocked);
 	c_wait_if(knight, "bbox_right", ">", su_actor.bbox_right);
-	c_sel_sprite(su, 6255);
+	c_sel_sprite(su, 6256);
 	c_wait_if(knight, "bbox_right", ">", kr_actor.bbox_right);
 	c_sel_facing(kr, "d");
 	c_wait_if(knight, "bbox_right", ">", ra_actor.bbox_right);
@@ -136,11 +136,11 @@ if (con == 2) {
 	c_wait(25);
 	c_var_instance(knight, "x", 1450);
 	c_sel_facing(kr, "r");
-	c_sel_sprite(su, 8219);
+	c_sel_sprite(su, 8220);
 	c_autofacing(false);
 	c_addxy(0, 14);
 	c_walkdirect(obj_ramarker.x, su_actor.y + 14, 10);
-	c_sel_sprite(ra, 8133);
+	c_sel_sprite(ra, 8134);
 	c_autofacing(false);
 	c_walkdirect(obj_ramarker.x + 80, obj_ramarker.y, 10);
 	c_wait(11);
@@ -151,7 +151,7 @@ if (con == 2) {
 	c_msgsetloc(0, "\\Ed* H..^1. HEY!!!/", "obj_dw_post_fountain_close_slash_Step_0_gml_149_0");
 	c_facenext("flowery_s", "E");
 	c_msgnextloc("\\EE* Leaf it to me!!/%", "obj_dw_post_fountain_close_slash_Step_0_gml_151_0");
-	c_msgcmd("var", marker_flowery, "sprite_index", 5952);
+	c_msgcmd("var", marker_flowery, "sprite_index", 5953);
 	c_msgcmd("var", marker_flowery, "image_index", 2);
 	c_talk_wait();
 	c_var_instance(marker_flowery, "sprite_index", spr_flowery_crouch_center_srs);
@@ -598,7 +598,7 @@ if (con == 7 && !b_ex()) {
 	c_var_lerp_instance(marker_flowery, "y", flowerybattley, cy + 90, 15, 3, "in");
 	c_wait(15);
 	var _positions = [[0, 0], [100, -40], [54, 74], [34, -16], [132, 44], [76, -54], [22, 16], [128, 12], [42, 40], [118, -30], [132, 80], [70, -12]];
-	var _attacks = [1302, 4196, 1302, 4196, 5723];
+	var _attacks = [1302, 4197, 1302, 4197, 5724];
 
 	for (var i = 0; i < (array_length(_positions) - 1); i++) {
 		var _bx = (cx + 640) - 210;

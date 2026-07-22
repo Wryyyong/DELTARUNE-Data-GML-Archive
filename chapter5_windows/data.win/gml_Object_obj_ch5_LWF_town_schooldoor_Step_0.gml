@@ -9,6 +9,7 @@ if (con < 0)
 if (con == 0 && !i_ex(obj_cutscene_master)) {
 	con = 5;
 	global.interact = 1;
+	global.facing = 2;
 	alarm[0] = 1;
 
 	with (obj_event_manager)

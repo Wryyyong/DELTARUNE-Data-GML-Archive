@@ -1,3 +1,3 @@
-front_sprite = [4849];
-sprite = [5418];
+front_sprite = [4850];
+sprite = [5419];
 back_sprite = [];

@@ -1,4 +1,4 @@
-fusuma_bg = scr_parallax_background_distance_vtile(6139, 0, 0, 0, 0.5, 16043000, 70);
+fusuma_bg = scr_parallax_background_distance_vtile(6140, 0, 0, 0, 0.5, 16043000, 70);
 layer_set_visible("DEBUG_ASSETS", 0);
 layer_set_visible("NPCs", 0);
 leavingbubble = -4;
@@ -14,7 +14,7 @@ npc_floradinn = scr_plat_makeactor_fromasset(findspriteinfo(spr_enemy_floradin))
 
 with (npc_floradinn) {
 	true_image_blend = 10066329;
-	force_animation(6739);
+	force_animation(6740);
 	image_xscale = -2;
 	entity_gravity = 0;
 	gravity = 0;

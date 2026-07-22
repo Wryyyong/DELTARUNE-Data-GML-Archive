@@ -49,7 +49,7 @@ for (var i = 0; i < array_length(recruited_list); i++) {
 	var recruit_sprite = _sprite;
 
 	if (_sprite == spr_npc_halo_bat)
-		recruit_sprite = 4189;
+		recruit_sprite = 4190;
 
 	recruited_sprites[array_length(recruited_sprites)] = recruit_sprite;
 	var height = (sprite_get_height(recruit_sprite) * 2) - 20;
@@ -64,7 +64,7 @@ for (var i = 0; i < array_length(recruited_list); i++) {
 }
 
 if (array_length(recruited_list) > 0 && scr_flag_get(254) > 0) {
-	var recruit_sprite = 266;
+	var recruit_sprite = 267;
 	recruited_sprites[array_length(recruited_sprites)] = recruit_sprite;
 	var height = (sprite_get_height(recruit_sprite) * 2) - 20;
 	height -= 10;

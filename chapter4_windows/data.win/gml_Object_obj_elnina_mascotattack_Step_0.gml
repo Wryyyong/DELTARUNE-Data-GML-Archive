@@ -254,18 +254,18 @@ if (i_ex(obj_growtangle)) {
 							mybullet.sprite_index = bs[3];
 
 						if (i == 0) {
-							if (laninobulletsprite == 5687)
+							if (laninobulletsprite == 5688)
 								mybullet.sprite_index = bs[4];
 
-							if (laninobulletsprite == 3638)
+							if (laninobulletsprite == 3639)
 								mybullet.sprite_index = bs[3];
 						}
 
 						if (i == 1) {
-							if (elninabullesprite == 5616)
+							if (elninabullesprite == 5617)
 								mybullet.sprite_index = bs[5];
 
-							if (elninabullesprite == 823)
+							if (elninabullesprite == 824)
 								mybullet.sprite_index = bs[1];
 						}
 

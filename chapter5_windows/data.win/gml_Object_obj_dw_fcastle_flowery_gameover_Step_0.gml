@@ -412,8 +412,6 @@ if (con == 80 && !d_ex() && customcon == 1) {
 	c_panobj(kr_actor, 15);
 	c_wait(17);
 	c_pannable(0);
-	c_sel(kr);
-	c_facing("d");
 	c_actortokris();
 	c_actortocaterpillar();
 	c_terminatekillactors();
@@ -421,14 +419,64 @@ if (con == 80 && !d_ex() && customcon == 1) {
 
 if (con == 100 && !i_ex(obj_cutscene_master)) {
 	con = -1;
-	scr_var_delay("con", 101, 30);
 	global.tempflag[94]++;
 	scr_flag_set(1881, global.tempflag[94]);
 	global.tempflag[98] = 2;
-	global.interact = 0;
+	var dw29_event = instance_create(0, 0, obj_ch5_DW29);
 }
 
-if (con == 101 && global.interact == 0) {
+if (con == 200 && !d_ex() && global.interact == 0) {
+	con = 210;
+	global.interact = 1;
+	global.msc = -99;
+	global.choice = -1;
+	global.choicemsg[0] = stringsetloc("Flowery#voiceclips#on", "obj_dw_fcastle_flowery_gameover_slash_Step_0_gml_630_0");
+	global.choicemsg[1] = stringsetloc("No", "obj_dw_fcastle_flowery_gameover_slash_Step_0_gml_631_0");
+	global.choicemsg[2] = stringset("");
+	global.choicemsg[3] = stringset("");
+	scr_speaker("no_name");
+	msgsetloc(0, "* (It's a couple of flowery hairclips that say VOICE.)/", "obj_dw_fcastle_flowery_gameover_slash_Step_0_gml_636_0");
+	msgnextloc("* (Put on the FLOWERY VOICE CLIPS?)/", "obj_dw_fcastle_flowery_gameover_slash_Step_0_gml_637_0");
+	msgnext("\\C2 ");
+	d = d_make();
+}
+
+if (con == 210 && global.choice != -1) {
 	con = -1;
-	var dw29_event = instance_create(0, 0, obj_ch5_DW29);
+	k_d(3);
+
+	if (global.choice == 0) {
+		con = 220;
+		scr_speaker("no_name");
+		msgsetloc(0, "* (You reluctantly attached them to Ralsei where he can't see.)/", "obj_dw_fcastle_flowery_gameover_slash_Step_0_gml_652_0");
+		msgnextloc("* (Flowery voiceclips are now ON...)/%", "obj_dw_fcastle_flowery_gameover_slash_Step_0_gml_653_0");
+		d_make();
+	} else {
+		con = 310;
+		scr_speaker("no_name");
+		msgsetloc(0, "* (You ignored them.)/", "obj_dw_fcastle_flowery_gameover_slash_Step_0_gml_659_0");
+		msgnextloc("* (Ralsei also ignored them a lot.)/%", "obj_dw_fcastle_flowery_gameover_slash_Step_0_gml_660_0");
+		d_make();
+	}
+}
+
+if (con == 220 && !d_ex()) {
+	con = -1;
+	scr_delay_var("con", 310, 60);
+	scr_flag_set(1391, 2);
+	scr_flag_set(1912, 1);
+	snd_play_flowery(204, 0.3);
+	snd_play_flowery(228, 0.3);
+	snd_play_flowery(244, 0.3);
+
+	with (_shine_marker)
+		instance_destroy();
+
+	with (_shine_readable)
+		instance_destroy();
+}
+
+if (con == 310 && !d_ex()) {
+	con = -1;
+	global.interact = 0;
 }

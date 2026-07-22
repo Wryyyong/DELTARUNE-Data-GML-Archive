@@ -13,7 +13,7 @@ if ((__index % 1) != 0) {
 	draw_self();
 }
 
-draw_self_ext(3317, 1);
+draw_self_ext(3318, 1);
 timer++;
 
 if (timer >= 120)

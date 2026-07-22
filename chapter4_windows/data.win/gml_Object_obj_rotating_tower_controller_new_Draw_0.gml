@@ -74,12 +74,12 @@ if (appearance == 1) {
 	var cx = camerax();
 	var cy = camy;
 	var len = array_length(backface_indices);
-	var statictile = 4389;
+	var statictile = 4390;
 	var statictilecount = 2;
 	var staticyoffset = 760;
 
 	if (i_ex(obj_dw_churchc_titanclimb2)) {
-		statictile = 1558;
+		statictile = 1559;
 		statictilecount = 3;
 		staticyoffset = 320;
 	}
@@ -176,7 +176,7 @@ if (appearance == 1) {
 	var staticyoffset = 760;
 
 	if (i_ex(obj_dw_churchb_rotatingtower)) {
-		statictile = 1665;
+		statictile = 1666;
 		statictilecount = 2;
 		staticyoffset = 0;
 	}
@@ -327,7 +327,7 @@ with (obj_climb_obstacle) {
 			draw_sprite_ext(sprite_index, image_index, other.tower_x + other.tile_x[_tilex], y, (other.tile_xscale[_tilex] * 2) / other.tile_width_fine, 2.2, 0, other.tile_color[_tilex], 1);
 
 			if (drawwater > 0) {
-				var spr = 279;
+				var spr = 280;
 				draw_sprite_ext(spr, sprite_get_number(spr) - (drawwater / 3), other.tower_x + other.tile_x[_tilex], y, (other.tile_xscale[_tilex] * 2) / other.tile_width_fine, 2.2, 0, other.tile_color[_tilex], 1);
 			}
 		}
@@ -343,7 +343,7 @@ with (obj_climb_obstacle) {
 			draw_sprite_ext(spr_climb_waterbucket, image_index, other.tower_x + other.tile_x[_tilex], y, (other.tile_xscale[_tilex] * 2) / other.tile_width_fine, -2, 0, other.tile_color[_tilex], 1);
 
 			if (drawwater > 0) {
-				var spr = 279;
+				var spr = 280;
 				draw_sprite_ext(spr, sprite_get_number(spr) - (drawwater / 3), other.tower_x + other.tile_x[_tilex], y, (other.tile_xscale[_tilex] * 2) / other.tile_width_fine, 2.2, 0, other.tile_color[_tilex], 1);
 			}
 		}

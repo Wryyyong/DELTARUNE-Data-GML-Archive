@@ -251,11 +251,105 @@ if (con == 61 && !d_ex()) {
 	d_make();
 }
 
+if (con == 40 && !d_ex() && global.interact == 0) {
+	con = 100;
+	global.interact = 1;
+	cutscene_master = scr_cutscene_make();
+	actor_count = 0;
+	kr = 0;
+	kr_actor = instance_create(obj_mainchara.x, obj_mainchara.y, obj_actor);
+	scr_actor_setup(kr, kr_actor, "kris");
+	kr_actor.sprite_index = obj_mainchara.sprite_index;
+	kr_actor.depth = obj_mainchara.depth;
+
+	with (obj_mainchara)
+		visible = 0;
+
+	c_customfunc(function() {
+		npc_animate = true;
+		npc_animate_target = _mike_s_npc;
+	});
+	c_speaker("no_name");
+	c_msgsetloc(0, "* What!? You won that for YOUR room!?/", "obj_room_castle_tv_mike_slash_Step_0_gml_397_0");
+	c_msgnextloc("* So..^1. so what?^1! It's not like YOU'RE using it!/", "obj_room_castle_tv_mike_slash_Step_0_gml_398_0");
+	c_msgnextloc("* Yeah. We's needs it. To practice./", "obj_room_castle_tv_mike_slash_Step_0_gml_400_0");
+	c_msgnextloc("* Exactly!^1! What they said!!/%", "obj_room_castle_tv_mike_slash_Step_0_gml_402_0");
+	c_talk();
+	c_wait_box(2);
+	c_customfunc(function() {
+		_mike_s_npc.image_speed = 0;
+		_mike_s_npc.image_index = 0;
+		npc_animate_target = _mike_l_npc;
+	});
+	c_wait_box(3);
+	c_customfunc(function() {
+		_mike_l_npc.image_speed = 0;
+		_mike_l_npc.image_index = 0;
+		npc_animate_target = _mike_s_npc;
+	});
+	c_wait_talk();
+	c_actortokris();
+	c_actortocaterpillar();
+	c_terminatekillactors();
+}
+
+if (con == 45 && !d_ex() && global.interact == 0) {
+	con = 100;
+	global.interact = 1;
+	cutscene_master = scr_cutscene_make();
+	actor_count = 0;
+	kr = 0;
+	kr_actor = instance_create(obj_mainchara.x, obj_mainchara.y, obj_actor);
+	scr_actor_setup(kr, kr_actor, "kris");
+	kr_actor.sprite_index = obj_mainchara.sprite_index;
+	kr_actor.depth = obj_mainchara.depth;
+
+	with (obj_mainchara)
+		visible = 0;
+
+	c_customfunc(function() {
+		npc_animate = true;
+		npc_animate_target = _mike_l_npc;
+	});
+	c_speaker("no_name");
+	c_msgsetloc(0, "* Why don't you show 'em how's it's done boss. Practice on it./", "obj_room_castle_tv_mike_slash_Step_0_gml_450_0");
+	c_msgnextloc("* Uhh^1, ha ha..^1. I^1, uh^1, don't think I need to^1, show that./", "obj_room_castle_tv_mike_slash_Step_0_gml_452_0");
+	c_msgnextloc("* Then how's is they's supposed to be a Mike^1, too?/", "obj_room_castle_tv_mike_slash_Step_0_gml_454_0");
+	c_msgnextloc("* THEY'RE NOT..^1. just get rid of that stupid thing^1, will ya?! /%", "obj_room_castle_tv_mike_slash_Step_0_gml_456_0");
+	c_talk();
+	c_wait_box(1);
+	c_customfunc(function() {
+		_mike_l_npc.image_speed = 0;
+		_mike_l_npc.image_index = 0;
+		npc_animate_target = _mike_s_npc;
+	});
+	c_wait_box(2);
+	c_customfunc(function() {
+		_mike_s_npc.image_speed = 0;
+		_mike_s_npc.image_index = 0;
+		npc_animate_target = _mike_l_npc;
+	});
+	c_wait_box(3);
+	c_customfunc(function() {
+		_mike_l_npc.image_speed = 0;
+		_mike_l_npc.image_index = 0;
+		npc_animate_target = _mike_s_npc;
+	});
+	c_wait_talk();
+	c_actortokris();
+	c_actortocaterpillar();
+	c_terminatekillactors();
+}
+
 if (con == 100 && !d_ex() && !i_ex(obj_cutscene_master)) {
 	con = -1;
 	global.interact = 0;
 	npc_animate = false;
 	npc_animate_target = -4;
+	_mike_s_npc.image_speed = 0;
+	_mike_s_npc.image_index = 0;
+	_mike_l_npc.image_speed = 0;
+	_mike_l_npc.image_index = 0;
 }
 
 if (npc_animate) {

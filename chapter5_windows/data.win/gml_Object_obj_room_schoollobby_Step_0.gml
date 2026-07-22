@@ -9,8 +9,16 @@ if (con == 0) {
 			triggered = true;
 	}
 
-	if (triggered)
-		con = 1;
+	if (triggered) {
+		if (scr_litemcheck(19) == 1) {
+			con = 1;
+		} else {
+			con = -1;
+
+			with (_trigger)
+				instance_destroy();
+		}
+	}
 }
 
 if (con == 1 && global.interact == 0 && !d_ex()) {

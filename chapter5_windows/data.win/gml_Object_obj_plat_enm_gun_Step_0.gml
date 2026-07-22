@@ -25,6 +25,9 @@ if (hp <= 0)
 	exit;
 
 if (con == 0 || con == 1) {
+	if (con == 0 && y > ystart)
+		con = 1;
+
 	anim_cooldown--;
 	var t = volleys[volley_index][bullet_index];
 

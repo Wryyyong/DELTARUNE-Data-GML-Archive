@@ -49,7 +49,7 @@ if (global.darkzone == 0) {
 }
 
 if (global.darkzone == 0 && global.flag[1324] == 2) {
-	dropshadowcut_assets = [2976, 6689, 6964, 1881, 2982, 6422, 1456];
+	dropshadowcut_assets = [2976, 6689, 6965, 1881, 2982, 6422, 1456, 8177, 6867];
 	var _count = array_length(dropshadowcut_assets);
 
 	for (var i = 0; i < _count; i++) {

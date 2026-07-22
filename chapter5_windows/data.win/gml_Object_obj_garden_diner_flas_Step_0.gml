@@ -15,7 +15,7 @@ fljump = function() {
 		delay_function(determinewait, 5);
 		var themath = 15;
 		scr_lerpvar("x", x, xstart + 2, themath - 1);
-		scr_delay_var("sprite_index", 5732, themath + 1);
+		scr_delay_var("sprite_index", 5733, themath + 1);
 		scr_delay_var("depth", obj_garden_diner_flas.mg.depth - 1, round(themath / 2));
 		snd_play_delay(snd_noise, themath, 0.5, 1.4);
 	}

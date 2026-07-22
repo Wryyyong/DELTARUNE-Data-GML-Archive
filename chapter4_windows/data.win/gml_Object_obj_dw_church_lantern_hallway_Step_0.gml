@@ -113,10 +113,10 @@ if (con == 5.1) {
 
 		with (susie) {
 			fun = 1;
-			var newsprite = 717;
+			var newsprite = 718;
 
 			if (x < 1350)
-				newsprite = 719;
+				newsprite = 720;
 
 			scr_delay_var("sprite_index", newsprite, susiedelay);
 			scr_script_delayed(scr_shakeobj, susiedelay);
@@ -125,10 +125,10 @@ if (con == 5.1) {
 
 		with (ralsei) {
 			fun = 1;
-			var newsprite = 4941;
+			var newsprite = 4942;
 
 			if (x < 1350)
-				newsprite = 2675;
+				newsprite = 2676;
 
 			scr_delay_var("sprite_index", newsprite, susiedelay);
 			scr_script_delayed(scr_shakeobj, susiedelay);

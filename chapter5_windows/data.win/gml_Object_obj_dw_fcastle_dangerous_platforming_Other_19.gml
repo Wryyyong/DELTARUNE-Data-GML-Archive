@@ -165,7 +165,7 @@ if (aqua_seth_scene_con == 1) {
 	});
 	c_facenext("aqua", 0);
 	c_msgnextsubloc("~1* Uuu^1, really!?/%", (global.lang == "ja") ? "\\m0\t\t\t" : "\\m0\t\t", (global.lang == "ja") ? "&\t\t\t\t" : "&\t\t", "obj_dw_fcastle_dangerous_platforming_slash_Other_19_gml_159_0");
-	c_msgsprite(aqua, 7948);
+	c_msgsprite(aqua, 7949);
 	c_msgsprite(su, 592);
 	c_msgsprite(seth, 2001, 0, 0);
 	c_talk_wait();
@@ -174,7 +174,7 @@ if (aqua_seth_scene_con == 1) {
 		with (aqua)
 			visible = false;
 
-		with (scr_marker_fancy(aqua.x, aqua.y, 6118)) {
+		with (scr_marker_fancy(aqua.x, aqua.y, 6119)) {
 			with (obj_castlereflect_manager)
 				add_reflection(other.id);
 
@@ -211,7 +211,7 @@ if (aqua_seth_scene_con == 1) {
 	});
 	c_speaker("aqua");
 	c_msgsetsubloc(0, "~1* Yellow!^1! Don't start~2without me!!/", (global.lang == "ja") ? "\\m0\t\t\t" : "\\m0\t\t", (global.lang == "ja") ? "&\t\t\t\t" : "&\t\t", "obj_dw_fcastle_dangerous_platforming_slash_Other_19_gml_208_0");
-	c_msgsprite(seth, 3545);
+	c_msgsprite(seth, 3546);
 	c_facenext("seth", 0);
 	c_msgnextsubloc("~1* Sigh.../%", (global.lang == "ja") ? "\\m1\t\t\t" : "\\m1\t\t", (global.lang == "ja") ? "&\t\t\t\t" : "&\t\t", "obj_dw_fcastle_dangerous_platforming_slash_Other_19_gml_211_0");
 	c_msgfunc(function() {

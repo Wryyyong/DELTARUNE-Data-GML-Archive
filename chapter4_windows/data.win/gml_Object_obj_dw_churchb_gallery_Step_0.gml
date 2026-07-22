@@ -208,23 +208,23 @@ with (susie) {
 			}
 
 			image_speed = 0.25;
-			var targsprite = 410;
+			var targsprite = 411;
 
 			switch (spos[ind].image_index) {
 				case 0:
-					targsprite = 410;
+					targsprite = 411;
 					break;
 
 				case 1:
-					targsprite = 428;
+					targsprite = 429;
 					break;
 
 				case 2:
-					targsprite = 430;
+					targsprite = 431;
 					break;
 
 				case 3:
-					targsprite = 422;
+					targsprite = 423;
 					break;
 			}
 

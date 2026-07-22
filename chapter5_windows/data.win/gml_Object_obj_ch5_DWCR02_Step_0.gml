@@ -12,16 +12,16 @@ if (init == 0) {
 	init = 1;
 
 	with (obj_castlereflect_manager) {
-		add_sprite_offset(5515, 8, 0);
-		add_sprite_offset(6924, 8, 0);
+		add_sprite_offset(5516, 8, 0);
+		add_sprite_offset(6925, 8, 0);
 		add_sprite_offset(1183, 8, 0);
 		add_sprite_offset(3071, 8, 0);
-		add_sprite_offset(4207, 2, -2);
+		add_sprite_offset(4208, 2, -2);
 		add_sprite_offset(1704, 8, -2);
-		add_sprite_offset(8467, -14, 0);
-		add_sprite_offset(3603, 8, 0);
-		add_sprite_offset(8232, 8, 0);
-		add_sprite_offset(7620, 2, 0);
+		add_sprite_offset(8468, -14, 0);
+		add_sprite_offset(3604, 8, 0);
+		add_sprite_offset(8233, 8, 0);
+		add_sprite_offset(7621, 2, 0);
 	}
 }
 
@@ -138,7 +138,7 @@ if (con == 1) {
 	c_setxy((sumarker[0] - 60) + 80, sumarker[1]);
 	c_facing("r");
 	c_sel(og);
-	c_sel_spriteimage(og, 7620, 0);
+	c_sel_spriteimage(og, 7621, 0);
 	c_autofacing(false);
 	c_wait(40);
 	c_customfunc(function(arg0) {
@@ -220,7 +220,7 @@ if (con == 1) {
 	c_image_speed(0.25);
 	c_speaker("orange");
 	c_msgsetsubloc(0, "~1* I'M!!!!!!!!!^1!~2ORANGE!!!!!!!!!!/", (global.lang == "ja") ? "\\m2\t\t\t" : "\\m2\t\t", (global.lang == "ja") ? "&\t\t\t\t" : "&\t\t", "obj_ch5_DWCR02_slash_Step_0_gml_412_0");
-	c_spritenext(3603, 0, 0.25);
+	c_spritenext(3604, 0, 0.25);
 	c_msgnextsubloc("~1* THE WORLD'S STRONGEST~2HUMAN!!!/", (global.lang == "ja") ? "\\m2\t\t\t" : "\\m2\t\t", (global.lang == "ja") ? "&\t\t\t\t" : "&\t\t", "obj_ch5_DWCR02_slash_Step_0_gml_414_0");
 	c_spritenext(1183, 0, 0.25);
 	c_facenext("susie", "6");
@@ -287,7 +287,7 @@ if (con == 1) {
 	c_speaker("orange");
 	c_msgsetsubloc(0, "~1* Wh..^1. WHAT ARE YOU~2LAUGHING AT^1, CHIBI!?/", (global.lang == "ja") ? "\\m2\t\t\t" : "\\m2\t\t", (global.lang == "ja") ? "&\t\t\t\t" : "&\t\t", "obj_ch5_DWCR02_slash_Step_0_gml_505_0");
 	c_facenext("ralsei", "H");
-	c_spritenext(3603, 0, 0);
+	c_spritenext(3604, 0, 0);
 	c_msgnextloc("\\EH* Hehahah^1! Why^1, she's just a cute little mouse!/", "obj_ch5_DWCR02_slash_Step_0_gml_507_0");
 	c_msgnextloc("\\E2* Humans don't HAVE tails^1, right^1, Susie?/%", "obj_ch5_DWCR02_slash_Step_0_gml_508_0");
 	c_sel_spritenext(su, 2748);
@@ -312,7 +312,7 @@ if (con == 1) {
 	c_speaker("orange");
 	c_msgsetsubloc(0, "~1* You're LYING!!^1! Just like~2SETH!!!/", (global.lang == "ja") ? "\\m2\t\t\t" : "\\m2\t\t", (global.lang == "ja") ? "&\t\t\t\t" : "&\t\t", "obj_ch5_DWCR02_slash_Step_0_gml_528_0");
 	c_msgnextsubloc("~1* You're just jealous you don't~2have a HAT to hide your~2STUPID FACE!!!/", (global.lang == "ja") ? "\\m2\t\t\t" : "\\m2\t\t", (global.lang == "ja") ? "&\t\t\t\t" : "&\t\t", "obj_ch5_DWCR02_slash_Step_0_gml_529_0");
-	c_sel_spritenext(ra, 7051);
+	c_sel_spritenext(ra, 7052);
 	c_facenext("ralsei", "l");
 	c_msgnextloc("\\El* Hey.../", "obj_ch5_DWCR02_slash_Step_0_gml_532_0");
 	c_facenext("orange", 0);
@@ -446,7 +446,7 @@ if (con == 4) {
 	c_var_instance(punchfx, "visible", true);
 	c_var_instance(punchfx, "image_speed", 0.6);
 	c_var_instance(orange_center, "visible", false);
-	c_sel_spriteimage(og, 5863, 0, 0.25);
+	c_sel_spriteimage(og, 5864, 0, 0.25);
 	c_autodepth(false);
 	c_depth(ra_actor.depth - 300);
 	c_visible(true);
@@ -512,16 +512,16 @@ if (con == 4) {
 	c_wait(30);
 	c_sel(og);
 	c_visible(false);
-	c_sel_spriteimage(ra, 8467, 0, 0.25, 0);
+	c_sel_spriteimage(ra, 8468, 0, 0.25, 0);
 	c_var_instance(orange_center, "visible", false);
 	c_speaker("ralsei");
 	c_msgsetloc(0, "\\EG* Good job^1, that really hurt!/%", "obj_ch5_DWCR02_slash_Step_0_gml_798_0");
 	c_talk_wait();
-	c_sel_sprite(su, 5693);
+	c_sel_sprite(su, 5694);
 	c_speaker("susie");
 	c_msgsetloc(0, "\\EN* Hey^1, uhh..^1. y'know^1, if you keep practicing.../%", "obj_ch5_DWCR02_slash_Step_0_gml_805_0");
 	c_talk_wait();
-	c_sel_spriteimage(ra, 5245, 0, 0);
+	c_sel_spriteimage(ra, 5246, 0, 0);
 	c_sel(og);
 	c_autowalk(true);
 	c_autofacing(false);
@@ -592,7 +592,7 @@ if (con == 4) {
 	c_speaker("susie");
 	c_msgsetloc(0, "\\ED* .../", "obj_ch5_DWCR02_slash_Step_0_gml_891_0");
 	c_msgnextloc("\\E0* Hey^1, Ralsei?/", "obj_ch5_DWCR02_slash_Step_0_gml_892_0");
-	c_sel_spritenext(su, 8097);
+	c_sel_spritenext(su, 8098);
 	c_facenext("ralsei", "I");
 	c_msgnextloc("\\EI* ..^1. what^1, Susie?/%", "obj_ch5_DWCR02_slash_Step_0_gml_895_0");
 	c_talk_wait();

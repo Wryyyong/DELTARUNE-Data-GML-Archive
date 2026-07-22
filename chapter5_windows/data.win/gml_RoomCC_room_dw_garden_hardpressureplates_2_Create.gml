@@ -2,7 +2,7 @@ solve_function = function() {
 };
 
 end_function = function() {
-	if (obj_ch5_DW05.con < 3) {
+	if (obj_ch5_DW05.con < 0) {
 		with (obj_floorspike) {
 			if (x < other.x) {
 				image_index = 1;

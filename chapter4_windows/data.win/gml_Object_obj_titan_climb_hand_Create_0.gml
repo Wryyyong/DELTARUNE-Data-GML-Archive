@@ -1,7 +1,7 @@
 con = -1;
 hand_sprite = spr_titan_climb_hand;
-finger_sprite = 1548;
-arm_sprite = 4315;
+finger_sprite = 1549;
+arm_sprite = 4316;
 finger_anim = 0;
 anim_timer = 0;
 base_rot = -10;

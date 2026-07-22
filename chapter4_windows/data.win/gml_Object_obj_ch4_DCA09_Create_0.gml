@@ -4,7 +4,7 @@ layer_set_visible("DEBUG_ASSETS", 0);
 var spritesArray = layer_get_all_elements("DEBUG_ASSETS");
 
 for (var i = 0; i < array_length(spritesArray); i++) {
-	if (layer_sprite_get_sprite(spritesArray[i]) == 34) {
+	if (layer_sprite_get_sprite(spritesArray[i]) == 35) {
 		door_marker = scr_marker_fromasset(spritesArray[i]);
 		door_marker.image_speed = 0;
 		door_marker.image_index = 0;
@@ -15,7 +15,7 @@ for (var i = 0; i < array_length(spritesArray); i++) {
 		door_marker.depth = layer_get_depth("Tiles_new_main") - 10;
 	}
 
-	if (layer_sprite_get_sprite(spritesArray[i]) == 625) {
+	if (layer_sprite_get_sprite(spritesArray[i]) == 626) {
 		book_marker = scr_marker_fromasset(spritesArray[i]);
 		book_marker.depth = layer_get_depth("Tiles_new_main") - 10;
 	}

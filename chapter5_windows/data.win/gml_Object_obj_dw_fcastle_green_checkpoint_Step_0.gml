@@ -8,7 +8,7 @@ if (!init) {
 		add_reflection(other.table);
 		add_reflection(other.greennpc.marker);
 		add_reflection(1203);
-		substitute_sprite(4257, 1153);
+		substitute_sprite(4258, 1153);
 	}
 }
 
@@ -133,7 +133,7 @@ if (con == 1) {
 	c_msgsprite(ra, 536, 0, 0);
 	c_facenext("ralsei", "C");
 	c_msgnextloc("\\EC* What..^1. are you going to do to us!?/%", "obj_dw_fcastle_green_checkpoint_slash_Step_0_gml_119_0");
-	c_msgsprite(ra, 7788, 0, 0);
+	c_msgsprite(ra, 7789, 0, 0);
 	c_talk_wait();
 	c_sprite_set(ra, 536, 0, 0);
 	c_wait(8);

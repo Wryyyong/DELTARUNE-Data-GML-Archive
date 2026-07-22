@@ -109,7 +109,7 @@ if (i_ex(obj_plat_player)) {
 		c_msgsetsubloc(0, "~1* So^1, Flowery wants to give Asgore~2an \"ideal world\".../", (global.lang == "ja") ? "\\m0\t\t\t" : "\\m0\t\t", (global.lang == "ja") ? "&\t\t\t\t" : "&\t\t", "obj_dw_cliff_seth_miniboss_slash_Step_0_gml_141_0");
 		c_msgnextsubloc("~1* What's that mean?/", (global.lang == "ja") ? "\\m0\t\t\t" : "\\m0\t\t", (global.lang == "ja") ? "&\t\t\t\t" : "&\t\t", "obj_dw_cliff_seth_miniboss_slash_Step_0_gml_142_0");
 		c_sel(aq);
-		c_spritenext(6787);
+		c_spritenext(6788);
 		c_facenext("seth", 0);
 		c_msgnextsubloc("~1* Haha^1, obviously^1, it means..^1. um.../", (global.lang == "ja") ? "\\m1\t\t\t" : "\\m1\t\t", (global.lang == "ja") ? "&\t\t\t\t" : "&\t\t", "obj_dw_cliff_seth_miniboss_slash_Step_0_gml_146_0");
 		c_sel(se);
@@ -118,19 +118,19 @@ if (i_ex(obj_plat_player)) {
 		c_facenext("aqua", 0);
 		c_msgnextsubloc("~1* Uuuu^1, does Seth not know?/", (global.lang == "ja") ? "\\m0\t\t\t" : "\\m0\t\t", (global.lang == "ja") ? "&\t\t\t\t" : "&\t\t", "obj_dw_cliff_seth_miniboss_slash_Step_0_gml_151_0");
 		c_sel(aq);
-		c_spritenext(4056);
+		c_spritenext(4057);
 		c_facenext("seth", 0);
 		c_msgnextsubloc("~1* Of course I know^1! You just~2wouldn't get it!/", (global.lang == "ja") ? "\\m1\t\t\t" : "\\m1\t\t", (global.lang == "ja") ? "&\t\t\t\t" : "&\t\t", "obj_dw_cliff_seth_miniboss_slash_Step_0_gml_155_0");
 		c_sel(se);
 		c_msgvar_add("x", -2);
-		c_spritenext(4408);
+		c_spritenext(4409);
 		c_facenext("aqua", 0);
 		c_msgnextsubloc("~1* I think.../", (global.lang == "ja") ? "\\m0\t\t\t" : "\\m0\t\t", (global.lang == "ja") ? "&\t\t\t\t" : "&\t\t", "obj_dw_cliff_seth_miniboss_slash_Step_0_gml_160_0");
 		c_msgnextsubloc("~1* Asgore..^1. doesn't have anyone to~2play with anymore!/", (global.lang == "ja") ? "\\m0\t\t\t" : "\\m0\t\t", (global.lang == "ja") ? "&\t\t\t\t" : "&\t\t", "obj_dw_cliff_seth_miniboss_slash_Step_0_gml_161_0");
 		c_msgnextsubloc("~1* We could play with him^1. So he'll~2open his mouth./", (global.lang == "ja") ? "\\m0\t\t\t" : "\\m0\t\t", (global.lang == "ja") ? "&\t\t\t\t" : "&\t\t", "obj_dw_cliff_seth_miniboss_slash_Step_0_gml_162_0");
 		c_msgnextsubloc("~1* And show lots and lots of teeth!/%", (global.lang == "ja") ? "\\m0\t\t\t" : "\\m0\t\t", (global.lang == "ja") ? "&\t\t\t\t" : "&\t\t", "obj_dw_cliff_seth_miniboss_slash_Step_0_gml_163_0");
 		c_sel(aq);
-		c_spritenext(5691);
+		c_spritenext(5692);
 		c_talk_wait();
 		c_sel(se);
 		c_sprite(spr_seth_shakehead);
@@ -157,7 +157,7 @@ if (i_ex(obj_plat_player)) {
 		c_spritenext(2175);
 		c_talk_wait();
 		c_wait(10);
-		c_plat_animate(npc_seth, 6218);
+		c_plat_animate(npc_seth, 6219);
 		c_addxy(1, 0);
 		c_imagespeed(0);
 		c_imageindex(0);
@@ -165,7 +165,7 @@ if (i_ex(obj_plat_player)) {
 		c_imageindex(1);
 		c_wait(20);
 		c_imagespeed(0.25);
-		c_plat_animate(npc_seth, 3374);
+		c_plat_animate(npc_seth, 3375);
 		c_plat_turn(npc_seth, "r");
 		c_customfunc(function(arg0) {
 			snd_play(snd_b);
@@ -174,7 +174,7 @@ if (i_ex(obj_plat_player)) {
 			excl.alarm[0] = targalarm;
 		}, [npc_seth]);
 		c_wait(26);
-		c_plat_animate(npc_seth, 3844);
+		c_plat_animate(npc_seth, 3845);
 		c_plat_moveto(npc_seth, "cut1seth");
 		c_plat_goal_reached(npc_seth);
 		c_wait(1);
@@ -202,7 +202,7 @@ if (i_ex(obj_plat_player)) {
 		c_wait(2);
 		c_imagespeed(0);
 		c_wait(12);
-		c_plat_animate(npc_seth, 4411);
+		c_plat_animate(npc_seth, 4412);
 		c_customfunc(function(arg0) {
 			arg0[0].vspeed = -12;
 			snd_play(snd_jump);
@@ -217,7 +217,7 @@ if (i_ex(obj_plat_player)) {
 		}, [npc_seth, npc_aqua]);
 		c_plat_goal_reached(npc_aqua);
 		c_plat_goal_reached(npc_seth);
-		c_plat_animate(npc_aqua, 5691);
+		c_plat_animate(npc_aqua, 5692);
 		c_sel(se);
 		c_var("hspeed_max", hspeedmax);
 		c_sel(aq);
@@ -292,7 +292,7 @@ if (i_ex(obj_plat_player)) {
 		c_talk_wait();
 		c_sel(se);
 		c_shakeobj();
-		c_plat_animate(npc_seth, 4408);
+		c_plat_animate(npc_seth, 4409);
 		c_plat_turn(npc_seth, "l");
 		c_sel(aq);
 		c_facing("r");
@@ -319,7 +319,7 @@ if (i_ex(obj_plat_player)) {
 			arg0[0].image_speed = 0.25;
 			arg0[0].physics = true;
 			snd_play(snd_jump);
-			arg0[0].force_animation(3476);
+			arg0[0].force_animation(3477);
 		}, [npc_aqua]);
 		c_wait(12);
 		c_customfunc(function(arg0) {
@@ -328,7 +328,7 @@ if (i_ex(obj_plat_player)) {
 		}, [npc_aqua]);
 		c_wait(10);
 		c_customfunc(function(arg0) {
-			arg0[0].force_animation(6096);
+			arg0[0].force_animation(6097);
 		}, [npc_aqua]);
 		c_plat_turn(kr_actor, "r");
 		c_plat_turn(su_actor, "r");
@@ -342,7 +342,7 @@ if (i_ex(obj_plat_player)) {
 				peek_out(arg0, 9999999);
 		}, npc_seth);
 		c_wait(5);
-		c_plat_animate(npc_seth, 4411);
+		c_plat_animate(npc_seth, 4412);
 		c_sel(se);
 		c_imagespeed(0);
 		c_imageindex(1);
@@ -358,7 +358,7 @@ if (i_ex(obj_plat_player)) {
 		c_customfunc(function(arg0) {
 			arg0[0].vspeed = -13.25;
 			snd_play(snd_jump);
-			arg0[0].force_animation(3476);
+			arg0[0].force_animation(3477);
 		}, [npc_aqua]);
 		c_wait(12);
 		c_customfunc(function(arg0) {
@@ -374,12 +374,12 @@ if (i_ex(obj_plat_player)) {
 			arg0[0].gravity = 0;
 			arg0[0].physics = 0;
 			arg0[0].vspeed = 0;
-			arg0[0].force_animation(6096);
+			arg0[0].force_animation(6097);
 		}, [npc_aqua]);
 		c_wait(12);
 		c_addxy(12, 0);
-		c_plat_animate(npc_aqua, 3940);
-		c_plat_animate(npc_seth, 7304);
+		c_plat_animate(npc_aqua, 3941);
+		c_plat_animate(npc_seth, 7305);
 		c_sel(se);
 		c_customfunc(function() {
 			scr_plat_barrier_enable();
@@ -430,8 +430,8 @@ if (i_ex(obj_plat_player)) {
 		scr_get_plat_followers();
 		c_mus2("volume", 0, 15);
 		c_wait(20);
-		c_plat_animate(npc_aqua, 3940);
-		c_plat_animate(npc_seth, 7304);
+		c_plat_animate(npc_aqua, 3941);
+		c_plat_animate(npc_seth, 7305);
 		c_sel(se);
 		c_customfunc(function() {
 			scr_plat_barrier_enable();
@@ -511,14 +511,14 @@ if (i_ex(obj_plat_player)) {
 		c_plat_goal_reached(su_actor);
 		c_plat_goal_reached(ra_actor);
 		c_sndplay(snd_swing);
-		c_plat_animate(su_actor, 8084);
+		c_plat_animate(su_actor, 8085);
 		c_plat_animate(ra_actor, 2415);
-		c_plat_animate(kr_actor, 5475);
+		c_plat_animate(kr_actor, 5476);
 		c_wait(15);
 		c_sndplay(snd_feather_get);
-		c_plat_animate(su_actor, 6035);
-		c_plat_animate(ra_actor, 7808);
-		c_plat_animate(kr_actor, 6176);
+		c_plat_animate(su_actor, 6036);
+		c_plat_animate(ra_actor, 7809);
+		c_plat_animate(kr_actor, 6177);
 		c_wait(45);
 		c_speaker("no_name");
 		c_msgsetsubloc(0, "* Seth's BULLET PATTERN ran out of energy!/%", (global.lang == "ja") ? stringset("&\t\t\t") : stringset("&"), "obj_dw_cliff_seth_miniboss_slash_Step_0_gml_630_0");
@@ -531,7 +531,7 @@ if (i_ex(obj_plat_player)) {
 		c_speaker("susie");
 		c_msgsetsubloc(0, "\\EL* Heh^1. Nice strat^1, Kris./%", (global.lang == "ja") ? stringset("&\t\t\t") : stringset("&"), "obj_dw_cliff_seth_miniboss_slash_Step_0_gml_641_0");
 		c_talk_wait();
-		c_plat_animate(npc_seth, 7686);
+		c_plat_animate(npc_seth, 7687);
 		c_speaker("seth");
 		c_msgsetsubloc(0, "~1* W-wait..^1. what happened!?/%", (global.lang == "ja") ? "\\m1\t\t\t" : "\\m1\t\t", (global.lang == "ja") ? "&\t\t\t\t" : "&\t\t", "obj_dw_cliff_seth_miniboss_slash_Step_0_gml_648_0");
 		c_talk_wait();
@@ -549,15 +549,15 @@ if (i_ex(obj_plat_player)) {
 			c_plat_turn(su_actor, "r");
 		}
 
-		c_plat_animate(npc_aqua, 7631);
+		c_plat_animate(npc_aqua, 7632);
 		c_speaker("aqua");
 		c_msgsetsubloc(0, "~1* Uuuu^1, your bullet pattern ran~2out.../%", (global.lang == "ja") ? "\\m0\t\t\t" : "\\m0\t\t", (global.lang == "ja") ? "&\t\t\t\t" : "&\t\t", "obj_dw_cliff_seth_miniboss_slash_Step_0_gml_668_0");
 		c_talk_wait();
-		c_plat_animate(npc_seth, 6736);
+		c_plat_animate(npc_seth, 6737);
 		c_speaker("seth");
 		c_msgsetsubloc(0, "~1* Th..^1. they can run out?/%", (global.lang == "ja") ? "\\m1\t\t\t" : "\\m1\t\t", (global.lang == "ja") ? "&\t\t\t\t" : "&\t\t", "obj_dw_cliff_seth_miniboss_slash_Step_0_gml_675_0");
 		c_talk_wait();
-		c_plat_animate(npc_seth, 7304);
+		c_plat_animate(npc_seth, 7305);
 		c_speaker("seth");
 		c_msgsetsubloc(0, "~1* I mean^1, haha^1, all according to~2plan^1, like you said!/%", (global.lang == "ja") ? "\\m1\t\t\t" : "\\m1\t\t", (global.lang == "ja") ? "&\t\t\t\t" : "&\t\t", "obj_dw_cliff_seth_miniboss_slash_Step_0_gml_682_0");
 		c_talk_wait();
@@ -565,42 +565,42 @@ if (i_ex(obj_plat_player)) {
 		c_msgsetsubloc(0, "\\E7* Your plan was to lose^1? Like a loser?/%", (global.lang == "ja") ? stringset("&\t\t\t") : stringset("&"), "obj_dw_cliff_seth_miniboss_slash_Step_0_gml_689_0");
 		c_plat_animate(su_actor, 1033);
 		c_snd_play(snd_suslaugh);
-		c_plat_animate(npc_seth, 6218);
+		c_plat_animate(npc_seth, 6219);
 		c_sel(se);
 		c_addxy(-2, 0);
 		c_imagespeed(0);
 		c_talk_wait();
-		c_plat_animate(npc_aqua, 6241);
+		c_plat_animate(npc_aqua, 6242);
 		c_speaker("aqua");
 		c_msgsetsubloc(0, "~1* Yayy^1, we lost^1, we lost!/%", (global.lang == "ja") ? "\\m0\t\t\t" : "\\m0\t\t", (global.lang == "ja") ? "&\t\t\t\t" : "&\t\t", "obj_dw_cliff_seth_miniboss_slash_Step_0_gml_702_0");
 		c_talk_wait();
-		c_plat_animate(npc_seth, 5846);
+		c_plat_animate(npc_seth, 5847);
 		c_addxy(2, 0);
 		c_imagespeed(0.25);
 		c_speaker("seth");
 		c_msgsetsubloc(0, "~1* S-see^1? It made Aqua happy^1, so.../%", (global.lang == "ja") ? "\\m1\t\t\t" : "\\m1\t\t", (global.lang == "ja") ? "&\t\t\t\t" : "&\t\t", "obj_dw_cliff_seth_miniboss_slash_Step_0_gml_711_0");
 		c_talk_wait();
 		c_plat_stop_animation(su_actor);
-		c_plat_animate(ra_actor, 6755);
+		c_plat_animate(ra_actor, 6756);
 		c_sel(ra);
 		c_imagespeed(0);
 		c_imageindex(0);
-		c_plat_animate(npc_seth, 6736);
+		c_plat_animate(npc_seth, 6737);
 		c_speaker("ralsei");
 		c_msgsetsubloc(0, "\\E2* Aww^1, your plan was just to make Aqua happy?/%", (global.lang == "ja") ? stringset("&\t\t\t") : stringset("&"), "obj_dw_cliff_seth_miniboss_slash_Step_0_gml_723_0");
 		c_talk_wait();
-		c_plat_animate(npc_seth, 8350);
+		c_plat_animate(npc_seth, 8351);
 		c_speaker("seth");
 		c_msgsetsubloc(0, "~1* Huh^1? W..^1. well.../%", (global.lang == "ja") ? "\\m1\t\t\t" : "\\m1\t\t", (global.lang == "ja") ? "&\t\t\t\t" : "&\t\t", "obj_dw_cliff_seth_miniboss_slash_Step_0_gml_730_0");
 		c_talk_wait();
 		c_plat_turn(npc_aqua, "r");
-		c_plat_animate(npc_aqua, 3337);
+		c_plat_animate(npc_aqua, 3338);
 		c_speaker("aqua");
 		c_msgsetsubloc(0, "~1* Uuuu^1, Seth^1! Nice plan^1, good plan^1,~2good Seth!/", (global.lang == "ja") ? "\\m0\t\t\t" : "\\m0\t\t", (global.lang == "ja") ? "&\t\t\t\t" : "&\t\t", "obj_dw_cliff_seth_miniboss_slash_Step_0_gml_738_0");
 		c_msgnextsubloc("~1* Next^1, next^1! Can you make a plan.../", (global.lang == "ja") ? "\\m0\t\t\t" : "\\m0\t\t", (global.lang == "ja") ? "&\t\t\t\t" : "&\t\t", "obj_dw_cliff_seth_miniboss_slash_Step_0_gml_739_0");
 		c_msgnextsubloc("~1* ..^1. to make me mad^1, angry^1,~2confused^1, or sad?/%", (global.lang == "ja") ? "\\m0\t\t\t" : "\\m0\t\t", (global.lang == "ja") ? "&\t\t\t\t" : "&\t\t", "obj_dw_cliff_seth_miniboss_slash_Step_0_gml_740_0");
 		c_sel(aq);
-		c_spritenext(6787);
+		c_spritenext(6788);
 		c_talk_wait();
 		c_plat_stop_animation(npc_seth);
 		c_speaker("seth");
@@ -632,7 +632,7 @@ if (i_ex(obj_plat_player)) {
 			d_make_plat(0, 6, undefined, undefined, 1);
 
 			with (npc_aqua)
-				force_animation(7709);
+				force_animation(7710);
 		}
 
 		if (timer > 10 && !i_ex(obj_dialoguer_plat) && !global.pause_plat) {
@@ -660,7 +660,7 @@ if (i_ex(obj_plat_player)) {
 				image_xscale = -2;
 
 			with (npc_seth)
-				force_animation(4408);
+				force_animation(4409);
 
 			scr_speaker("seth");
 			msgsetsubloc(0, "~1* W-wait a sec--!", (global.lang == "ja") ? "\\m1\t\t\t" : "\\m1\t\t", (global.lang == "ja") ? "&\t\t\t\t" : "&\t\t", "obj_dw_cliff_seth_miniboss_slash_Step_0_gml_800_0");
@@ -707,10 +707,10 @@ if (i_ex(obj_plat_player)) {
 					npc_aqua.visible = 1;
 
 					with (npc_aqua)
-						force_animation(6241);
+						force_animation(6242);
 
 					with (npc_seth)
-						force_animation(8059);
+						force_animation(8060);
 				}
 
 				if (timer == 72) {
@@ -741,7 +741,7 @@ if (i_ex(obj_plat_player)) {
 					var dir = -2;
 
 					with (npc_seth) {
-						force_animation(4983);
+						force_animation(4984);
 						image_xscale = 2;
 						image_speed = 0;
 						sprite_image_index = 2;
@@ -754,7 +754,7 @@ if (i_ex(obj_plat_player)) {
 
 					with (npc_aqua) {
 						snd_play(snd_jump);
-						force_animation(3476);
+						force_animation(3477);
 						vspeed = -12;
 						entity_gravity = 1.25;
 						physics = true;
@@ -783,7 +783,7 @@ if (i_ex(obj_plat_player)) {
 
 					with (npc_seth) {
 						x += 56;
-						force_animation(6736);
+						force_animation(6737);
 						scr_lerpvar("y", y, y - 60, 20, 1, "out");
 						image_speed = 0;
 
@@ -834,8 +834,8 @@ if (i_ex(obj_plat_player)) {
 		scr_get_plat_followers();
 		var right = npc_seth.x < (camerax() + (0.5 * camerawidth()));
 		c_wait(12);
-		c_plat_animate(npc_aqua, 3337);
-		c_plat_animate(npc_seth, 6736);
+		c_plat_animate(npc_aqua, 3338);
+		c_plat_animate(npc_seth, 6737);
 		c_wait(30);
 
 		if (right) {
@@ -864,14 +864,14 @@ if (i_ex(obj_plat_player)) {
 		}
 
 		c_sndplay(snd_swing);
-		c_plat_animate(su_actor, 8084);
+		c_plat_animate(su_actor, 8085);
 		c_plat_animate(ra_actor, 2415);
-		c_plat_animate(kr_actor, 5475);
+		c_plat_animate(kr_actor, 5476);
 		c_wait(15);
 		c_sndplay(snd_feather_get);
-		c_plat_animate(su_actor, 6035);
-		c_plat_animate(ra_actor, 7808);
-		c_plat_animate(kr_actor, 6176);
+		c_plat_animate(su_actor, 6036);
+		c_plat_animate(ra_actor, 7809);
+		c_plat_animate(kr_actor, 6177);
 		c_wait(45);
 		c_speaker("no_name");
 		c_msgsetsubloc(0, "* Aqua defeated Seth's BULLET PATTERN!/", (global.lang == "ja") ? stringset("&\t\t\t") : stringset("&"), "obj_dw_cliff_seth_miniboss_slash_Step_0_gml_984_0");
@@ -918,8 +918,8 @@ if (i_ex(obj_plat_player)) {
 		scr_get_plat_followers();
 		var right = npc_seth.x < (camerax() + (0.5 * camerawidth()));
 		c_wait(12);
-		c_plat_animate(npc_aqua, 3337);
-		c_plat_animate(npc_seth, 6736);
+		c_plat_animate(npc_aqua, 3338);
+		c_plat_animate(npc_seth, 6737);
 		c_wait(30);
 
 		if (right) {
@@ -948,14 +948,14 @@ if (i_ex(obj_plat_player)) {
 		}
 
 		c_sndplay(snd_swing);
-		c_plat_animate(su_actor, 8084);
+		c_plat_animate(su_actor, 8085);
 		c_plat_animate(ra_actor, 2415);
-		c_plat_animate(kr_actor, 5475);
+		c_plat_animate(kr_actor, 5476);
 		c_wait(15);
 		c_sndplay(snd_feather_get);
-		c_plat_animate(su_actor, 6035);
-		c_plat_animate(ra_actor, 7808);
-		c_plat_animate(kr_actor, 6176);
+		c_plat_animate(su_actor, 6036);
+		c_plat_animate(ra_actor, 7809);
+		c_plat_animate(kr_actor, 6177);
 		c_wait(45);
 		c_speaker("no_name");
 		c_msgsetsubloc(0, "* Seth's BULLET PATTERN was defeated!/", (global.lang == "ja") ? stringset("&\t\t\t") : stringset("&"), "obj_dw_cliff_seth_miniboss_slash_Step_0_gml_1068_0");
@@ -984,8 +984,8 @@ if (i_ex(obj_plat_player)) {
 		npc_seth.is_peeking = false;
 		c_var("hspeed_max", 16);
 		c_plat_turn(npc_aqua, "r");
-		c_plat_animate(npc_aqua, 3449);
-		c_plat_animate(npc_seth, 4411);
+		c_plat_animate(npc_aqua, 3450);
+		c_plat_animate(npc_seth, 4412);
 		c_sel(se);
 		c_imagespeed(0);
 		c_imageindex(1);
@@ -1040,7 +1040,7 @@ if (i_ex(obj_plat_player)) {
 		c_plat_moveto(ra_actor, "cutsera");
 		c_wait(5);
 		c_plat_goal_reached(ra_actor);
-		c_plat_animate(ra_actor, 3216);
+		c_plat_animate(ra_actor, 3217);
 		c_addxy(16 * side, 7);
 		c_var_instance(ra_actor, "physics", false);
 		c_snd_play(snd_grab);
@@ -1073,9 +1073,9 @@ if (i_ex(obj_plat_player)) {
 		c_var_instance(npc_seth, "physics", true);
 
 		if (side == 1)
-			c_plat_animate(npc_seth, 4189);
+			c_plat_animate(npc_seth, 4190);
 		else
-			c_plat_animate(npc_seth, 4543);
+			c_plat_animate(npc_seth, 4544);
 
 		c_plat_moveto(npc_seth, "cut0seth");
 		c_wait(55 - (10 * side));

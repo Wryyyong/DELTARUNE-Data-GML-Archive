@@ -2,21 +2,21 @@ var lineup = scr_flag_get(792);
 addison_sell_sprite = 1696;
 addison_buy_sprite = 1700;
 ad_a_sprite = 166;
-ad_b_sprite = 4541;
+ad_b_sprite = 4542;
 ad_c_sprite = 736;
 
 if (lineup == 1) {
 	addison_sell_sprite = 1680;
 	addison_buy_sprite = 1696;
 	ad_a_sprite = 852;
-	ad_b_sprite = 4541;
+	ad_b_sprite = 4542;
 	ad_c_sprite = 736;
 }
 
 if (lineup == 2) {
 	addison_sell_sprite = 1683;
 	addison_buy_sprite = 1680;
-	ad_a_sprite = 8365;
+	ad_a_sprite = 8366;
 	ad_b_sprite = 852;
 	ad_c_sprite = 166;
 }
@@ -24,7 +24,7 @@ if (lineup == 2) {
 if (lineup == 3) {
 	addison_sell_sprite = 1700;
 	addison_buy_sprite = 1683;
-	ad_a_sprite = 4541;
+	ad_a_sprite = 4542;
 	ad_b_sprite = 166;
 	ad_c_sprite = 736;
 }

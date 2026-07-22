@@ -207,7 +207,7 @@ floweryshine = function() {
 		image_index = 1;
 		scr_doom(id, 10);
 
-		with (scr_marker_fancy(_xloc, _yloc, 4624)) {
+		with (scr_marker_fancy(_xloc, _yloc, 4625)) {
 			extflag = "smile";
 			depth = -50;
 			scr_size(2, 2);

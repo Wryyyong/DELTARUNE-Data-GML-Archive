@@ -15,7 +15,7 @@ laughtimer--;
 
 if (laughtimer == 0) {
 	talking = 0;
-	head = 5235;
+	head = 5236;
 }
 
 if (preset == 0) {

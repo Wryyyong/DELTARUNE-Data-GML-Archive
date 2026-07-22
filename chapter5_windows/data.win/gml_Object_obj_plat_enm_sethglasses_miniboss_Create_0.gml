@@ -382,6 +382,9 @@ anim_lefthandle_down = [function(arg0) {
 		scr_lerpvar("x", x, xstart + 40, 30, -1, "out");
 		scr_lerpvar("y", y, ystart + 60, 30, -1, "out");
 		scr_lerpvar("left_handle_angle", left_handle_angle, 175, 30, -2, "out");
+
+		if (right_handle_angle != 135)
+			scr_lerpvar("right_handle_angle", right_handle_angle, 135, 30, -2, "out");
 	}
 
 	return arg0 > 30;
@@ -404,6 +407,9 @@ anim_righthandle_down = [function(arg0) {
 		scr_lerpvar("x", x, xstart - 40, 30, -1, "out");
 		scr_lerpvar("y", y, ystart + 60, 30, -1, "out");
 		scr_lerpvar("right_handle_angle", right_handle_angle, 175, 30, -2, "out");
+
+		if (right_handle_angle != 135)
+			scr_lerpvar("right_handle_angle", right_handle_angle, 135, 30, -2, "out");
 	}
 
 	if (arg0 == 30)
@@ -478,7 +484,7 @@ anim_recover_end = [function(arg0) {
 anim_super_left = [function(arg0) {
 	if (arg0 == 1) {
 		with (npc_aqua)
-			force_animation(3476, 20);
+			force_animation(3477, 20);
 
 		scr_lerpvar("x", x, xstart + 80, 20, 3, "inout");
 		scr_lerpvar("y", y, ystart - 90, 30, -1, "inout");
@@ -509,7 +515,7 @@ anim_super_left = [function(arg0) {
 anim_super_right = [function(arg0) {
 	if (arg0 == 1) {
 		with (npc_aqua)
-			force_animation(3476, 20);
+			force_animation(3477, 20);
 
 		scr_lerpvar("x", x, xstart - 80, 20, 3, "inout");
 		scr_lerpvar("y", y, ystart - 90, 30, -1, "inout");
@@ -685,7 +691,7 @@ anim_die = [function(arg0) {
 			draw_func = scr_plat_marker_fancy_greyscale_draw;
 		}
 
-		scr_plat_vfx(3352);
+		scr_plat_vfx(3353);
 		hit = 0;
 		instance_destroy();
 	}

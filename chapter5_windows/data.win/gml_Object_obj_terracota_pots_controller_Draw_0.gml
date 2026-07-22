@@ -1,14 +1,36 @@
 if (i_ex(obj_terracota_enemy) && obj_terracota_enemy.bonsaicon == 0) {
 	if ((pot1.hp < 1 && pot2.hp < 1 && pot3.hp < 1 && pot4.hp < 1 && pot5.hp < 1) || global.mercymod[obj_terracota_enemy.myself] >= 100) {
 		global.turntimer = 3;
-		obj_terracota_enemy.bonsaicon = 1;
 
 		with (obj_battlecontroller)
 			bonsai_stop = true;
+
+		with (obj_terracota_enemy) {
+			msgsetloc(0, "* The enemy bloomed!", "obj_terracota_enemy_slash_Step_0_gml_82_0");
+			scr_battletext_default();
+			snd_stop(snd_bell_bounce_short);
+
+			with (obj_pine_tree_telegraph)
+				instance_destroy();
+
+			if (i_ex(obj_growtangle)) {
+				snd_play_x(snd_ghostappear, 1, 1.1);
+				bg = instance_create(obj_growtangle.x - 74, obj_growtangle.y - 74, obj_marker);
+				bg.sprite_index = spr_terracota_bg;
+				bg.image_xscale = 2;
+				bg.image_yscale = 2;
+				bg.image_alpha = 0;
+				bg.depth = obj_growtangle.depth - 1;
+
+				with (bg)
+					scr_lerpvar("image_alpha", 0, 1, 6);
+			}
+
+			bonsaicon = 2;
+			bonsaitimer = 0;
+			headballooncon = 1;
+		}
 	}
-} else if (global.turntimer <= 5) {
-	global.turntimer = 0;
-	exit;
 }
 
 timer++;

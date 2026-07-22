@@ -147,7 +147,7 @@ killbell = function(arg0 = false) {
 				};
 			}
 		} else {
-			with (scr_marker_fancy(x + 19, y + 14, 4209)) {
+			with (scr_marker_fancy(x + 19, y + 14, 4210)) {
 				snd_play(snd_badexplosion);
 				scr_size(2, 2);
 				image_speed = 1;
@@ -494,7 +494,7 @@ if (con == 2) {
 		c_wait_talk();
 		c_speaker("flowery");
 		c_msgsetloc(0, "\\E2\\V6* (Kris^1, be careful not to turn off RALSEIs in the thingy)/%", "obj_dw_garden_susiechase_slash_Step_0_gml_729_0");
-		c_msgsprite(ra, 3787);
+		c_msgsprite(ra, 3788);
 		c_talk();
 		c_wait_talk();
 	} else {
@@ -613,7 +613,7 @@ if (con == 4) {
 					with (obj_caterpillarchara) {
 						if (name == "ralsei") {
 							fun = 1;
-							sprite_set(id, 7142, 0, 0);
+							sprite_set(id, 7143, 0, 0);
 						}
 					}
 				});
@@ -624,7 +624,7 @@ if (con == 4) {
 					with (obj_caterpillarchara) {
 						if (name == "ralsei") {
 							fun = 1;
-							sprite_set(id, 7142, 1, 0);
+							sprite_set(id, 7143, 1, 0);
 						}
 					}
 				});
@@ -804,11 +804,11 @@ if (con == 7) {
 		c_autowalk(0);
 		c_speaker("ralsei");
 		c_msgsetloc(0, "\\EJ*/", "obj_dw_garden_susiechase_slash_Step_0_gml_1043_0");
-		c_msgsprite(ra, 7142, 0);
+		c_msgsprite(ra, 7143, 0);
 		c_msgnextloc("\\EK*/", "obj_dw_garden_susiechase_slash_Step_0_gml_1044_0");
-		c_msgsprite(ra, 7142, 1);
+		c_msgsprite(ra, 7143, 1);
 		c_msgnextloc("\\EJ*/%", "obj_dw_garden_susiechase_slash_Step_0_gml_1045_0");
-		c_msgsprite(ra, 7142, 2);
+		c_msgsprite(ra, 7143, 2);
 		c_talkwait();
 		c_sel(ra);
 		c_imageindex(0);
@@ -1299,7 +1299,7 @@ if (con == 21) {
 		c_msgsprite(ra, 716);
 		c_facenext("susie", "6");
 		c_msgnextloc("\\E6* The..^1. menu^1? What's that?/%", "obj_dw_garden_susiechase_slash_Step_0_gml_1577_0");
-		c_msgsprite(su, 4885);
+		c_msgsprite(su, 4886);
 		c_msgsprite(ra, 1068);
 		c_talk_wait();
 	} else {
@@ -1436,20 +1436,20 @@ if (con == 21) {
 	c_facenext("ralsei", "9");
 	c_msgnextloc("\\E9* Y-you do?/", "obj_dw_garden_susiechase_slash_Step_0_gml_1728_0");
 	c_sel(su);
-	c_msgcmd("sprite", 7931);
+	c_msgcmd("sprite", 7932);
 	c_sel(ra);
-	c_msgcmd("sprite", 7844);
+	c_msgcmd("sprite", 7845);
 	c_msgcmd("shakeobj");
 	c_msgcmd("soundplay", 300);
 	c_msgnextloc("\\EK* ..^1. umm^1, how?/", "obj_dw_garden_susiechase_slash_Step_0_gml_1735_0");
 	c_sel(ra);
-	c_msgcmd("sprite", 7311);
+	c_msgcmd("sprite", 7312);
 	c_facenext("susie", "7");
 	c_msgnextloc("\\E7* Flowery told me./", "obj_dw_garden_susiechase_slash_Step_0_gml_1739_0");
 	c_facenext("ralsei", "A");
 	c_msgnextloc("\\EA* He..^1. he TOLD YOU!^1? A-About!?/%", "obj_dw_garden_susiechase_slash_Step_0_gml_1741_0");
 	c_sel(ra);
-	c_msgcmd("sprite", 7844);
+	c_msgcmd("sprite", 7845);
 	c_msgcmd("shakeobj");
 	c_msgcmd("soundplay", 300);
 	c_talk();

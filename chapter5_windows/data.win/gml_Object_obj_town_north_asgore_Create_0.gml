@@ -2,7 +2,7 @@ con = -1;
 customcon = 0;
 
 if (scr_flag_get(1324) == 0) {
-	asgore_npc = scr_marker_fancy(710, 118, 6811);
+	asgore_npc = scr_marker_fancy(710, 118, 6812);
 
 	with (asgore_npc) {
 		sprite_index = spr_npc_asgore_kneel_flowers;

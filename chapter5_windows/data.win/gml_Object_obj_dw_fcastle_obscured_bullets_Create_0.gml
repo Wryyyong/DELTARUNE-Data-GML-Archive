@@ -1,4 +1,4 @@
-fusuma_bg = scr_parallax_background_distance_vtile(6139, 0, 0, 0, 0.5, 16043000, 70);
+fusuma_bg = scr_parallax_background_distance_vtile(6140, 0, 0, 0, 0.5, 16043000, 70);
 layer_set_visible("NPCs", 0);
 layer_set_visible("bubbleLocs", 0);
 con = 0;
@@ -187,7 +187,7 @@ with (npc_aqua) {
 
 			if (con == 1) {
 				if (timer == 45) {
-					force_animation(7721);
+					force_animation(7722);
 					image_speed = 0.2;
 				}
 
@@ -199,20 +199,20 @@ with (npc_aqua) {
 						with (su_actor) {
 							turn(false);
 							x += 6;
-							force_animation(8207);
+							force_animation(8208);
 						}
 
 						with (ra_actor) {
 							turn(false);
 							x += 6;
-							force_animation(7918);
+							force_animation(7919);
 						}
 					}
 				}
 
 				if (timer == 305) {
 					con = 2;
-					force_animation(7721);
+					force_animation(7722);
 
 					with (manager) {
 						with (su_actor) {
@@ -424,7 +424,7 @@ blast_seth_aqua_offscreen = function() {
 		entity_gravity = 1;
 		wallcollision = 0;
 		physics = 0;
-		force_animation(3880);
+		force_animation(3881);
 	}
 
 	with (npc_aqua) {
@@ -435,7 +435,7 @@ blast_seth_aqua_offscreen = function() {
 		entity_gravity = 1;
 		wallcollision = 0;
 		physics = 0;
-		force_animation(4551);
+		force_animation(4552);
 	}
 };
 

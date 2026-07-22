@@ -179,7 +179,7 @@ if (con == 0) {
 	c_var_instance(_kris_crawl, "visible", 0);
 	c_customfunc(function() {
 		_anim.reset();
-		_anim.init(kr_actor, 8148, _anim_throw_frames, 60);
+		_anim.init(kr_actor, 8149, _anim_throw_frames, 60);
 		_anim.start();
 	});
 	c_wait(1);

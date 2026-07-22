@@ -784,6 +784,9 @@ if (song_initialized == 1 || (trackpos < 0 && playtimer == 3)) {
 		}
 
 		if (lyrics_index < lyric_count && trackpos > lyric_time[lyrics_index]) {
+			while ((lyrics_index + 1) < lyric_count && trackpos > lyric_time[lyrics_index + 1])
+				lyrics_index++;
+
 			current_lyric = lyrics[lyrics_index];
 			censored_lyric = censored_lyrics[lyrics_index];
 			lyrics_index++;

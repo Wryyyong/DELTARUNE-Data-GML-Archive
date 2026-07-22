@@ -130,6 +130,11 @@ if (facechange <= 0) {
 			face_index = 0;
 		}
 
+		if (global.fe == 99999) {
+			face = spr_face_r_nohat_additional;
+			face_index = 4;
+		}
+
 		draw_sprite_ext(face, face_index, x - 15, y - 10, f, f, 0, c_white, 1);
 	}
 
@@ -322,7 +327,7 @@ if (facechange <= 0) {
 			face = asset_get_index("spr_face_asgore" + string(global.fe) + "_crown");
 
 		if (global.fe >= 9) {
-			face = crown_mode ? 2507 : 5767;
+			face = crown_mode ? 2507 : 5768;
 			face_index = global.fe;
 		}
 

@@ -25,7 +25,7 @@ spread = 60;
 spotlight_height = (ystart - 300) + 360;
 xstart_true = xstart;
 ystart_true = ystart;
-sing_sprite = 5854;
+sing_sprite = 5855;
 
 if (global.flag[1311] == 1)
 	sing_sprite = 2358;

@@ -232,7 +232,7 @@ turn = function(arg0) {
 };
 
 vfx_dust = function(arg0) {
-	vfx = scr_vfx_above(5966);
+	vfx = scr_vfx_above(5967);
 	vfx.y = bbox_bottom;
 	vfx.image_xscale *= -1 * arg0;
 	vfx.x += 20 * arg0;

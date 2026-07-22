@@ -163,8 +163,8 @@ if (obj_pink_enemy.datecount == 2 || obj_pink_enemy.datecount == 3) {
 		portraitshaketimer = 0;
 		portraitshakecon2 = 1;
 		portraitshaketimer2 = 0;
-		pinkportrait2 = 7504;
-		pinkportrait = 7353;
+		pinkportrait2 = 7505;
+		pinkportrait = 7354;
 		talktimer = 0;
 		talktimer2 = 0;
 		portrait1_talkspeed = 0.2;
@@ -199,8 +199,8 @@ if (obj_pink_enemy.datecount == 2 || obj_pink_enemy.datecount == 3) {
 		portraitshaketimer = 0;
 		portraitshakecon2 = 1;
 		portraitshaketimer2 = 0;
-		pinkportrait2 = 7504;
-		pinkportrait = 7353;
+		pinkportrait2 = 7505;
+		pinkportrait = 7354;
 		second_text = stringsetloc("Destroy her letter!", "obj_date_controller_slash_Other_11_gml_176_0");
 		first_text = stringsetloc("Were you... moved?", "obj_date_controller_slash_Other_11_gml_177_0");
 		talktimer = 0;
@@ -232,8 +232,8 @@ if (obj_pink_enemy.datecount == 2 || obj_pink_enemy.datecount == 3) {
 		choiceiscorrect[rand_array[2]] = 2;
 		boxcount = 3;
 	} else if (_questioncount == 2) {
-		pinkportrait2 = 7504;
-		pinkportrait = 7353;
+		pinkportrait2 = 7505;
+		pinkportrait = 7354;
 		talktimer = 0;
 		talktimer2 = 0;
 		portrait1_talkspeed = 0.2;
@@ -269,8 +269,8 @@ if (obj_pink_enemy.datecount == 2 || obj_pink_enemy.datecount == 3) {
 		portraitshaketimer = 0;
 		portraitshakecon2 = 1;
 		portraitshaketimer2 = 0;
-		pinkportrait2 = 7504;
-		pinkportrait = 7353;
+		pinkportrait2 = 7505;
+		pinkportrait = 7354;
 		talktimer = 0;
 		talktimer2 = 0;
 		portrait1_talkspeed = 0.2;
@@ -306,8 +306,8 @@ if (obj_pink_enemy.datecount == 2 || obj_pink_enemy.datecount == 3) {
 		portraitshaketimer = 0;
 		portraitshakecon2 = 1;
 		portraitshaketimer2 = 0;
-		pinkportrait2 = 7504;
-		pinkportrait = 7353;
+		pinkportrait2 = 7505;
+		pinkportrait = 7354;
 		talktimer = 0;
 		talktimer2 = 0;
 		portrait1_talkspeed = 0.2;
@@ -343,8 +343,8 @@ if (obj_pink_enemy.datecount == 2 || obj_pink_enemy.datecount == 3) {
 		portraitshaketimer = 0;
 		portraitshakecon2 = 1;
 		portraitshaketimer2 = 0;
-		pinkportrait2 = 7504;
-		pinkportrait = 7353;
+		pinkportrait2 = 7505;
+		pinkportrait = 7354;
 		talktimer = 0;
 		talktimer2 = 0;
 		portrait1_talkspeed = 0.2;
@@ -380,8 +380,8 @@ if (obj_pink_enemy.datecount == 2 || obj_pink_enemy.datecount == 3) {
 		portraitshaketimer = 0;
 		portraitshakecon2 = 1;
 		portraitshaketimer2 = 0;
-		pinkportrait2 = 7504;
-		pinkportrait = 7353;
+		pinkportrait2 = 7505;
+		pinkportrait = 7354;
 		talktimer = 0;
 		talktimer2 = 0;
 		portrait1_talkspeed = 0.2;
@@ -414,8 +414,8 @@ if (obj_pink_enemy.datecount == 2 || obj_pink_enemy.datecount == 3) {
 		portraitshaketimer = 0;
 		portraitshakecon2 = 1;
 		portraitshaketimer2 = 0;
-		pinkportrait2 = 7504;
-		pinkportrait = 7353;
+		pinkportrait2 = 7505;
+		pinkportrait = 7354;
 		talktimer = 0;
 		talktimer2 = 0;
 		portrait1_talkspeed = 0.2;
@@ -448,8 +448,8 @@ if (obj_pink_enemy.datecount == 2 || obj_pink_enemy.datecount == 3) {
 		portraitshaketimer = 0;
 		portraitshakecon2 = 1;
 		portraitshaketimer2 = 0;
-		pinkportrait2 = 7504;
-		pinkportrait = 7353;
+		pinkportrait2 = 7505;
+		pinkportrait = 7354;
 		talktimer = 0;
 		talktimer2 = 0;
 		portrait1_talkspeed = 0.2;
@@ -482,8 +482,8 @@ if (obj_pink_enemy.datecount == 2 || obj_pink_enemy.datecount == 3) {
 		portraitshaketimer = 0;
 		portraitshakecon2 = 1;
 		portraitshaketimer2 = 0;
-		pinkportrait2 = 7504;
-		pinkportrait = 7353;
+		pinkportrait2 = 7505;
+		pinkportrait = 7354;
 		talktimer = 0;
 		talktimer2 = 0;
 		portrait1_talkspeed = 0.2;
@@ -516,8 +516,8 @@ if (obj_pink_enemy.datecount == 2 || obj_pink_enemy.datecount == 3) {
 		portraitshaketimer = 0;
 		portraitshakecon2 = 1;
 		portraitshaketimer2 = 0;
-		pinkportrait2 = 7504;
-		pinkportrait = 7353;
+		pinkportrait2 = 7505;
+		pinkportrait = 7354;
 		talktimer = 0;
 		talktimer2 = 0;
 		portrait1_talkspeed = 0.2;
@@ -550,8 +550,8 @@ if (obj_pink_enemy.datecount == 2 || obj_pink_enemy.datecount == 3) {
 		portraitshaketimer = 0;
 		portraitshakecon2 = 1;
 		portraitshaketimer2 = 0;
-		pinkportrait2 = 7504;
-		pinkportrait = 7353;
+		pinkportrait2 = 7505;
+		pinkportrait = 7354;
 		talktimer = 0;
 		talktimer2 = 0;
 		portrait1_talkspeed = 0.2;

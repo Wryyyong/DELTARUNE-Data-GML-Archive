@@ -107,7 +107,7 @@ if (state == "watering") {
 		var flowerwait = round(lerp(8, 2, activecount / 6));
 
 		if (timer >= flowerwait) {
-			dogsprite = 8044;
+			dogsprite = 8045;
 			var loc = {
 				x: (x - 2) + (48 * facing),
 				y: ((y - fakey) + (sin(siner / 8) * floatrate)) - 53
@@ -122,7 +122,7 @@ if (state == "watering") {
 		var waitrate = round(lerp(15, 6, activecount / 6));
 
 		if (timer >= waitrate) {
-			dogsprite = 4704;
+			dogsprite = 4705;
 			timer = 0;
 			con = 4;
 		}

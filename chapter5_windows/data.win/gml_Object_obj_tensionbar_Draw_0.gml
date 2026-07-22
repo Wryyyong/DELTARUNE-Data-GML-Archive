@@ -317,11 +317,15 @@ draw_sprite(spr_tplogo, 0, x - 30, y + 30);
 draw_set_color(c_white);
 scr_84_set_draw_font("mainbig");
 flashsiner += 1;
-tamt = floor((apparent / global.maxtension) * 100);
+tamt = floor(((apparent / global.maxtension) * 100) + 0.00001);
+
+if (tamt < 0)
+	tamt = 0;
+
 maxed = 0;
 
 if (tamt < 100) {
-	draw_text(x - 30, y + 70, string_hash_to_newline(string(floor((apparent / global.maxtension) * 100))));
+	draw_text(x - 30, y + 70, string_hash_to_newline(string(tamt)));
 
 	if (i_ex(obj_pink_enemy)) {
 		var __y = 95;
@@ -339,7 +343,7 @@ if (tamt < 100) {
 		d3d_set_fog(true, c_white, 0, 1);
 		draw_set_alpha(glowup);
 		gpu_set_colourwriteenable(true, true, true, false);
-		draw_text(x - 30, y + 70, string_hash_to_newline(string(floor((apparent / global.maxtension) * 100))));
+		draw_text(x - 30, y + 70, string_hash_to_newline(string(tamt)));
 		draw_text(x - 25, y + 95, string_hash_to_newline(stringsetloc("%", "obj_tensionbar_slash_Draw_0_gml_18_0")));
 		d3d_set_fog(false, c_white, 0, 1);
 		draw_set_alpha(1);

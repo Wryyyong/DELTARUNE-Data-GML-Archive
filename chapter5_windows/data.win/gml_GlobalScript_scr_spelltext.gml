@@ -57,11 +57,7 @@ function scr_spelltext(arg0, arg1) {
 			break;
 
 		case 11:
-			global.msg[0] = stringsetsubloc("* ~1 cast OKHEAL!/%", global.charname[global.char[caster]], "scr_spelltext_slash_scr_spelltext_gml_76_0");
-
-			if (global.flag[1569] == 1)
-				global.msg[0] = stringsetsubloc("* ~1 cast BETTERHEAL!/%", global.charname[global.char[caster]], "scr_spelltext_slash_scr_spelltext_gml_69_0_b");
-
+			global.msg[0] = stringsetsubloc("* ~1 cast HEAL!/%", global.charname[global.char[caster]], "scr_spelltext_slash_scr_spelltext_gml_76_0");
 			break;
 
 		case 12:

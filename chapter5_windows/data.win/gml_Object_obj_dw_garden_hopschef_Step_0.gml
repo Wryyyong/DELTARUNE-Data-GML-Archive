@@ -545,7 +545,7 @@ if (cutscenecon == 6) {
 		c_facenext("ralsei", "K");
 		c_msgnextsubloc("\\EK* Umm^1, it's fine^1. Look./%", (global.lang == "ja") ? stringset("&\t\t\t") : stringset("&"), "obj_dw_garden_hopschef_slash_Step_0_gml_684_0");
 		c_sel(ra);
-		c_spritenext(6755, 0, 0);
+		c_spritenext(6756, 0, 0);
 		c_talk_wait();
 		c_sprite(spr_plat_ralsei_spell);
 		c_addxy(-30, 0);

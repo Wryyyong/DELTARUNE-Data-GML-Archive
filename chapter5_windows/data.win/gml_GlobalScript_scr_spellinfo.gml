@@ -137,10 +137,6 @@ function scr_spellinfo(arg0) {
 			break;
 
 		case 11:
-			spellname = stringsetloc("OKHeal", "scr_spellinfo_slash_scr_spellinfo_gml_152_0_b");
-			spellnameb = stringsetloc("OKHeal", "scr_spellinfo_slash_scr_spellinfo_gml_153_0_b");
-			spelldescb = stringsetloc("OK#healing", "scr_spellinfo_slash_scr_spellinfo_gml_154_0");
-			spelldesc = stringsetloc("It's not the best healing spell, but#it may have its uses.", "scr_spellinfo_slash_scr_spellinfo_gml_155_0_b");
 			spelltarget = 1;
 			spellusable = 0;
 			cost = 212 - round(global.flag[1045] * (2/3));
@@ -193,6 +189,10 @@ function scr_spellinfo(arg0) {
 			if (global.flag[1045] >= 15)
 				cost = 200;
 
+			spellname = stringsetloc("Heal", "scr_spellinfo_slash_scr_spellinfo_gml_161_0");
+			spellnameb = stringsetloc("Heal", "scr_spellinfo_slash_scr_spellinfo_gml_162_0");
+			spelldescb = stringsetloc("Heal#ally", "scr_spellinfo_slash_scr_spellinfo_gml_34_0_c");
+
 			if (global.flag[1569] == 1 || global.flag[852] == 1) {
 				if (global.flag[1045] == 0)
 					cost = 200;
@@ -241,13 +241,9 @@ function scr_spellinfo(arg0) {
 
 				if (global.flag[1045] >= 15)
 					cost = 187.5;
-
-				spellname = stringsetloc("BetterHeal", "scr_spellinfo_slash_scr_spellinfo_gml_169_0");
-				spellnameb = stringsetloc("BetterHeal", "scr_spellinfo_slash_scr_spellinfo_gml_170_0");
-				spelldescb = stringsetloc("Heal#ally", "scr_spellinfo_slash_scr_spellinfo_gml_171_0");
-				spelldesc = stringsetloc("A healing spell that has grown#with practice and confidence.", "scr_spellinfo_slash_scr_spellinfo_gml_172_0");
 			}
 
+			spelldesc = stringsetloc("A healing spell that has grown#with practice and confidence.", "scr_spellinfo_slash_scr_spellinfo_gml_172_0");
 			break;
 
 		case 12:
@@ -256,7 +252,7 @@ function scr_spellinfo(arg0) {
 			spelldescb = stringsetloc("Revive#ally", "scr_spellinfo_slash_scr_spellinfo_gml_211_0");
 			spelldesc = stringsetloc("Revives a DOWNed ally and heals them.#Otherwise, heals a lot of HP.", "scr_spellinfo_slash_scr_spellinfo_gml_212_0");
 			spelltarget = 1;
-			cost = 212;
+			cost = 210;
 			spellusable = 0;
 			break;
 

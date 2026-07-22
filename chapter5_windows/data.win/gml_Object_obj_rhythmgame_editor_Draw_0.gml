@@ -263,12 +263,12 @@ if (song_initialized) {
 		draw_set_color(c_red);
 	}
 
-	var _walk_sprite = 3981;
+	var _walk_sprite = 3982;
 
 	if (instrument == 1)
-		_walk_sprite = 5610;
+		_walk_sprite = 5611;
 	else if (instrument == 2)
-		_walk_sprite = 3416;
+		_walk_sprite = 3417;
 
 	gpu_set_fog(true, c_black, 0, 1);
 	draw_sprite(_walk_sprite, trackpos / notespacing, (camerax() + 640) - 28, lerp((cameray() + 480) - 28, cameray() + 12, trackpos / track_length) - 1);

@@ -6,9 +6,9 @@ surface_init = false;
 kr_step = 0;
 su_step = 0;
 ra_step = 0;
-kr_prints = [7980, 5919, 3747, 3369];
-su_prints = [4657, 6012, 2611, 5203];
-ra_prints = [5981, 5692, 4419, 8173];
+kr_prints = [7981, 5920, 3748, 3370];
+su_prints = [4658, 6013, 2611, 5204];
+ra_prints = [5982, 5693, 4420, 8174];
 printcount = 0;
 b_step = [];
 update = false;
@@ -25,12 +25,17 @@ sand_layer = layer_get_id(sand_layer);
 temp_only = false;
 noprint_zones = [];
 
-if (room == room_dw_fcastle_shinobeetle_encounter || room == room_dw_fcastle_foyer) {
+if (room == room_dw_fcastle_shinobeetle_encounter || room == room_dw_fcastle_foyer || room == room_dw_fcastle_sandtrap || room == room_dw_fcastle_zenlooker) {
 	outline = 11844322;
 	printCol[0] = 10857945;
 	printCol[1] = 9936847;
 	dark[0] = 10134222;
 	dark[1] = 9871049;
+}
+
+if (room == room_dw_fcastle_zenlooker) {
+	printCol[0] = 9082309;
+	printCol[1] = 8555703;
 }
 
 create_print = function(arg0, arg1, arg2, arg3, arg4 = 0, arg5 = false, arg6 = -1) {

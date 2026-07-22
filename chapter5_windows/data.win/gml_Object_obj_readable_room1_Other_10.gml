@@ -1071,6 +1071,15 @@ if (room == room_beach) {
 	msgsetloc(0, "* (Not a good bed.)/%", "obj_readable_room1_slash_Other_10_gml_1324_0_b");
 }
 
+if (room == room_dw_fcastle_flowery) {
+	skip = 1;
+
+	if (extflag == "hairclip") {
+		if (instance_exists(obj_dw_fcastle_flowery_gameover))
+			obj_dw_fcastle_flowery_gameover.show_convo(extflag, read);
+	}
+}
+
 if (skip == 0)
 	mydialoguer = instance_create(0, 0, obj_dialoguer);
 

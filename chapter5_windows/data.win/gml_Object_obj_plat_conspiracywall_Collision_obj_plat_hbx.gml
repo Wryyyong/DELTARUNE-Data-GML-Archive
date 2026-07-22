@@ -23,7 +23,9 @@ while (i < 2) {
 		image_speed = random_range(0.2, 0.25);
 		scr_darksize();
 		timer = 0;
+		scr_plat_make_pauseable(id);
 		swaydirection = (i * 2) - 1;
+		depth = other.depth;
 		hspeed = random_range(-7, -25);
 		vspeed = random_range(-5, 1);
 
@@ -48,11 +50,18 @@ while (i < 2) {
 	i += 0.25;
 }
 
-with (instance_create(x, y, obj_marker)) {
+with (instance_create(x, y, obj_marker_fancy)) {
 	scr_spritematch(other);
-	scr_delay_var("image_speed", 0, 16);
+	scr_plat_make_pauseable(id);
 	image_speed = 0.25;
+	depth = other.depth;
 	image_index = 1;
+
+	step_func = function() {
+		if (image_index >= 5)
+			image_speed = 0;
+	};
+
 	scr_lerpvar("image_alpha", 2, 0, 60);
 	scr_doom(self, 60);
 }

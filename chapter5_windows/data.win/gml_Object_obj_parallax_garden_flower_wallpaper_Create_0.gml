@@ -1,1 +1,1 @@
-lay1 = scr_parallax_background_distance_vtile(3282, use_alt_colour, 0, 0, 0.5, 16043000, 70);
+lay1 = scr_parallax_background_distance_vtile(3283, use_alt_colour, 0, 0, 0.5, 16043000, 70);

@@ -196,7 +196,7 @@ if (con == 18.2 && customcon == 1 && !i_ex(obj_writer)) {
 	c_var_instance(id, "darkencon", 1);
 	c_wait(20);
 	c_snd_play(snd_wallclaw);
-	c_var_instance(jackenstein, "current_eyes_sprite", 824);
+	c_var_instance(jackenstein, "current_eyes_sprite", 825);
 
 	if (global.tempflag[98] == 0) {
 		c_var_lerp_instance(jackenstein, "eyes_alpha", 0, 1, 30);
@@ -687,7 +687,7 @@ if (con == 50 && !d_ex() && customcon == 1) {
 	c_var_instance(gerson_npc, "current_state", 1);
 	c_var_lerp_to_instance(gerson_npc, "x", 1040 + rmx, 15);
 	c_delaycmd4(16, "var", gerson_npc, "current_state", 0);
-	c_delaycmd4(17, "var", gerson_npc, "current_sprite_index", 80);
+	c_delaycmd4(17, "var", gerson_npc, "current_sprite_index", 81);
 	c_wait(15);
 	c_sel(su);
 	c_autowalk(1);

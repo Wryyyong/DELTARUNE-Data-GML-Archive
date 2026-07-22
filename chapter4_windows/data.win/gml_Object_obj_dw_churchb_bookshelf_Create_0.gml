@@ -18,10 +18,10 @@ npc = -4;
 var spritesArray = layer_get_all_elements("DEBUG_ASSETS");
 
 for (var i = 0; i < array_length(spritesArray); i++) {
-	if (layer_sprite_get_sprite(spritesArray[i]) == 1022)
+	if (layer_sprite_get_sprite(spritesArray[i]) == 1023)
 		npc = scr_makenpc_fromasset(spritesArray[i]);
 
-	if (layer_sprite_get_sprite(spritesArray[i]) == 1615)
+	if (layer_sprite_get_sprite(spritesArray[i]) == 1616)
 		npc2 = scr_makenpc_fromasset(spritesArray[i]);
 }
 

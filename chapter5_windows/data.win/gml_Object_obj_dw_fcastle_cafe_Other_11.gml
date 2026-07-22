@@ -158,6 +158,7 @@ with (netskie.inst) {
 			blush.image_xscale = 2;
 			blush.image_yscale = 2;
 			blush.image_alpha = 3;
+			blush.depth = 94379;
 		}
 
 		var d = d_make();
@@ -201,6 +202,7 @@ with (netskie.inst) {
 				scr_doom(id, 7);
 			}
 
+			puff_marker.depth = 94379;
 			marker.visible = 0;
 			scr_delay_var("npc_con", 5, 60);
 		}
@@ -216,6 +218,7 @@ with (netskie.inst) {
 				scr_doom(id, 7);
 			}
 
+			puff_marker.depth = 94379;
 			marker.sprite_index = spr_tree_fox_idle;
 			marker.visible = 1;
 		}

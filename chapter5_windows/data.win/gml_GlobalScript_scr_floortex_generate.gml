@@ -83,15 +83,15 @@ function scr_floortex_initialize() {
 			_yorigin = 40;
 			break;
 
-		case 8002:
+		case 8003:
 			_yorigin = _sprite_height - 40;
 			break;
 
-		case 5754:
+		case 5755:
 			_yorigin = 0;
 			break;
 
-		case 5056:
+		case 5057:
 			_yorigin = _sprite_height;
 			break;
 	}
@@ -386,15 +386,15 @@ function scr_floortex_generate() {
 			_yorigin = 40;
 			break;
 
-		case 8002:
+		case 8003:
 			_yorigin = _sprite_height - 40;
 			break;
 
-		case 5754:
+		case 5755:
 			_yorigin = 0;
 			break;
 
-		case 5056:
+		case 5057:
 			_yorigin = _sprite_height;
 			break;
 	}

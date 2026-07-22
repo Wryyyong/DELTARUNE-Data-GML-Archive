@@ -43,7 +43,7 @@ if (scr_flag_get(1324) == 1) {
 	berdly_sprite_up = (scr_flag_get(457) == 1) ? 398 : 777;
 	berdly_sprite_left = (scr_flag_get(457) == 1) ? 396 : 60;
 	berdly_sprite_right = (scr_flag_get(457) == 1) ? 397 : 2129;
-	berdly_sprite_down = (scr_flag_get(457) == 1) ? 390 : 5085;
+	berdly_sprite_down = (scr_flag_get(457) == 1) ? 390 : 5086;
 	jockington_npc = -4;
 	catty_dad_npc = instance_create(574, 64, obj_npc_room);
 

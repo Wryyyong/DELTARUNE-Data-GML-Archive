@@ -1,4 +1,23 @@
+if (caterpillarmove) {
+	with (obj_caterpillarchara) {
+		if (name == "susie")
+			setxy(obj_mainchara.x - 6, obj_mainchara.y - 16);
+
+		if (name == "ralsei")
+			setxy(obj_mainchara.x - 2, obj_mainchara.y - 12);
+
+		for (var i = 0; i < 75; i++) {
+			remx[i] = parent.x;
+			remy[i] = parent.y;
+			facing[i] = global.facing;
+		}
+	}
+
+	caterpillarmove = false;
+}
+
 if (obj_mainchara.x > 650 && con == -1) {
+	scr_tempsave();
 	con = 1;
 	global.interact = 1;
 	global.facing = 1;

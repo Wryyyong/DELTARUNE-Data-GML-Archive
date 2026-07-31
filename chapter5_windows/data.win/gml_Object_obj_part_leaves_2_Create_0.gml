@@ -2,7 +2,7 @@ depth = 1000500;
 ps = part_system_create();
 ptleaves = [];
 part_system_automatic_draw(ps, false);
-var sprites = [4969, 6986, 586];
+var sprites = [4980, 6998, 586];
 pemitter = part_emitter_create(ps);
 part_emitter_region(ps, pemitter, -50, room_width + 100, -20, -20, 0, 0);
 

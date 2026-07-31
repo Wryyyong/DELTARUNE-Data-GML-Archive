@@ -52,7 +52,7 @@ sort_reflectable_objects = function(arg0) {
 	}
 };
 
-reflectable_objects = [1198, 1660, 1389, 775, 1559, 512, 171, 373, 954, 1611, 1058, 309, 152];
+reflectable_objects = [1200, 1662, 1391, 777, 1561, 513, 172, 374, 956, 1613, 1060, 310, 153];
 shadow_falloff = 160;
 depth = 20000;
 u_uvs = shader_get_uniform(shd_castlereflect, "uvs");

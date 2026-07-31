@@ -9,7 +9,9 @@ if (con == 1) {
 	with (nise_kknpc)
 		scr_depth();
 
-	instance_deactivate_object(kknpc);
+	with (kknpc)
+		instance_destroy();
+
 	fadeout = instance_create(0, 0, obj_fadeout);
 	fadeout.depth = 100;
 }
@@ -56,5 +58,6 @@ if (con == 7 && !d_ex()) {
 	with (nise_kknpc)
 		instance_destroy();
 
-	instance_activate_object(kknpc);
+	kknpc = instance_create(355, 113, obj_npc_room_animated);
+	kknpc.sprite_index = spr_npc_kk;
 }

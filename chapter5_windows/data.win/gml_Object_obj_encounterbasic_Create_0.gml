@@ -38,13 +38,13 @@ with (obj_caterpillarchara) {
 	y -= sprite_yoffset;
 }
 
-var target = 1198;
+var target = 1200;
 
 if (i_ex(obj_plat_player))
-	target = 910;
+	target = 912;
 
 if (i_ex(obj_climb_kris))
-	target = 1164;
+	target = 1166;
 
 count = 0;
 c[0] = scr_dark_marker(target.x, target.y, spr_kris_sword_jump_down);

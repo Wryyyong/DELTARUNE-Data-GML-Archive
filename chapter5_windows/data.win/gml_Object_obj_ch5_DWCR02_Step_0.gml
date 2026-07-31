@@ -12,16 +12,16 @@ if (init == 0) {
 	init = 1;
 
 	with (obj_castlereflect_manager) {
-		add_sprite_offset(5516, 8, 0);
-		add_sprite_offset(6925, 8, 0);
-		add_sprite_offset(1183, 8, 0);
-		add_sprite_offset(3071, 8, 0);
-		add_sprite_offset(4208, 2, -2);
-		add_sprite_offset(1704, 8, -2);
-		add_sprite_offset(8468, -14, 0);
-		add_sprite_offset(3604, 8, 0);
-		add_sprite_offset(8233, 8, 0);
-		add_sprite_offset(7621, 2, 0);
+		add_sprite_offset(5528, 8, 0);
+		add_sprite_offset(6937, 8, 0);
+		add_sprite_offset(1184, 8, 0);
+		add_sprite_offset(3076, 8, 0);
+		add_sprite_offset(4218, 2, -2);
+		add_sprite_offset(1706, 8, -2);
+		add_sprite_offset(8483, -14, 0);
+		add_sprite_offset(3610, 8, 0);
+		add_sprite_offset(8248, 8, 0);
+		add_sprite_offset(7635, 2, 0);
 	}
 }
 
@@ -138,7 +138,7 @@ if (con == 1) {
 	c_setxy((sumarker[0] - 60) + 80, sumarker[1]);
 	c_facing("r");
 	c_sel(og);
-	c_sel_spriteimage(og, 7621, 0);
+	c_sel_spriteimage(og, 7635, 0);
 	c_autofacing(false);
 	c_wait(40);
 	c_customfunc(function(arg0) {
@@ -166,7 +166,7 @@ if (con == 1) {
 	c_mus("free_all");
 	c_wait(15);
 	c_msgside("top");
-	c_sel_spriteimage(og, 6676, 0);
+	c_sel_spriteimage(og, 6688, 0);
 	c_walkdirect(orange_actor.x, orange_actor.y + 40, 60);
 	c_mus2("initloop", "meeting_flower_orange_highpitch.ogg");
 	c_speaker("orange");
@@ -220,12 +220,12 @@ if (con == 1) {
 	c_image_speed(0.25);
 	c_speaker("orange");
 	c_msgsetsubloc(0, "~1* I'M!!!!!!!!!^1!~2ORANGE!!!!!!!!!!/", (global.lang == "ja") ? "\\m2\t\t\t" : "\\m2\t\t", (global.lang == "ja") ? "&\t\t\t\t" : "&\t\t", "obj_ch5_DWCR02_slash_Step_0_gml_412_0");
-	c_spritenext(3604, 0, 0.25);
+	c_spritenext(3610, 0, 0.25);
 	c_msgnextsubloc("~1* THE WORLD'S STRONGEST~2HUMAN!!!/", (global.lang == "ja") ? "\\m2\t\t\t" : "\\m2\t\t", (global.lang == "ja") ? "&\t\t\t\t" : "&\t\t", "obj_ch5_DWCR02_slash_Step_0_gml_414_0");
-	c_spritenext(1183, 0, 0.25);
+	c_spritenext(1184, 0, 0.25);
 	c_facenext("susie", "6");
 	c_msgnextloc("\\E6* Human?/", "obj_ch5_DWCR02_slash_Step_0_gml_416_0");
-	c_spritenext(1183, 0, 0);
+	c_spritenext(1184, 0, 0);
 	c_facenext("orange", 0);
 	c_msgnextsubloc("~1* Yeah^1, LOOK!/%", (global.lang == "ja") ? "\\m2\t\t\t" : "\\m2\t\t", (global.lang == "ja") ? "&\t\t\t\t" : "&\t\t", "obj_ch5_DWCR02_slash_Step_0_gml_418_0");
 	c_spritenext(309, 0, 0.4);
@@ -287,10 +287,10 @@ if (con == 1) {
 	c_speaker("orange");
 	c_msgsetsubloc(0, "~1* Wh..^1. WHAT ARE YOU~2LAUGHING AT^1, CHIBI!?/", (global.lang == "ja") ? "\\m2\t\t\t" : "\\m2\t\t", (global.lang == "ja") ? "&\t\t\t\t" : "&\t\t", "obj_ch5_DWCR02_slash_Step_0_gml_505_0");
 	c_facenext("ralsei", "H");
-	c_spritenext(3604, 0, 0);
+	c_spritenext(3610, 0, 0);
 	c_msgnextloc("\\EH* Hehahah^1! Why^1, she's just a cute little mouse!/", "obj_ch5_DWCR02_slash_Step_0_gml_507_0");
 	c_msgnextloc("\\E2* Humans don't HAVE tails^1, right^1, Susie?/%", "obj_ch5_DWCR02_slash_Step_0_gml_508_0");
-	c_sel_spritenext(su, 2748);
+	c_sel_spritenext(su, 2750);
 	c_talkwait();
 	c_var_instance(orange_actor, "jumpfinished", true);
 	c_sel(og);
@@ -312,14 +312,14 @@ if (con == 1) {
 	c_speaker("orange");
 	c_msgsetsubloc(0, "~1* You're LYING!!^1! Just like~2SETH!!!/", (global.lang == "ja") ? "\\m2\t\t\t" : "\\m2\t\t", (global.lang == "ja") ? "&\t\t\t\t" : "&\t\t", "obj_ch5_DWCR02_slash_Step_0_gml_528_0");
 	c_msgnextsubloc("~1* You're just jealous you don't~2have a HAT to hide your~2STUPID FACE!!!/", (global.lang == "ja") ? "\\m2\t\t\t" : "\\m2\t\t", (global.lang == "ja") ? "&\t\t\t\t" : "&\t\t", "obj_ch5_DWCR02_slash_Step_0_gml_529_0");
-	c_sel_spritenext(ra, 7052);
+	c_sel_spritenext(ra, 7064);
 	c_facenext("ralsei", "l");
 	c_msgnextloc("\\El* Hey.../", "obj_ch5_DWCR02_slash_Step_0_gml_532_0");
 	c_facenext("orange", 0);
 	c_msgnextsubloc("~1* I AM human^1! I'm brave^1, hairy^1,~2and YOUR DAD LOVES ME!/", (global.lang == "ja") ? "\\m2\t\t\t" : "\\m2\t\t", (global.lang == "ja") ? "&\t\t\t\t" : "&\t\t", "obj_ch5_DWCR02_slash_Step_0_gml_534_0");
-	c_sel_spritenext(og, 1183);
+	c_sel_spritenext(og, 1184);
 	c_msgnextsubloc("~1* You got a problem with~2that.../", (global.lang == "ja") ? "\\m2\t\t\t" : "\\m2\t\t", (global.lang == "ja") ? "&\t\t\t\t" : "&\t\t", "obj_ch5_DWCR02_slash_Step_0_gml_539_0");
-	c_spritenext(2497);
+	c_spritenext(2499);
 	c_msgvar_add("y", 4);
 	c_msgnextsubloc("~1* TALK TO MY FISTS!!!/%", (global.lang == "ja") ? "\\m2\t\t\t" : "\\m2\t\t", (global.lang == "ja") ? "&\t\t\t\t" : "&\t\t", "obj_ch5_DWCR02_slash_Step_0_gml_540_0");
 	c_msgvar_instance(fist_left, "visible", true);
@@ -446,7 +446,7 @@ if (con == 4) {
 	c_var_instance(punchfx, "visible", true);
 	c_var_instance(punchfx, "image_speed", 0.6);
 	c_var_instance(orange_center, "visible", false);
-	c_sel_spriteimage(og, 5864, 0, 0.25);
+	c_sel_spriteimage(og, 5876, 0, 0.25);
 	c_autodepth(false);
 	c_depth(ra_actor.depth - 300);
 	c_visible(true);
@@ -500,7 +500,7 @@ if (con == 4) {
 	c_imagespeed(0);
 	c_wait(60);
 	c_mus2("volume", 1, 20);
-	c_sel_sprite(su, 6348);
+	c_sel_sprite(su, 6360);
 	c_sel_facing(kr, "l");
 	c_sel(ra);
 	c_autowalk(true);
@@ -512,16 +512,16 @@ if (con == 4) {
 	c_wait(30);
 	c_sel(og);
 	c_visible(false);
-	c_sel_spriteimage(ra, 8468, 0, 0.25, 0);
+	c_sel_spriteimage(ra, 8483, 0, 0.25, 0);
 	c_var_instance(orange_center, "visible", false);
 	c_speaker("ralsei");
 	c_msgsetloc(0, "\\EG* Good job^1, that really hurt!/%", "obj_ch5_DWCR02_slash_Step_0_gml_798_0");
 	c_talk_wait();
-	c_sel_sprite(su, 5694);
+	c_sel_sprite(su, 5706);
 	c_speaker("susie");
 	c_msgsetloc(0, "\\EN* Hey^1, uhh..^1. y'know^1, if you keep practicing.../%", "obj_ch5_DWCR02_slash_Step_0_gml_805_0");
 	c_talk_wait();
-	c_sel_spriteimage(ra, 5246, 0, 0);
+	c_sel_spriteimage(ra, 5258, 0, 0);
 	c_sel(og);
 	c_autowalk(true);
 	c_autofacing(false);
@@ -559,7 +559,7 @@ if (con == 4) {
 	c_speaker("orange");
 	c_msgsetsubloc(0, "~1* STOP TREATING ME LIKE A~2LITTLE CHIBI!!^1!~2YOU BULLIES!!!/", (global.lang == "ja") ? "\\m2\t\t\t" : "\\m2\t\t", (global.lang == "ja") ? "&\t\t\t\t" : "&\t\t", "obj_ch5_DWCR02_slash_Step_0_gml_845_0");
 	c_msgnextsubloc("~1* I..^1. I can deal more than~20 damage!!!/%", (global.lang == "ja") ? "\\m2\t\t\t" : "\\m2\t\t", (global.lang == "ja") ? "&\t\t\t\t" : "&\t\t", "obj_ch5_DWCR02_slash_Step_0_gml_846_0");
-	c_spritenext(6676);
+	c_spritenext(6688);
 	c_talk_wait();
 	c_wait(15);
 	c_sprite(spr_orange_mad_r);
@@ -592,7 +592,7 @@ if (con == 4) {
 	c_speaker("susie");
 	c_msgsetloc(0, "\\ED* .../", "obj_ch5_DWCR02_slash_Step_0_gml_891_0");
 	c_msgnextloc("\\E0* Hey^1, Ralsei?/", "obj_ch5_DWCR02_slash_Step_0_gml_892_0");
-	c_sel_spritenext(su, 8098);
+	c_sel_spritenext(su, 8113);
 	c_facenext("ralsei", "I");
 	c_msgnextloc("\\EI* ..^1. what^1, Susie?/%", "obj_ch5_DWCR02_slash_Step_0_gml_895_0");
 	c_talk_wait();
@@ -607,7 +607,7 @@ if (con == 4) {
 		global.facing = 0;
 	});
 	c_actortocaterpillar();
-	c_panobj(1198, 30);
+	c_panobj(1200, 30);
 	c_wait(30);
 	c_pannable(false);
 	c_sel_facing(kr, "d");

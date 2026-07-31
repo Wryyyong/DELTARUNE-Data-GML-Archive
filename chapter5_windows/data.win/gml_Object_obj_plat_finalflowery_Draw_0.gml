@@ -25,15 +25,15 @@ if (final_jarona_ghost_state > 0) {
 
 	if (final_jarona_ghost_state > 1) {
 		jarlerp = clamp01(final_jarona_ghost_state - 1);
-		draw_ghost(3976, 6968, ((xxx + 36) - (10 * jarlerp)) + ghost_green_offset, yyy - 6, 7864183, jarlerp, _col);
+		draw_ghost(3985, 6980, ((xxx + 36) - (10 * jarlerp)) + ghost_green_offset, yyy - 6, 7864183, jarlerp, _col);
 	}
 
 	jarlerp = clamp01(final_jarona_ghost_state);
-	draw_ghost(2515, 7410, ((xxx + 4) - (10 * jarlerp)) + ghost_aqua_offset, yyy + 12, 16777079, jarlerp, _col);
+	draw_ghost(2517, 7424, ((xxx + 4) - (10 * jarlerp)) + ghost_aqua_offset, yyy + 12, 16777079, jarlerp, _col);
 
 	if (final_jarona_ghost_state > 2) {
 		jarlerp = clamp01(final_jarona_ghost_state - 2);
-		draw_ghost(1494, 996, ((xxx + 92) - (10 * jarlerp)) + ghost_yellow_offset, yyy + 20, 7864319, jarlerp, _col);
+		draw_ghost(1496, 997, ((xxx + 92) - (10 * jarlerp)) + ghost_yellow_offset, yyy + 20, 7864319, jarlerp, _col);
 	}
 }
 
@@ -52,15 +52,15 @@ if (final_jarona_ghost_state > 0) {
 
 	if (final_jarona_ghost_state > 2) {
 		jarlerp = clamp01(final_jarona_ghost_state - 2);
-		draw_ghost(6154, 2125, ((xxx + 152) - (10 * jarlerp)) + ghost_blue_offset, yyy + 20, 16742263, jarlerp, _col);
+		draw_ghost(6166, 2127, ((xxx + 152) - (10 * jarlerp)) + ghost_blue_offset, yyy + 20, 16742263, jarlerp, _col);
 	}
 
 	jarlerp = clamp01(final_jarona_ghost_state);
-	draw_ghost(7780, 4121, ((xxx + 80) - (10 * jarlerp)) + ghost_seth_offset, yyy + 52, 16742399, jarlerp, _col);
+	draw_ghost(7794, 4131, ((xxx + 80) - (10 * jarlerp)) + ghost_seth_offset, yyy + 52, 16742399, jarlerp, _col);
 
 	if (final_jarona_ghost_state > 1) {
 		jarlerp = clamp01(final_jarona_ghost_state - 1);
-		draw_ghost(2981, 1877, ((xxx + 56) - (10 * jarlerp)) + ghost_orange_offset, yyy + 86, 7829503, jarlerp, _col);
+		draw_ghost(2985, 1879, ((xxx + 56) - (10 * jarlerp)) + ghost_orange_offset, yyy + 86, 7829503, jarlerp, _col);
 	}
 }
 

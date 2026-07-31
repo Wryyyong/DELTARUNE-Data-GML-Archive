@@ -494,7 +494,7 @@ if (con == 100) {
 
 		with (obj_dw_fcastle_orange_gauntlet) {
 			with (npc_orange) {
-				force_animation(2009);
+				force_animation(2011);
 				image_speed = 0;
 				sprite_image_index = 0;
 			}
@@ -582,7 +582,7 @@ if (con == 100) {
 	if (contimer == 46) {
 		with (obj_dw_fcastle_orange_gauntlet) {
 			with (npc_orange)
-				force_animation(7966);
+				force_animation(7981);
 		}
 
 		con = 112;
@@ -696,7 +696,7 @@ if (con == 100) {
 
 		with (obj_dw_fcastle_orange_gauntlet) {
 			with (npc_orange) {
-				force_animation(5723);
+				force_animation(5735);
 				vspeed = -16;
 			}
 		}
@@ -710,7 +710,7 @@ if (con == 100) {
 	if (contimer == 25) {
 		with (obj_dw_fcastle_orange_gauntlet) {
 			with (npc_orange)
-				force_animation(7966);
+				force_animation(7981);
 		}
 
 		scr_shakeobj();
@@ -859,7 +859,7 @@ if (con == 100) {
 
 	with (obj_dw_fcastle_orange_gauntlet) {
 		with (npc_orange)
-			force_animation(7621);
+			force_animation(7635);
 	}
 
 	event_user(9);

@@ -21,7 +21,7 @@ if (transition_time == 0) {
 
 		if (_fall) {
 		} else {
-			camera_set_view_target(view_camera[0], 1675);
+			camera_set_view_target(view_camera[0], 1677);
 		}
 
 		with (obj_platswap_prop) {
@@ -54,7 +54,7 @@ if (transition_time == 0) {
 		var _target = prop_player;
 
 		if (!instance_exists(_target))
-			_target = 1198;
+			_target = 1200;
 
 		var sc = sound_cooldown;
 
@@ -104,8 +104,8 @@ if (transition_time == 0) {
 		}
 
 		instance_destroy(_target);
-		camera_set_view_target(view_camera[0], 221);
-		obj_plat_camera.target = 910;
+		camera_set_view_target(view_camera[0], 222);
+		obj_plat_camera.target = 912;
 		camera_set_view_border(view_camera[0], 640, 480);
 	}
 }

@@ -16,5 +16,5 @@ if (global.chapter != 2 || global.plot >= 211 || global.plot < 205) {
 	}
 
 	audio_sound_gain(global.currentsong[1], 0.5, 0);
-	instance_deactivate_object(obj_doorB);
+	instance_destroy(obj_doorB);
 }

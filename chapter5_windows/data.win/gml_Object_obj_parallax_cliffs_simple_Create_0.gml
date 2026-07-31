@@ -11,17 +11,17 @@ add_layer = function(arg0, arg1, arg2, arg3) {
 };
 
 var _focal = -26;
-add_layer(6623, 0, 240, 0.04);
-add_layer(5766, 0, -40, 0.08);
-add_layer(5536, 0, _focal + 216, 0);
-add_layer(8305, 0, _focal + 232, 0.02);
-add_layer(5771, 0, _focal + 240, 0.03);
-add_layer(6372, 0, _focal + 250, 0.045);
-add_layer(4164, 0, _focal + 260, 0.065);
-add_layer(3177, 0, _focal + 280, 0.09);
-add_layer(1600, 0, _focal + 300, 0.12);
-add_layer(5493, 0, _focal + 330, 0.18);
-add_layer(987, 0, _focal + 370, 0.23);
+add_layer(6635, 0, 240, 0.04);
+add_layer(5778, 0, -40, 0.08);
+add_layer(5548, 0, _focal + 216, 0);
+add_layer(8320, 0, _focal + 232, 0.02);
+add_layer(5783, 0, _focal + 240, 0.03);
+add_layer(6384, 0, _focal + 250, 0.045);
+add_layer(4174, 0, _focal + 260, 0.065);
+add_layer(3182, 0, _focal + 280, 0.09);
+add_layer(1602, 0, _focal + 300, 0.12);
+add_layer(5505, 0, _focal + 330, 0.18);
+add_layer(988, 0, _focal + 370, 0.23);
 moving_layers = instance_create_depth(0, 0, depth - 1, obj_parallax_cliffs_moving_layers);
 moving_layers.daddy = id;
 lay_sun = instance_create_depth(320, 280, depth - 2, obj_parallax_cliffs_sunlayer);

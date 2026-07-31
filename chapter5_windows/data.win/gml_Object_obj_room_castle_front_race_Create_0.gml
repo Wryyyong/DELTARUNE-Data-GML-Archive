@@ -1,10 +1,10 @@
 var names = ["mauswheel", "winglade", "poppup"];
-var sprites = [294, 6766, 5699];
+var sprites = [294, 6778, 5711];
 var speed_range = [new Vector2(6, 11), new Vector2(5, 9), new Vector2(3, 7)];
 
 if (scr_flag_get(462) < 3 && scr_flag_get(465) == 1) {
 	array_insert(names, 2, "car");
-	array_insert(sprites, 2, 5597);
+	array_insert(sprites, 2, 5609);
 	array_insert(speed_range, 2, new Vector2(4, 13));
 }
 
@@ -13,6 +13,7 @@ bg.depth = 989990;
 con = -1;
 _racers = [];
 _winner = -4;
+_pippins_marker = -4;
 
 for (var i = 0; i < array_length(sprites); i += 1) {
 	var racer = instance_create(560, 500, obj_room_castle_front_racer);
@@ -199,7 +200,7 @@ show_convo = function(arg0, arg1 = 0) {
 			var volume = 0.5;
 
 			if (_shadowmen_state == "sad") {
-				sound = 715;
+				sound = 716;
 				pitch = 0.5;
 				volume = 0.7;
 			} else if (_shadowmen_state == "happy") {

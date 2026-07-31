@@ -39,9 +39,9 @@ if (mode == 1) {
 			draw_sprite_ext(spr, image_index, x, y, image_xscale, image_yscale, 0, c_white, 1);
 
 			if (!nopress)
-				spr = (other.facing == 1) ? 665 : 3244;
+				spr = (other.facing == 1) ? 665 : 3250;
 			else
-				spr = (other.facing == 1) ? 3219 : 3237;
+				spr = (other.facing == 1) ? 3225 : 3243;
 
 			draw_sprite_ext(spr, image_index, x, y, image_xscale, image_yscale, 0, c_white, battlealpha);
 		}

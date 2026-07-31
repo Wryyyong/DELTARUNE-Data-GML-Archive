@@ -9,7 +9,7 @@ active = false;
 alphamod = 0;
 scr_lerpvar("alphamod", 0, 3, 20);
 alarm[0] = 30;
-scr_bullet_inherit_from(id, 820, -1, 2);
+scr_bullet_inherit_from(id, 822, -1, 2);
 damage = 109;
 
 if (global.encounterno == 220) {

@@ -46,8 +46,8 @@ if (init == 0) {
 
 					with (obj_castlereflect_manager) {
 						add_reflection(t);
-						substitute_sprite(2142, 1487);
-						add_sprite_offset(2142, 2, 0);
+						substitute_sprite(2144, 1489);
+						add_sprite_offset(2144, 2, 0);
 					}
 
 					instance_destroy(arg0.marker);
@@ -63,8 +63,8 @@ if (init == 0) {
 		with (instance_create(foxloc.x - 24, foxloc.y - 10, obj_treasure_room)) {
 			with (obj_castlereflect_manager) {
 				add_reflection(other.id);
-				substitute_sprite(2142, 1487);
-				add_sprite_offset(2142, 2, 0);
+				substitute_sprite(2144, 1489);
+				add_sprite_offset(2144, 2, 0);
 			}
 		}
 	}
@@ -95,7 +95,7 @@ if (init == 0) {
 		with (hiding_fox) {
 			with (obj_castlereflect_manager) {
 				add_reflection(other);
-				add_sprite_offset(2859, 14, 0);
+				add_sprite_offset(2861, 14, 0);
 			}
 
 			sprite_index = spr_dw_garden_fox_idle;
@@ -145,7 +145,7 @@ if (init == 0) {
 
 		with (obj_castlereflect_manager) {
 			add_reflection(other.npc_rudinn.marker);
-			add_sprite_offset(6097, -2, 0);
+			add_sprite_offset(6109, -2, 0);
 		}
 	}
 
@@ -272,14 +272,14 @@ if (init == 0) {
 	}
 
 	with (obj_castlereflect_manager) {
-		add_reflection(539);
-		add_sprite_offset(1470, 14, 0);
-		add_sprite_offset(5580, 14, 0);
+		add_reflection(540);
+		add_sprite_offset(1472, 14, 0);
+		add_sprite_offset(5592, 14, 0);
 		add_sprite_offset(21, 29, 0);
-		add_sprite_offset(3421, 16, -12);
-		add_sprite_offset(4418, 10, 0);
-		add_sprite_offset(4249, 20, 0);
-		substitute_sprite(3421, 1052);
+		add_sprite_offset(3427, 16, -12);
+		add_sprite_offset(4428, 10, 0);
+		add_sprite_offset(4259, 20, 0);
+		substitute_sprite(3427, 1053);
 	}
 }
 
@@ -327,7 +327,7 @@ if (encountercon == 2) {
 						sprite_index = spr_dw_garden_fox_held;
 						var jtp = scr_jump_to_point(arg0[1], arg0[2], 12, 15, false);
 						jtp.customdepth = true;
-						scr_delay_var("sprite_index", 2859, 15);
+						scr_delay_var("sprite_index", 2861, 15);
 					}
 				}, wait, [self, arg0[0], arg0[1] + yy]);
 				wait += 8;
@@ -459,6 +459,8 @@ if ((obj_mainchara.holding_item != -4 && scr_trigcheck("depositfox")) || falling
 		y = targety;
 		ystart = y;
 		other.foxes_counted++;
+		pickup_cooldown = 1000;
+		scr_delay_var("x", targetx, 1);
 		snd_play(snd_wing);
 		var room_solved = scr_get_bitmask_value(global.flag[other.PROGRESS_FLAG], other._AQUA_BEATEN_BIT, 1, 1);
 
@@ -472,8 +474,10 @@ if ((obj_mainchara.holding_item != -4 && scr_trigcheck("depositfox")) || falling
 		} else {
 			y = 100000;
 			ystart = y;
+			targety = y;
 		}
 
+		scr_delay_var("y", targety, 1);
 		global.flag[other.PROGRESS_FLAG] = scr_set_bitmask_value(global.flag[other.PROGRESS_FLAG], fox_index, 1, 1);
 		other.collect_fox();
 		move_pattern = 4;
@@ -748,7 +752,7 @@ if (yellow_con == 1) {
 		snd_play(snd_wing);
 
 		with (npc_shadowguy) {
-			scr_delay_var("sprite_index", 8076, restoretime - closetime);
+			scr_delay_var("sprite_index", 8091, restoretime - closetime);
 			scr_delay_var("image_index", 0, restoretime - closetime);
 		}
 	}
@@ -775,7 +779,7 @@ if (scr_trigcheck("no_reset_tera"))
 	reset_tera_skip_bit = false;
 
 if (!door_is_open && room == room_dw_fcastle_foxhunt_terakota) {
-	if (!scr_trigcheck_ext("door_blocked", 1611)) {
+	if (!scr_trigcheck_ext("door_blocked", 1613)) {
 		door_is_open = true;
 		snd_play(snd_locker);
 		scr_shakescreen();

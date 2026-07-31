@@ -13,7 +13,7 @@ makebutterflyappear = function(arg0 = 30) {
 		instance_destroy();
 
 	var cam = scr_getcam();
-	butterflyappear = scr_marker_ext((cam.x + 120) - 116, cam.y + 120 + 224, 2417, 1, 1, 0, 0, undefined, -5, undefined, undefined, undefined, true);
+	butterflyappear = scr_marker_ext((cam.x + 120) - 116, cam.y + 120 + 224, 2419, 1, 1, 0, 0, undefined, -5, undefined, undefined, undefined, true);
 
 	with (butterflyappear) {
 		timer = 0;

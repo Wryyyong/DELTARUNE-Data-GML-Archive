@@ -653,16 +653,32 @@ switch (mode) {
 
 						case 4:
 							if (shots <= 0) {
-								if (ds_list_find_value(list_bomb, 0) == 3)
+								if (ds_list_find_value(list_bomb, 0) == 3) {
+									if (global.flag[1914] == 2) {
+										if (image_index < 4.03) {
+											snd_play(snd_spellcast, 0.25, 0.5);
+											snd_play(snd_spellcast, 0.25, 1/3);
+										}
+
+										if (image_index < 4.33) {
+											repeat (3)
+												instance_create_depth(x, y - 100, depth - 1, obj_pinkchargeball);
+										}
+									}
+
 									image_index += 0.03;
-								else if (ammo_b >= 1)
-									image_index += 0.04;
-								else if (pattern_repeat <= 0)
+								} else if (ammo_b >= 1) {
+									if (global.flag[1914] == 2)
+										image_index += 0.06;
+									else
+										image_index += 0.04;
+								} else if (pattern_repeat <= 0) {
 									image_index += 0.167;
-								else if (pattern_repeat <= 3)
+								} else if (pattern_repeat <= 3) {
 									image_index += 0.2;
-								else
+								} else {
 									image_index += 0.25;
+								}
 							} else {
 								image_index += 1;
 							}
@@ -845,8 +861,19 @@ switch (mode) {
 							mode = 1;
 							active = 1;
 							friendlyfire = true;
+
+							if (global.flag[1914] == 2) {
+								snd_play(snd_weaponpull);
+								flashbang = 1;
+								bling = 18;
+								bling_dir = random(1);
+								scale_multiplier = 1.85;
+								image_xscale *= scale_multiplier;
+								image_yscale *= scale_multiplier;
+							}
+
 							x = other.x - 4;
-							y = other.y - 136;
+							y = other.y - 4 - (132 * ((1 + scale_multiplier) / 2));
 						}
 
 						image_index = 4.999;
@@ -1048,10 +1075,15 @@ switch (mode) {
 
 					if (pattern_time >= 20) {
 						var _endspeed = 1;
+						var _bomb_scale = 1;
 
 						with (obj_fusebomb_big) {
-							if (mode == 1 && fuse_time <= 25)
-								_endspeed = clamp(((fuse_time / 25) * 2) - 1, 0, 1);
+							if (mode == 1) {
+								_bomb_scale = scale_multiplier;
+
+								if (fuse_time <= 25)
+									_endspeed = clamp(((fuse_time / 25) * 2) - 1, 0, 1);
+							}
 						}
 
 						var _pattime = pattern_time - 20;
@@ -1066,7 +1098,7 @@ switch (mode) {
 
 						if (instance_exists(obj_growtangle)) {
 							var _dx = scr_get_box(4) + 198 + lengthdir_x(6, (wave_angle * 8) % 360);
-							var _dy = scr_get_box(5) + 34 + lengthdir_y(96, wave_angle) + _pattime;
+							var _dy = scr_get_box(5) + 34 + lengthdir_y(96, wave_angle) + _pattime + (136 * ((_bomb_scale - 1) / 2));
 							var _ratio = clamp(_pattime / 30, 0, 1) * 0.5;
 							x = (x * (1 - _ratio)) + (_dx * _ratio);
 							y = (y * (1 - _ratio)) + (_dy * _ratio);

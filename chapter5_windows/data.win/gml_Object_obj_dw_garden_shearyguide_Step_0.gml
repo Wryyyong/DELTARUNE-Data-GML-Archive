@@ -316,7 +316,7 @@ if (cutscenecon == 4 && waitforbattle > 0) {
 		cutscene_master = scr_cutscene_make();
 		c_pannable(1);
 		c_wait(10);
-		c_panobj(1198, 15);
+		c_panobj(1200, 15);
 		c_wait(15);
 		c_pannable(0);
 		c_globalvar("facing", 3);
@@ -425,6 +425,11 @@ if (tutorialcon == 0) {
 		msgsetsubloc(0, "\\E8* (Kris^1, you can hold ~1 to water longer...!)/%", scr_get_input_name(4), "obj_dw_garden_shearyguide_slash_Step_0_gml_339_0");
 		d_make();
 	}
+}
+
+if (tutorialcon == 2) {
+	with (obj_mainchara)
+		alarm[1] = 0;
 }
 
 if (tutorialcon == 2 && !d_ex()) {

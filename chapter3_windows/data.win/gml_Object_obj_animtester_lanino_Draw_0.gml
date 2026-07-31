@@ -1,6 +1,6 @@
 preset = 0;
-shoulders = 4525;
-legs = 4005;
+shoulders = 4526;
+legs = 4006;
 chest = 3079;
 head = 2590;
 leftarm = 3840;

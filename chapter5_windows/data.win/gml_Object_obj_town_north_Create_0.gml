@@ -62,7 +62,7 @@ if (global.flag[1324] == 0) {
 
 	with (truck_marker) {
 		sprite_index = spr_festival_flowerking_truck_nofigure;
-		scr_depth();
+		depth = 97880;
 		current_palette = 8;
 		palette_index = 1;
 	}

@@ -42,7 +42,7 @@ var makeGrass = true;
 layer_set_visible("grassSpawner", false);
 
 if (makeGrass) {
-	var gs = findspriteinfo_all(6488, "grassSpawner");
+	var gs = findspriteinfo_all(6500, "grassSpawner");
 
 	for (var i = 0; i < array_length(gs); i++) {
 		for (var j = 0; j < (gs[i].image_xscale / 40); j++) {
@@ -137,10 +137,10 @@ unlock_dogballoon = function(arg0, arg1) {
 			}
 
 			hspeed = scr_approach(hspeed, 0, 0.25);
-			var target = 1198;
+			var target = 1200;
 
 			if (!instance_exists(target))
-				target = 1660;
+				target = 1662;
 
 			if (instance_exists(target)) {
 				if (x > (target.x - 180))

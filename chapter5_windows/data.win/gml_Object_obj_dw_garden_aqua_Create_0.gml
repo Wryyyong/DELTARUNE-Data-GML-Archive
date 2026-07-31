@@ -35,7 +35,7 @@ if (global.plot == 291 || global.tempflag[51] == 1) {
 	safe_delete(seth);
 
 	if (global.entrance == 0 && global.tempflag[51] == 1) {
-		with (scr_marker_fancy(0, 0, 6488)) {
+		with (scr_marker_fancy(0, 0, 6500)) {
 			timer = 0;
 			scr_size(room_width, room_height);
 			depth = 0;
@@ -86,7 +86,7 @@ bushLeft.marker.visible = false;
 bushtalk = 0;
 bushRight = scr_makenpc_fromasset(findsprite(spr_pxwhite, "NPCs", #E9FF47));
 bushRight.marker.visible = false;
-var _bushes = findsprite_all(5965, "ASSETS_DAPLANTZ");
+var _bushes = findsprite_all(5977, "ASSETS_DAPLANTZ");
 bushMarkers = [];
 var dadep = layer_get_depth("ASSETS_BIG_PLANTS");
 

@@ -8,7 +8,7 @@ walkerflag = 254;
 
 chest_bounce = function() {
 	con = 1;
-	var sw = 1362;
+	var sw = 1364;
 
 	if (instance_exists(sw)) {
 		with (instance_create(sw.x - 20, sw.y + 12, obj_marker)) {

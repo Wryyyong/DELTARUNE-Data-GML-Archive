@@ -23,7 +23,7 @@ if (global.flag[1324] != 1) {
 
 if (scr_sideb_active()) {
 	if (global.plot >= 160) {
-		var inst = 493;
+		var inst = 494;
 		var lw20w_event = instance_create(0, 0, inst);
 
 		with (obj_npc_sign)

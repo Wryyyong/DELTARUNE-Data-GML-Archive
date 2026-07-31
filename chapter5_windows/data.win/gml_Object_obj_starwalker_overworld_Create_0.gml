@@ -36,10 +36,10 @@ configure_bullet = function(arg0, arg1, arg2, arg3) {
 
 		if (other.mazemode) {
 			init = 1;
-			var targ = 1198;
+			var targ = 1200;
 
 			if (i_ex(obj_mainchara_dash))
-				targ = 1660;
+				targ = 1662;
 
 			hspeed_start = (16 + (arg1 / log10(10 + arg3))) * sign(other.image_xscale);
 			vspeed_start = 9.5;
@@ -70,10 +70,10 @@ configure_bullet = function(arg0, arg1, arg2, arg3) {
 			scr_doom(self, 80);
 		} else {
 			init = 1;
-			var targ = 1198;
+			var targ = 1200;
 
 			if (i_ex(obj_mainchara_dash))
-				targ = 1660;
+				targ = 1662;
 
 			hspeed_start = (16 + (arg1 / log10(10 + arg3))) * sign(other.image_xscale);
 			vspeed_start = 8;
@@ -106,13 +106,13 @@ with (shadow) {
 }
 
 depth = shadow.depth;
-var target = 1198;
+var target = 1200;
 
 if (!i_ex(target))
-	target = 1660;
+	target = 1662;
 
 if (!i_ex(target))
-	target = 910;
+	target = 912;
 
 for (i = 0; i < 6; i += 1) {
 	char_xcheck[i] = target.x;
@@ -124,11 +124,11 @@ global.charinstance[1] = global.cinstance[0];
 global.charinstance[2] = global.cinstance[1];
 
 draw_starwalker = function() {
-	var target = 1198;
+	var target = 1200;
 	var overworld = true;
 
 	if (!i_ex(obj_mainchara)) {
-		target = 910;
+		target = 912;
 		overworld = false;
 	}
 

@@ -11,5 +11,5 @@ timer = firingSpeed;
 totalBullets = 8;
 bulletsSpawned = 0;
 shotRotation = 0;
-childBullet = 1427;
+childBullet = 1429;
 visible = 0;

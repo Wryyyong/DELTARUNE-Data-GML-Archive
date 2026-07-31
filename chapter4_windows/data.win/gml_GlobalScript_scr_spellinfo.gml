@@ -200,7 +200,7 @@ function scr_spellinfo(arg0) {
 				cost = 255;
 			}
 
-			if (global.flag[1569] == 1 || global.flag[852] == 1) {
+			if (global.flag[852] == 1) {
 				if (global.flag[1045] == 0)
 					cost = 200;
 

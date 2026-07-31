@@ -52,15 +52,21 @@ if (susieattackcon == 0 && x < (camerax() + 330)) {
 	textcolortimer += 0.1;
 	textcolor = merge_color(c_white, c_red, 0.5 + (sin(textcolortimer) / 2));
 	draw_set_alpha(0.5);
-	ossafe_fill_rectangle(obj_herosusie.x + 86, obj_herosusie.y + 33, obj_herosusie.x + 90 + 70, obj_herosusie.y + 30 + 30, false);
-	draw_set_alpha(1);
 
-	if (global.is_console || obj_gamecontroller.gamepad_active) {
-		draw_text_color(obj_herosusie.x + 90, obj_herosusie.y + 30, stringsetloc("PRESS", "obj_gerson_rudebuster_slash_Draw_0_gml_57_0"), textcolor, textcolor, textcolor, textcolor, 1);
+	if (global.is_console || obj_gamecontroller.gamepad_active)
+		ossafe_fill_rectangle(obj_herosusie.x + 86, obj_herosusie.y + 33, obj_herosusie.x + 90 + 70, obj_herosusie.y + 30 + 30, false);
+	else if (global.lang != "ja")
+		ossafe_fill_rectangle(obj_herosusie.x + 86, obj_herosusie.y + 33, obj_herosusie.x + 90 + 70 + 36, obj_herosusie.y + 30 + 30, false);
+	else
+		ossafe_fill_rectangle(obj_herosusie.x + 86, obj_herosusie.y + 33, obj_herosusie.x + 90 + 70 + 41, obj_herosusie.y + 30 + 30, false);
+
+	draw_set_alpha(1);
+	draw_text_color(obj_herosusie.x + 90, obj_herosusie.y + 30, stringsetloc("PRESS", "obj_gerson_rudebuster_slash_Draw_0_gml_57_0"), textcolor, textcolor, textcolor, textcolor, 1);
+
+	if (global.is_console || obj_gamecontroller.gamepad_active)
 		draw_sprite_ext(scr_getbuttonsprite(global.input_g[4], false), 0, obj_herosusie.x + 168, obj_herosusie.y + 33, 2, 2, 0, c_white, 1);
-	} else {
-		draw_text_color(obj_herosusie.x + 90, obj_herosusie.y + 30, stringsetloc("PRESS Z", "obj_gerson_rudebuster_slash_Draw_0_gml_60_0"), textcolor, textcolor, textcolor, textcolor, 1);
-	}
+	else
+		draw_text_color(obj_herosusie.x + 160, obj_herosusie.y + 30, stringsetsub("~1", scr_get_input_name(4)), textcolor, textcolor, textcolor, textcolor, 1);
 }
 
 if (hurtflashalpha > 0) {

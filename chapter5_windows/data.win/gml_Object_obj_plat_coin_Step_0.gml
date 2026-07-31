@@ -44,7 +44,7 @@ afterimage_particle_system.depth = depth + 1;
 if (is_culled && !physics && !homing_on_player)
 	exit;
 
-var target = 910;
+var target = 912;
 
 with (obj_plat_npc) {
 	if (name == "kris" && visible)
@@ -52,7 +52,7 @@ with (obj_plat_npc) {
 }
 
 if (instance_exists(obj_mainchara)) {
-	target = 1198;
+	target = 1200;
 	depth = 50000;
 }
 

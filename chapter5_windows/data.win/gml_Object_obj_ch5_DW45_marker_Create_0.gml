@@ -17,21 +17,21 @@ init = function(arg0) {
 init_target = function(arg0) {
 	_target_object = arg0;
 
-	if (_target_object == 1198) {
-		_u_sprite = 4376;
-		_d_sprite = 4369;
-		_l_sprite = 4373;
-		_r_sprite = 4375;
+	if (_target_object == 1200) {
+		_u_sprite = 4386;
+		_d_sprite = 4379;
+		_l_sprite = 4383;
+		_r_sprite = 4385;
 	} else if (_target_object.name == "susie") {
-		_u_sprite = 4378;
-		_d_sprite = 2602;
-		_l_sprite = 4293;
-		_r_sprite = 4377;
+		_u_sprite = 4388;
+		_d_sprite = 2604;
+		_l_sprite = 4303;
+		_r_sprite = 4387;
 	} else if (_target_object.name == "ralsei") {
-		_u_sprite = 4888;
-		_d_sprite = 3598;
-		_l_sprite = 6950;
-		_r_sprite = 4921;
+		_u_sprite = 4899;
+		_d_sprite = 3604;
+		_l_sprite = 6962;
+		_r_sprite = 4932;
 	}
 
 	update_sprite();
@@ -42,7 +42,7 @@ update_sprite = function() {
 	if (_target_object == -4)
 		exit;
 
-	if (_target_object == 1198) {
+	if (_target_object == 1200) {
 		if (global.facing == 0)
 			sprite_index = _d_sprite;
 

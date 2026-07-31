@@ -1,4 +1,4 @@
-var dialoguerObj = 400;
+var dialoguerObj = 401;
 
 if (global.chapter == 3) {
 	if (i_ex(obj_board_writer))

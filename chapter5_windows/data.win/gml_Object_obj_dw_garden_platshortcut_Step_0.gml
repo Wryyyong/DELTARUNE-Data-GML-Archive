@@ -1,4 +1,4 @@
-if (scr_trigcheck_ext("zenlooker_stays", 910))
+if (scr_trigcheck_ext("zenlooker_stays", 912))
 	zenlooker_stays = true;
 
 var mode = obj_platswap.mode;

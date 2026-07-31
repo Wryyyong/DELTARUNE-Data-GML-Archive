@@ -11,7 +11,7 @@ with (obj_parallax_cliffs_simple) {
 	other.simple = true;
 }
 
-sprites = [5378, 522, 6439, 3684, 6592, 7869];
+sprites = [5390, 522, 6451, 3691, 6604, 7884];
 use_shader = [true, false, true, true, false, true];
 layer_alpha = [1, 1, 1, 1, 1, 1];
 draw_order = [5, 1, 4, 0, 2, 3];

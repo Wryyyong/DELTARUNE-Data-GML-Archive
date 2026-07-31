@@ -214,11 +214,21 @@ if (state == 3) {
 	}
 
 	var _camY = cameray();
+	wassoundTimeStep = soundTimeStep;
 
 	if (snd_is_playing(global.currentsong[1]))
 		soundTimeStep = audio_sound_get_track_position(global.currentsong[1]);
 	else
-		soundTimeStep += bpf;
+		soundTimeStep += (1/30);
+
+	if (snd_is_playing(global.currentsong[1]) && wassoundTimeStep == soundTimeStep) {
+		failsafe++;
+
+		if (failsafe >= 3) {
+			soundTimeStep += (1/30);
+			audio_sound_set_track_position(global.currentsong[1], soundTimeStep);
+		}
+	}
 
 	beats = soundTimeStep / spb;
 

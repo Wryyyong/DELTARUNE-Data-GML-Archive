@@ -31,7 +31,7 @@ if (global.darkzone == 0) {
 	hcutout_tile_layer_names = ["Town_Shadows_morning"];
 	hcutout_asset_layer_names = ["HIGHLIGHTCUT", "Town_Shadows_morning_a"];
 	objects_shadows = [];
-	objects_cutout = [1238];
+	objects_cutout = [1240];
 	objects_hcutout = [];
 } else if (global.darkzone == 1) {
 	colour_shadowblend = 3676703;
@@ -49,7 +49,7 @@ if (global.darkzone == 0) {
 }
 
 if (global.darkzone == 0 && global.flag[1324] == 2) {
-	dropshadowcut_assets = [2976, 6689, 6965, 1881, 2982, 6422, 1456, 8177, 6867];
+	dropshadowcut_assets = [2979, 6701, 6977, 1883, 2986, 6434, 1458, 8192, 6879];
 	var _count = array_length(dropshadowcut_assets);
 
 	for (var i = 0; i < _count; i++) {

@@ -21,7 +21,7 @@ if (i_ex(obj_lightemup_controller)) {
 			yoffset = 0;
 		}
 
-		if (targetsprite == 4760) {
+		if (targetsprite == 4761) {
 			image_angle += 4;
 			xoffset = 8;
 			yoffset = 8;
@@ -48,12 +48,12 @@ if (i_ex(obj_lightemup_controller)) {
 		}
 
 		if (sprite_index == spr_ball_collision_full_3xscale) {
-			if (targetsprite == 4670) {
+			if (targetsprite == 4671) {
 				xoffset = -12;
 				yoffset = -14;
 			}
 
-			if (targetsprite == 3897) {
+			if (targetsprite == 3898) {
 				xoffset = -8;
 				yoffset = -8;
 			}
@@ -63,7 +63,7 @@ if (i_ex(obj_lightemup_controller)) {
 				yoffset = -8;
 			}
 
-			if (targetsprite == 3986) {
+			if (targetsprite == 3987) {
 				xoffset = -4;
 				yoffset = -6;
 			}

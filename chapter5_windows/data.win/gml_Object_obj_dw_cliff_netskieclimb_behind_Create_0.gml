@@ -3,7 +3,7 @@ timer = 0;
 init = 0;
 layer_set_visible("NPCs", 0);
 umbrellas = [];
-var locs = findsprite_all(7115);
+var locs = findsprite_all(7129);
 
 for (var i = 0; i < array_length(locs); i++) {
 	var this = scr_makenpc_fromasset(locs[i]);

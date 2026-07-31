@@ -1,7 +1,7 @@
 _queen_sprite = 454;
 _queen_anim = 0;
 _queen_index = 0;
-_duck_sprite = 6723;
+_duck_sprite = 6735;
 _is_open = false;
 
 open = function() {

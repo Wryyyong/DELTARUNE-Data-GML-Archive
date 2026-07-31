@@ -247,7 +247,7 @@ if (!init) {
 						get_hurt(20, other.h_knockback, other.v_knockback, 1);
 						do_hitstop(4);
 
-						with (scr_plat_vfx(7343)) {
+						with (scr_plat_vfx(7357)) {
 							image_xscale = choose(1, -1);
 							image_yscale = choose(1, -1);
 							image_angle = choose(0, 90, 180, 270);
@@ -275,7 +275,7 @@ if (!init) {
 	} else if (movepattern == 6) {
 		dir = floor(point_direction(x, y, obj_plat_player.x, obj_plat_player.y - 20) / 45) * 45;
 		var li = ds_list_create();
-		instance_place_list(x, y, 1404, li, false);
+		instance_place_list(x, y, 1406, li, false);
 
 		for (var i = 0; i < ds_list_size(li); i++) {
 			var gl = ds_list_find_value(li, i);
@@ -495,7 +495,7 @@ if (con == 2) {
 
 		if (can_break_fusuma) {
 			var fusumalist = ds_list_create();
-			instance_place_list(x, y, 1058, fusumalist, false);
+			instance_place_list(x, y, 1060, fusumalist, false);
 
 			for (var i = 0; i < ds_list_size(fusumalist); i++) {
 				with (ds_list_find_value(fusumalist, i)) {

@@ -101,6 +101,9 @@ if (con == 49 && !d_ex()) {
 	if (!scr_havechar("susie"))
 		scr_getchar("susie");
 
+	if (scr_litemcheck(19) == 1)
+		scr_litemremove(19);
+
 	scr_become_dark();
 	room_goto(room_dw_garden_intro);
 	exit;

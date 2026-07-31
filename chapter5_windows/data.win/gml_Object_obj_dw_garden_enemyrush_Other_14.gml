@@ -34,7 +34,7 @@ with (treasure) {
 			scr_speaker("no_name");
 			msgsetloc(0, "* (You took another dollar from the box.)\\f0/%", "obj_dw_garden_enemyrush_slash_Other_14_gml_42_0");
 			var smallfacetext = justonewonthurt;
-			scr_smallface(0, 4724, 0, justonewonthurtbox[0], justonewonthurtbox[1], smallfacetext);
+			scr_smallface(0, 4734, 0, justonewonthurtbox[0], justonewonthurtbox[1], smallfacetext);
 
 			with (subo)
 				instance_destroy();
@@ -65,7 +65,7 @@ with (treasure) {
 		}
 
 		var smallfacetext = stringsetloc("Huh!? Why the hell not??", "obj_dw_garden_enemyrush_slash_Other_14_gml_71_0");
-		scr_smallface(0, 4724, 0, sf.x, sf.y, smallfacetext);
+		scr_smallface(0, 4734, 0, sf.x, sf.y, smallfacetext);
 		msgnextloc("\\ED* It's..^1. just..^1.\nit's going to ruin.../", "obj_dw_garden_enemyrush_slash_Other_14_gml_74_0");
 		msgnextloc("\\EA* It's going to ruin\nthe economy!!!\\f1/", "obj_dw_garden_enemyrush_slash_Other_14_gml_75_0");
 		sf = {
@@ -81,10 +81,10 @@ with (treasure) {
 		}
 
 		smallfacetext = stringsetloc("Oh $\\#&*!", "obj_dw_garden_enemyrush_slash_Other_14_gml_78_0");
-		scr_smallface(1, 4724, 0, sf.x, sf.y, smallfacetext);
+		scr_smallface(1, 4734, 0, sf.x, sf.y, smallfacetext);
 		scr_anyface_next("no_name", 0);
 		smallfacetext = justonewonthurt;
-		scr_smallface(2, 4724, 0, justonewonthurtbox[0], justonewonthurtbox[1], smallfacetext);
+		scr_smallface(2, 4734, 0, justonewonthurtbox[0], justonewonthurtbox[1], smallfacetext);
 		msgnextloc("* (You took one dollar from the box.\\f2)/%", "obj_dw_garden_enemyrush_slash_Other_14_gml_84_0");
 		d_make(1);
 		myinteract = 11;
@@ -173,7 +173,7 @@ with (treasure) {
 
 							with (money) {
 								for (var i = 0; i < 6; i++) {
-									with (scr_marker_centered(x + 38, y + 39, 5850, 1, 1, random_range(0.1, 0.4), undefined, undefined, depth + 1)) {
+									with (scr_marker_centered(x + 38, y + 39, 5862, 1, 1, random_range(0.1, 0.4), undefined, undefined, depth + 1)) {
 										blend = c_black;
 										direction = (160 - (i * 30)) + random_range(-12, 12);
 										speed = random_range(4, 6);

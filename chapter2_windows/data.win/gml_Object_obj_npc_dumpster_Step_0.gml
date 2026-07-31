@@ -28,7 +28,9 @@ if (moss_con == 1 && !d_ex()) {
 	snd_play(snd_moss_fanfare);
 	snd_pause(global.currentsong[1]);
 	scr_script_delayed(snd_resume, 100, global.currentsong[1]);
-	instance_deactivate_object(obj_readable_room1);
+
+	with (obj_readable_room1)
+		instance_destroy();
 }
 
 if (moss_con == 3 && !d_ex()) {

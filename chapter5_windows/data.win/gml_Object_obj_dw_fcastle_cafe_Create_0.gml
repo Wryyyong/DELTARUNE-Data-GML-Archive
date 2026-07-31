@@ -8,7 +8,7 @@ turnofflayers("CUT");
 turnofflayers("DEBUG");
 turnofflayers("NPC");
 turnofflayers("TABLES");
-var tab = findsprite_all(7385, "TABLES");
+var tab = findsprite_all(7399, "TABLES");
 
 for (var i = 0; i < array_length(tab); i++)
 	scr_marker_fromasset(tab[i], undefined, 1);
@@ -640,7 +640,7 @@ resetMainCharacters = function() {
 	var su = findspriteinfo(spr_susie_walk_down_dw, lay);
 	var ra = findspriteinfo(spr_ralsei_walk_down, lay);
 	global.facing = 0;
-	setxy(kr.x, kr.y, 1198);
+	setxy(kr.x, kr.y, 1200);
 
 	with (obj_caterpillarchara) {
 		if (name == "susie")
@@ -655,13 +655,13 @@ resetMainCharacters = function() {
 };
 
 setTable = function(arg0) {
-	var aqua = 7710;
-	var seth = 2001;
-	var blue = 5811;
-	var orange = 8248;
-	var yellow = 5821;
-	var green = 7455;
-	var pink = 4980;
+	var aqua = 7724;
+	var seth = 2003;
+	var blue = 5823;
+	var orange = 8263;
+	var yellow = 5833;
+	var green = 7469;
+	var pink = 4991;
 	var leftLay = "NPC_TABLEFLOWERS_LEFT";
 	var rightLay = "NPC_TABLEFLOWERS_RIGHT";
 	var moveGreen = false;

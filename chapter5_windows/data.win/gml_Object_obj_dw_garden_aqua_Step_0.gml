@@ -201,7 +201,7 @@ if (con == 1) {
 			scr_lerpvar("x", x, targ.x, dist);
 			sprite_index = spr_aqua_walk_left;
 			image_speed = 0.25;
-			scr_delay_var("sprite_index", 7753, dist + 1);
+			scr_delay_var("sprite_index", 7767, dist + 1);
 			scr_delay_var("image_speed", 0, dist + 1);
 			scr_delay_var("image_index", 0, dist + 1);
 		}

@@ -1,5 +1,5 @@
 if (i_ex(obj_plat_player)) {
-	if (scr_trigcheck_ext("goMode", 910) && con == 0) {
+	if (scr_trigcheck_ext("goMode", 912) && con == 0) {
 		con++;
 
 		with (obj_plat_bullet_emitter)

@@ -1,6 +1,6 @@
 floor_layers = ["TILES_Grass"];
 wall_layers = ["TILES_Bricks"];
 can_render_grass = false;
-front_sprite = [5739];
+front_sprite = [5751];
 sprite = [];
 back_sprite = [];

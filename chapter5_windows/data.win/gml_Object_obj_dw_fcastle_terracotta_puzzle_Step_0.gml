@@ -2,10 +2,10 @@ if (init == 0) {
 	init = 1;
 
 	with (obj_castlereflect_manager) {
-		add_reflection(1245);
-		substitute_sprite(1114, 6815);
-		substitute_sprite(2142, 1487);
-		add_sprite_offset(2142, 2, 0);
+		add_reflection(1247);
+		substitute_sprite(1115, 6827);
+		substitute_sprite(2144, 1489);
+		add_sprite_offset(2144, 2, 0);
 	}
 
 	if (scr_flag_get_ext(_ROOM_STATE_FLAG, _PUZZLE_SOLVED_BIT)) {

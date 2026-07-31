@@ -7,13 +7,13 @@ with (obj_battleback)
 count = 0;
 global.flag[49] = global.tension;
 global.tension = 0;
-var target = 1198;
+var target = 1200;
 
 if (i_ex(obj_climb_kris))
-	target = 1164;
+	target = 1166;
 
 if (i_ex(obj_plat_player))
-	target = 910;
+	target = 912;
 
 var becomes_platmode = false;
 

@@ -294,7 +294,7 @@ if (menu == 1 || menu == 2) {
 								if (scr_flag_get(1801) == 0)
 									key_item_id = 24;
 
-								snd_play_flowery(228);
+								snd_play_flowery(229);
 								scr_keyitemget(key_item_id);
 
 								if (menu_dollar) {

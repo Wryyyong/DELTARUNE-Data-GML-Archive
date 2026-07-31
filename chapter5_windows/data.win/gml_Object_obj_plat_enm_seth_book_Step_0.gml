@@ -9,9 +9,9 @@ if (is_stunned) {
 
 	with (obj_dw_fcastle_orange_gauntlet) {
 		with (npc_seth) {
-			if (sprite_draw != 6737) {
+			if (sprite_draw != 6749) {
 				x += 20;
-				force_animation(6737);
+				force_animation(6749);
 			}
 		}
 	}
@@ -39,7 +39,7 @@ if (spawntimer >= lerp(60, 45, difficulty_scaling)) {
 	with (spawner) {
 		image_blend = c_aqua;
 		colored = true;
-		obj_index = 542;
+		obj_index = 543;
 
 		with (obj_dw_fcastle_orange_gauntlet) {
 			with (npc_aqua) {
@@ -47,7 +47,7 @@ if (spawntimer >= lerp(60, 45, difficulty_scaling)) {
 					if (animstate < 2) {
 						aqua_anchor_x -= 3;
 						aqua_anchor_y -= 3;
-						force_animation(2396);
+						force_animation(2398);
 						sprite_image_index = 0;
 					}
 				}, 10);
@@ -55,7 +55,7 @@ if (spawntimer >= lerp(60, 45, difficulty_scaling)) {
 					if (animstate < 2) {
 						aqua_anchor_x += 3;
 						aqua_anchor_y += 3;
-						force_animation(7722);
+						force_animation(7736);
 					}
 				}, 28);
 			}
@@ -99,7 +99,7 @@ if (con == 0) {
 			small_aqua.depth = depth + 10;
 		}
 	} else {
-		var target = 910;
+		var target = 912;
 
 		if (instance_exists(target)) {
 			if (x < target.x)

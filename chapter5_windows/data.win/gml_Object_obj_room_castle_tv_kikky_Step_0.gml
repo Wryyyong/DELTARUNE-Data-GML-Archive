@@ -64,7 +64,7 @@ if (con == 4) {
 		with (bomb_marker) {
 			snd_play(snd_badexplosion);
 
-			with (scr_marker_fancy(room_width / 2, room_height / 2, 4210)) {
+			with (scr_marker_fancy(room_width / 2, room_height / 2, 4220)) {
 				depth = -1000;
 				image_speed = 1;
 				image_xscale = 15;
@@ -95,7 +95,7 @@ if (con == 4) {
 				snd_play(snd_kikkyspace);
 
 				for (var i = 0; i < 8; i++) {
-					with (scr_marker_fancy(x + 20, y + 20, 6468)) {
+					with (scr_marker_fancy(x + 20, y + 20, 6480)) {
 						motion_set((i / 8) * 360, 6);
 						friction = 0.5;
 						depth = -1000;

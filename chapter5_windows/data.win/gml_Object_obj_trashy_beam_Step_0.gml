@@ -23,7 +23,7 @@ if (active) {
 
 			for (var a = 0; a < 5; a++) {
 				with (instance_create(x, y, obj_regularbullet)) {
-					scr_bullet_inherit_from(id, 960);
+					scr_bullet_inherit_from(id, 962);
 					speed = 1;
 					direction = (a * 72) + _rng;
 					image_angle = direction;

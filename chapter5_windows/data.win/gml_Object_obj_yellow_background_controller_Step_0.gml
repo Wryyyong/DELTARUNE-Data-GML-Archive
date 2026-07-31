@@ -8,19 +8,19 @@ if (movecon == -1) {
 
 if (movecon == 0) {
 	if (i_ex(obj_plat_player)) {
-		if (scr_trigcheck_ext("default_anchor", 910)) {
+		if (scr_trigcheck_ext("default_anchor", 912)) {
 			anchoroffset_x = 560;
 			anchoroffset_y = 100;
-		} else if (scr_trigcheck_ext("bottom_anchor", 910)) {
+		} else if (scr_trigcheck_ext("bottom_anchor", 912)) {
 			anchoroffset_x = 400;
 			anchoroffset_y = 140;
-		} else if (scr_trigcheck_ext("bottom_right_anchor", 910)) {
+		} else if (scr_trigcheck_ext("bottom_right_anchor", 912)) {
 			anchoroffset_x = 560;
 			anchoroffset_y = -40;
-		} else if (scr_trigcheck_ext("middle_anchor", 910)) {
+		} else if (scr_trigcheck_ext("middle_anchor", 912)) {
 			anchoroffset_x = 300;
 			anchoroffset_y = -120;
-		} else if (scr_trigcheck_ext("top_right_anchor", 910)) {
+		} else if (scr_trigcheck_ext("top_right_anchor", 912)) {
 			anchoroffset_x = 560;
 			anchoroffset_y = -80;
 		}
@@ -91,7 +91,7 @@ if (movecon == 0) {
 				x = yel.x + 1000;
 				ystart = yel.y - 300;
 				image_xscale = 2;
-				force_animation(6658);
+				force_animation(6670);
 			}
 
 			x = lerp(x, yel.x + 84, 0.1);
@@ -99,13 +99,13 @@ if (movecon == 0) {
 
 			if (yel.finaltimer == 120) {
 				animstate = 7;
-				force_animation(5600);
+				force_animation(5612);
 				sprite_image_index = 0;
 				image_speed = 0;
 			}
 
 			if (yel.finaltimer == 220) {
-				force_animation(3044);
+				force_animation(3049);
 				sprite_image_index = 0;
 				animstate = 2;
 				image_speed = 0;
@@ -115,13 +115,13 @@ if (movecon == 0) {
 				sprite_image_index = 1;
 
 			if (yel.finaltimer == 227) {
-				force_animation(7740);
+				force_animation(7754);
 				image_speed = 0.25;
 				animstate = 7;
 			}
 
 			if (yel.finaltimer == 250) {
-				force_animation(2158);
+				force_animation(2160);
 				yel.movecon = 2;
 				yel.hspeed = 0;
 				yel.vspeed = 0;

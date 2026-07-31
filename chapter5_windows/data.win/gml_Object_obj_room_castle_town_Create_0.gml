@@ -41,10 +41,19 @@ if (global.plot >= 390) {
 		scr_depth();
 	}
 
-	var malius_npc = instance_create(1145, 686, obj_npc_hammerguy);
+	var malius_npc = instance_create(1122, 686, obj_npc_hammerguy);
 
 	with (malius_npc)
 		scr_depth();
+
+	var malius_bench = instance_create(malius_npc.x + 89 + 3, malius_npc.y + 76, obj_solidblock);
+
+	with (malius_bench) {
+		scr_darksize();
+		sprite_index = spr_dw_castle_maliusworkbench;
+		visible = true;
+		depth = malius_npc.depth + 1;
+	}
 
 	if (scr_enemyrecruitcheck("mizzle"))
 		var mizzle_group = instance_create(0, 0, obj_npc_castle_town_mizzle);

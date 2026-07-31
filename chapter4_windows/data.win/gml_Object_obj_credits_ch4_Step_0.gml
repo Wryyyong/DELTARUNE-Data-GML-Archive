@@ -28,6 +28,16 @@ if (!init) {
 	song1 = mus_play(song0);
 }
 
+timer++;
+
+if (audio_is_playing(song1)) {
+	var timer_progress = timer / (audio_sound_length(song1) * 30);
+	var sync_amount = timer_progress - (audio_sound_get_track_position(song1) / audio_sound_length(song1));
+
+	if (sync_amount >= 0.03)
+		audio_sound_set_track_position(song1, audio_sound_length(song1) * timer_progress);
+}
+
 if (credits_con == 0) {
 	if (credit_index < (array_length(credits) - 1)) {
 		if (audio_is_playing(song1)) {

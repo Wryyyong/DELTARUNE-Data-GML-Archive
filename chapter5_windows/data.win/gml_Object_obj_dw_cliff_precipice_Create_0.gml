@@ -51,7 +51,7 @@ var makeGrass = true;
 layer_set_visible("grassSpawner", false);
 
 if (makeGrass) {
-	var gs = findspriteinfo_all(6488, "grassSpawner");
+	var gs = findspriteinfo_all(6500, "grassSpawner");
 
 	for (var i = 0; i < array_length(gs); i++) {
 		for (var j = 0; j < (gs[i].image_xscale / 40); j++) {

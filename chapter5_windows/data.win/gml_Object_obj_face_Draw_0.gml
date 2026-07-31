@@ -327,7 +327,7 @@ if (facechange <= 0) {
 			face = asset_get_index("spr_face_asgore" + string(global.fe) + "_crown");
 
 		if (global.fe >= 9) {
-			face = crown_mode ? 2507 : 5768;
+			face = crown_mode ? 2509 : 5780;
 			face_index = global.fe;
 		}
 

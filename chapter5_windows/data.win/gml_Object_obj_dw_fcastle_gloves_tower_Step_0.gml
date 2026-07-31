@@ -75,7 +75,7 @@ if (!init) {
 	}
 }
 
-if (bubble_con == 0 && scr_trigcheck_ext("bubble_part_1", 910)) {
+if (bubble_con == 0 && scr_trigcheck_ext("bubble_part_1", 912)) {
 	if (!made_trigger) {
 		made_trigger = true;
 
@@ -144,7 +144,7 @@ if (bubble_con == 1) {
 		}
 	}
 
-	if (scr_trigcheck_ext("bubble_part_2", 910)) {
+	if (scr_trigcheck_ext("bubble_part_2", 912)) {
 		bubble_con = 2;
 		var str = stringsetloc("Just!#STAND STILL!", "obj_dw_fcastle_gloves_tower_slash_Step_0_gml_123_0");
 		make_orange_bubble(str);
@@ -236,7 +236,7 @@ if (bubble_con == 2) {
 		}
 	}
 
-	if (scr_trigcheck_ext("bubble_part_3", 910)) {
+	if (scr_trigcheck_ext("bubble_part_3", 912)) {
 		bubble_con = 3;
 		scr_flag_set_ext(1320, BUBBLE_BIT, 3, 3);
 

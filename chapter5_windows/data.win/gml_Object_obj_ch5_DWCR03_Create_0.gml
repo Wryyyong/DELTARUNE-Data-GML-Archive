@@ -57,7 +57,7 @@ if (plot_check_on == false || scr_flag_get(plot_flag) < plot_post) {
 	}
 }
 
-obj_watersurface.make_reflection(1198);
+obj_watersurface.make_reflection(1200);
 
 with (obj_caterpillarchara)
 	obj_watersurface.make_reflection(id);

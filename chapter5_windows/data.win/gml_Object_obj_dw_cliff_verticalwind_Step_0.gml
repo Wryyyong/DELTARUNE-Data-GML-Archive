@@ -12,7 +12,7 @@ if (!init) {
 if (!global.pause_plat)
 	timer++;
 
-if (!global.pause_plat && con == 0 && scr_trigcheck_ext("startscene", 910)) {
+if (!global.pause_plat && con == 0 && scr_trigcheck_ext("startscene", 912)) {
 	con = 0.5;
 	timer = 0;
 
@@ -64,20 +64,20 @@ if (con == 1) {
 	scr_get_plat_followers();
 	c_wait(15);
 	c_mus("free");
-	c_var_instance(496, "aquasprite", 6788);
-	c_var_instance(496, "aqua_image_speed", 0.25);
+	c_var_instance(497, "aquasprite", 6800);
+	c_var_instance(497, "aqua_image_speed", 0.25);
 	c_speaker("aqua");
 	c_msgsetsubloc(0, "~1* Uuu^1, look^1! They're following^1,~2they're following!/", (global.lang == "ja") ? "\\m0\t\t\t" : "\\m0\t\t", (global.lang == "ja") ? "&\t\t\t\t" : "&\t\t", "obj_dw_cliff_verticalwind_slash_Step_0_gml_75_0");
 	c_facenext("seth", 0);
 	c_msgnextsubloc("~1* We've got it this time^1, Aqua!/", (global.lang == "ja") ? "\\m1\t\t\t" : "\\m1\t\t", (global.lang == "ja") ? "&\t\t\t\t" : "&\t\t", "obj_dw_cliff_verticalwind_slash_Step_0_gml_77_0");
-	c_msgvar_instance(496, "sethsprite", 6620);
+	c_msgvar_instance(497, "sethsprite", 6632);
 	c_msgnextsubloc("~1* Just..^1. use the wind to your~2advantage!/", (global.lang == "ja") ? "\\m1\t\t\t" : "\\m1\t\t", (global.lang == "ja") ? "&\t\t\t\t" : "&\t\t", "obj_dw_cliff_verticalwind_slash_Step_0_gml_79_0");
 	c_facenext("aqua", 0);
 	c_msgnextsubloc("~1* Uuu^1, okay!/%", (global.lang == "ja") ? "\\m0\t\t\t" : "\\m0\t\t", (global.lang == "ja") ? "&\t\t\t\t" : "&\t\t", "obj_dw_cliff_verticalwind_slash_Step_0_gml_81_0");
-	c_msgvar_instance(496, "aquasprite", 2815);
+	c_msgvar_instance(497, "aquasprite", 2817);
 	c_talk_wait();
-	c_var_instance(496, "sethsprite", 2001);
-	c_var_instance(496, "seth_image_speed", 0.25);
+	c_var_instance(497, "sethsprite", 2003);
+	c_var_instance(497, "seth_image_speed", 0.25);
 	c_customfunc(function(arg0) {
 		scr_plat_barrier_enable();
 
@@ -117,6 +117,7 @@ if (con == 4 && !global.pause_plat) {
 			y -= 1;
 			vspeed = -1.35;
 			gravity = 0;
+			jumping = 2;
 			entity_gravity = 0;
 			grounded = false;
 		}

@@ -1,8 +1,8 @@
 if (crt == 0)
-	crt = 629;
+	crt = 631;
 
 if (boss == 0)
-	boss = 584;
+	boss = 586;
 
 if (i_ex(crt)) {
 	if (i_ex(boss)) {

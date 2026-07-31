@@ -52,3 +52,5 @@ scr_slidebeatbullet(3, fpb * 0.25, 30.75);
 scr_slidebeatbullet(0, fpb * 0.25, 31);
 scr_slidebeatbullet(1, fpb * 0.25, 31.5);
 scr_slidebeatbullet(3, fpb * 0.25, 32);
+wassoundTimeStep = 0;
+failsafe = 0;

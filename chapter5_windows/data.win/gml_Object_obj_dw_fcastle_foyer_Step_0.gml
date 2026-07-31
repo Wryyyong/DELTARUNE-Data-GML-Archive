@@ -7,12 +7,15 @@ if (!init) {
 	with (obj_spotlight_blocker) {
 		if (image_blend == c_red)
 			x = xstart - 9999;
+
+		if (other.con != 1 && image_blend == c_blue)
+			x = xstart - 9999;
 	}
 
 	with (obj_castlereflect_manager) {
-		add_reflection(1134);
-		add_reflection(757);
-		add_reflection(1203);
+		add_reflection(1136);
+		add_reflection(759);
+		add_reflection(1205);
 	}
 
 	with (obj_shortcut_door)
@@ -198,6 +201,14 @@ if (con == 1) {
 	c_shake();
 	c_customfunc(function(arg0) {
 		arg0[0].image_index = 0;
+
+		with (obj_spotlight_blocker) {
+			if (image_blend == c_blue)
+				x = xstart - 9999;
+		}
+
+		with (obj_castlereflect_manager)
+			refresh_masking_surf();
 	}, [trapdoormark]);
 	c_wait(15);
 	c_speaker("ralsei");
@@ -322,6 +333,9 @@ if (sproutcon == 1) {
 if (sproutcon == 3) {
 	if (i_ex(obj_climb_kris)) {
 		sproutmarker.depth = door.depth - 100;
+
+		with (sproutmarker)
+			image_alpha = scr_approach(image_alpha, 1, 0.05);
 	} else {
 		with (door)
 			scr_depth();
@@ -330,7 +344,7 @@ if (sproutcon == 3) {
 			scr_depth(self, -sprite_height);
 			var targetalpha = 1;
 
-			if (obj_mainchara.depth > depth && obj_mainchara.bbox_right >= bbox_left && obj_mainchara.bbox_left <= bbox_right)
+			if (obj_mainchara.visible && obj_mainchara.depth > depth && obj_mainchara.bbox_right >= bbox_left && obj_mainchara.bbox_left <= bbox_right)
 				targetalpha = 0.5;
 
 			image_alpha = scr_approach(image_alpha, targetalpha, 0.05);
@@ -397,7 +411,7 @@ if (instance_exists(obj_mainchara) && (right_bush_state < 1 || left_bush_state <
 			else
 				scr_lerpvar("left_legs_scale", left_legs_scale, 2, 10, -1, "inout");
 
-			snd_play_flowery(228);
+			snd_play_flowery(229);
 		}
 	} else if (legsolid.x > 0) {
 		legsolid.x = -1000;
@@ -430,7 +444,7 @@ with (obj_wateringcan_pedestal_huge) {
 			trapdoormark3.image_index = 1;
 
 			with (obj_spotlight_blocker) {
-				if (image_blend == c_red)
+				if (image_blend == c_red || image_blend == c_blue)
 					x = xstart;
 			}
 
@@ -444,7 +458,7 @@ with (obj_wateringcan_pedestal_huge) {
 			trapdoormark3.image_index = 0;
 
 			with (obj_spotlight_blocker) {
-				if (image_blend == c_red)
+				if (image_blend == c_red || image_blend == c_blue)
 					x = xstart - 9999;
 			}
 

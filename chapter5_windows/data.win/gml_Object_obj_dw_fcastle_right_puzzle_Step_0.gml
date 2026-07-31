@@ -21,7 +21,7 @@ if (!init) {
 		add_reflection(other.doormarker);
 		add_reflection(other.npc_sign_left.marker);
 		add_reflection(other.npc_sign_right.marker);
-		add_reflection(1203);
+		add_reflection(1205);
 	}
 
 	with (obj_plat_asset) {
@@ -40,7 +40,7 @@ if (!init) {
 	with (obj_plat_stringed_object) {
 		if (extflag == "signery") {
 			on_hit = function() {
-				snd_play_flowery(678);
+				snd_play_flowery(679);
 				obj_dw_fcastle_right_puzzle.signcon = 1;
 				obj_dw_fcastle_right_puzzle.sign_x = x;
 				obj_dw_fcastle_right_puzzle.sign_y = y;

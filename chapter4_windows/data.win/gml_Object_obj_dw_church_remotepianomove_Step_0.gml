@@ -24,7 +24,7 @@ if (con >= 1 && con < 2) {
 		var pos = [x + 20, y - 4];
 		var walktime = max(round(point_distance(pos[0], pos[1], obj_mainchara.x, obj_mainchara.y) / 4), 4);
 
-		if (walktime <= 11 && (y - 10) < kris.y) {
+		if ((walktime <= 11 && (y - 10) < kris.y) || instance_exists(obj_dw_churchc_slidingpiano)) {
 			con = 1.2;
 			kris.freeze = true;
 			kris.fun = true;

@@ -171,7 +171,7 @@ makeredsplatter = function(arg0 = true) {
 		shine = -4;
 
 		if (makeshine) {
-			shine = scr_marker_fancy(x + 4, y + 6, 4625);
+			shine = scr_marker_fancy(x + 4, y + 6, 4635);
 
 			with (shine) {
 				image_alpha = 0;
@@ -303,8 +303,10 @@ floradinn = scr_makenpc_fromasset(findsprite(spr_enemy_floradin, "NPCs"));
 floradinn.markerstick = false;
 doorlabel = scr_marker_fromasset(findsprite(spr_fcastle_sandtrap_doorlabel_en), undefined, 1);
 
-if (global.lang == "ja")
+if (global.lang == "ja") {
 	doorlabel.sprite_index = spr_fcastle_sandtrap_doorlabel_ja;
+	doorlabel.y -= 12;
+}
 
 firepit = scr_makenpc_fromasset(findsprite(spr_dw_fcastle_sandtrap_firepit, "NPCs"), true);
 firepit.issolid = false;
@@ -323,7 +325,7 @@ if (phase > 2 || scr_keyitemcheck(20))
 	aquashine.x = room_width * 4;
 
 quicksand = [];
-var qsloc = findsprite_all(5466, "DEBUG_ASSETS");
+var qsloc = findsprite_all(5478, "DEBUG_ASSETS");
 
 for (var i = 0; i < array_length(qsloc); i++) {
 	array_push(quicksand, scr_marker_fromasset(qsloc[i]));
@@ -365,7 +367,7 @@ with (yellowshred.marker) {
 if (scr_keyitemcheck(21))
 	yellowshred.x = room_width * 4;
 
-var shiinobeetles = findspriteinfo_all(7244, "NPCs");
+var shiinobeetles = findspriteinfo_all(7258, "NPCs");
 
 for (var i = 0; i < array_length(shiinobeetles); i++) {
 	with (instance_create(shiinobeetles[i].x, shiinobeetles[i].y, obj_dw_fcastle_sandtrap_shijoke))

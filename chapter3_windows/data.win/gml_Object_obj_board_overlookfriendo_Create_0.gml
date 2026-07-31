@@ -6,11 +6,11 @@ kr_real = 0;
 su_real = 0;
 ra_real = 0;
 tenna = 0;
-idle = 4592;
-pose = 4385;
+idle = 4593;
+pose = 4386;
 
 if (global.flag[1017] == 1) {
-	idle = 4213;
+	idle = 4214;
 	pose = 2420;
 }
 

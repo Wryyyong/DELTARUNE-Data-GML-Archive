@@ -241,7 +241,7 @@ with (kawkaw.inst) {
 			scr_speaker("no_name");
 			msgsetloc(0, "* Nyon!/%", "obj_dw_fcastle_cafe_slash_Other_11_gml_241_0");
 		} else {
-			var lick_snd = choose(230, 758, 199);
+			var lick_snd = choose(231, 759, 199);
 			snd_play(lick_snd);
 			scr_speaker("no_name");
 			msgsetloc(0, "* Ueueleuleuleue/%", "obj_dw_fcastle_cafe_slash_Other_11_gml_249_0");

@@ -71,11 +71,11 @@ if (scr_isphase("bullets") && attacked == 0) {
 			var attackingenemy = 0;
 
 			if (global.monster[0] == 1)
-				attackingenemy = 989;
+				attackingenemy = 991;
 			else if (global.monster[1] == 1)
-				attackingenemy = 1023;
+				attackingenemy = 1025;
 			else if (global.monster[2] == 1)
-				attackingenemy = 1024;
+				attackingenemy = 1026;
 
 			if (myattackchoice == 0) {
 				with (attackingenemy) {

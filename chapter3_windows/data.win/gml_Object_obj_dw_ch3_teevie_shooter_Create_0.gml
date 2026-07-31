@@ -1,7 +1,7 @@
 shoot_sequence = false;
 shoot_sequence_timer = 0;
 current_screen_tile = -4;
-current_screen_sprite = 3996;
+current_screen_sprite = 3997;
 screen_alpha = 1;
 screen_index = 0;
 tvwidth = 0;

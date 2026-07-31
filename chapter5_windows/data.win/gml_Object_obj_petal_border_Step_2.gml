@@ -50,7 +50,7 @@ for (var i = 0; i < _petals; i++) {
 		if (i >= petals_start)
 			petal[i] = make_new_petal(i, x, y, 510);
 		else
-			petal[i] = make_new_petal(i, x, y, 7440);
+			petal[i] = make_new_petal(i, x, y, 7454);
 
 		_petals_spawned++;
 

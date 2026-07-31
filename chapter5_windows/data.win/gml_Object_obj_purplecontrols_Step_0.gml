@@ -1044,6 +1044,14 @@ switch (mode) {
 		break;
 
 	case 7:
+		var _heart_speed_multiplier = 1;
+		var _tunnel_speed_multiplier = 1;
+
+		if (global.flag[1914] == 2) {
+			_heart_speed_multiplier = 1.1;
+			_tunnel_speed_multiplier = 1.2;
+		}
+
 		var _scale = 3.75 - min(tunnel_lifetime * 0.0025, (tunnel_lifetime + 30) * 0.002, (tunnel_lifetime + 135) * 0.0015, (tunnel_lifetime + 390) * 0.001);
 		var _box_xscale = _scale;
 		var _box_yscale = _scale;
@@ -1053,7 +1061,7 @@ switch (mode) {
 				surface_effect = surface_create(300, 300);
 
 			pattern_list = ds_list_create();
-			rotate_speed = 12;
+			rotate_speed = 12 * _heart_speed_multiplier;
 			pattern_phase = -2;
 			heart_angle = 270;
 
@@ -1081,9 +1089,12 @@ switch (mode) {
 		var _tunnel_grow_addition = 0.0375;
 
 		if (difficulty <= 0)
-			tunnel_speed_base = min(tunnel_lifetime / 10, 1.5 + (tunnel_lifetime / 50), 11);
+			tunnel_speed_base = min(tunnel_lifetime / 10, 1.5 + (tunnel_lifetime / 50), 11) * _tunnel_speed_multiplier;
 		else
-			tunnel_speed_base = min(1.5 + (tunnel_lifetime / 15), 6.5 + (tunnel_lifetime / 60), 8.75 + (tunnel_lifetime / 180), 11);
+			tunnel_speed_base = min(1.5 + (tunnel_lifetime / 15), 6.5 + (tunnel_lifetime / 60), 8.75 + (tunnel_lifetime / 180), 11) * _tunnel_speed_multiplier;
+
+		if ((tunnel_lifetime % 60) == 1)
+			show_debug_message("tunnel_lifetime: " + string(tunnel_speed_base));
 
 		tunnel_speed = tunnel_speed_base;
 
@@ -1412,7 +1423,7 @@ switch (mode) {
 				}
 
 				_dokidir = -1;
-				_dir = scr_wrap((_dir - ((_dir_add / 2) * (_repeats - 1))) + tunnel_lane_direction, 0, 360);
+				_dir = scr_wrap((_dir - ((_dir_add / 2) * (_repeats - 1))) + pattern_direction, 0, 360);
 				var _multiple_angle = 360 / _multiple;
 				i = 0;
 
@@ -1423,6 +1434,11 @@ switch (mode) {
 						direction = _dir;
 						wave_dir = direction * 8;
 						pattern_speed = _moving;
+
+						if (_moving != 0) {
+							if (global.flag[1914] == 2)
+								pattern_speed += (sign(_moving) * 2.5);
+						}
 
 						if ((i % _repeats) == 0 || (i % _repeats) == (_repeats - 1)) {
 							mode = 0;
@@ -1535,9 +1551,9 @@ switch (mode) {
 			var _ht_old = heart_travel;
 
 			if (heart_travel < 0)
-				heart_travel = scr_approach(heart_travel, 0, 0.2 * _heart_zoomin_speed);
+				heart_travel = scr_approach(heart_travel, 0, 0.2 * _heart_zoomin_speed * _heart_speed_multiplier);
 			else
-				heart_travel = scr_approach(heart_travel, 0, 0.2);
+				heart_travel = scr_approach(heart_travel, 0, 0.2 * _heart_speed_multiplier);
 
 			with (obj_heart) {
 				var _true_radius = other.tunnel_radius[other.tunnel_lane_layer];
@@ -1665,6 +1681,14 @@ switch (mode) {
 
 		if (tunnel_lane_direction < 0)
 			tunnel_lane_direction += 360;
+
+		pattern_direction += _rotated_amount;
+
+		if (pattern_direction >= 360)
+			pattern_direction -= 360;
+
+		if (pattern_direction < 0)
+			pattern_direction += 360;
 
 		var _hx, _hy;
 

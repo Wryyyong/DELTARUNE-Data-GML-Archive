@@ -174,7 +174,7 @@ if (scr_debug()) {
 if (global.flag[1391] == 0) {
 	global.flag[1391] = 2;
 	global.voiceclipmode = 0;
-	global.voiceclip = 534;
+	global.voiceclip = 535;
 }
 
 _____mpos = 0;

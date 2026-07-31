@@ -40,11 +40,11 @@ if (resize_mode) {
 	draw_clear_alpha(c_black, 0);
 
 	if (!skip_main_characters) {
-		cast_shadow(1198, true);
-		cast_shadow(1660, true);
-		cast_shadow(1559, true);
-		cast_shadow(1389, true);
-		cast_shadow(775, true);
+		cast_shadow(1200, true);
+		cast_shadow(1662, true);
+		cast_shadow(1561, true);
+		cast_shadow(1391, true);
+		cast_shadow(777, true);
 	}
 
 	if (array_length(dropshadow_instances) > 0) {
@@ -74,11 +74,11 @@ if (resize_mode) {
 	draw_surface_ext(surf_resize, 0, 0, 2, 2, 0, c_white, 1);
 } else {
 	if (!skip_main_characters) {
-		cast_shadow(1198, true);
-		cast_shadow(1660, true);
-		cast_shadow(1559, true);
-		cast_shadow(1389, true);
-		cast_shadow(775, true);
+		cast_shadow(1200, true);
+		cast_shadow(1662, true);
+		cast_shadow(1561, true);
+		cast_shadow(1391, true);
+		cast_shadow(777, true);
 	}
 
 	if (array_length(dropshadow_instances) > 0) {
@@ -105,21 +105,21 @@ with (obj_dropshadowcut) {
 with (obj_dynamicshadowmask)
 	image_alpha = 1 - other.sunlight_alpha;
 
-cast_shadow_self(697);
+cast_shadow_self(699);
 
 with (obj_dynamicshadowmask_slope)
 	image_alpha = 1 - other.sunlight_alpha;
 
-cast_shadow_self(827);
+cast_shadow_self(829);
 gpu_set_blendmode(bm_subtract);
 
 if (surface_exists(surf_static_cutout))
 	draw_surface(surf_static_cutout, -cx, -cy);
 
 if (!skip_main_characters) {
-	cast_shadow_self(1198, true);
-	cast_shadow_self(1559, true);
-	cast_shadow_self(1389, true);
+	cast_shadow_self(1200, true);
+	cast_shadow_self(1561, true);
+	cast_shadow_self(1391, true);
 }
 
 if (array_length(selfshadow_instances) > 0) {
@@ -137,17 +137,17 @@ if (global.darkzone) {
 	draw_clear_alpha(c_white, 0);
 
 	if (!skip_main_characters) {
-		cast_highlight(1198, true);
-		cast_highlight(1660, true);
-		cast_highlight(1559, true);
-		cast_highlight(1389, true);
-		cast_highlight(775, true);
-		cast_highlight(1164, true);
+		cast_highlight(1200, true);
+		cast_highlight(1662, true);
+		cast_highlight(1561, true);
+		cast_highlight(1391, true);
+		cast_highlight(777, true);
+		cast_highlight(1166, true);
 		cast_highlight(18, true);
 	}
 
 	if (marker_mode)
-		cast_highlight(1238, true);
+		cast_highlight(1240, true);
 
 	if (array_length(inst_list) > 0) {
 		for (var i = 0; i < array_length(inst_list); i++) {
@@ -164,17 +164,17 @@ if (global.darkzone) {
 	}
 
 	if (!skip_main_characters) {
-		cast_highlight_cutout(1198);
-		cast_highlight_cutout(1660, true);
-		cast_highlight_cutout(1559);
-		cast_highlight_cutout(1389);
-		cast_highlight_cutout(775);
-		cast_highlight_cutout(1164);
+		cast_highlight_cutout(1200);
+		cast_highlight_cutout(1662, true);
+		cast_highlight_cutout(1561);
+		cast_highlight_cutout(1391);
+		cast_highlight_cutout(777);
+		cast_highlight_cutout(1166);
 		cast_highlight_cutout(18);
 	}
 
 	if (marker_mode)
-		cast_highlight_cutout(1238);
+		cast_highlight_cutout(1240);
 
 	if (array_length(inst_list) > 0) {
 		for (var i = 0; i < array_length(inst_list); i++) {
@@ -213,13 +213,13 @@ if (global.darkzone) {
 }
 
 surface_set_target(surf_dyna_shadows);
-cast_shadow_self(1660, true);
-cast_shadow_self(775, true);
-cast_shadow_self(1164, true);
+cast_shadow_self(1662, true);
+cast_shadow_self(777, true);
+cast_shadow_self(1166, true);
 cast_shadow_self(18, true);
 
 if (marker_mode)
-	cast_shadow_self(1238, true);
+	cast_shadow_self(1240, true);
 
 if (array_length(inst_list) > 0) {
 	for (var i = 0; i < array_length(inst_list); i++) {

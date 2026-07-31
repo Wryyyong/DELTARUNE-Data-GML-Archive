@@ -43,12 +43,12 @@ if (cutscenecon == 0) {
 
 				if (con == 0 && obj_plat_player.x > (x - 200) && obj_plat_player.x < (x - 60)) {
 					con = 1;
-					force_animation(2396);
+					force_animation(2398);
 					x -= 2;
 					y -= 4;
 				} else if (con == 1 && (obj_plat_player.x < (x - 300) || obj_plat_player.x > x)) {
 					con = 0;
-					force_animation(7722);
+					force_animation(7736);
 					x += 2;
 					y += 4;
 				}
@@ -80,7 +80,7 @@ if (cutscenecon == 0) {
 				if (con < 6 && instance_exists(obj_plat_player) && obj_plat_player.dashing) {
 					con = 6;
 					global.plot = max(global.plot, 340);
-					force_animation(3881);
+					force_animation(3890);
 					image_speed = 0.5;
 					hspeed = 8;
 					vspeed = -4;
@@ -89,7 +89,7 @@ if (cutscenecon == 0) {
 
 				if (con == 0) {
 					if (timer == 1) {
-						force_animation(2827);
+						force_animation(2829);
 						vspeed = -0.5;
 						image_speed = 0.25;
 					}
@@ -105,7 +105,7 @@ if (cutscenecon == 0) {
 						scr_shakeobj();
 
 					if (timer == 35) {
-						force_animation(3927);
+						force_animation(3936);
 						image_speed = 0.5;
 						x -= 6;
 						y -= 10;
@@ -119,7 +119,7 @@ if (cutscenecon == 0) {
 					}
 				} else if (con == 2) {
 					if (timer == 1) {
-						force_animation(6192);
+						force_animation(6204);
 						image_speed = 0.25;
 						y += 10;
 						sprite_image_index = 0;
@@ -133,7 +133,7 @@ if (cutscenecon == 0) {
 						timer = -12;
 						x += 6;
 						y -= 0;
-						force_animation(2827);
+						force_animation(2829);
 					}
 				}
 			}

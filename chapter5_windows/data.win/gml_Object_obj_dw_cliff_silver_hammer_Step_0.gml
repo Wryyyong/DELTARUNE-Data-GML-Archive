@@ -243,7 +243,7 @@ if (con == 1.22 && !instance_exists(obj_cutscene_master)) {
 	timer++;
 
 	if (timer == 1)
-		sprite_set(fe, 3235, 0, 0.35);
+		sprite_set(fe, 3241, 0, 0.35);
 
 	if (timer == 15) {
 		snd_play(snd_item);
@@ -255,31 +255,31 @@ if (con == 1.22 && !instance_exists(obj_cutscene_master)) {
 	}
 
 	if (timer == 25)
-		sprite_set(fe, 6018, 0, 0);
+		sprite_set(fe, 6030, 0, 0);
 
 	if (timer == 30)
-		sprite_set(fe, 6018, 1, 0);
+		sprite_set(fe, 6030, 1, 0);
 
 	if (timer == 33) {
-		sprite_set(fe, 6018, 2, 0);
+		sprite_set(fe, 6030, 2, 0);
 		fedamagefunc();
 		scr_shakeobj(kris_marker);
 		kris_marker.sprite_index = spr_kris_splat;
 	}
 
 	if (timer == 35)
-		sprite_set(fe, 6018, 3, 0);
+		sprite_set(fe, 6030, 3, 0);
 
 	if (timer == 37)
-		sprite_set(fe, 6018, 4, 0);
+		sprite_set(fe, 6030, 4, 0);
 
 	if (timer == 39)
-		sprite_set(fe, 6018, 5, 0);
+		sprite_set(fe, 6030, 5, 0);
 
 	if (timer == 54) {
-		sprite_set(fe, 6018, 0, 0);
+		sprite_set(fe, 6030, 0, 0);
 		setxy(kr1.x, kr1.y, kris_marker);
-		sprite_set(fe, 3235, 0, 0.35);
+		sprite_set(fe, 3241, 0, 0.35);
 		var l = findsprite(spr_susie_shock_r, "SMASH_ASSETS");
 		susie_marker = scr_marker_fromasset(l, fe.depth + 1, undefined, true);
 
@@ -294,33 +294,33 @@ if (con == 1.22 && !instance_exists(obj_cutscene_master)) {
 	var subump = 39;
 
 	if (timer == (subump + 25))
-		sprite_set(fe, 6018, 0, 0);
+		sprite_set(fe, 6030, 0, 0);
 
 	if (timer == (subump + 25 + 5))
-		sprite_set(fe, 6018, 1, 0);
+		sprite_set(fe, 6030, 1, 0);
 
 	if (timer == (subump + 25 + 5 + 3)) {
-		sprite_set(fe, 6018, 2, 0);
+		sprite_set(fe, 6030, 2, 0);
 		fedamagefunc();
 		scr_shakeobj(susie_marker);
 		susie_marker.sprite_index = spr_susie_splat;
 	}
 
 	if (timer == (subump + 25 + 5 + 3 + 2))
-		sprite_set(fe, 6018, 3, 0);
+		sprite_set(fe, 6030, 3, 0);
 
 	if (timer == (subump + 25 + 5 + 3 + 2 + 2))
-		sprite_set(fe, 6018, 4, 0);
+		sprite_set(fe, 6030, 4, 0);
 
 	if (timer == (subump + 25 + 5 + 3 + 2 + 2 + 2))
-		sprite_set(fe, 6018, 5, 0);
+		sprite_set(fe, 6030, 5, 0);
 
 	if (timer == (subump + 25 + 5 + 3 + 2 + 2 + 2 + 15)) {
-		sprite_set(fe, 6018, 0, 0);
+		sprite_set(fe, 6030, 0, 0);
 		setxy(su1.x, su1.y, susie_marker);
 		susie_marker.x += 4;
 		susie_marker.y += -4;
-		sprite_set(fe, 3235, 0, 0.35);
+		sprite_set(fe, 3241, 0, 0.35);
 		snd_play(snd_item);
 		var l = findsprite(spr_ralsei_shocked_right, "SMASH_ASSETS");
 		ralsei_marker = scr_marker_fromasset(l, fe.depth + 1);
@@ -334,13 +334,13 @@ if (con == 1.22 && !instance_exists(obj_cutscene_master)) {
 	var rabump = subump + 25 + 5 + 3 + 2 + 2 + 2;
 
 	if (timer == (rabump + 25))
-		sprite_set(fe, 6018, 0, 0);
+		sprite_set(fe, 6030, 0, 0);
 
 	if (timer == (rabump + 25 + 5))
-		sprite_set(fe, 6018, 1, 0);
+		sprite_set(fe, 6030, 1, 0);
 
 	if (timer == (rabump + 25 + 5 + 3)) {
-		sprite_set(fe, 6018, 2, 0);
+		sprite_set(fe, 6030, 2, 0);
 		fedamagefunc();
 		ralsei_marker.sprite_index = spr_ralsei_splat;
 		ralsei_marker.x -= 36;
@@ -349,16 +349,16 @@ if (con == 1.22 && !instance_exists(obj_cutscene_master)) {
 	}
 
 	if (timer == (rabump + 25 + 5 + 3 + 2))
-		sprite_set(fe, 6018, 3, 0);
+		sprite_set(fe, 6030, 3, 0);
 
 	if (timer == (rabump + 25 + 5 + 3 + 2 + 2))
-		sprite_set(fe, 6018, 4, 0);
+		sprite_set(fe, 6030, 4, 0);
 
 	if (timer == (rabump + 25 + 5 + 3 + 2 + 2 + 2))
-		sprite_set(fe, 6018, 5, 0);
+		sprite_set(fe, 6030, 5, 0);
 
 	if (timer == (rabump + 25 + 5 + 3 + 2 + 2 + 2 + 15)) {
-		sprite_set(fe, 6362, 0, 0);
+		sprite_set(fe, 6374, 0, 0);
 		setxy(ra1.x - 36, ra1.y + 32, ralsei_marker);
 		ralsei_marker.x += 18;
 		ralsei_marker.y += 8;
@@ -519,7 +519,7 @@ if (con == 99.1 && !d_ex()) {
 }
 
 makecoin = function(arg0) {
-	with (scr_marker_fancy(240, 290, 4701)) {
+	with (scr_marker_fancy(240, 290, 4711)) {
 		gravity = random_range(1, 1.1);
 		scr_size(2, 2);
 		spd = random_range(15, 25);
@@ -587,16 +587,16 @@ if (coincon == 1) {
 	}
 
 	if (timer == 15)
-		sprite_set(fe, 3235, 0, 0.35);
+		sprite_set(fe, 3241, 0, 0.35);
 
 	if (timer == 40)
-		sprite_set(fe, 6018, 0, 0);
+		sprite_set(fe, 6030, 0, 0);
 
 	if (timer == 42)
-		sprite_set(fe, 6018, 1, 0);
+		sprite_set(fe, 6030, 1, 0);
 
 	if (timer == 44) {
-		sprite_set(fe, 6018, 2, 0);
+		sprite_set(fe, 6030, 2, 0);
 		snd_play(snd_horriblemetalclang);
 		var range = 30;
 		var count = 25;
@@ -608,13 +608,13 @@ if (coincon == 1) {
 	}
 
 	if (timer == 46)
-		sprite_set(fe, 6018, 3, 0);
+		sprite_set(fe, 6030, 3, 0);
 
 	if (timer == 48)
-		sprite_set(fe, 6018, 4, 0);
+		sprite_set(fe, 6030, 4, 0);
 
 	if (timer == 50) {
-		sprite_set(fe, 6018, 5, 0);
+		sprite_set(fe, 6030, 5, 0);
 
 		with (smashmarker)
 			image_index = 1;
@@ -631,13 +631,13 @@ if (coincon == 2) {
 	timer++;
 
 	if (timer == 1)
-		sprite_set(fe, 6018, 0, 0);
+		sprite_set(fe, 6030, 0, 0);
 
 	if (timer == 19) {
 		with (smashmarker)
 			instance_destroy();
 
-		sprite_set(fe, 6018, 2, 0);
+		sprite_set(fe, 6030, 2, 0);
 		snd_play(snd_horriblemetalclang);
 		var range = 30;
 		var count = 24;
@@ -649,16 +649,16 @@ if (coincon == 2) {
 	}
 
 	if (timer == 21)
-		sprite_set(fe, 6018, 3, 0);
+		sprite_set(fe, 6030, 3, 0);
 
 	if (timer == 23)
-		sprite_set(fe, 6018, 4, 0);
+		sprite_set(fe, 6030, 4, 0);
 
 	if (timer == 25)
-		sprite_set(fe, 6018, 5, 0);
+		sprite_set(fe, 6030, 5, 0);
 
 	if (timer == 55)
-		sprite_set(fe, 6362, 0, 0);
+		sprite_set(fe, 6374, 0, 0);
 
 	if (timer == 115) {
 		timer = 0;

@@ -31,7 +31,7 @@ with (obj_plat_player) {
 	}
 }
 
-if (scr_trigcheck_ext("recover_hooks", 910)) {
+if (scr_trigcheck_ext("recover_hooks", 912)) {
 	if (!global.pause_plat)
 		reset_cooldown--;
 

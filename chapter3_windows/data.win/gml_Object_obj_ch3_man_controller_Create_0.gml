@@ -16,11 +16,11 @@ obj_mainchara.cutscene = true;
 with (obj_mainchara)
 	setxy(x + moveX, y + moveY);
 
-moveall[0] = 703;
-moveall[1] = 282;
-moveall[2] = 1024;
-moveall[3] = 1212;
-moveall[4] = 1078;
+moveall[0] = 705;
+moveall[1] = 283;
+moveall[2] = 1025;
+moveall[3] = 1213;
+moveall[4] = 1079;
 moveall[5] = 1655;
 movealllength = array_length(moveall);
 

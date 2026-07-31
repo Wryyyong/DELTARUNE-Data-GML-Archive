@@ -19,6 +19,7 @@ active = true;
 playerspin = true;
 override = -1;
 transition = 0;
+didwarp = false;
 siner = 0;
 xoff = 0;
 yoff = 0;

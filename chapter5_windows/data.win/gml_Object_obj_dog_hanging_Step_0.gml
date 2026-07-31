@@ -125,7 +125,7 @@ if (is_platform_mode) {
 
 			snd_play(snd_whack_absurdlyloud, 0.2, 1);
 			snd_play(snd_glove_launch);
-			scr_plat_vfx(3353);
+			scr_plat_vfx(3359);
 			scr_plat_vfx(352).image_angle = 270;
 
 			with (obj_plat_player) {

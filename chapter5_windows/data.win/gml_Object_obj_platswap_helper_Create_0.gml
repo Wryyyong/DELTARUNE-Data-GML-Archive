@@ -99,13 +99,13 @@ init_platmode = function() {
 			walltex = -4;
 			walltype = 0;
 			ignore_yorigin = 1;
-			floortex = other.find_floortex(self, 650);
+			floortex = other.find_floortex(self, 652);
 
 			if (instance_exists(floortex)) {
 				y_plat = floortex.y_plat_anchor;
 				y_ow = y;
 			} else {
-				walltex = other.find_floortex(self, 445);
+				walltex = other.find_floortex(self, 446);
 
 				if (instance_exists(walltex) && instance_exists(walltex.floortex)) {
 					walltype = 1;
@@ -113,7 +113,7 @@ init_platmode = function() {
 					walldist = y - floortex.bbox_bottom_ow;
 					y_plat = floortex.bbox_bottom_plat + walldist;
 				} else {
-					walltex = other.find_floortex(self, 1305);
+					walltex = other.find_floortex(self, 1307);
 
 					if (instance_exists(walltex) && instance_exists(walltex.floortex)) {
 						walltype = 2;
@@ -132,13 +132,13 @@ init_platmode = function() {
 			walltex = -4;
 			walltype = 0;
 			ignore_yorigin = 0;
-			floortex = other.find_floortex(self, 650);
+			floortex = other.find_floortex(self, 652);
 
 			if (instance_exists(floortex)) {
 				y_plat = floortex.y - sprite_height;
 				y_ow = y;
 			} else {
-				walltex = other.find_floortex(self, 445);
+				walltex = other.find_floortex(self, 446);
 
 				if (instance_exists(walltex) && instance_exists(walltex.floortex)) {
 					walltype = 1;
@@ -146,7 +146,7 @@ init_platmode = function() {
 					walldist = y - floortex.bbox_bottom_ow;
 					y_plat = floortex.bbox_bottom_plat + walldist;
 				} else {
-					walltex = other.find_floortex(self, 1305);
+					walltex = other.find_floortex(self, 1307);
 
 					if (instance_exists(walltex) && instance_exists(walltex.floortex)) {
 						walltype = 2;

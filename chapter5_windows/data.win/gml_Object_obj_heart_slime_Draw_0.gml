@@ -2,7 +2,7 @@ if (global.turntimer <= 0 || !i_ex(obj_heart))
 	exit;
 
 var _init = false;
-var _slime = splatter ? 565 : 1088;
+var _slime = splatter ? 566 : 1090;
 
 if (!surface_exists(surf))
 	surf = surface_create(140, 140);

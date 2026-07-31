@@ -24,7 +24,7 @@ if (state == 0) {
 	entity_gravity = 0;
 	grounded = false;
 	timer++;
-	var _p = 910;
+	var _p = 912;
 	var yy = _p.y;
 
 	if (instance_exists(protected_enemy)) {

@@ -484,7 +484,7 @@ anim_recover_end = [function(arg0) {
 anim_super_left = [function(arg0) {
 	if (arg0 == 1) {
 		with (npc_aqua)
-			force_animation(3477, 20);
+			force_animation(3483, 20);
 
 		scr_lerpvar("x", x, xstart + 80, 20, 3, "inout");
 		scr_lerpvar("y", y, ystart - 90, 30, -1, "inout");
@@ -515,7 +515,7 @@ anim_super_left = [function(arg0) {
 anim_super_right = [function(arg0) {
 	if (arg0 == 1) {
 		with (npc_aqua)
-			force_animation(3477, 20);
+			force_animation(3483, 20);
 
 		scr_lerpvar("x", x, xstart - 80, 20, 3, "inout");
 		scr_lerpvar("y", y, ystart - 90, 30, -1, "inout");
@@ -691,7 +691,7 @@ anim_die = [function(arg0) {
 			draw_func = scr_plat_marker_fancy_greyscale_draw;
 		}
 
-		scr_plat_vfx(3353);
+		scr_plat_vfx(3359);
 		hit = 0;
 		instance_destroy();
 	}

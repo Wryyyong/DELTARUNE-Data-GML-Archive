@@ -1,5 +1,5 @@
 if (!floortex_generated) {
-	scr_addtosunshadows(954);
+	scr_addtosunshadows(956);
 
 	with (obj_plat_floortex_FLOOR)
 		initialize();

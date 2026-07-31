@@ -45,6 +45,9 @@ if (active == 1) {
 			}
 		}
 
+		if (instance_exists(collision_rectangle(x + 300, y + 76, x + 308, y + 84, obj_pushableblock_board, true, true)) && instance_exists(collision_rectangle(x + 300, y + 108, x + 308, y + 116, obj_pushableblock_board, true, true)))
+			count = 4;
+
 		if (count >= 4) {
 			with (obj_board_glacier_switch3) {
 				if (extflag == "b2d_threefreeze")

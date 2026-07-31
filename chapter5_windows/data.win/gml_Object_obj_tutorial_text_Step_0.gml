@@ -36,7 +36,7 @@ if (instance_exists(obj_dw_castle_church_climb)) {
 	if (obj_dw_castle_church_climb.climbingcon == 1)
 		active = true;
 
-	if (scr_trigcheck_ext("nohud", 1164))
+	if (scr_trigcheck_ext("nohud", 1166))
 		active = false;
 }
 

@@ -128,7 +128,7 @@ for (var i = 0; i < array_length(leaves); i++) {
 	}
 }
 
-if (leafling_chase && scr_trigcheck_ext("noleafling", 910)) {
+if (leafling_chase && scr_trigcheck_ext("noleafling", 912)) {
 	leafling_chase = false;
 
 	with (leafling_petal) {
@@ -154,7 +154,7 @@ if (leafling_chase && scr_trigcheck_ext("noleafling", 910)) {
 
 var no_leafling_real = no_leafling || is_weak_leafling;
 
-if (global.interact == 0 && !global.pause_plat && con == 0 && !no_leafling_real && scr_trigcheck_ext("leafling", 910) && instance_exists(obj_plat_player) && !obj_plat_player.fallen_in_pit) {
+if (global.interact == 0 && !global.pause_plat && con == 0 && !no_leafling_real && scr_trigcheck_ext("leafling", 912) && instance_exists(obj_plat_player) && !obj_plat_player.fallen_in_pit) {
 	for (var i = 0; i < array_length(leaves); i++) {
 		var l = leaves[i];
 
@@ -211,7 +211,7 @@ if (global.interact == 0 && !global.pause_plat && con == 0 && !no_leafling_real 
 				var excl = instance_create(l.x, l.y - (0.5 * sprite_height) - 40, obj_excblcon);
 				excl.alarm[0] = targalarm;
 				l.sprite_index = spr_leafling_spin;
-				l.paused_spr = 8265;
+				l.paused_spr = 8280;
 				l.scale = 0.2;
 				l.image_xscale = 0.2;
 				l.image_yscale = 0.2;

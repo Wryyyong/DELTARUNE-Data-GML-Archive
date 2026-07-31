@@ -10,7 +10,7 @@ if (global.inv > 0) {
 	image_index = 0;
 }
 
-var controller = 743;
+var controller = 745;
 
 if (hitstop <= 0) {
 	var movespd = 8;

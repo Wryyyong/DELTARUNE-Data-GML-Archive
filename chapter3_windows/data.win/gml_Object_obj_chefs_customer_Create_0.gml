@@ -24,15 +24,15 @@ function set_spriteset(arg0) {
 			exit;
 
 		case 0:
-			sprWalk = 3928;
-			sprEat = 4256;
+			sprWalk = 3929;
+			sprEat = 4257;
 			sprLeave = 3131;
 			break;
 
 		case 1:
 			sprWalk = 3005;
 			sprEat = 3239;
-			sprLeave = 4414;
+			sprLeave = 4415;
 			break;
 
 		case 2:

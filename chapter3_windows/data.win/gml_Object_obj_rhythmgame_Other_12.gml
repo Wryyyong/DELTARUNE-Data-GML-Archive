@@ -17,9 +17,11 @@ if (current_lyric != "" && i_ex(vocals) && lyric_count > 0) {
 	draw_set_font(scr_84_get_font("main"));
 
 	if (update_lyrics) {
+		var _lyric_start_time = max(0, lyric_time[lyrics_index - 1]);
+
 		with (vocals) {
 			for (i = other.lyric_start_index; i < maxnote; i++) {
-				if (other.trackpos < noteend[i]) {
+				if ((_lyric_start_time + 0.03) < noteend[i]) {
 					other.lyric_start_index = i;
 					break;
 				}
@@ -31,6 +33,8 @@ if (current_lyric != "" && i_ex(vocals) && lyric_count > 0) {
 
 		var _hspace = (global.lang == "ja") ? 16 : 8;
 		scr_draw_text_monospace(_textx, _texty, censored_lyric, _hspace, 18, _len, true, 2, 2, _len2);
+		_maxlength = array_length(lyric_end);
+		_current_note = max(0, _maxlength - 1);
 		surface_set_target(lyric_surface);
 		draw_clear(c_black);
 		draw_set_color(c_white);

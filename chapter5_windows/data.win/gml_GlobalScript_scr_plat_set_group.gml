@@ -53,7 +53,7 @@ function scr_plat_wallcast(arg0 = -1) {
 
 	if (arg0 == -1) {
 		var best = -4;
-		instance_place_list(x, y, 445, __depthcast__results, false);
+		instance_place_list(x, y, 446, __depthcast__results, false);
 		var __size = ds_list_size(__depthcast__results);
 
 		for (var i = 0; i < __size; i++) {
@@ -63,7 +63,7 @@ function scr_plat_wallcast(arg0 = -1) {
 
 		if (best == -4) {
 			ds_list_clear(__depthcast__results);
-			instance_place_list(x, y, 1305, __depthcast__results, false);
+			instance_place_list(x, y, 1307, __depthcast__results, false);
 			__size = ds_list_size(__depthcast__results);
 
 			for (var i = 0; i < __size; i++) {
@@ -83,7 +83,7 @@ function scr_plat_wallcast(arg0 = -1) {
 		}
 	} else {
 		var best = -4;
-		instance_place_list(x, y, 445, __depthcast__results, false);
+		instance_place_list(x, y, 446, __depthcast__results, false);
 		var __size = ds_list_size(__depthcast__results);
 
 		for (var i = 0; i < __size; i++) {
@@ -93,7 +93,7 @@ function scr_plat_wallcast(arg0 = -1) {
 
 		if (best == -4) {
 			ds_list_clear(__depthcast__results);
-			instance_place_list(x, y, 1305, __depthcast__results, false);
+			instance_place_list(x, y, 1307, __depthcast__results, false);
 			__size = ds_list_size(__depthcast__results);
 
 			for (var i = 0; i < __size; i++) {

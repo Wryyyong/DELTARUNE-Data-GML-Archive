@@ -160,7 +160,7 @@ if (climbingcon == 1) {
 	else
 		canceltimer = 0;
 
-	if (scr_trigcheck_ext("nohud", 1164))
+	if (scr_trigcheck_ext("nohud", 1166))
 		canceltimer = 0;
 
 	if ((canceltimer >= 30 || !instance_exists(obj_climb_kris)) && !krisMoving)
@@ -184,7 +184,7 @@ if (climbingcon == 1) {
 		timber = fulltime;
 	}
 
-	if (scr_trigcheck_ext("r1end", 1164)) {
+	if (scr_trigcheck_ext("r1end", 1166)) {
 		catchinteract = true;
 		ccon = 1;
 		var newtime = fulltime - timber;
@@ -219,7 +219,7 @@ if (climbingcon == 1) {
 		global.facing = 2;
 	}
 
-	if (scr_trigcheck_ext("fail", 1164)) {
+	if (scr_trigcheck_ext("fail", 1166)) {
 		timber = 0;
 		show_debug_message_concat("yes");
 	}

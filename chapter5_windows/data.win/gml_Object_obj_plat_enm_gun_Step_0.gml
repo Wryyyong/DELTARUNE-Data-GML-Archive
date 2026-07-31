@@ -105,7 +105,7 @@ if (con == 0 || con == 1) {
 		catchup_lerp = 1;
 
 	var adjust = 0;
-	var target = 910;
+	var target = 912;
 	var no_shoot = false;
 	var has_master = instance_exists(obj_cutscene_master);
 

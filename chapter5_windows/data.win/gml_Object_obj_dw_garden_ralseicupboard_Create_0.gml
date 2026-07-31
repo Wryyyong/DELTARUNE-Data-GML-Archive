@@ -43,7 +43,7 @@ flowerybush = scr_makenpc_fromasset(findsprite(spr_flowery_bush));
 flowerybush.issolid = false;
 lightscon = 0;
 lightsnpc = [];
-var lights = findsprite_all(7153);
+var lights = findsprite_all(7167);
 
 for (var i = 0; i < array_length(lights); i++)
 	array_push(lightsnpc, scr_makenpc_fromasset(lights[i]));

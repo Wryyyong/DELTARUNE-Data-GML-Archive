@@ -5,5 +5,5 @@ if (!init) {
 		reflect_jump_y = -6;
 
 	with (obj_castlereflect_manager)
-		add_reflection(1203);
+		add_reflection(1205);
 }

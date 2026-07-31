@@ -17,7 +17,7 @@ if (instance_exists(obj_plat_windcontroller_new)) {
 	rope_active = true;
 
 	if ((floor(current_time / 100) % 2) == 1 && is_simulating) {
-		var wc = 1419;
+		var wc = 1421;
 		add_force(lengthdir_x(0.15, wc.winddirection), lengthdir_y(0.15, wc.winddirection));
 		rope_active = true;
 	}

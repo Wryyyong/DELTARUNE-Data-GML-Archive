@@ -11,7 +11,7 @@ var makeGrass = true;
 layer_set_visible("grassSpawner", false);
 
 if (makeGrass) {
-	var gs = findspriteinfo_all(6488, "grassSpawner");
+	var gs = findspriteinfo_all(6500, "grassSpawner");
 
 	for (var i = 0; i < array_length(gs); i++) {
 		for (var j = 0; j < (gs[i].image_xscale / 40); j++) {
@@ -106,7 +106,7 @@ showStuff = function(arg0 = false) {
 	}
 
 	if (arg0) {
-		var locs = findspriteinfo_all(6488, "DEBUG_ASSETS", 10420223, undefined);
+		var locs = findspriteinfo_all(6500, "DEBUG_ASSETS", 10420223, undefined);
 
 		for (var i = 0; i < array_length(locs); i++) {
 			for (var ii = 0; ii < (locs[i].sprite_height / 40); ii++) {

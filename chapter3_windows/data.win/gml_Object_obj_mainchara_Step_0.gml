@@ -420,7 +420,7 @@ if (global.interact == 0 && freeze == 0) {
 		var _vedge = bbox_bottom;
 		var _goingright = 0;
 		var _goingdown = 0;
-		var _checkobj = 535;
+		var _checkobj = 537;
 
 		if (px > 0) {
 			_goingright = 1;

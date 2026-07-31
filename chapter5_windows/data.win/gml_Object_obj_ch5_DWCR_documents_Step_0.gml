@@ -3,12 +3,12 @@ if (!init) {
 
 	with (obj_castlereflect_manager) {
 		add_sprite_offset(554, 0, -6);
-		add_sprite_offset(3365, 0, -6);
-		add_sprite_offset(8440, 0, -6);
-		add_sprite_offset(5433, 0, -6);
+		add_sprite_offset(3371, 0, -6);
+		add_sprite_offset(8455, 0, -6);
+		add_sprite_offset(5445, 0, -6);
 		add_sprite_offset(163, 0, -6);
-		add_sprite_offset(5169, 0, -6);
-		add_sprite_offset(7620, 0, -6);
+		add_sprite_offset(5181, 0, -6);
+		add_sprite_offset(7634, 0, -6);
 	}
 
 	with (obj_custom_interactable_solid) {
@@ -201,9 +201,9 @@ if (con == 1) {
 		add_reflection(other.green_marker);
 		add_reflection(other.docs1_marker);
 		add_reflection(other.yellow_marker);
-		substitute_sprite(1597, 918);
-		add_sprite_offset(1597, -6, 0);
-		add_sprite_offset(6097, -2, 0);
+		substitute_sprite(1599, 919);
+		add_sprite_offset(1599, -6, 0);
+		add_sprite_offset(6109, -2, 0);
 	}
 
 	desk_marker.depth += 100;
@@ -240,29 +240,29 @@ if (con == 1) {
 	c_msgnextloc("\\El* Here^1, if I can just compare it..^1. to my old notes!/%", "obj_ch5_DWCR_documents_slash_Step_0_gml_272_0");
 	c_sel(asg);
 	c_msgcmd("autowalk", false);
-	c_msgsprite(asg, 3365, 0);
+	c_msgsprite(asg, 3371, 0);
 	c_talk_wait();
 	c_wait(30);
 	c_shakeobj();
 	c_speaker("asgore");
 	c_msgsetloc(0, "\\Eg* !!?/", "obj_ch5_DWCR_documents_slash_Step_0_gml_290_0");
 	c_msgnextloc("\\Eh* I^1, I can't read them^1! The words are.../%", "obj_ch5_DWCR_documents_slash_Step_0_gml_291_0");
-	c_msgcmd("soundplay", 300);
-	c_msgsprite(asg, 3365, 1);
+	c_msgcmd("soundplay", 301);
+	c_msgsprite(asg, 3371, 1);
 	c_talk_wait();
 	c_wait(20);
-	c_spriteimage(3365, 0, 0);
+	c_spriteimage(3371, 0, 0);
 	c_snd_play(snd_wing);
 	c_wait(20);
 	c_speaker("asgore");
 	c_msgsetloc(0, "\\EV* The words are..^1. mixed up!!/%", "obj_ch5_DWCR_documents_slash_Step_0_gml_307_0");
 	c_talk_wait();
 	c_wait(20);
-	c_spriteimage(3365, 1, 0);
+	c_spriteimage(3371, 1, 0);
 	c_snd_play(snd_wing);
 	c_wait(40);
-	c_spriteimage(8440, 0, 0);
-	var _animtime = c_animate_complex(asgore_actor, 8440, 1, [0.1, 0.1, 0.05, 0.1, 0.1, 0.1, 0.1, 0.5], "seconds");
+	c_spriteimage(8455, 0, 0);
+	var _animtime = c_animate_complex(asgore_actor, 8455, 1, [0.1, 0.1, 0.05, 0.1, 0.1, 0.1, 0.1, 0.5], "seconds");
 	c_wait(12);
 	c_shake();
 	c_snd_play(snd_impact);
@@ -271,13 +271,13 @@ if (con == 1) {
 	c_speaker("asgore");
 	c_msgsetloc(0, "\\ES* Damn it!/%", "obj_ch5_DWCR_documents_slash_Step_0_gml_333_0");
 	c_talk_wait();
-	c_sel_sprite(fl, 7346);
+	c_sel_sprite(fl, 7360);
 	c_autofacing(false);
 	c_sel_walkdirect(fl, pos_asgore.x + 200, pos_flowery.y, 30);
 	c_wait(45);
 	c_sel_walkdirect(fl, pos_asgore.x + 80, pos_flowery.y, 30);
 	c_wait(30);
-	c_sel_spriteimage(fl, 5921, 1);
+	c_sel_spriteimage(fl, 5933, 1);
 	c_sel(asg);
 	c_shakeobj();
 	c_speaker("flowery");
@@ -287,7 +287,7 @@ if (con == 1) {
 	c_msgcmd("shakeobj");
 	c_msgnextloc("\\E0\\Va* And enjoy some of your Ideal World in Diner 2./%", "obj_ch5_DWCR_documents_slash_Step_0_gml_353_0");
 	c_talk_wait();
-	c_sel_spriteimage(asg, 5433, 0);
+	c_sel_spriteimage(asg, 5445, 0);
 	c_wait(2);
 	c_imageindex(1);
 	c_wait(5);
@@ -296,7 +296,7 @@ if (con == 1) {
 	c_wait(3);
 	c_var_lerp_to_instance(flowery_actor, "x", pos_asgore.x + 170, 20, 2, "out");
 	c_wait(20);
-	_animtime = c_animate_complex(asgore_actor, 8440, 1, [0.05, 0.05, 0.05, 0.1, 0.1, 0.1, 0.1, 0.5], "seconds");
+	_animtime = c_animate_complex(asgore_actor, 8455, 1, [0.05, 0.05, 0.05, 0.1, 0.1, 0.1, 0.1, 0.5], "seconds");
 	c_wait(10);
 	c_shake();
 	c_snd_play(snd_impact);
@@ -308,7 +308,7 @@ if (con == 1) {
 	c_msgsetloc(0, "\\ES* Flowery^1, can't you see I'm BUSY here!?/", "obj_ch5_DWCR_documents_slash_Step_0_gml_388_0");
 	c_msgnextloc("\\EV* If I can just PROVE this..^1. I'll finally.../%", "obj_ch5_DWCR_documents_slash_Step_0_gml_389_0");
 	c_talk_wait();
-	c_sel_sprite(fl, 4295);
+	c_sel_sprite(fl, 4305);
 	c_wait(10);
 	c_mus2("volume", 0, 10);
 	c_var_instance(id, "wind_on", true);
@@ -350,7 +350,7 @@ if (con == 1) {
 	}
 
 	c_wait(10);
-	c_sel_sprite(asg, 5169);
+	c_sel_sprite(asg, 5181);
 	c_wait(20);
 	c_var_lerp_to_instance(wind_effect, "image_alpha", 0, 25);
 	c_var_lerp_to_instance(wind_effect, "spd_multiplier", 2, 25);
@@ -426,12 +426,12 @@ if (con == 1) {
 	c_msgnextsubloc("~1* Uuu^1, and I have a tooth I ~2want to smile you!/%", (global.lang == "ja") ? "\\m0\t\t\t" : "\\m0\t\t", (global.lang == "ja") ? "&\t\t\t\t" : "&\t\t", "obj_ch5_DWCR_documents_slash_Step_0_gml_564_0");
 	c_sel(asg);
 	c_spritenext(163, 2);
-	c_msgcmd("var", aqua_marker, "sprite_index", 5486);
+	c_msgcmd("var", aqua_marker, "sprite_index", 5498);
 	c_talk_wait();
 	c_speaker("flowery");
 	c_msgsetloc(0, "\\E2\\VT* Look^1, my King^1. When you're with us.../", "obj_ch5_DWCR_documents_slash_Step_0_gml_573_0");
 	c_msgnextloc("\\E0\\Vb* You're with the boys^1. Even when some of them's girls./%", "obj_ch5_DWCR_documents_slash_Step_0_gml_574_0");
-	c_msgcmd("var", aqua_marker, "sprite_index", 6097);
+	c_msgcmd("var", aqua_marker, "sprite_index", 6109);
 	c_msgcmd("var", seth_marker, "image_index", 0);
 	c_talk_wait();
 	c_sel_spriteimage(asg, 163, 2);
@@ -449,23 +449,23 @@ if (con == 1) {
 	c_wait(60);
 	c_speaker("asgore");
 	c_msgsetloc(0, "\\E3* Come along^1, little ones./%", "obj_ch5_DWCR_documents_slash_Step_0_gml_598_0");
-	c_msgcmd("var", yellow_marker, "sprite_index", 5821);
-	c_msgcmd("var", green_marker, "sprite_index", 7455);
+	c_msgcmd("var", yellow_marker, "sprite_index", 5833);
+	c_msgcmd("var", green_marker, "sprite_index", 7469);
 	c_msgcmd("var", green_marker, "image_speed", 0);
 	c_msgcmd("var", green_marker, "image_index", 0);
 	c_talk_wait();
 	c_wait(15);
-	c_markerwalkdirect(seth_marker, pos_seth.x + 240, pos_seth.y, 60, 4190, 0.25);
-	c_markerwalkdirect(aqua_marker, pos_aqua.x + 240, pos_aqua.y, 60, 3450, 0.25);
-	c_markerwalkdirect(yellow_marker, pos_yellow.x + 240, pos_yellow.y, 60, 5787, 0.25);
-	c_markerwalkdirect(green_marker, pos_green.x + 240, pos_green.y, 60, 3147, 0.25);
+	c_markerwalkdirect(seth_marker, pos_seth.x + 240, pos_seth.y, 60, 4200, 0.25);
+	c_markerwalkdirect(aqua_marker, pos_aqua.x + 240, pos_aqua.y, 60, 3456, 0.25);
+	c_markerwalkdirect(yellow_marker, pos_yellow.x + 240, pos_yellow.y, 60, 5799, 0.25);
+	c_markerwalkdirect(green_marker, pos_green.x + 240, pos_green.y, 60, 3152, 0.25);
 	c_wait(45);
-	c_sel_spriteimage(asg, 7620, 1, 0, 0);
+	c_sel_spriteimage(asg, 7634, 1, 0, 0);
 	c_msgstay(5);
 	c_speaker("asgore");
 	c_msgsetloc(0, "\\ET* Flowery^1. Just have those documents for me..^1. later./%", "obj_ch5_DWCR_documents_slash_Step_0_gml_617_0");
 	c_talk_wait();
-	c_sel_sprite(fl, 7985);
+	c_sel_sprite(fl, 8000);
 	c_speaker("flowery");
 	c_msgsetloc(0, "\\E0\\Va* Hey^1. So says the world to me^1, champ./%", "obj_ch5_DWCR_documents_slash_Step_0_gml_623_0");
 	c_talk_wait();

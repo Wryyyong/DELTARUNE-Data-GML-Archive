@@ -11,23 +11,23 @@ states = {
 };
 state = states.none;
 state_timer = -40 + irandom(40);
-s_idle = 4353;
-s_hurt = 4389;
+s_idle = 4354;
+s_hurt = 4390;
 s_grab = 1093;
-s_grab_rise = 4606;
-s_grab_fall = 4458;
-s_punch = 4501;
-s_spin = 4523;
-s_spin_large = 4102;
-s_kick = 4378;
-s_hadou = 4515;
-s_fallen = 4314;
+s_grab_rise = 4607;
+s_grab_fall = 4459;
+s_punch = 4502;
+s_spin = 4524;
+s_spin_large = 4103;
+s_kick = 4379;
+s_hadou = 4516;
+s_fallen = 4315;
 
 if (i_ex(obj_tenna_enemy)) {
 	s_idle = 1386;
-	s_hurt = 4987;
-	s_spin = 4105;
-	s_spin_large = 4987;
+	s_hurt = 4988;
+	s_spin = 4106;
+	s_spin_large = 4988;
 }
 
 sprite_index = s_idle;

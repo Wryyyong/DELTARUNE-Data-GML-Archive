@@ -2,7 +2,7 @@ if (!_init) {
 	_kris_marker = instance_create(0, 0, obj_ch5_DW45_marker);
 
 	with (_kris_marker)
-		init_target(1198);
+		init_target(1200);
 
 	with (obj_mainchara)
 		visible = false;
@@ -48,7 +48,7 @@ if (!_init) {
 	_asgore_marker = instance_create(438, 208, obj_ch5_DW45_marker);
 
 	with (_asgore_marker) {
-		init(3319);
+		init(3325);
 		scr_depth();
 	}
 

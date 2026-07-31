@@ -5,7 +5,7 @@ function scr_platswap_init(arg0 = undefined, arg1 = true) {
 	if (!instance_exists(obj_platswap_helper))
 		instance_create(0, 0, obj_platswap_helper);
 
-	var _helper = 658;
+	var _helper = 660;
 
 	if (arg0 == undefined) {
 		ignore_yorigin = 0;

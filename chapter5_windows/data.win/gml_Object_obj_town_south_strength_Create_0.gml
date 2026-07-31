@@ -135,13 +135,13 @@ if (scr_flag_get(1324) == 1) {
 		scr_script_delayed(snd_play, 8, snd_bell);
 
 		with (doggo_npc) {
-			scr_delay_var("sprite_index", 916, 8);
-			scr_delay_var("sprite_index", 1381, 30);
+			scr_delay_var("sprite_index", 917, 8);
+			scr_delay_var("sprite_index", 1382, 30);
 		}
 
 		with (doggreater_npc) {
-			scr_delay_var("sprite_index", 8064, 8);
-			scr_delay_var("sprite_index", 1380, 30);
+			scr_delay_var("sprite_index", 8079, 8);
+			scr_delay_var("sprite_index", 1381, 30);
 		}
 
 		with (lesser_npc)

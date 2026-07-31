@@ -155,10 +155,10 @@ function scr_charbox() {
 
 			if (c == 0) {
 				if (soloflowery) {
-					var bname = 4059;
+					var bname = 4069;
 
 					if (global.lang == "ja")
-						bname = 5502;
+						bname = 5514;
 
 					draw_sprite(spr_headflowery, global.faceaction[charpos[c]], xx + 13 + xchunk, (bpoff + b_offset + mmy[c]) - 11);
 					draw_sprite(bname, 0, xx + 51 + xchunk, bpoff + b_offset + 3 + mmy[c]);
@@ -175,10 +175,10 @@ function scr_charbox() {
 
 			if (c == 2) {
 				if (haveflowery) {
-					var bname = 4059;
+					var bname = 4069;
 
 					if (global.lang == "ja")
-						bname = 5502;
+						bname = 5514;
 
 					draw_sprite(bname, 0, flx + 41, fly + 12);
 

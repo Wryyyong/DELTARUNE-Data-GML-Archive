@@ -63,7 +63,7 @@ if (initdelay <= 0) {
 
 		if (_timer == 0) {
 			if (success)
-				snd_play_echo(419, 3, 0.34, 1, 1.5 + (num * 0.25));
+				snd_play_echo(420, 3, 0.34, 1, 1.5 + (num * 0.25));
 			else
 				snd_play_x(snd_bump, 2, 1 + random_range(-0.5, 0.5));
 

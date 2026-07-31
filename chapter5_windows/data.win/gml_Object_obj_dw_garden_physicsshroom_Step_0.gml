@@ -10,7 +10,7 @@ if (state == 0) {
 		hspeed *= (0.5 + (sign(rotation_speed) * 0.5));
 		vspeed *= 0.5;
 		rotation_speed *= choose(0.7, 1.3, -0.7, -1.3);
-		obj_concurrent_sound_manager.this_frame_sound = 404;
+		obj_concurrent_sound_manager.this_frame_sound = 405;
 		fakeyspeed *= -0.5;
 		fakeheight = 0;
 		vspeed = 0;

@@ -81,6 +81,7 @@ tenna_actor = instance_create(camerax() + 526, cameray() + 260, obj_actor_tenna)
 tenna_actor.preset = 2;
 audience_goes_away = false;
 keep_em_alive = false;
+dmgwriter = -4;
 scr_speaker("tenna");
 global.fc = 22;
 global.typer = 80;

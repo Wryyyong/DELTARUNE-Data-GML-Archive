@@ -5,10 +5,10 @@ if (boost_timer > (boost_duration + 8))
 	sbd = -sbd;
 
 var stem_level_offset = 0;
-var stemsprite = 2814;
+var stemsprite = 2816;
 
 if (boosting_up) {
-	stemsprite = 8000;
+	stemsprite = 8015;
 	stem_level_offset = -1;
 }
 

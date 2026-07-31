@@ -163,8 +163,8 @@ if (obj_pink_enemy.datecount == 2 || obj_pink_enemy.datecount == 3) {
 		portraitshaketimer = 0;
 		portraitshakecon2 = 1;
 		portraitshaketimer2 = 0;
-		pinkportrait2 = 7505;
-		pinkportrait = 7354;
+		pinkportrait2 = 7519;
+		pinkportrait = 7368;
 		talktimer = 0;
 		talktimer2 = 0;
 		portrait1_talkspeed = 0.2;
@@ -199,8 +199,8 @@ if (obj_pink_enemy.datecount == 2 || obj_pink_enemy.datecount == 3) {
 		portraitshaketimer = 0;
 		portraitshakecon2 = 1;
 		portraitshaketimer2 = 0;
-		pinkportrait2 = 7505;
-		pinkportrait = 7354;
+		pinkportrait2 = 7519;
+		pinkportrait = 7368;
 		second_text = stringsetloc("Destroy her letter!", "obj_date_controller_slash_Other_11_gml_176_0");
 		first_text = stringsetloc("Were you... moved?", "obj_date_controller_slash_Other_11_gml_177_0");
 		talktimer = 0;
@@ -210,7 +210,7 @@ if (obj_pink_enemy.datecount == 2 || obj_pink_enemy.datecount == 3) {
 		snd_play(snd_pink_mew, 1, 1.1);
 		snd_play_delayed(71, 12, 1, 1.4);
 		snd_play(snd_pink_throw);
-		snd_play_delayed(722, 8, 1, 0.8);
+		snd_play_delayed(723, 8, 1, 0.8);
 		choicetext[rand_array[0]] = stringsetloc("Tear up", "obj_date_controller_slash_Other_11_gml_190_0");
 		choicetext[rand_array[1]] = stringsetloc("Rip up", "obj_date_controller_slash_Other_11_gml_191_0");
 		choicetext[rand_array[2]] = stringsetloc("Cry", "obj_date_controller_slash_Other_11_gml_192_0");
@@ -232,8 +232,8 @@ if (obj_pink_enemy.datecount == 2 || obj_pink_enemy.datecount == 3) {
 		choiceiscorrect[rand_array[2]] = 2;
 		boxcount = 3;
 	} else if (_questioncount == 2) {
-		pinkportrait2 = 7505;
-		pinkportrait = 7354;
+		pinkportrait2 = 7519;
+		pinkportrait = 7368;
 		talktimer = 0;
 		talktimer2 = 0;
 		portrait1_talkspeed = 0.2;
@@ -241,7 +241,7 @@ if (obj_pink_enemy.datecount == 2 || obj_pink_enemy.datecount == 3) {
 		snd_play(snd_pink_mew, 1, 1.1);
 		snd_play_delayed(71, 12, 1, 1.4);
 		snd_play(snd_pink_throw);
-		snd_play_delayed(722, 8, 1, 0.8);
+		snd_play_delayed(723, 8, 1, 0.8);
 		second_text = stringsetloc("Call me ROTTEN!", "obj_date_controller_slash_Other_11_gml_220_0");
 		first_text = stringsetloc("A gift for me?", "obj_date_controller_slash_Other_11_gml_221_0");
 		choicetext[rand_array[0]] = stringsetloc("Stinky fish", "obj_date_controller_slash_Other_11_gml_222_0");
@@ -269,8 +269,8 @@ if (obj_pink_enemy.datecount == 2 || obj_pink_enemy.datecount == 3) {
 		portraitshaketimer = 0;
 		portraitshakecon2 = 1;
 		portraitshaketimer2 = 0;
-		pinkportrait2 = 7505;
-		pinkportrait = 7354;
+		pinkportrait2 = 7519;
+		pinkportrait = 7368;
 		talktimer = 0;
 		talktimer2 = 0;
 		portrait1_talkspeed = 0.2;
@@ -278,7 +278,7 @@ if (obj_pink_enemy.datecount == 2 || obj_pink_enemy.datecount == 3) {
 		snd_play(snd_pink_mew, 1, 1.1);
 		snd_play_delayed(71, 12, 1, 1.4);
 		snd_play(snd_pink_throw);
-		snd_play_delayed(722, 8, 1, 0.8);
+		snd_play_delayed(723, 8, 1, 0.8);
 		second_text = stringsetloc("Wrinkled fruit!", "obj_date_controller_slash_Other_11_gml_257_0");
 		first_text = stringsetloc("Did you want to...", "obj_date_controller_slash_Other_11_gml_258_0");
 		choicetext[rand_array[0]] = stringsetloc("Date", "obj_date_controller_slash_Other_11_gml_259_0");
@@ -306,8 +306,8 @@ if (obj_pink_enemy.datecount == 2 || obj_pink_enemy.datecount == 3) {
 		portraitshaketimer = 0;
 		portraitshakecon2 = 1;
 		portraitshaketimer2 = 0;
-		pinkportrait2 = 7505;
-		pinkportrait = 7354;
+		pinkportrait2 = 7519;
+		pinkportrait = 7368;
 		talktimer = 0;
 		talktimer2 = 0;
 		portrait1_talkspeed = 0.2;
@@ -315,7 +315,7 @@ if (obj_pink_enemy.datecount == 2 || obj_pink_enemy.datecount == 3) {
 		snd_play(snd_pink_mew, 1, 1.1);
 		snd_play_delayed(71, 12, 1, 1.4);
 		snd_play(snd_pink_throw);
-		snd_play_delayed(722, 8, 1, 0.8);
+		snd_play_delayed(723, 8, 1, 0.8);
 		second_text = stringsetloc("Disappoint us!", "obj_date_controller_slash_Other_11_gml_294_0");
 		first_text = stringsetloc("Where? I just wrote it.", "obj_date_controller_slash_Other_11_gml_295_0");
 		choicetext[rand_array[0]] = stringsetloc("Letter down", "obj_date_controller_slash_Other_11_gml_297_0");
@@ -343,8 +343,8 @@ if (obj_pink_enemy.datecount == 2 || obj_pink_enemy.datecount == 3) {
 		portraitshaketimer = 0;
 		portraitshakecon2 = 1;
 		portraitshaketimer2 = 0;
-		pinkportrait2 = 7505;
-		pinkportrait = 7354;
+		pinkportrait2 = 7519;
+		pinkportrait = 7368;
 		talktimer = 0;
 		talktimer2 = 0;
 		portrait1_talkspeed = 0.2;
@@ -352,7 +352,7 @@ if (obj_pink_enemy.datecount == 2 || obj_pink_enemy.datecount == 3) {
 		snd_play(snd_pink_mew, 1, 1.1);
 		snd_play_delayed(71, 12, 1, 1.4);
 		snd_play(snd_pink_throw);
-		snd_play_delayed(722, 8, 1, 0.8);
+		snd_play_delayed(723, 8, 1, 0.8);
 		second_text = stringsetloc("Act bored!", "obj_date_controller_slash_Other_11_gml_332_0");
 		first_text = stringsetloc("My bike part?", "obj_date_controller_slash_Other_11_gml_333_0");
 		choicetext[rand_array[0]] = stringsetloc("I tire", "obj_date_controller_slash_Other_11_gml_335_0");
@@ -380,8 +380,8 @@ if (obj_pink_enemy.datecount == 2 || obj_pink_enemy.datecount == 3) {
 		portraitshaketimer = 0;
 		portraitshakecon2 = 1;
 		portraitshaketimer2 = 0;
-		pinkportrait2 = 7505;
-		pinkportrait = 7354;
+		pinkportrait2 = 7519;
+		pinkportrait = 7368;
 		talktimer = 0;
 		talktimer2 = 0;
 		portrait1_talkspeed = 0.2;
@@ -389,7 +389,7 @@ if (obj_pink_enemy.datecount == 2 || obj_pink_enemy.datecount == 3) {
 		snd_play(snd_pink_mew, 1, 1.1);
 		snd_play_delayed(71, 12, 1, 1.4);
 		snd_play(snd_pink_throw);
-		snd_play_delayed(722, 8, 1, 0.8);
+		snd_play_delayed(723, 8, 1, 0.8);
 		second_text = stringsetloc("Call us scrap!", "obj_date_controller_slash_Other_11_gml_370_0");
 		first_text = stringsetloc("Which metal could?", "obj_date_controller_slash_Other_11_gml_371_0");
 		choicetext[rand_array[0]] = stringsetloc("Tin can", "obj_date_controller_slash_Other_11_gml_373_0");
@@ -414,8 +414,8 @@ if (obj_pink_enemy.datecount == 2 || obj_pink_enemy.datecount == 3) {
 		portraitshaketimer = 0;
 		portraitshakecon2 = 1;
 		portraitshaketimer2 = 0;
-		pinkportrait2 = 7505;
-		pinkportrait = 7354;
+		pinkportrait2 = 7519;
+		pinkportrait = 7368;
 		talktimer = 0;
 		talktimer2 = 0;
 		portrait1_talkspeed = 0.2;
@@ -423,7 +423,7 @@ if (obj_pink_enemy.datecount == 2 || obj_pink_enemy.datecount == 3) {
 		snd_play(snd_pink_mew, 1, 1.1);
 		snd_play_delayed(71, 12, 1, 1.4);
 		snd_play(snd_pink_throw);
-		snd_play_delayed(722, 8, 1, 0.8);
+		snd_play_delayed(723, 8, 1, 0.8);
 		second_text = stringsetloc("Chicken meat!!", "obj_date_controller_slash_Other_11_gml_408_0");
 		first_text = stringsetloc("How'll you hold me?", "obj_date_controller_slash_Other_11_gml_409_0");
 		choicetext[rand_array[0]] = stringsetloc("Tender", "obj_date_controller_slash_Other_11_gml_411_0");
@@ -448,8 +448,8 @@ if (obj_pink_enemy.datecount == 2 || obj_pink_enemy.datecount == 3) {
 		portraitshaketimer = 0;
 		portraitshakecon2 = 1;
 		portraitshaketimer2 = 0;
-		pinkportrait2 = 7505;
-		pinkportrait = 7354;
+		pinkportrait2 = 7519;
+		pinkportrait = 7368;
 		talktimer = 0;
 		talktimer2 = 0;
 		portrait1_talkspeed = 0.2;
@@ -457,7 +457,7 @@ if (obj_pink_enemy.datecount == 2 || obj_pink_enemy.datecount == 3) {
 		snd_play(snd_pink_mew, 1, 1.1);
 		snd_play_delayed(71, 12, 1, 1.4);
 		snd_play(snd_pink_throw);
-		snd_play_delayed(722, 8, 1, 0.8);
+		snd_play_delayed(723, 8, 1, 0.8);
 		second_text = stringsetloc("Female dog!!!", "obj_date_controller_slash_Other_11_gml_446_0");
 		first_text = stringsetloc("Susie's jeans?", "obj_date_controller_slash_Other_11_gml_447_0");
 		choicetext[rand_array[0]] = stringsetloc("Husky", "obj_date_controller_slash_Other_11_gml_449_0");
@@ -482,8 +482,8 @@ if (obj_pink_enemy.datecount == 2 || obj_pink_enemy.datecount == 3) {
 		portraitshaketimer = 0;
 		portraitshakecon2 = 1;
 		portraitshaketimer2 = 0;
-		pinkportrait2 = 7505;
-		pinkportrait = 7354;
+		pinkportrait2 = 7519;
+		pinkportrait = 7368;
 		talktimer = 0;
 		talktimer2 = 0;
 		portrait1_talkspeed = 0.2;
@@ -491,7 +491,7 @@ if (obj_pink_enemy.datecount == 2 || obj_pink_enemy.datecount == 3) {
 		snd_play(snd_pink_mew, 1, 1.1);
 		snd_play_delayed(71, 12, 1, 1.4);
 		snd_play(snd_pink_throw);
-		snd_play_delayed(722, 8, 1, 0.8);
+		snd_play_delayed(723, 8, 1, 0.8);
 		second_text = stringsetloc("Prefer Noelle!", "obj_date_controller_slash_Other_11_gml_484_0");
 		first_text = stringsetloc("Pay attention to me?", "obj_date_controller_slash_Other_11_gml_485_0");
 		choicetext[rand_array[0]] = stringsetloc("Fawn over her", "obj_date_controller_slash_Other_11_gml_487_0");
@@ -516,8 +516,8 @@ if (obj_pink_enemy.datecount == 2 || obj_pink_enemy.datecount == 3) {
 		portraitshaketimer = 0;
 		portraitshakecon2 = 1;
 		portraitshaketimer2 = 0;
-		pinkportrait2 = 7505;
-		pinkportrait = 7354;
+		pinkportrait2 = 7519;
+		pinkportrait = 7368;
 		talktimer = 0;
 		talktimer2 = 0;
 		portrait1_talkspeed = 0.2;
@@ -525,7 +525,7 @@ if (obj_pink_enemy.datecount == 2 || obj_pink_enemy.datecount == 3) {
 		snd_play(snd_pink_mew, 1, 1.1);
 		snd_play_delayed(71, 12, 1, 1.4);
 		snd_play(snd_pink_throw);
-		snd_play_delayed(722, 8, 1, 0.8);
+		snd_play_delayed(723, 8, 1, 0.8);
 		second_text = stringsetloc("Be a weenie!", "obj_date_controller_slash_Other_11_gml_522_0");
 		first_text = stringsetloc("Be honest?", "obj_date_controller_slash_Other_11_gml_523_0");
 		choicetext[rand_array[0]] = stringsetloc("Frank", "obj_date_controller_slash_Other_11_gml_525_0");
@@ -550,8 +550,8 @@ if (obj_pink_enemy.datecount == 2 || obj_pink_enemy.datecount == 3) {
 		portraitshaketimer = 0;
 		portraitshakecon2 = 1;
 		portraitshaketimer2 = 0;
-		pinkportrait2 = 7505;
-		pinkportrait = 7354;
+		pinkportrait2 = 7519;
+		pinkportrait = 7368;
 		talktimer = 0;
 		talktimer2 = 0;
 		portrait1_talkspeed = 0.2;
@@ -559,7 +559,7 @@ if (obj_pink_enemy.datecount == 2 || obj_pink_enemy.datecount == 3) {
 		snd_play(snd_pink_mew, 1, 1.1);
 		snd_play_delayed(71, 12, 1, 1.4);
 		snd_play(snd_pink_throw);
-		snd_play_delayed(722, 8, 1, 0.8);
+		snd_play_delayed(723, 8, 1, 0.8);
 		second_text = stringsetloc("Set wardrobe aflame!", "obj_date_controller_slash_Other_11_gml_560_0");
 		first_text = stringsetloc("Coordinate outfits?", "obj_date_controller_slash_Other_11_gml_561_0");
 		choicetext[rand_array[0]] = stringsetloc("Match her style", "obj_date_controller_slash_Other_11_gml_563_0");

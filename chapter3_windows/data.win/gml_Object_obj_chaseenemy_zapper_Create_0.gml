@@ -3,7 +3,7 @@ alerted = 0;
 scr_darksize();
 facing = 0;
 sprite_index = -4;
-mysprite = 3900;
+mysprite = 3901;
 animindex = 0;
 froze = 0;
 drawtype = 0;

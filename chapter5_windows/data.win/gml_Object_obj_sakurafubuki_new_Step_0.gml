@@ -61,3 +61,5 @@ if (pregen) {
 
 line_x = 740;
 line_x2 = 740 + _spread;
+part_system_update(ps);
+part_system_update(ps2);

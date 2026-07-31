@@ -516,7 +516,7 @@ function scr_rhythmgame_get_bpm_change(arg0, arg1 = true) {
 }
 
 function scr_rhythmgame_chart_update_info() {
-	var _rg = 238;
+	var _rg = 239;
 	signature = _rg.signature;
 
 	with (obj_rhythmgame) {

@@ -8,11 +8,11 @@ if (fuse_time < warn_time) {
 
 	if (fuse_time >= (warn_time - 5)) {
 		var _warn = (warn_time - fuse_time) * 128;
-		var _thick = 56 - ((fuse_time % 2) * 4);
+		var _thick = ((54 * scale_multiplier) + 2) - ((fuse_time % 2) * 4);
 		d_ellipse(x - _warn, y - _thick, x + _warn, y + _thick, 0);
 		d_ellipse(x - _thick, y - _warn, x + _thick, y + _warn, 0);
 	} else {
-		var _thick = 54 - ((fuse_time % 2) * 4);
+		var _thick = (54 * scale_multiplier) - ((fuse_time % 2) * 4);
 		d_rectangle(camera_get_view_x(view_camera[0]), y - _thick, camera_get_view_x(view_camera[0]) + 640, y + _thick, 0);
 		d_rectangle(x - _thick, camera_get_view_y(view_camera[0]), x + _thick, camera_get_view_y(view_camera[0]) + 480, 0);
 	}
@@ -107,8 +107,27 @@ if (air_time > 0) {
 }
 
 var _fuselength_scale = 0.5;
-draw_sprite_ext(spr_fusebomb_burning, floor(fuse_frame), (_bx - 37) + ((-3 - ((fuse_time * _fuselength_scale) / 9)) * image_xscale * grow), (_by - 49) + ((-3 - ((fuse_time * _fuselength_scale) / 9)) * image_yscale * grow), image_xscale * grow, image_yscale * grow, image_angle, _fusecolor, image_alpha);
+var _burnsprite;
+
+if (global.flag[1914] == 2)
+	_burnsprite = 7112;
+else
+	_burnsprite = 5129;
+
+draw_sprite_ext(_burnsprite, floor(fuse_frame), (_bx - (37 * scale_multiplier)) + ((-3 - ((fuse_time * _fuselength_scale) / 9)) * image_xscale * grow), (_by - (49 * scale_multiplier)) + ((-3 - ((fuse_time * _fuselength_scale) / 9)) * image_yscale * grow), image_xscale * grow, image_yscale * grow, image_angle, _fusecolor, image_alpha);
 draw_sprite_ext(sprite_index, -1, _bx, _by, image_xscale * grow, image_yscale * grow, image_angle, _color, image_alpha);
+
+if (flashbang > 0) {
+	var _fscale = (1 - flashbang) * 2.5;
+	var _fsbase = 0.16666666666666666;
+	draw_sprite_ext(sprite_index, -1, _bx, _by, image_xscale * grow * (_fsbase + (_fscale * 2.6666666666666665)), image_yscale * grow * (_fsbase + (_fscale * 2.6666666666666665)), image_angle, c_black, flashbang);
+	draw_sprite_ext(sprite_index, -1, _bx, _by, image_xscale * grow * (_fsbase + _fscale), image_yscale * grow * (_fsbase + _fscale), image_angle, c_white, flashbang);
+	draw_sprite_ext(sprite_index, -1, _bx, _by, image_xscale * grow * (_fsbase + (_fscale * 2)), image_yscale * grow * (_fsbase + (_fscale * 2)), image_angle, c_white, flashbang);
+} else if (scale_multiplier > 1) {
+	var _fscale = -flashbang * 0.125;
+	var _fsbase = 1;
+	draw_sprite_ext(sprite_index, -1, _bx, _by, image_xscale * grow * (_fsbase + _fscale), image_yscale * grow * (_fsbase + _fscale), image_angle, c_white, 1 + flashbang);
+}
 
 if (active == 1) {
 	with (obj_purplecontrols) {

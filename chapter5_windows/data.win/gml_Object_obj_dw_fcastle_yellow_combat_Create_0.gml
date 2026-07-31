@@ -67,7 +67,7 @@ disable = function() {
 				angle = 90;
 				directional = false;
 				sprite_index = spr_plat_slashpusher;
-				petal_sprite = 2675;
+				petal_sprite = 2677;
 			}
 		}
 	}
@@ -150,7 +150,7 @@ aqua_anchor_y = -160;
 aqua_shoot_state = 0;
 aqua_shoot_timer = 0;
 npc_aqua = scr_plat_makeactor_fromasset(findspriteinfo(spr_enemy_aqua_spin, undefined));
-npc_aqua.force_animation(6119);
+npc_aqua.force_animation(6131);
 
 spawn_aqua_petals = function(arg0, arg1, arg2, arg3 = 1, arg4 = 0) {
 	var _dir = 270 + irandom_range(-15, 15);

@@ -2,22 +2,22 @@ function scr_heromarker(arg0 = "", arg1 = "") {
 	var ____foundmarker = -4;
 	var xpos = -1;
 	var ypos = -1;
-	var objindextocheck = 311;
+	var objindextocheck = 312;
 
 	if (string_pos("kr", arg0) != 0)
-		objindextocheck = 161;
+		objindextocheck = 162;
 
 	if (string_pos("su", arg0) != 0)
-		objindextocheck = 552;
+		objindextocheck = 553;
 
 	if (string_pos("ra", arg0) != 0)
-		objindextocheck = 510;
+		objindextocheck = 511;
 
 	if (string_pos("no", arg0) != 0)
-		objindextocheck = 269;
+		objindextocheck = 270;
 
 	if (string_pos("gen", arg0) != 0)
-		objindextocheck = 311;
+		objindextocheck = 312;
 
 	with (objindextocheck) {
 		if (variable_instance_exists(id, "extflag")) {
@@ -54,22 +54,22 @@ function scr_charmarker(arg0 = "", arg1 = "") {
 	var ____foundmarker = -4;
 	var xpos = -1;
 	var ypos = -1;
-	var objindextocheck = 311;
+	var objindextocheck = 312;
 
 	if (string_pos("kr", arg0) != 0)
-		objindextocheck = 161;
+		objindextocheck = 162;
 
 	if (string_pos("su", arg0) != 0)
-		objindextocheck = 552;
+		objindextocheck = 553;
 
 	if (string_pos("ra", arg0) != 0)
-		objindextocheck = 510;
+		objindextocheck = 511;
 
 	if (string_pos("no", arg0) != 0)
-		objindextocheck = 269;
+		objindextocheck = 270;
 
 	if (string_pos("gen", arg0) != 0)
-		objindextocheck = 311;
+		objindextocheck = 312;
 
 	with (objindextocheck) {
 		if (variable_instance_exists(id, "extflag")) {

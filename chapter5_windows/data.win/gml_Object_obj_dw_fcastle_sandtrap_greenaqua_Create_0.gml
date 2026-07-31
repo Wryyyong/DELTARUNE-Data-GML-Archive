@@ -11,7 +11,7 @@ entranceSplash = function() {
 };
 
 makeExitSplash = function() {
-	with (scr_marker_fancy((x - 8) + 4 + 6, y + 168, 1269)) {
+	with (scr_marker_fancy((x - 8) + 4 + 6, y + 168, 1270)) {
 		timer = 0;
 		scr_size(2, 2);
 		depth = other.depth - 1;

@@ -1,5 +1,5 @@
-kris = 1185;
-lilkris = 544;
+kris = 1186;
+lilkris = 546;
 con = 0;
 init = 0;
 rim = scr_dark_marker(512, 32, spr_gameshow_tvRim_sidemarker);

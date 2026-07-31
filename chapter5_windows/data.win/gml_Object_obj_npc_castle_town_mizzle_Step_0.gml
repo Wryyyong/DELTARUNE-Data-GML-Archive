@@ -17,6 +17,17 @@ if (con == 10 && !d_ex() && global.interact == 0) {
 if (con == 30 && !d_ex() && global.interact == 0) {
 	con = 32;
 	global.interact = 1;
+
+	with (_rudinn_marker) {
+		image_speed = 0;
+		image_index = 0;
+	}
+
+	with (_rudinn_ranger_marker) {
+		image_speed = 0;
+		image_index = 0;
+	}
+
 	npc_animate = true;
 	npc_animate_target = _mizzle_marker;
 	scr_speaker("no_name");
@@ -28,6 +39,17 @@ if (con == 30 && !d_ex() && global.interact == 0) {
 
 if (con == 32 && !d_ex()) {
 	con = 34;
+
+	with (_rudinn_marker) {
+		image_speed = 0;
+		image_index = 0;
+	}
+
+	with (_mizzle_marker) {
+		image_speed = 0;
+		image_index = 0;
+	}
+
 	npc_animate = true;
 	npc_animate_target = _rudinn_ranger_marker;
 	scr_speaker("no_name");
@@ -68,6 +90,16 @@ if (con == 34 && !d_ex()) {
 if (con == 35 && !d_ex()) {
 	con = 36;
 
+	with (_rudinn_ranger_marker) {
+		image_speed = 0;
+		image_index = 0;
+	}
+
+	with (_mizzle_marker) {
+		image_speed = 0;
+		image_index = 0;
+	}
+
 	with (_rudinn_marker) {
 		sprite_index = spr_diamond_overworld_mad;
 		image_speed = 0;
@@ -83,6 +115,16 @@ if (con == 35 && !d_ex()) {
 
 if (con == 36 && !d_ex()) {
 	con = 37;
+
+	with (_rudinn_ranger_marker) {
+		image_speed = 0;
+		image_index = 0;
+	}
+
+	with (_mizzle_marker) {
+		image_speed = 0;
+		image_index = 0;
+	}
 
 	with (_rudinn_marker) {
 		sprite_index = spr_diamond_overworld_mad;
@@ -100,6 +142,17 @@ if (con == 36 && !d_ex()) {
 if (con == 37 && !d_ex()) {
 	con = 38;
 	_mizzle_hover = true;
+
+	with (_rudinn_marker) {
+		image_speed = 0;
+		image_index = 0;
+	}
+
+	with (_rudinn_ranger_marker) {
+		image_speed = 0;
+		image_index = 0;
+	}
+
 	npc_animate = true;
 	npc_animate_target = _mizzle_marker;
 
@@ -118,6 +171,17 @@ if (con == 37 && !d_ex()) {
 
 if (con == 38 && !d_ex()) {
 	con = 40;
+
+	with (_rudinn_marker) {
+		image_speed = 0;
+		image_index = 0;
+	}
+
+	with (_mizzle_marker) {
+		image_speed = 0;
+		image_index = 0;
+	}
+
 	npc_animate = true;
 	npc_animate_target = _rudinn_ranger_marker;
 	scr_speaker("no_name");
@@ -133,6 +197,16 @@ if (con == 40 && !d_ex()) {
 	con = 42;
 	npc_animate = false;
 	npc_animate_target = -4;
+
+	with (_rudinn_ranger_marker) {
+		image_speed = 0;
+		image_index = 0;
+	}
+
+	with (_mizzle_marker) {
+		image_speed = 0;
+		image_index = 0;
+	}
 
 	with (_rudinn_marker) {
 		sprite_index = spr_diamond_overworld_mad;
@@ -169,6 +243,17 @@ if (con == 46) {
 if (con == 80 && !d_ex() && global.interact == 0) {
 	con = 100;
 	global.interact = 1;
+
+	with (_rudinn_marker) {
+		image_speed = 0;
+		image_index = 0;
+	}
+
+	with (_rudinn_ranger_marker) {
+		image_speed = 0;
+		image_index = 0;
+	}
+
 	npc_animate = true;
 	npc_animate_target = _mizzle_marker;
 
@@ -188,6 +273,17 @@ if (con == 80 && !d_ex() && global.interact == 0) {
 if (con == 90 && !d_ex() && global.interact == 0) {
 	con = 100;
 	global.interact = 1;
+
+	with (_rudinn_marker) {
+		image_speed = 0;
+		image_index = 0;
+	}
+
+	with (_mizzle_marker) {
+		image_speed = 0;
+		image_index = 0;
+	}
+
 	npc_animate = true;
 	npc_animate_target = _rudinn_ranger_marker;
 
@@ -208,6 +304,21 @@ if (con == 100 && !d_ex()) {
 	global.interact = 0;
 	npc_animate = false;
 	npc_animate_target = -4;
+
+	with (_rudinn_marker) {
+		image_speed = 0;
+		image_index = 0;
+	}
+
+	with (_rudinn_ranger_marker) {
+		image_speed = 0;
+		image_index = 0;
+	}
+
+	with (_mizzle_marker) {
+		image_speed = 0;
+		image_index = 0;
+	}
 }
 
 if (npc_animate) {

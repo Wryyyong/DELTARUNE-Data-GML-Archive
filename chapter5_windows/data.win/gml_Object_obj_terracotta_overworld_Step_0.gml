@@ -10,7 +10,7 @@ if (m_chasetype == 2) {
 		if (lastdustframe != _img) {
 			lastdustframe = _img;
 			var _xadjust = (_img == 0) ? 10 : -10;
-			scr_vfxsprite(4017, x + (sprite_width / 2) + _xadjust, bbox_bottom - 5, depth + 1, 0.3, undefined, undefined);
+			scr_vfxsprite(4027, x + (sprite_width / 2) + _xadjust, bbox_bottom - 5, depth + 1, 0.3, undefined, undefined);
 		}
 
 		pacespeed = 0;

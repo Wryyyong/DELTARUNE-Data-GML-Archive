@@ -69,7 +69,7 @@ if (global.pause_plat)
 	exit;
 
 if (documents_con == 0) {
-	if (scr_trigcheck_ext("documents_1", 910)) {
+	if (scr_trigcheck_ext("documents_1", 912)) {
 		documents_con = 1;
 		scr_flag_set_ext(PROGRESS_FLAG, _DOCUMENTS_BIT, 1, 4);
 		scr_speaker("ralsei");
@@ -77,7 +77,7 @@ if (documents_con == 0) {
 		d_make_plat(0, 0, undefined, undefined, 1);
 	}
 } else if (documents_con == 1) {
-	if (scr_trigcheck_ext("documents_2", 910)) {
+	if (scr_trigcheck_ext("documents_2", 912)) {
 		documents_con = 2;
 		scr_flag_set_ext(PROGRESS_FLAG, _DOCUMENTS_BIT, 2, 4);
 		scr_speaker("susie");
@@ -85,7 +85,7 @@ if (documents_con == 0) {
 		d_make_plat(0, 0);
 	}
 } else if (documents_con == 2) {
-	if (scr_trigcheck_ext("documents_3", 910)) {
+	if (scr_trigcheck_ext("documents_3", 912)) {
 		documents_con = 3;
 		scr_flag_set_ext(PROGRESS_FLAG, _DOCUMENTS_BIT, 3, 4);
 		scr_speaker("susie");
@@ -103,12 +103,12 @@ if (documents_con == 0) {
 	}
 }
 
-if (hole_con == 0 && scr_trigcheck_ext("hole_zone", 910)) {
+if (hole_con == 0 && scr_trigcheck_ext("hole_zone", 912)) {
 	hole_con = 1;
 } else if (hole_con == 1) {
 	hole_timer++;
 
-	if (!scr_trigcheck_ext("hole_zone", 910)) {
+	if (!scr_trigcheck_ext("hole_zone", 912)) {
 		if (hole_timer >= 60) {
 			hole_con = 2;
 			scr_flag_set_ext(PROGRESS_FLAG, _HOLE_BIT, 2, 4);
@@ -133,7 +133,7 @@ if (hole_con == 0 && scr_trigcheck_ext("hole_zone", 910)) {
 	}
 } else if (hole_con == 3) {
 	if (!d_plat_exists(0)) {
-		if (scr_trigcheck_ext("hole_zone", 910)) {
+		if (scr_trigcheck_ext("hole_zone", 912)) {
 			hole_con = 4;
 			scr_flag_set_ext(PROGRESS_FLAG, _HOLE_BIT, 4, 4);
 			hole_timer = 0;
@@ -145,7 +145,7 @@ if (hole_con == 0 && scr_trigcheck_ext("hole_zone", 910)) {
 }
 
 if (ralsei_reminder_con == 0 && !d_plat_exists(0)) {
-	if (scr_trigcheck_ext("ralsei_reminder_zone", 910)) {
+	if (scr_trigcheck_ext("ralsei_reminder_zone", 912)) {
 		ralsei_reminder_timer++;
 
 		if (ralsei_reminder_timer >= 150) {

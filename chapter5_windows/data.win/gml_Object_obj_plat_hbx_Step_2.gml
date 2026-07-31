@@ -19,7 +19,7 @@ var skip_ids = {};
 if (!ds_exists(collision_list, ds_type_list))
 	collision_list = ds_list_create();
 
-if (instance_place_list(x, y, 280, collision_list, false) > 0) {
+if (instance_place_list(x, y, 281, collision_list, false) > 0) {
 	var _playclang = false;
 	var _playclash = false;
 	scr_plat_hitstop_global(4);
@@ -77,7 +77,7 @@ if (instance_place_list(x, y, 280, collision_list, false) > 0) {
 }
 
 if (!invalidated) {
-	if (instance_place_list(x, y, 321, collision_list, false) > 0) {
+	if (instance_place_list(x, y, 322, collision_list, false) > 0) {
 		for (var i = 0; i < ds_list_size(collision_list); i++) {
 			if (instance_exists(ds_list_find_value(collision_list, i))) {
 				if (array_length(skip_ids) > ds_list_find_value(collision_list, i).id && array_get(skip_ids, ds_list_find_value(collision_list, i).id)) {

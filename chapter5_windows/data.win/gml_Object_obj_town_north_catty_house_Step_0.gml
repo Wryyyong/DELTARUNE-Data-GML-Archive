@@ -743,6 +743,16 @@ if (con == 100 && !d_ex() && !i_ex(obj_cutscene_master)) {
 	con = -1;
 	npc_animate = false;
 	global.interact = 0;
+
+	with (catty_dad_npc) {
+		image_speed = 0;
+		image_index = 0;
+	}
+
+	with (jockington_npc) {
+		image_speed = 0;
+		image_index = 0;
+	}
 }
 
 if (npc_animate) {

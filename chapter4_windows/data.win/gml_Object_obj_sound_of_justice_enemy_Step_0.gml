@@ -62,6 +62,9 @@ if (introcon == 1) {
 	introtimer++;
 
 	if (introtimer == 1) {
+		for (j = 0; j < 3; j += 1)
+			global.temptension[j] = global.tension;
+
 		global.charturn = 3;
 		msgsetloc(0, "Kris!? Kris, hey!!!/%", "obj_sound_of_justice_enemy_slash_Step_0_gml_44_0");
 		global.typer = 75;

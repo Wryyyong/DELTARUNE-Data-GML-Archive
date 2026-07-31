@@ -253,10 +253,10 @@ if (maketenna) {
 
 				if (draw == "pushing") {
 					draw_sprite_ext(spr_dw_ranking_doors, 0, -40, -12, 2, 2, 0, c_white, 1);
-					var pushing = 8039;
+					var pushing = 8054;
 
 					if (global.lang == "ja")
-						pushing = 2811;
+						pushing = 2813;
 
 					draw_sprite(pushing, 0, 14, -20 + (sin(animindex / 12) * 3));
 					draw_sprite_ext(spr_krisd_dark, 0, 4, 32, 2, 2, 0, c_white, 1);
@@ -314,7 +314,7 @@ if (maketenna) {
 				x4: x + 6,
 				y4: y + 126
 			};
-			draw_sprite_pos_fixed_col(6488, 0, pos.x1, pos.y1, pos.x2, pos.y2, pos.x3, pos.y3, pos.x4, pos.y4, 8149829, 1);
+			draw_sprite_pos_fixed_col(6500, 0, pos.x1, pos.y1, pos.x2, pos.y2, pos.x3, pos.y3, pos.x4, pos.y4, 8149829, 1);
 			draw_surface_pos_fixed(surf, 0, pos.x1, pos.y1, pos.x2, pos.y2, pos.x3, pos.y3, pos.x4, pos.y4, 0.5);
 			pos = {
 				x1: x + 238,
@@ -326,7 +326,7 @@ if (maketenna) {
 				x4: x + 238,
 				y4: y + 146
 			};
-			draw_sprite_pos_fixed_col(6488, 0, pos.x1, pos.y1, pos.x2, pos.y2, pos.x3, pos.y3, pos.x4, pos.y4, 8149829, 1);
+			draw_sprite_pos_fixed_col(6500, 0, pos.x1, pos.y1, pos.x2, pos.y2, pos.x3, pos.y3, pos.x4, pos.y4, 8149829, 1);
 			draw_surface_pos_fixed(surf, 0, pos.x1, pos.y1, pos.x2, pos.y2, pos.x3, pos.y3, pos.x4, pos.y4, 0.5);
 			draw_sprite_ext(spr_dw_ralsei_castle_basketball_jumbo, 0, x, y, 2, 2, 0, c_white, 1);
 			surface_free(surf);

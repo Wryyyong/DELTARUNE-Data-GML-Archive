@@ -10,20 +10,20 @@ if (!init) {
 		add_reflection(other.moa.canvas);
 		add_reflection(other.nerd.canvas);
 		add_reflection(other.yuka.canvas);
-		add_sprite_offset(7580, -2, 0);
-		add_sprite_offset(1714, -2, 0);
-		add_sprite_offset(1676, -2, 0);
-		add_sprite_offset(5201, -30, 0);
-		add_sprite_offset(7161, -30, 0);
-		add_sprite_offset(4159, -2, 0);
-		add_sprite_offset(7540, -2, 0);
-		substitute_sprite(7540, 6380);
-		substitute_sprite(4159, 8341);
-		substitute_sprite(7161, 4228);
-		substitute_sprite(5201, 878);
-		substitute_sprite(1676, 8392);
-		substitute_sprite(7580, 2876);
-		substitute_sprite(1714, 1730);
+		add_sprite_offset(7594, -2, 0);
+		add_sprite_offset(1716, -2, 0);
+		add_sprite_offset(1678, -2, 0);
+		add_sprite_offset(5213, -30, 0);
+		add_sprite_offset(7175, -30, 0);
+		add_sprite_offset(4169, -2, 0);
+		add_sprite_offset(7554, -2, 0);
+		substitute_sprite(7554, 6392);
+		substitute_sprite(4169, 8356);
+		substitute_sprite(7175, 4238);
+		substitute_sprite(5213, 879);
+		substitute_sprite(1678, 8407);
+		substitute_sprite(7594, 2878);
+		substitute_sprite(1716, 1732);
 	}
 
 	if (!scr_keyitemcheck(33)) {

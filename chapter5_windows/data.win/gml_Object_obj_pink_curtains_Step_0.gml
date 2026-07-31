@@ -242,16 +242,39 @@ switch (phase) {
 
 				var _haters;
 
-				switch (pattern_repeat) {
-					case 0:
-					case 1:
-					case 2:
-					case 3:
-						_haters = 1;
-						break;
+				if (!(global.flag[1914] == 2)) {
+					switch (pattern_repeat) {
+						case 0:
+						case 1:
+						case 2:
+						case 3:
+							_haters = 1;
+							break;
 
-					default:
-						_haters = 4;
+						default:
+							_haters = 4;
+					}
+				} else {
+					switch (pattern_repeat) {
+						case 0:
+							_haters = 1;
+							break;
+
+						case 1:
+							_haters = 2;
+							break;
+
+						case 2:
+							_haters = 2;
+							break;
+
+						case 3:
+							_haters = 3;
+							break;
+
+						default:
+							_haters = 7;
+					}
 				}
 
 				i = 0;

@@ -89,7 +89,7 @@ if (con == 2) {
 	c_sel(fl);
 	c_sprite(spr_flowery_pose);
 	c_sound_play_x(snd_sparkle_gem, 0.4, 1.2);
-	c_sel_sprite(asg, 7027);
+	c_sel_sprite(asg, 7039);
 	c_addxy(-14, -2);
 	c_sel(su);
 	c_sprite(spr_susie_shock_r);
@@ -176,7 +176,7 @@ if (con == 2) {
 	c_wait(23);
 	c_sel(ra);
 	c_sel(su);
-	c_spriteimage(5722, 1);
+	c_spriteimage(5734, 1);
 	c_autowalk(false);
 	c_var_lerp_instance(su_actor, "image_index", 1, 4, 15);
 	c_wait(15);
@@ -319,12 +319,12 @@ if (con == 2) {
 	c_msgnextloc("\\ED* Kris.../", "obj_ch5_DW10_slash_Step_0_gml_418_0");
 	c_facenext("flowery_noface", "2");
 	c_msgnextloc("\\E2* I can't say I don't respect your feelings.../", "obj_ch5_DW10_slash_Step_0_gml_419_0");
-	c_sel_spritenext(fl, 8513, 0);
+	c_sel_spritenext(fl, 8528, 0);
 	c_msgnextloc("\\E7* ..^1. if they're true./", "obj_ch5_DW10_slash_Step_0_gml_421_0");
-	c_sel_spritenext(fl, 8513, 1);
+	c_sel_spritenext(fl, 8528, 1);
 	c_facenext("flowery", "3");
 	c_msgnextloc("\\E3* If you're serious^1, I'll see you at Flower Castle./%", "obj_ch5_DW10_slash_Step_0_gml_423_0");
-	c_sel_spritenext(fl, 6127, 0);
+	c_sel_spritenext(fl, 6139, 0);
 	c_talk_wait();
 	c_sel(fl);
 	c_autofacing(false);
@@ -431,7 +431,7 @@ if (con == 2) {
 	c_msgnextloc("\\ED* We've still got some time..^1. huh./", "obj_ch5_DW10_slash_Step_0_gml_537_0");
 	c_sel_spritenext(su, 591);
 	c_msgnextloc("\\E4* Well^1, let's hurry up and go!/%", "obj_ch5_DW10_slash_Step_0_gml_539_0");
-	c_sel_spritenext(su, 7433);
+	c_sel_spritenext(su, 7447);
 	c_talk_wait();
 	c_wait_if(fallingstar, "visible", "=", false);
 	c_sel(su);

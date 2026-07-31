@@ -119,7 +119,7 @@ set_ralsei_room = function() {
 };
 
 set_trash = function() {
-	var trash_sprite = (scr_flag_get(394) == 1) ? 8517 : 4007;
+	var trash_sprite = (scr_flag_get(394) == 1) ? 8532 : 4017;
 	_trash = scr_dark_marker(120, 250, trash_sprite);
 
 	with (_trash) {

@@ -120,8 +120,10 @@ function scr_gamestart_chapter_override() {
 		if (global.chapter >= 3) {
 			var has_shard = scr_weaponcheck_inventory(26) == 1 || scr_weaponcheck_equipped_any(26) >= 1;
 
-			if (has_shard)
-				scr_litemget(17);
+			if (has_shard) {
+				if (!scr_litemcheck(17) && global.lweapon != 17)
+					scr_litemget(17);
+			}
 		}
 	}
 

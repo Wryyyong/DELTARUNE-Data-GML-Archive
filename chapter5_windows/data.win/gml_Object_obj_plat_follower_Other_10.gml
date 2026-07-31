@@ -9,7 +9,7 @@ if (climbing)
 
 dbg_targets = [];
 var candidates_list = ds_list_create();
-scr_collision_rectangle_list(x - 300, y - 150, x + 300, y + 150, [321, 1720], candidates_list);
+scr_collision_rectangle_list(x - 300, y - 150, x + 300, y + 150, [322, 1722], candidates_list);
 var t = -4;
 var best_score = 0;
 

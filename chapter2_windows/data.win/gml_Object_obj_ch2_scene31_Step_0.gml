@@ -1,6 +1,9 @@
 if (con == 10 && !d_ex()) {
 	con = 11;
-	instance_deactivate_object(obj_readable_room1);
+
+	with (obj_readable_room1)
+		instance_destroy();
+
 	global.interact = 1;
 	global.facing = 2;
 	anykey = true;
@@ -455,7 +458,22 @@ if (con == 60 && !i_ex(obj_cutscene_master)) {
 	global.facing = 0;
 	global.plot = 211;
 	instance_destroy(faucet);
-	instance_activate_object(obj_readable_room1);
-	instance_activate_object(obj_doorB);
+	instance_create(198, 116, obj_readable_room1);
+	instance_create(170, 116, obj_readable_room1);
+	var bath_readable = instance_create(116, 124, obj_readable_room1);
+
+	with (bath_readable)
+		image_xscale = 2.1;
+
+	var door = instance_create(236, 134, obj_doorB);
+
+	with (door) {
+		doorFacing = 1;
+		doorSound = snd_dooropen;
+		doorSound2 = snd_doorclose;
+		doorDelay = 12;
+		doorPostDelay = 5;
+	}
+
 	instance_destroy();
 }

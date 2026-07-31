@@ -11,12 +11,12 @@ if (!init) {
 		physics = 0;
 		loop = true;
 		ground_decel = 1;
-		force_animation(3477);
+		force_animation(3483);
 		timer = 0;
 		custom_behaviour(function() {
 			if (!global.pause_plat) {
 				if (con == 0) {
-					if (scr_trigcheck_ext("aqua_start", 910))
+					if (scr_trigcheck_ext("aqua_start", 912))
 						con = 1;
 				}
 
@@ -29,13 +29,13 @@ if (!init) {
 					if (timer >= 85) {
 						if (timer == 85) {
 							snd_play(snd_pirouette);
-							force_animation(4552);
+							force_animation(4562);
 						}
 
 						if (timer < 105) {
 							image_xscale = 2 * -cos(degtorad((720 * (timer - 85)) / 20));
 						} else if (timer == 105) {
-							force_animation(3477);
+							force_animation(3483);
 							image_xscale = 2;
 						}
 
@@ -84,12 +84,12 @@ if (!init) {
 	}
 }
 
-if (scr_trigcheck_ext("disable_control", 910)) {
+if (scr_trigcheck_ext("disable_control", 912)) {
 	if (obj_plat_player.dashing)
 		obj_plat_player.can_jump = false;
 }
 
-if (shicon == 0 && !global.pause_plat && scr_trigcheck_ext("shi", 910)) {
+if (shicon == 0 && !global.pause_plat && scr_trigcheck_ext("shi", 912)) {
 	shicon = 1;
 	snd_play(snd_tensionhorn);
 	global.interact = 1;
@@ -188,12 +188,12 @@ if (shicon == 1) {
 				var after_sprite = sprite_index;
 
 				if (name == "ralsei") {
-					after_sprite = 4372;
+					after_sprite = 4382;
 					parent = obj_mainchara;
 					var target = 24;
 					global.cinstance[1] = id;
 				} else {
-					after_sprite = 8043;
+					after_sprite = 8058;
 					parent = obj_mainchara;
 					global.cinstance[0] = id;
 				}
@@ -228,7 +228,7 @@ if (shicon == 2) {
 	} else if (encounterstate == 1 && i_ex(obj_battlecontroller) && obj_battlecontroller.bp <= 0) {
 		encounterstate = 2;
 		global.plot = max(global.plot, 465);
-		var target = 1198;
+		var target = 1200;
 
 		with (target)
 			cutscene = 1;

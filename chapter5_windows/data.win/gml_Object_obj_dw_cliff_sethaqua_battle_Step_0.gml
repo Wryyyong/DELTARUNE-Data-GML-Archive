@@ -217,10 +217,10 @@ if (con == 2 && customcon == 1 && global.choice != -1) {
 	c_var_instance(aqua_marker, "image_speed", 0.16666666666666666);
 	c_customfunc(blades_top);
 	c_wait(25);
-	c_sel_sprite(su, 1026);
+	c_sel_sprite(su, 1027);
 	c_customfunc(blades_left);
 	c_wait(10);
-	c_sel_sprite(ra, 1447);
+	c_sel_sprite(ra, 1449);
 	c_customfunc(blades_right);
 	c_wait(20);
 
@@ -268,10 +268,10 @@ if (con == 2.5) {
 	c_mus2("volume", 0, 1);
 	c_customfunc(blades_top);
 	c_wait(25);
-	c_sel_sprite(su, 1026);
+	c_sel_sprite(su, 1027);
 	c_customfunc(blades_left);
 	c_wait(10);
-	c_sel_sprite(ra, 1447);
+	c_sel_sprite(ra, 1449);
 	c_customfunc(blades_right);
 	c_wait(20);
 	c_mus2("free");
@@ -340,6 +340,7 @@ if (con == 3.1) {
 		with (obj_actor)
 			visible = true;
 
+		obj_mainchara.visible = false;
 		customcon = 0;
 		c_waitcustom_end();
 		con = 4;
@@ -359,7 +360,7 @@ if (con == 4 && customcon == 0) {
 	c_sel(su);
 	c_msgcmd("facing", "r");
 	c_talk_wait();
-	c_panobj(1198, 30);
+	c_panobj(1200, 30);
 	c_wait(30);
 	c_pannable(false);
 	c_sel_facing(kr, "d");

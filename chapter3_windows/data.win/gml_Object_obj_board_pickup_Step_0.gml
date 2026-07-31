@@ -691,7 +691,7 @@ if (con == 72) {
 	}
 
 	if (i_ex(transition)) {
-		if (transition.con == 3) {
+		if (transition.con == 3 && !didwarp) {
 			with (obj_board_camera) {
 				if (con == 0) {
 					global.interact = 1;
@@ -718,6 +718,8 @@ if (con == 72) {
 					instawarp = true;
 				}
 			}
+
+			didwarp = true;
 		}
 	}
 

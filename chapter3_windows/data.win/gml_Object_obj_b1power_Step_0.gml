@@ -27,7 +27,7 @@ if (powerup == 0) {
 }
 
 if (kris_real == 0)
-	kris_real = 1185;
+	kris_real = 1186;
 
 if (susie_real == 0) {
 	with (obj_caterpillarchara) {

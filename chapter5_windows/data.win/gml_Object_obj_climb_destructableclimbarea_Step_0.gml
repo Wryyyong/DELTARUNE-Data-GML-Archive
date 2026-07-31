@@ -8,7 +8,7 @@ if (con == 1) {
 	}
 
 	var endme = false;
-	var target = 1164;
+	var target = 1166;
 
 	if (extflag == "susie")
 		target = 18;

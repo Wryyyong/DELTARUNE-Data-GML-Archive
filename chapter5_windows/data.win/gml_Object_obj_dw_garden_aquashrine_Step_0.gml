@@ -102,7 +102,7 @@ if (con == 2) {
 	c_wait_talk();
 	c_sound_play_x(snd_titan_wingshut, 1, 1.2);
 	c_var_lerp_instance(featherglow, "image_alpha", 0, 1, 15);
-	c_var_lerp_instance(476, "roofglow", 0, 3, 25);
+	c_var_lerp_instance(477, "roofglow", 0, 3, 25);
 	c_var_lerp_instance(wings_3, "image_index", 0, 13, 35);
 	c_wait(30);
 	c_sel(su);
@@ -181,7 +181,7 @@ if (con == 2) {
 	c_lerp_var_instance(feathermarker, "image_alpha", 1, 0, 30);
 	c_wait(100);
 	c_var_lerp_instance(id, "petalwinds", 1, 0, 20);
-	c_lerp_var_instance(817, "anim_speed", 0.8, 0.2, 20);
+	c_lerp_var_instance(819, "anim_speed", 0.8, 0.2, 20);
 	c_customfunc(function() {
 		sound_volume(wind_sound, 0, 25);
 
@@ -333,7 +333,7 @@ if (platcon > 0 && !global.pause_plat && i_ex(obj_plat_player)) {
 		}
 
 		if (plattimer == 5) {
-			plat_susie.force_animation(3005);
+			plat_susie.force_animation(3009);
 			plat_ralsei.force_animation(643);
 			scr_speaker("susie");
 			msgsetsubloc(0, "\\E7* Damn^1, Kris's got ups!", (global.lang == "ja") ? stringset("&\t\t\t") : stringset("&"), "obj_dw_garden_aquashrine_slash_Step_0_gml_532_0");

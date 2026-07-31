@@ -5,7 +5,7 @@ timer = 0;
 siner = 0;
 rate = 2;
 waittime = -1;
-dogsprite = 4705;
+dogsprite = 4715;
 spd = 0;
 pedloc = findspriteinfo(spr_wateringpedestal, "DEBUG_ASSETS");
 myint = instance_create(x, y, obj_marker);
@@ -31,7 +31,7 @@ state = "watering";
 facing = 0;
 
 makesparkle = function(arg0, arg1) {
-	with (scr_marker_fancy(arg0, arg1, 4625)) {
+	with (scr_marker_fancy(arg0, arg1, 4635)) {
 		scr_size(2, 2);
 		image_speed = 0.25;
 		timer = 0;
@@ -52,7 +52,7 @@ makesparkle = function(arg0, arg1) {
 wateringcanmarker = -4;
 
 makewateringcanmarker = function() {
-	wateringcanmarker = scr_marker_frominstance(1008, true);
+	wateringcanmarker = scr_marker_frominstance(1010, true);
 
 	with (wateringcanmarker) {
 		endme = false;
@@ -173,10 +173,10 @@ makeText = function() {
 		};
 
 		draw_func = function() {
-			var strspr = 5944;
+			var strspr = 5956;
 
 			if (global.lang == "ja")
-				strspr = 5334;
+				strspr = 5346;
 
 			draw_sprite_ext(strspr, 0, x + 64 + off.x + 2, (y - 62) + off.y + 2, 1, 1, 0, c_black, 1 * image_alpha);
 			draw_sprite_ext(strspr, 0, x + 64 + off.x + 0, (y - 62) + off.y + 2, 1, 1, 0, c_black, 1 * image_alpha);

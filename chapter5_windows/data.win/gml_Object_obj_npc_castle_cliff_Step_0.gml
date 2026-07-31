@@ -85,6 +85,11 @@ if (con == 100 && !d_ex()) {
 	con = -1;
 	npc_animate = false;
 	global.interact = 0;
+
+	with (_elegance_npc) {
+		image_speed = 0;
+		image_index = 0;
+	}
 }
 
 if (npc_animate) {

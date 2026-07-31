@@ -3,7 +3,7 @@ var kris = -4;
 var susie = -4;
 var ralsei = -4;
 var flowery = -4;
-kris = 1198;
+kris = 1200;
 
 with (obj_caterpillarchara) {
 	if (name == "ralsei")

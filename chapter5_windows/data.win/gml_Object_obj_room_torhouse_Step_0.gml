@@ -95,6 +95,11 @@ if (con == 92 && !d_ex() && global.interact == 0) {
 if (con == 100 && !d_ex()) {
 	con = -1;
 	global.interact = 0;
+
+	with (_chairiel_marker) {
+		image_speed = 0;
+		image_index = 0;
+	}
 }
 
 if (npc_animate) {

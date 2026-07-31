@@ -91,8 +91,8 @@ if (con == 2) {
 	c_sel_facing(kr, "u");
 	c_sel_facing(su, "u");
 	c_sel_facing(ra, "u");
-	c_sel_sprite(su, 7624);
-	c_sel_sprite(ra, 4096);
+	c_sel_sprite(su, 7638);
+	c_sel_sprite(ra, 4106);
 	c_var_instance(marker_flowery, "sprite_index", spr_flowery_upright_shocked);
 	c_var_instance(marker_asgore, "sprite_index", spr_asgore_armor_surprised_up);
 	c_wait(5);
@@ -115,8 +115,8 @@ if (con == 2) {
 	c_sel(ra);
 	c_msgcmd("sprite", 517);
 	c_sel(su);
-	c_msgcmd("sprite", 2746);
-	c_msgcmd("var", marker_flowery, "sprite_index", 8513);
+	c_msgcmd("sprite", 2748);
+	c_msgcmd("var", marker_flowery, "sprite_index", 8528);
 	c_msgcmd("var", marker_flowery, "image_index", 1);
 	c_talk_wait();
 	c_snd_play(snd_knight_jump);
@@ -124,7 +124,7 @@ if (con == 2) {
 	c_wait_if(knight, "bbox_right", ">", marker_flowery.bbox_right);
 	c_var_instance(marker_flowery, "sprite_index", spr_flowery_brave_shocked);
 	c_wait_if(knight, "bbox_right", ">", su_actor.bbox_right);
-	c_sel_sprite(su, 6256);
+	c_sel_sprite(su, 6268);
 	c_wait_if(knight, "bbox_right", ">", kr_actor.bbox_right);
 	c_sel_facing(kr, "d");
 	c_wait_if(knight, "bbox_right", ">", ra_actor.bbox_right);
@@ -136,11 +136,11 @@ if (con == 2) {
 	c_wait(25);
 	c_var_instance(knight, "x", 1450);
 	c_sel_facing(kr, "r");
-	c_sel_sprite(su, 8220);
+	c_sel_sprite(su, 8235);
 	c_autofacing(false);
 	c_addxy(0, 14);
 	c_walkdirect(obj_ramarker.x, su_actor.y + 14, 10);
-	c_sel_sprite(ra, 8134);
+	c_sel_sprite(ra, 8149);
 	c_autofacing(false);
 	c_walkdirect(obj_ramarker.x + 80, obj_ramarker.y, 10);
 	c_wait(11);
@@ -151,7 +151,7 @@ if (con == 2) {
 	c_msgsetloc(0, "\\Ed* H..^1. HEY!!!/", "obj_dw_post_fountain_close_slash_Step_0_gml_149_0");
 	c_facenext("flowery_s", "E");
 	c_msgnextloc("\\EE* Leaf it to me!!/%", "obj_dw_post_fountain_close_slash_Step_0_gml_151_0");
-	c_msgcmd("var", marker_flowery, "sprite_index", 5953);
+	c_msgcmd("var", marker_flowery, "sprite_index", 5965);
 	c_msgcmd("var", marker_flowery, "image_index", 2);
 	c_talk_wait();
 	c_var_instance(marker_flowery, "sprite_index", spr_flowery_crouch_center_srs);
@@ -215,7 +215,7 @@ if (con == 2) {
 	c_customfunc(function() {
 		scr_lerp_imageblend(flowertrail, c_black, c_white, 20);
 	});
-	c_var_lerp_instance(328, "image_alpha", 0, 0.4, 60);
+	c_var_lerp_instance(329, "image_alpha", 0, 0.4, 60);
 	c_wait(30);
 	c_var_instance(id, "camera_follow", true);
 	c_var_instance(id, "camera_target", marker_flowery);
@@ -229,10 +229,10 @@ if (con == 2) {
 	c_wait(45);
 	c_var_instance(marker_flowery, "afterimaging", true);
 	c_var_lerp_to_instance(marker_flowery, "x", 1100, 60);
-	c_var_lerp_instance(328, "autoscroll_speed", pillarspeed_1, pillarspeed_1b, 15);
+	c_var_lerp_instance(329, "autoscroll_speed", pillarspeed_1, pillarspeed_1b, 15);
 	c_wait(60);
 	c_var_lerp_to_instance(marker_flowery, "x", 1150, 60);
-	c_var_lerp_instance(328, "autoscroll_speed", pillarspeed_1b, pillarspeed_1, 15);
+	c_var_lerp_instance(329, "autoscroll_speed", pillarspeed_1b, pillarspeed_1, 15);
 	c_msgzurasu(1);
 	c_speaker("flowery_s");
 	c_msgsetloc(0, "\\EG* Heh^1, you think you can outspeed a flower!?/%", "obj_dw_post_fountain_close_slash_Step_0_gml_231_0");
@@ -260,7 +260,7 @@ if (con == 2) {
 	c_snd_play(snd_weaponpull_fast);
 	c_var_lerp_to_instance(knight, "x", 1460, 15, 2, "in");
 	c_var_lerp_to_instance(marker_flowery, "x", 700, 15, 2, "in");
-	c_var_lerp_to_instance(328, "autoscroll_speed", pillarspeed_2, 30);
+	c_var_lerp_to_instance(329, "autoscroll_speed", pillarspeed_2, 30);
 	c_var_instance(id, "camera_target", knight);
 	c_var_instance(id, "camera_xoffset", -160);
 	c_var_instance(id, "camera_followfraction", 10);
@@ -276,7 +276,7 @@ if (con == 2) {
 	c_wait(30);
 	c_var_instance(knight, "shakeB", true);
 	c_var_lerp_to_instance(id, "bluramt", 0, 35);
-	c_var_lerp_to_instance(328, "autoscroll_speed", pillarspeed_3, 30);
+	c_var_lerp_to_instance(329, "autoscroll_speed", pillarspeed_3, 30);
 	c_var_lerp_instance(id, "end_terrain_x", 0, -1240, 35);
 	c_var_instance(id, "camera_follow", false);
 	c_var_lerp_to_instance(knight, "x", 1380, 35);
@@ -312,7 +312,7 @@ if (con == 2) {
 	c_var_instance(flowertrail, "visible", false);
 	c_sndplay_x(snd_impact, 0.9, 0.95);
 	c_sndplay_x(snd_impact, 0.6, 0.75);
-	c_var_instance(328, "autoscroll_speed", 0);
+	c_var_instance(329, "autoscroll_speed", 0);
 	c_shakex(6, 6, 1);
 	c_var_instance(knight, "sprite_index", spr_knight_hitting_wall);
 	c_var_instance(knight, "image_speed", 0);
@@ -598,7 +598,7 @@ if (con == 7 && !b_ex()) {
 	c_var_lerp_instance(marker_flowery, "y", flowerybattley, cy + 90, 15, 3, "in");
 	c_wait(15);
 	var _positions = [[0, 0], [100, -40], [54, 74], [34, -16], [132, 44], [76, -54], [22, 16], [128, 12], [42, 40], [118, -30], [132, 80], [70, -12]];
-	var _attacks = [1302, 4197, 1302, 4197, 5724];
+	var _attacks = [1303, 4207, 1303, 4207, 5736];
 
 	for (var i = 0; i < (array_length(_positions) - 1); i++) {
 		var _bx = (cx + 640) - 210;
@@ -639,7 +639,7 @@ if (con == 7 && !b_ex()) {
 			});
 		}
 
-		c_instance((_bx + _positions[i + 1][0]) - 16, _by + _positions[i + 1][1] + 32, 786);
+		c_instance((_bx + _positions[i + 1][0]) - 16, _by + _positions[i + 1][1] + 32, 788);
 		c_shaketarget(knight);
 		c_var_instance(knight, "flash", 1);
 		c_snd_play_x(snd_punchheavythunder, 0.8, choose(1.1, 1.05, 1));

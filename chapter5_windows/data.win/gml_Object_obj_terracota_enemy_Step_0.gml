@@ -72,24 +72,24 @@ if (global.monster[myself] == 1) {
 				global.monsterattackname[myself] = "terracota pots";
 				dc = scr_bulletspawner(x, y, obj_dbulletcontroller);
 				dc.type = 150;
-				dc.special = global.flag[1462];
+				dc.special = global.flag[1916];
 
-				if (global.flag[1462] == 0)
+				if (global.flag[1916] == 0)
 					scr_turntimer(190);
 
-				if (global.flag[1462] == 1)
+				if (global.flag[1916] == 1)
 					scr_turntimer(275);
 
-				if (global.flag[1462] == 2)
+				if (global.flag[1916] == 2)
 					scr_turntimer(245);
 
-				if (global.flag[1462] == 3)
+				if (global.flag[1916] == 3)
 					scr_turntimer(365);
 
-				global.flag[1462]++;
+				global.flag[1916]++;
 
-				if (global.flag[1462] > 3)
-					global.flag[1462] = 3;
+				if (global.flag[1916] > 3)
+					global.flag[1916] = 3;
 			}
 
 			if (wateringcan) {

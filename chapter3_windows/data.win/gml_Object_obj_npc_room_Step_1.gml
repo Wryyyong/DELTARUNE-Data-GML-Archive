@@ -68,10 +68,10 @@ if (init == 0) {
 	}
 }
 
-var objInd = 1156;
+var objInd = 1157;
 
 if (global.chapter == 3 && room == room_dw_ch3_man)
-	objInd = 184;
+	objInd = 185;
 
 if (normalanim == 1) {
 	if (myinteract > 0 && instance_exists(objInd)) {

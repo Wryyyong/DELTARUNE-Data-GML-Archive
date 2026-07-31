@@ -25,7 +25,7 @@ if (state == 1) {
 
 if (state == 2) {
 	var _yoff = sin(timer / 20) * 2;
-	var _p = 910;
+	var _p = 912;
 
 	if (instance_exists(_p))
 		aim = point_direction(x, y, _p.x, _p.y - 5);
@@ -51,7 +51,7 @@ if (state == 2) {
 }
 
 if (state == 3) {
-	var _p = 910;
+	var _p = 912;
 
 	if (instance_exists(_p)) {
 		aim = point_direction(x, y, _p.x, _p.y - 15) + random_range(-10, 10);

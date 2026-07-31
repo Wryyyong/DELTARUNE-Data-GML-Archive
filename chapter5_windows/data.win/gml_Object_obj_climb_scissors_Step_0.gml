@@ -51,7 +51,7 @@ if (con == 2) {
 			con = 3;
 			timer = 0;
 
-			with (scr_marker_ext(x + 20, y + 20, 7332, 2, 2, 0.25, animindex, undefined, depth, undefined, undefined, undefined, true)) {
+			with (scr_marker_ext(x + 20, y + 20, 7346, 2, 2, 0.25, animindex, undefined, depth, undefined, undefined, undefined, true)) {
 				vspeed = -other.movespeed;
 				timer = 0;
 				image_angle = other.angle;

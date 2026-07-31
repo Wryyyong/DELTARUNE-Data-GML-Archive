@@ -101,7 +101,7 @@ if (con == 3) {
 		con = 4;
 		timer = 0;
 		snd_play(snd_tensionhorn);
-		scr_script_delayed(snd_play_pitch, 8, 398, 1.1);
+		scr_script_delayed(snd_play_pitch, 8, 399, 1.1);
 	}
 }
 

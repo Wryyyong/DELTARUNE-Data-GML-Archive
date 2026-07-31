@@ -292,21 +292,21 @@ if (cutscenecon == 1 && !d_ex()) {
 		c_speaker("flowery");
 		c_msgsetloc(0, "\\E0\\VT* Hey Goregore.../", "obj_dw_garden_mushrooms_slash_Step_0_gml_322_0");
 		c_msgnextloc("\\E0\\Vk* Didn't you always wanna see a Cowboy show in realife?/", "obj_dw_garden_mushrooms_slash_Step_0_gml_323_0");
-		c_msgcmd("sprite", 8218);
+		c_msgcmd("sprite", 8233);
 		c_facenext("asgore", "2");
 		c_msgnextloc("\\E2* I suppose^1, it was a dream of mine^1, once.../", "obj_dw_garden_mushrooms_slash_Step_0_gml_326_0");
-		c_sel_spritenext(asg, 5661);
-		c_sel_spritenext(fl, 6127);
+		c_sel_spritenext(asg, 5673);
+		c_sel_spritenext(fl, 6139);
 		c_facenext("flowery", "0");
 		c_msgnextloc("\\E0\\V5* Heh^1, well.../", "obj_dw_garden_mushrooms_slash_Step_0_gml_330_0");
 		c_msgnextloc("\\E2\\VC* He's showing right now./%", "obj_dw_garden_mushrooms_slash_Step_0_gml_331_0");
-		c_msgcmd("sprite", 3681);
+		c_msgcmd("sprite", 3688);
 		c_talk_wait();
 		c_var_lerp_instance(marker_curtain, "x", marker_curtain.xstart, marker_curtain.xstart - 160, 40, 2, "out");
 		c_wait(50);
 		c_var_lerp_instance(yellow_marker, "y", marker_theater.bbox_bottom, marker_theater.bbox_top + 84, 50, 2, "out");
 		c_wait(50);
-		c_sel_sprite(asg, 1684);
+		c_sel_sprite(asg, 1686);
 		c_autowalk(false);
 		c_image_speed(0.25);
 		c_speaker("asgore");
@@ -314,7 +314,7 @@ if (cutscenecon == 1 && !d_ex()) {
 		c_facenext("flowery", "2");
 		c_msgnextloc("\\E2\\Vt* Mostlys./%", "obj_dw_garden_mushrooms_slash_Step_0_gml_348_0");
 		c_talk_wait();
-		c_panobj(1198, 30);
+		c_panobj(1200, 30);
 		c_wait(30);
 		c_pannable(0);
 		c_actortokris();
@@ -345,7 +345,7 @@ if (cutscenecon == 1 && !d_ex()) {
 
 		yellow_marker.draw_func = method(yellow_marker.id, cutoffdraw);
 		marker_curtain.x = marker_curtain.xstart - 160;
-		c_sel_sprite(asg, 1684);
+		c_sel_sprite(asg, 1686);
 		c_autowalk(false);
 		c_image_speed(0.25);
 		c_wait(5);
@@ -360,7 +360,7 @@ if (cutscenecon == 1 && !d_ex()) {
 		c_facenext("flowery", "2");
 		c_msgnextloc("\\E2\\Vu* Heh^1, shooting out fingers at your dad^1? That's so human./%", "obj_dw_garden_mushrooms_slash_Step_0_gml_408_0");
 		c_talk_wait();
-		c_panobj(1198, 30);
+		c_panobj(1200, 30);
 		c_wait(30);
 		c_pannable(0);
 		c_actortokris();

@@ -49,7 +49,7 @@ ralsei_fall_down = function(arg0) {
 		exit;
 	}
 
-	force_animation(8084);
+	force_animation(8099);
 	__splats = arg0;
 	custom_behaviour(function() {
 		hspeed = 0;
@@ -76,14 +76,14 @@ ralsei_fall_down = function(arg0) {
 			return grounded;
 		}, __splats ? function() {
 			snd_play(snd_splat);
-			force_animation(4430);
+			force_animation(4440);
 			custom_behaviour(function() {
 				platform_valid = false;
 				hspeed = 0;
 				vspeed = 0;
 			}, 60);
 		} : function() {
-			force_animation(1827);
+			force_animation(1829);
 			custom_behaviour(function() {
 				platform_valid = true;
 				hspeed = 0;

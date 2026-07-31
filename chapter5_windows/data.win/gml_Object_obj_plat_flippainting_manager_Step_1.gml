@@ -1,6 +1,6 @@
 if (!init) {
 	init = 1;
-	instance_place_list(x, y, 1058, all_panels, false);
+	instance_place_list(x, y, 1060, all_panels, false);
 	total_panels = ds_list_size(all_panels);
 
 	for (var i = 0; i < ds_list_size(all_panels); i++) {

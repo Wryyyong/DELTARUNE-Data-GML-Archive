@@ -44,7 +44,7 @@ get_hurt = function(arg0) {
 	vspeed = -12 + obj_plat_player.vspeed;
 	hspeed = random_range(3, 6) * -sign(obj_plat_player.x - x);
 	rotation_speed = random_range(55, 75) * sign(hspeed);
-	scr_plat_vfx(3353);
+	scr_plat_vfx(3359);
 	hits++;
 
 	with (instance_create_depth(x, y, depth, obj_plat_vfx)) {

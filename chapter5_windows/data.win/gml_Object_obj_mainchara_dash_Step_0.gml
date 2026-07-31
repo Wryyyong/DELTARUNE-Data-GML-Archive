@@ -52,7 +52,7 @@ if (!impacted) {
 		if ((dashtimer % 6) == 0) {
 			snd_play(snd_splash, 0.15, random_range(0.4, 0.7));
 
-			with (scr_vfx_above(7963)) {
+			with (scr_vfx_above(7978)) {
 				die_animend = 1;
 				image_blend = #774400;
 			}
@@ -93,7 +93,7 @@ if (!impacted) {
 		image_index = 0;
 
 		if (!jumping && abs(hspeed) > 0 && (t % 2) == 0) {
-			with (scr_vfx_above(5967)) {
+			with (scr_vfx_above(5979)) {
 				depth = other.depth + 2;
 				y = other.bbox_bottom;
 				image_xscale = other.image_xscale;
@@ -189,7 +189,7 @@ if (_can_drown && collision_line(x, bbox_bottom - 6, x, bbox_bottom, obj_waterpi
 		snd_play(snd_splash);
 		drown = 1;
 
-		with (scr_vfx_above(7963))
+		with (scr_vfx_above(7978))
 			die_animend = 1;
 
 		visible = 0;

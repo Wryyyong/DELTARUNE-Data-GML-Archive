@@ -3,7 +3,7 @@ var loc = findspriteinfo(spr_debug_cameraregionpreview, "PianoMarkers");
 notes = instance_create(loc.x, loc.y, obj_dw_church_organ_notes);
 notes.depth = 500;
 myint[0] = instance_create(x, y, obj_trigger_interact);
-var ints = findspriteinfo_all(7189, "ASSETS", 3355443);
+var ints = findspriteinfo_all(7203, "ASSETS", 3355443);
 
 for (var i = 0; i < array_length(ints); i++) {
 	myint[i].x = ints[i].x;
@@ -44,133 +44,133 @@ kris = {
 susie = {
 	inst: stringsetloc("Rock Guitar", "obj_dw_church_organ_slash_Create_0_gml_56_0"),
 	snd: 157,
-	spr: 6861,
+	spr: 6873,
 	unlocked: true
 };
 ralsei = {
 	inst: stringsetloc("Choir", "obj_dw_church_organ_slash_Create_0_gml_57_0"),
 	snd: 127,
-	spr: 1751,
+	spr: 1753,
 	unlocked: true
 };
 noelle = {
 	inst: stringsetloc("Music Box", "obj_dw_church_organ_slash_Create_0_gml_58_0"),
-	snd: 229,
-	spr: 3629,
+	snd: 230,
+	spr: 3635,
 	unlocked: true
 };
 diamond = {
 	inst: stringsetloc("Violin", "obj_dw_church_organ_slash_Create_0_gml_59_0"),
-	snd: 706,
-	spr: 5475,
+	snd: 707,
+	spr: 5487,
 	unlocked: true
 };
 heart = {
 	inst: stringsetloc("Bass", "obj_dw_church_organ_slash_Create_0_gml_60_0"),
-	snd: 748,
-	spr: 3397,
+	snd: 749,
+	spr: 3403,
 	unlocked: true
 };
 clover = {
 	inst: stringsetloc("Acoustic Guitar", "obj_dw_church_organ_slash_Create_0_gml_61_0"),
 	snd: 206,
-	spr: 8247,
+	spr: 8262,
 	unlocked: true
 };
 rabbit = {
 	inst: stringsetloc("Sine Whistle", "obj_dw_church_organ_slash_Create_0_gml_62_0"),
-	snd: 700,
+	snd: 701,
 	spr: 209,
 	unlocked: true
 };
 spade = {
 	inst: stringsetloc("Splat", "obj_dw_church_organ_slash_Create_0_gml_63_0"),
-	snd: 289,
-	spr: 2952,
+	snd: 290,
+	spr: 2954,
 	unlocked: true
 };
 pawn = {
 	inst: stringsetloc("Snare", "obj_dw_church_organ_slash_Create_0_gml_65_0"),
-	snd: 721,
-	spr: 6935,
+	snd: 722,
+	spr: 6947,
 	unlocked: true
 };
 boxingglove = {
 	inst: stringsetloc("Bass Drum", "obj_dw_church_organ_slash_Create_0_gml_66_0"),
 	snd: 8,
-	spr: 8380,
+	spr: 8395,
 	unlocked: true
 };
 puzzle = {
 	inst: stringsetloc("Hi Hat", "obj_dw_church_organ_slash_Create_0_gml_67_0"),
-	snd: 259,
-	spr: 2000,
+	snd: 260,
+	spr: 2002,
 	unlocked: true
 };
 sweet = {
 	inst: stringsetloc("Square Wave", "obj_dw_church_organ_slash_Create_0_gml_68_0"),
 	snd: 120,
-	spr: 7614,
+	spr: 7628,
 	unlocked: true
 };
 capn = {
 	inst: stringsetloc("Saw Wave", "obj_dw_church_organ_slash_Create_0_gml_69_0"),
 	snd: 65,
-	spr: 6139,
+	spr: 6151,
 	unlocked: true
 };
 k_k = {
 	inst: stringsetloc("Noise Wave", "obj_dw_church_organ_slash_Create_0_gml_70_0"),
 	snd: 133,
-	spr: 5602,
+	spr: 5614,
 	unlocked: true
 };
 whip = {
 	inst: stringsetloc("Tamborine", "obj_dw_church_organ_slash_Create_0_gml_71_0"),
-	snd: 439,
-	spr: 5741,
+	snd: 440,
+	spr: 5753,
 	unlocked: scr_enemyrecruitcheck("man")
 };
 cat = {
 	inst: stringsetloc("Synthetic Meow", "obj_dw_church_organ_slash_Create_0_gml_72_0"),
 	snd: 93,
-	spr: 7767,
+	spr: 7781,
 	unlocked: scr_enemyrecruitcheck("tas")
 };
 cheese = {
 	inst: stringsetloc("Bongo", "obj_dw_church_organ_slash_Create_0_gml_73_0"),
 	snd: 141,
-	spr: 6132,
+	spr: 6144,
 	unlocked: scr_enemyrecruitcheck("mau")
 };
 virus = {
 	inst: stringsetloc("Pulse Wave", "obj_dw_church_organ_slash_Create_0_gml_74_0"),
-	snd: 652,
-	spr: 4201,
+	snd: 653,
+	spr: 4211,
 	unlocked: scr_enemyrecruitcheck("vir")
 };
 ihealth = {
 	inst: stringsetloc("Triangle Wave", "obj_dw_church_organ_slash_Create_0_gml_75_0"),
-	snd: 609,
-	spr: 1902,
+	snd: 610,
+	spr: 1904,
 	unlocked: scr_enemyrecruitcheck("amb")
 };
 platter = {
 	inst: stringsetloc("Crash Cymbal", "obj_dw_church_organ_slash_Create_0_gml_76_0"),
-	snd: 625,
-	spr: 7315,
+	snd: 626,
+	spr: 7329,
 	unlocked: scr_enemyrecruitcheck("swa")
 };
 plug = {
 	inst: stringsetloc("FM Bass", "obj_dw_church_organ_slash_Create_0_gml_77_0"),
 	snd: 195,
-	spr: 5541,
+	spr: 5553,
 	unlocked: true
 };
 dolphin = {
 	inst: stringsetloc("Steel Drum", "obj_dw_church_organ_slash_Create_0_gml_78_0"),
-	snd: 264,
-	spr: 1685,
+	snd: 265,
+	spr: 1687,
 	unlocked: scr_enemyrecruitcheck("pop")
 };
 var allinsts = [kris, susie, ralsei, noelle, diamond, heart, clover, rabbit, spade, pawn, boxingglove, puzzle, sweet, capn, k_k, whip, cat, cheese, virus, ihealth, platter, plug, dolphin];

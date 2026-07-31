@@ -17,7 +17,7 @@ if (encounterstate == 0 && i_ex(obj_battlecontroller)) {
 	encounterstate = 1;
 } else if (encounterstate == 1 && i_ex(obj_battlecontroller) && obj_battlecontroller.bp <= 0) {
 	encounterstate = 2;
-	var target = 1198;
+	var target = 1200;
 	var close = -4;
 	var closedist = 9999999999;
 
@@ -98,7 +98,7 @@ if (talkcon == 0) {
 }
 
 if (talkcon == 2) {
-	if (scr_trigcheck_ext("suncomment", 910)) {
+	if (scr_trigcheck_ext("suncomment", 912)) {
 		talkcon = -1;
 		scr_speaker("susie");
 		msgsetsubloc(0, "\\E6* (How is there a sun in the Dark World^1, anyway...?)", (global.lang == "ja") ? stringset("&\t\t\t") : stringset("&"), "obj_dw_cliff_twirlflowerplatforming_slash_Step_0_gml_107_0");
@@ -139,7 +139,7 @@ if (floracon == 0 && instance_exists(npc_floradinn)) {
 		}
 	}
 
-	if (scr_trigcheck_ext("floradinn_talk", 910)) {
+	if (scr_trigcheck_ext("floradinn_talk", 912)) {
 		floracon = 1;
 		var flora_msg = stringsetloc("This is#the only slope...#I'm obsessed with it.", "obj_dw_cliff_twirlflowerplatforming_slash_Step_0_gml_143_0");
 		make_flora_bubble(flora_msg);

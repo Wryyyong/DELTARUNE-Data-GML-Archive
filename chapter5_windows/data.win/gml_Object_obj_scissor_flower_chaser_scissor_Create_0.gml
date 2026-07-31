@@ -13,7 +13,7 @@ con = 0;
 scr_darksize();
 xstart = x;
 ystart = y;
-targets = [366, 281, 378];
+targets = [367, 282, 379];
 _leaf_spawner = -4;
 drawoffscreen = 0;
 facing = 0;

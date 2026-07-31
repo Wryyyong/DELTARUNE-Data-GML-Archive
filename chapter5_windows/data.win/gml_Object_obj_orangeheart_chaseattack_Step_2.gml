@@ -4,7 +4,7 @@ enum UnknownEnum {
 }
 
 if (state == UnknownEnum.Value_0) {
-	var controller = 743;
+	var controller = 745;
 
 	if (!controller.hitstop) {
 		myspeed = scr_approach(myspeed, mymaxspeed, 0.5);

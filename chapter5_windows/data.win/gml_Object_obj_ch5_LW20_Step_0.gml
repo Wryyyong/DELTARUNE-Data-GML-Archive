@@ -692,7 +692,8 @@ if (con == 2) {
 
 	c_speaker("susie");
 	c_msgsetloc(0, "\\ER* ..^1. you mean^1, like ran away from home...?/", "obj_ch5_LW20_slash_Step_0_gml_986_0");
-	c_facenext("noelle", "8");
+	var nextChar = failed_w ? "A" : "8";
+	c_facenext("noelle", nextChar);
 	c_msgnextloc("\\E8* I guess.../", "obj_ch5_LW20_slash_Step_0_gml_988_0");
 
 	if (failed_w) {
@@ -825,7 +826,7 @@ if (con == 2) {
 			};
 		}
 
-		scr_smallface(0, 4203, 5, sf.x, sf.y, small_text_a);
+		scr_smallface(0, 4213, 5, sf.x, sf.y, small_text_a);
 		sf = {
 			x: 470,
 			y: 234
@@ -838,7 +839,7 @@ if (con == 2) {
 			};
 		}
 
-		scr_smallface(1, 4203, 3, sf.x, sf.y, small_text_b);
+		scr_smallface(1, 4213, 3, sf.x, sf.y, small_text_b);
 		c_speaker("susie");
 		c_msgsetloc(0, "\\E9* Heheheh^1, gotcha.\\f0/", "obj_ch5_LW20_slash_Step_0_gml_1133_0");
 		c_msgnextloc("\\Eo* Just wanted to see if I could make your heart beat any faster.\\f1/%", "obj_ch5_LW20_slash_Step_0_gml_1134_0");
@@ -1489,7 +1490,7 @@ if (con == 2) {
 		c_speaker("susie");
 		c_msgsetloc(0, "\\E6* ..^1. Noelle?/%", "obj_ch5_LW20_slash_Step_0_gml_1775_0");
 		c_talk_wait();
-		c_wait_if(su_actor, "sprite_index", "=", 1046);
+		c_wait_if(su_actor, "sprite_index", "=", 1047);
 		c_wait_if(su_actor, "x", ">=", 200);
 		c_var_instance(id, "susie_ice", false);
 		c_sel(su);
@@ -1724,7 +1725,7 @@ if (exit_attempt) {
 					global.interact = 1;
 
 					if (right_h())
-						exit_fall_sprite = 2500;
+						exit_fall_sprite = 2502;
 				}
 			}
 		}

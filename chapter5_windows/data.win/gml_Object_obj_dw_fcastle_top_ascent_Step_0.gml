@@ -57,10 +57,10 @@ if (!init) {
 if (global.pause_plat)
 	exit;
 
-if (scr_trigcheck_ext("reset", 910))
+if (scr_trigcheck_ext("reset", 912))
 	reset_all_stage_elements();
 
-if (scr_trigcheck_ext("can_reset", 910)) {
+if (scr_trigcheck_ext("can_reset", 912)) {
 	if (!can_reset) {
 		with (obj_plat_vinehook_small)
 			recover();
@@ -70,14 +70,14 @@ if (scr_trigcheck_ext("can_reset", 910)) {
 }
 
 if (ascent_con == 0) {
-	if (scr_trigcheck_ext("bullet1", 910) && obj_plat_player.grounded) {
+	if (scr_trigcheck_ext("bullet1", 912) && obj_plat_player.grounded) {
 		ascent_con = 1;
 		create_scary_bullet(-1, 7.5);
 	}
 }
 
 if (ascent_con == 1) {
-	if (scr_trigcheck_ext("bullet2", 910) && obj_plat_player.grounded) {
+	if (scr_trigcheck_ext("bullet2", 912) && obj_plat_player.grounded) {
 		ascent_con = 2;
 		create_scary_bullet(1, -9);
 	}
@@ -89,12 +89,12 @@ if (failcounter >= 3) {
 }
 
 for (var i = current_room_progress; i < 9; i++) {
-	if (scr_trigcheck_ext("progress_" + string(i), 910))
+	if (scr_trigcheck_ext("progress_" + string(i), 912))
 		current_room_progress = max(current_room_progress, i);
 }
 
 if (introcon == 0) {
-	if (scr_trigcheck_ext("intro_1", 910)) {
+	if (scr_trigcheck_ext("intro_1", 912)) {
 		introcon = 1;
 		scr_speaker("ralsei");
 		msgsetsubloc(0, "\\EL* This room's enormous!", (global.lang == "ja") ? stringset("&\t\t\t") : stringset("&"), "obj_dw_fcastle_top_ascent_slash_Step_0_gml_98_0");
@@ -102,7 +102,7 @@ if (introcon == 0) {
 		d_make_plat(0, 0, undefined, undefined, 1);
 	}
 } else if (introcon == 1) {
-	if (scr_trigcheck_ext("intro_2", 910)) {
+	if (scr_trigcheck_ext("intro_2", 912)) {
 		introcon = 2;
 		scr_speaker("susie");
 		msgsetsubloc(0, "\\E0* Guess we start here?", (global.lang == "ja") ? stringset("&\t\t\t") : stringset("&"), "obj_dw_fcastle_top_ascent_slash_Step_0_gml_106_0");
@@ -112,32 +112,32 @@ if (introcon == 0) {
 }
 
 if (shuricon == 0) {
-	if (scr_trigcheck_ext("shuri_1", 910) && obj_plat_player.grounded) {
+	if (scr_trigcheck_ext("shuri_1", 912) && obj_plat_player.grounded) {
 		shuricon = 1.1;
 		scr_delay_var("shuricon", 1, 120);
 		scr_speaker("susie");
 		var small_text = stringsetloc("I'm trying!?", "obj_dw_fcastle_top_ascent_slash_Step_0_gml_118_0");
-		scr_smallface(0, 7011, 0, "mid", "topmid", small_text);
+		scr_smallface(0, 7023, 0, "mid", "topmid", small_text);
 		msgsetsubloc(0, "\\E6* Go faster!?\\f0", (global.lang == "ja") ? stringset("&\t\t\t") : stringset("&"), "obj_dw_fcastle_top_ascent_slash_Step_0_gml_120_0");
 		d_make_plat(0, 0);
 		scr_flag_set_ext(PROGRESS_FLAG, _SHURIKEN_BIT, 1, 3);
 	}
 } else if (shuricon == 1) {
-	if (scr_trigcheck_ext("shuri_1", 910) && obj_plat_player.grounded) {
+	if (scr_trigcheck_ext("shuri_1", 912) && obj_plat_player.grounded) {
 		shuricon = 1.1;
 		scr_delay_var("shuricon", 2, 120);
 		var small_text = stringsetloc("How!?", "obj_dw_fcastle_top_ascent_slash_Step_0_gml_128_0");
-		scr_smallface(0, 7011, 1, "mid", "topmid", small_text);
+		scr_smallface(0, 7023, 1, "mid", "topmid", small_text);
 		scr_speaker("susie");
 		msgsetsubloc(0, "\\E6* Faster this time!?\\f0", (global.lang == "ja") ? stringset("&\t\t\t") : stringset("&"), "obj_dw_fcastle_top_ascent_slash_Step_0_gml_131_0");
 		d_make_plat(0, 0);
 		scr_flag_set_ext(PROGRESS_FLAG, _SHURIKEN_BIT, 2, 3);
 	}
 } else if (shuricon == 2) {
-	if (scr_trigcheck_ext("shuri_1", 910) && obj_plat_player.grounded) {
+	if (scr_trigcheck_ext("shuri_1", 912) && obj_plat_player.grounded) {
 		shuricon = 1.1;
 		var small_text = stringsetloc("No!?", "obj_dw_fcastle_top_ascent_slash_Step_0_gml_138_0");
-		scr_smallface(0, 7011, 2, "mid", "topmid", small_text);
+		scr_smallface(0, 7023, 2, "mid", "topmid", small_text);
 		scr_speaker("susie");
 		msgsetsubloc(0, "\\E7* Rocket boost!\\f0", (global.lang == "ja") ? stringset("&\t\t\t") : stringset("&"), "obj_dw_fcastle_top_ascent_slash_Step_0_gml_141_0");
 		d_make_plat(0, 0);
@@ -146,7 +146,7 @@ if (shuricon == 0) {
 }
 
 if (wants_to_reveal_wall) {
-	if (scr_trigcheck_ext("wall_reveal", 910)) {
+	if (scr_trigcheck_ext("wall_reveal", 912)) {
 		wants_to_reveal_wall = false;
 		global.flag[1902] = 1;
 
@@ -182,7 +182,7 @@ if (waiting_for_free_will_scene == 1) {
 		}
 	}
 
-	if (eligible && scr_trigcheck_ext("intro_2", 910)) {
+	if (eligible && scr_trigcheck_ext("intro_2", 912)) {
 		var wait = false;
 
 		with (obj_plat_follower) {
@@ -283,7 +283,7 @@ if (waiting_for_free_will_scene == 1.2) {
 	c_facenext("ralsei", "L");
 	c_msgnextsubloc("\\EL* Susie...?/", (global.lang == "ja") ? stringset("&\t\t\t") : stringset("&"), "obj_dw_fcastle_top_ascent_slash_Step_0_gml_223_0");
 	c_sel(ra);
-	c_spritenext(1567);
+	c_spritenext(1569);
 	c_facenext("susie", "D");
 	c_sel(su);
 	c_msgnextsubloc("\\ED* For this room.../", (global.lang == "ja") ? stringset("&\t\t\t") : stringset("&"), "obj_dw_fcastle_top_ascent_slash_Step_0_gml_228_0");
@@ -293,9 +293,9 @@ if (waiting_for_free_will_scene == 1.2) {
 	c_facenext("ralsei", "d");
 	c_msgnextsubloc("\\Ed* .../", (global.lang == "ja") ? stringset("&\t\t\t") : stringset("&"), "obj_dw_fcastle_top_ascent_slash_Step_0_gml_233_0");
 	c_sel(ra);
-	c_spritenext(828);
+	c_spritenext(829);
 	c_msgnextsubloc("\\EE* Then^1, let's go./%", (global.lang == "ja") ? stringset("&\t\t\t") : stringset("&"), "obj_dw_fcastle_top_ascent_slash_Step_0_gml_236_0");
-	c_spritenext(1567);
+	c_spritenext(1569);
 	c_talk_wait();
 	c_wait(10);
 	c_panobj(kr_actor, 15);
@@ -345,7 +345,7 @@ if (waiting_for_free_will_scene == 2 && !instance_exists(obj_cutscene_master)) {
 	scr_flag_set_ext(PROGRESS_FLAG, _FREEWILL_BIT, 3, 2);
 }
 
-if (furthest_room_progress < 8.5 && scr_trigcheck_ext("finished", 910)) {
+if (furthest_room_progress < 8.5 && scr_trigcheck_ext("finished", 912)) {
 	with (obj_plat_follower)
 		drop_off_platform_mode(true);
 
@@ -378,14 +378,14 @@ if (furthest_room_progress < 9 && furthest_room_progress >= 8.5 && obj_plat_play
 	c_plat_turn(kr_actor, "l");
 	c_plat_turn(ra_actor, "l");
 	c_plat_turn(su_actor, "l");
-	c_plat_animate(su_actor, 8085);
-	c_plat_animate(ra_actor, 2415);
-	c_plat_animate(kr_actor, 5476);
+	c_plat_animate(su_actor, 8100);
+	c_plat_animate(ra_actor, 2417);
+	c_plat_animate(kr_actor, 5488);
 	c_wait(15);
 	c_sndplay(snd_feather_get);
-	c_plat_animate(su_actor, 6036);
-	c_plat_animate(ra_actor, 7809);
-	c_plat_animate(kr_actor, 6177);
+	c_plat_animate(su_actor, 6048);
+	c_plat_animate(ra_actor, 7823);
+	c_plat_animate(kr_actor, 6189);
 	c_wait(45);
 
 	if (failcounter >= 3) {
@@ -400,7 +400,7 @@ if (furthest_room_progress < 9 && furthest_room_progress >= 8.5 && obj_plat_play
 		c_sel(ra);
 		c_facenext("susie", 9);
 		c_msgnextsubloc("\\E9* Nothing's tough for us^1, right?/%", (global.lang == "ja") ? stringset("&\t\t\t") : stringset("&"), "obj_dw_fcastle_top_ascent_slash_Step_0_gml_410_0");
-		c_spritenext(6907);
+		c_spritenext(6919);
 		c_talk_wait();
 	}
 
@@ -574,7 +574,7 @@ if (furthest_room_progress < 9 && furthest_room_progress >= 8.5 && obj_plat_play
 	c_msgsetsubloc(0, "\\E9* Show me cool stuff like that earlier^1, k?/", (global.lang == "ja") ? stringset("&\t\t\t") : stringset("&"), "obj_dw_fcastle_top_ascent_slash_Step_0_gml_404_0");
 	c_facenext("ralsei", "Q");
 	c_msgnextsubloc("\\EQ* Haha^1, of course^1, Susie!/%", (global.lang == "ja") ? stringset("&\t\t\t") : stringset("&"), "obj_dw_fcastle_top_ascent_slash_Step_0_gml_406_0");
-	c_spritenext(5961);
+	c_spritenext(5973);
 	c_talk_wait();
 	c_plat_stop_animation(su_actor);
 	c_plat_stop_animation(ra_actor);

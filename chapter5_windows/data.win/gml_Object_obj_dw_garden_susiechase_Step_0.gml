@@ -147,7 +147,7 @@ killbell = function(arg0 = false) {
 				};
 			}
 		} else {
-			with (scr_marker_fancy(x + 19, y + 14, 4210)) {
+			with (scr_marker_fancy(x + 19, y + 14, 4220)) {
 				snd_play(snd_badexplosion);
 				scr_size(2, 2);
 				image_speed = 1;
@@ -489,12 +489,12 @@ if (con == 2) {
 		c_msgnextloc("\\E2* What?/", "obj_dw_garden_susiechase_slash_Step_0_gml_725_0");
 		c_facenext("ralsei", "D");
 		c_msgnextloc("\\ED* (Kris^1, y-you can turn off VOICE CLIPS in the CONFIG menu...)/%", "obj_dw_garden_susiechase_slash_Step_0_gml_727_0");
-		c_msgsprite(ra, 1068);
+		c_msgsprite(ra, 1069);
 		c_talk();
 		c_wait_talk();
 		c_speaker("flowery");
 		c_msgsetloc(0, "\\E2\\V6* (Kris^1, be careful not to turn off RALSEIs in the thingy)/%", "obj_dw_garden_susiechase_slash_Step_0_gml_729_0");
-		c_msgsprite(ra, 3788);
+		c_msgsprite(ra, 3797);
 		c_talk();
 		c_wait_talk();
 	} else {
@@ -613,7 +613,7 @@ if (con == 4) {
 					with (obj_caterpillarchara) {
 						if (name == "ralsei") {
 							fun = 1;
-							sprite_set(id, 7143, 0, 0);
+							sprite_set(id, 7157, 0, 0);
 						}
 					}
 				});
@@ -624,7 +624,7 @@ if (con == 4) {
 					with (obj_caterpillarchara) {
 						if (name == "ralsei") {
 							fun = 1;
-							sprite_set(id, 7143, 1, 0);
+							sprite_set(id, 7157, 1, 0);
 						}
 					}
 				});
@@ -804,11 +804,11 @@ if (con == 7) {
 		c_autowalk(0);
 		c_speaker("ralsei");
 		c_msgsetloc(0, "\\EJ*/", "obj_dw_garden_susiechase_slash_Step_0_gml_1043_0");
-		c_msgsprite(ra, 7143, 0);
+		c_msgsprite(ra, 7157, 0);
 		c_msgnextloc("\\EK*/", "obj_dw_garden_susiechase_slash_Step_0_gml_1044_0");
-		c_msgsprite(ra, 7143, 1);
+		c_msgsprite(ra, 7157, 1);
 		c_msgnextloc("\\EJ*/%", "obj_dw_garden_susiechase_slash_Step_0_gml_1045_0");
-		c_msgsprite(ra, 7143, 2);
+		c_msgsprite(ra, 7157, 2);
 		c_talkwait();
 		c_sel(ra);
 		c_imageindex(0);
@@ -848,7 +848,7 @@ if (con == 8) {
 }
 
 if (con == 9) {
-	if (ralseis && scr_trigcheck_ext("RALNPC", 1389)) {
+	if (ralseis && scr_trigcheck_ext("RALNPC", 1391)) {
 		subcon = 40;
 		con = 10;
 	}
@@ -996,7 +996,7 @@ if (con == 10) {
 		}
 
 		with (fakeralsei) {
-			var facing = direction_to_object_bbox(id, 1198, 1);
+			var facing = direction_to_object_bbox(id, 1200, 1);
 
 			if (facing == 0)
 				sprite_index = spr_ralseid;
@@ -1294,13 +1294,13 @@ if (con == 21) {
 		c_msgstay(8);
 		c_speaker("ralsei");
 		c_msgsetloc(0, "\\E4* Kris^1, I-I'm sorry..^1. I.../", "obj_dw_garden_susiechase_slash_Step_0_gml_1574_0");
-		c_msgsprite(ra, 1068);
+		c_msgsprite(ra, 1069);
 		c_msgnextloc("\\E5* I shouldn't have told you to use the CONFIG MENU^1, to.../", "obj_dw_garden_susiechase_slash_Step_0_gml_1575_0");
 		c_msgsprite(ra, 716);
 		c_facenext("susie", "6");
 		c_msgnextloc("\\E6* The..^1. menu^1? What's that?/%", "obj_dw_garden_susiechase_slash_Step_0_gml_1577_0");
-		c_msgsprite(su, 4886);
-		c_msgsprite(ra, 1068);
+		c_msgsprite(su, 4897);
+		c_msgsprite(ra, 1069);
 		c_talk_wait();
 	} else {
 		if (global.flag[1391] == 1) {
@@ -1436,22 +1436,22 @@ if (con == 21) {
 	c_facenext("ralsei", "9");
 	c_msgnextloc("\\E9* Y-you do?/", "obj_dw_garden_susiechase_slash_Step_0_gml_1728_0");
 	c_sel(su);
-	c_msgcmd("sprite", 7932);
+	c_msgcmd("sprite", 7947);
 	c_sel(ra);
-	c_msgcmd("sprite", 7845);
+	c_msgcmd("sprite", 7860);
 	c_msgcmd("shakeobj");
-	c_msgcmd("soundplay", 300);
+	c_msgcmd("soundplay", 301);
 	c_msgnextloc("\\EK* ..^1. umm^1, how?/", "obj_dw_garden_susiechase_slash_Step_0_gml_1735_0");
 	c_sel(ra);
-	c_msgcmd("sprite", 7312);
+	c_msgcmd("sprite", 7326);
 	c_facenext("susie", "7");
 	c_msgnextloc("\\E7* Flowery told me./", "obj_dw_garden_susiechase_slash_Step_0_gml_1739_0");
 	c_facenext("ralsei", "A");
 	c_msgnextloc("\\EA* He..^1. he TOLD YOU!^1? A-About!?/%", "obj_dw_garden_susiechase_slash_Step_0_gml_1741_0");
 	c_sel(ra);
-	c_msgcmd("sprite", 7845);
+	c_msgcmd("sprite", 7860);
 	c_msgcmd("shakeobj");
-	c_msgcmd("soundplay", 300);
+	c_msgcmd("soundplay", 301);
 	c_talk();
 	c_wait_talk();
 	c_wait(15);
@@ -1469,7 +1469,7 @@ if (con == 21) {
 					_trig = true;
 
 				if (_trig == true) {
-					snd_play_flowery(644);
+					snd_play_flowery(645);
 					instance_destroy();
 				}
 

@@ -9,7 +9,7 @@ bbox = {
 if (con == 0) {
 	var amhit = false;
 	var _list = ds_list_create();
-	var objType = 477;
+	var objType = 478;
 	var _num = collision_rectangle_list(bbox.x1, bbox.y1, bbox.x2, bbox.y2, objType, false, true, _list, false);
 
 	if (_num > 0) {

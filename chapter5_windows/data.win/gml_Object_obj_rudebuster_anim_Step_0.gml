@@ -31,7 +31,7 @@ if (i_ex(target)) {
 					global.monstery[myself] = y + 70;
 				}
 
-				blast.target = 170;
+				blast.target = 171;
 				blast.star = obj_yellow_enemy.myself;
 				global.chartarget[obj_herosusie.myself] = obj_yellow_enemy.myself;
 			} else {

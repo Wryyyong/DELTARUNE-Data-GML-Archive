@@ -81,7 +81,7 @@ return_can_to_its_place = function(arg0) {
 };
 
 tossTreasure = function() {
-	with (scr_marker_centered(treasure.x + 20, treasure.y + 4, 1114, 2, 2, undefined, 0, 16777215)) {
+	with (scr_marker_centered(treasure.x + 20, treasure.y + 4, 1115, 2, 2, undefined, 0, 16777215)) {
 		visible = false;
 		timer = 0;
 		init = 0;

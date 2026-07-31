@@ -5,10 +5,10 @@ if (!active) {
 	exit;
 }
 
-var _hero_obj = 1198;
+var _hero_obj = 1200;
 
 if (i_ex(obj_climb_kris))
-	_hero_obj = 1164;
+	_hero_obj = 1166;
 else
 	global.inv--;
 
@@ -44,7 +44,7 @@ if (i_ex(obj_cloud_render_new)) {
 					if (global.inv < 0 && global.hp[global.char[0]] > 0) {
 						other.spd = 10;
 
-						if (_hero_obj == 1164) {
+						if (_hero_obj == 1166) {
 							with (obj_climb_kris) {
 								lethality_shield = true;
 								damagecon = 1;

@@ -14,6 +14,6 @@ if (fromscene)
 con = 0;
 timer = 0;
 init = 0;
-scr_addtosunshadows(475);
+scr_addtosunshadows(476);
 dashjump_height_changed = 0;
 dashjump_landingY = 1540;

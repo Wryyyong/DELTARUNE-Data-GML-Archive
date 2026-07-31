@@ -25,7 +25,7 @@ if (do_plat_dialogue) {
 if (global.pause_plat)
 	exit;
 
-if (platcon == 1 && scr_trigcheck_ext("plat_dialogue", 910))
+if (platcon == 1 && scr_trigcheck_ext("plat_dialogue", 912))
 	platcon = 2;
 
 if (platcon == 2) {

@@ -3,7 +3,7 @@ if (con == 3) {
 
 	if (timer == 1) {
 		var li = ds_list_create();
-		instance_place_list(x, y, 1368, li, false);
+		instance_place_list(x, y, 1370, li, false);
 
 		for (var i = 0; i < ds_list_size(li); i++) {
 			with (ds_list_find_value(li, i)) {
@@ -413,8 +413,8 @@ if (con == 0) {
 			fake_height = 0;
 			hspeed = 0;
 			vspeed = 0;
-			scr_vfxsprite(4017, x + (sprite_width / 2) + 60, bbox_bottom - 5, depth + 1, 0.3, undefined, undefined);
-			scr_vfxsprite(4017, (x + (sprite_width / 2)) - 30, bbox_bottom - 5, depth + 1, 0.3, undefined, undefined);
+			scr_vfxsprite(4027, x + (sprite_width / 2) + 60, bbox_bottom - 5, depth + 1, 0.3, undefined, undefined);
+			scr_vfxsprite(4027, (x + (sprite_width / 2)) - 30, bbox_bottom - 5, depth + 1, 0.3, undefined, undefined);
 		}
 	}
 }

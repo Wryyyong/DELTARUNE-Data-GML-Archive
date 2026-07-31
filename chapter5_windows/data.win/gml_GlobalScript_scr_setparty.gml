@@ -56,7 +56,7 @@ function scr_setparty(arg0 = false, arg1 = false, arg2 = false) {
 }
 
 function setparty(arg0 = false, arg1 = false, arg2 = false) {
-	var kris = 1198;
+	var kris = 1200;
 	var slot = 0;
 	var __make = true;
 

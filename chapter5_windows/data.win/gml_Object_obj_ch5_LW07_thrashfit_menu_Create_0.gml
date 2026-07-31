@@ -290,8 +290,8 @@ show_menu = function() {
 	_stats = instance_create(0, 0, obj_ch5_LW07_thrashfit_stats);
 	_stats.depth = depth - 10;
 	_stats.init();
-	var options_left = [create_option(stringsetloc("HAIR", "obj_ch5_LW07_thrashfit_menu_slash_Create_0_gml_346_0"), 4336, UnknownEnum.Value_1421, 40), create_option(stringsetloc("SHIRT", "obj_ch5_LW07_thrashfit_menu_slash_Create_0_gml_347_0"), 2109, UnknownEnum.Value_1422, 30), create_option(stringsetloc("PANT", "obj_ch5_LW07_thrashfit_menu_slash_Create_0_gml_348_0"), 4241, UnknownEnum.Value_1423, 20)];
-	var options_right = [create_option(stringsetloc("HAT", "obj_ch5_LW07_thrashfit_menu_slash_Create_0_gml_352_0"), 1727, UnknownEnum.Value_1424, 50), create_option(stringsetloc("SHO", "obj_ch5_LW07_thrashfit_menu_slash_Create_0_gml_353_0"), 6556, UnknownEnum.Value_1425, 10)];
+	var options_left = [create_option(stringsetloc("HAIR", "obj_ch5_LW07_thrashfit_menu_slash_Create_0_gml_346_0"), 4346, UnknownEnum.Value_1421, 40), create_option(stringsetloc("SHIRT", "obj_ch5_LW07_thrashfit_menu_slash_Create_0_gml_347_0"), 2111, UnknownEnum.Value_1422, 30), create_option(stringsetloc("PANT", "obj_ch5_LW07_thrashfit_menu_slash_Create_0_gml_348_0"), 4251, UnknownEnum.Value_1423, 20)];
+	var options_right = [create_option(stringsetloc("HAT", "obj_ch5_LW07_thrashfit_menu_slash_Create_0_gml_352_0"), 1729, UnknownEnum.Value_1424, 50), create_option(stringsetloc("SHO", "obj_ch5_LW07_thrashfit_menu_slash_Create_0_gml_353_0"), 6568, UnknownEnum.Value_1425, 10)];
 	var options_y = cameray() + 300;
 	var options_line_height = 40;
 

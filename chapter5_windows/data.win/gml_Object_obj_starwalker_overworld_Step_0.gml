@@ -1,4 +1,4 @@
-var target = 910;
+var target = 912;
 var overworld = false;
 
 if (scr_platmode_paused())
@@ -22,12 +22,12 @@ if (stopped) {
 
 if (instance_exists(obj_mainchara_dash)) {
 	overworld = true;
-	target = 1660;
+	target = 1662;
 }
 
 if (instance_exists(obj_mainchara)) {
 	overworld = true;
-	target = 1198;
+	target = 1200;
 
 	if (loc_check == 0) {
 		if (starwalker_sideswap) {
@@ -73,7 +73,7 @@ if (introcon == 1.1) {
 		watery = y;
 		snd_play(snd_wing);
 		var li = ds_list_create();
-		instance_place_list(x, y + 60, 660, li, false);
+		instance_place_list(x, y + 60, 662, li, false);
 
 		for (var i = 0; i < ds_list_size(li); i++) {
 			with (ds_list_find_value(li, i)) {

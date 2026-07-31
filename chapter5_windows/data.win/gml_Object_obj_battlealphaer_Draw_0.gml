@@ -32,10 +32,10 @@ if (init == 0) {
 	}
 }
 
-var target = 1198;
+var target = 1200;
 
 if (!i_ex(obj_mainchara))
-	target = 1660;
+	target = 1662;
 
 if (!i_ex(target))
 	exit;

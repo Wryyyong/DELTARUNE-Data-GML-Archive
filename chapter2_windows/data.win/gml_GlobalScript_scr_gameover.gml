@@ -27,7 +27,6 @@ function scr_gameover() {
 			global.hp[1] = global.maxhp[1];
 			global.hp[2] = global.maxhp[2];
 			global.hp[3] = global.maxhp[3];
-			scr_tempsave();
 		}
 
 		if (i_ex(obj_spamton_neo_enemy))

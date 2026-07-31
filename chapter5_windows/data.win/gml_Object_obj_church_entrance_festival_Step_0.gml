@@ -984,6 +984,11 @@ if (con == 100 && !d_ex() && !i_ex(obj_cutscene_master)) {
 
 	global.interact = 0;
 	scr_caterpillar_interpolate("all");
+
+	with (alvin_npc) {
+		image_speed = 0;
+		image_index = 0;
+	}
 }
 
 if (npc_animate) {

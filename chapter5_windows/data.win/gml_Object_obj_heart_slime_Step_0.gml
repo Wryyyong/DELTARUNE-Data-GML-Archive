@@ -34,7 +34,7 @@ if (obj_heart.dmgnoise) {
 	var _st = random(360);
 	var _a = 360 / _count;
 	var _devi = _a * (1/3);
-	var _slime = splatter ? 565 : 1088;
+	var _slime = splatter ? 566 : 1090;
 
 	if (splatter) {
 		var _drop = instance_create(obj_heart.x + 10, obj_heart.y + 10, _slime);

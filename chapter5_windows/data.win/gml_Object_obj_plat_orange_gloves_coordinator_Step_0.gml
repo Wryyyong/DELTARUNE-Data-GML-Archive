@@ -26,7 +26,7 @@ if (phase == 0) {
 
 			with (instance_create((cx + 640) - offset, left_glove.ystart, obj_flower_spawner)) {
 				targetscale = 1;
-				obj_index = 605;
+				obj_index = 606;
 				silent = true;
 				_memory = {
 					uses_coordinator: true,

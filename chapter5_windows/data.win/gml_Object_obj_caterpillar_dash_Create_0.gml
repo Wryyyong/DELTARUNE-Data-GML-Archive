@@ -26,10 +26,10 @@ image_yscale = 2;
 drown = 0;
 bounces = 0;
 battlemode = 0;
-spr_run = 1190;
-spr_jump = 7014;
-spr_fall = 6005;
-spr_stop = 8243;
+spr_run = 1191;
+spr_jump = 7026;
+spr_fall = 6017;
+spr_stop = 8258;
 character = 1;
 name = "???";
 followdist = 20;
@@ -43,26 +43,26 @@ set_dashmode_chara = function(arg0) {
 	switch (arg0) {
 		case "susie":
 			afterimagecolor = 6697932;
-			spr_run = 1190;
-			spr_jump = 7014;
-			spr_fall = 6005;
-			spr_stop = 8243;
+			spr_run = 1191;
+			spr_jump = 7026;
+			spr_fall = 6017;
+			spr_stop = 8258;
 			followdist = 0;
 			followy = -4;
 			break;
 
 		case "ralsei":
 			afterimagecolor = 3398963;
-			spr_run = 3896;
-			spr_jump = 7434;
-			spr_fall = 6461;
-			spr_stop = 4782;
+			spr_run = 3905;
+			spr_jump = 7448;
+			spr_fall = 6473;
+			spr_stop = 4792;
 
 			if (scr_flag_get(1311) == 1) {
-				spr_run = 6955;
+				spr_run = 6967;
 				spr_jump = 316;
-				spr_fall = 5570;
-				spr_stop = 5543;
+				spr_fall = 5582;
+				spr_stop = 5555;
 			}
 
 			followdist = 24;

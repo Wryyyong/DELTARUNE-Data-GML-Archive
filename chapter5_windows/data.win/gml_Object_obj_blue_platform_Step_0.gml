@@ -72,7 +72,7 @@ if (landed || custom_landed) {
 		squishtimer = 0;
 }
 
-if (!is_being_shot && place_meeting(x, y, obj_plat_bulletred_laser) && !scr_trigcheck_ext("guntrigger", 910)) {
+if (!is_being_shot && place_meeting(x, y, obj_plat_bulletred_laser) && !scr_trigcheck_ext("guntrigger", 912)) {
 	is_being_shot = 1;
 	explodetimer = 1;
 	stop_sound();

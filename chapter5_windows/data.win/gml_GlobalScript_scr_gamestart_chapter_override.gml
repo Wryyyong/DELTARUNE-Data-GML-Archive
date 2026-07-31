@@ -69,7 +69,7 @@ function scr_gamestart_chapter_override() {
 		global.mag[2] = 3;
 		global.spell[2][2] = 13;
 
-		if (global.flag[1569] == 1 && global.flag[1915] == 0) {
+		if (global.flag[852] == 1 && global.flag[1915] == 0) {
 			global.flag[1915] = 1;
 			global.mag[2] += 4;
 		}

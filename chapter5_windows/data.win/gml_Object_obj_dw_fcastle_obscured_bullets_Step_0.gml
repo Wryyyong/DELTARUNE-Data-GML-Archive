@@ -29,7 +29,7 @@ if (!init) {
 				con = 1;
 				destroyed = true;
 				var li = ds_list_create();
-				instance_place_list(x, y, 706, li, false);
+				instance_place_list(x, y, 708, li, false);
 
 				if (ds_list_size(li) > 0) {
 					var i = ds_list_size(li) - 1;
@@ -149,7 +149,7 @@ with (npc_sign) {
 	}
 }
 
-if (ambient_talk_con == 0 && scr_trigcheck_ext("talk1", 910)) {
+if (ambient_talk_con == 0 && scr_trigcheck_ext("talk1", 912)) {
 	ambient_talk_con = 1;
 	ambient_talk_timer = 60;
 }
@@ -240,7 +240,7 @@ if (ambient_talk_con > 0 && ambient_talk_con < 9 && i_ex(obj_plat_player)) {
 	}
 }
 
-if (scr_trigcheck_ext("orangecon_" + string(orange_ambient_con + 1), 910)) {
+if (scr_trigcheck_ext("orangecon_" + string(orange_ambient_con + 1), 912)) {
 	orange_ambient_con++;
 	global.flag[1455] = orange_ambient_con + 40;
 
@@ -387,7 +387,7 @@ if (scr_trigcheck_ext("orangecon_" + string(orange_ambient_con + 1), 910)) {
 	}
 }
 
-if (scr_trigcheck_ext("drop ralsei", 910)) {
+if (scr_trigcheck_ext("drop ralsei", 912)) {
 	with (obj_plat_follower)
 		drop_off_platform_mode(true);
 
@@ -400,7 +400,7 @@ if (scr_trigcheck_ext("drop ralsei", 910)) {
 
 var cull_y = 920;
 
-if (cutscenecon == 0 && scr_trigcheck_ext("cutscene", 910) && obj_plat_player.grounded && global.flag[1455] < 50) {
+if (cutscenecon == 0 && scr_trigcheck_ext("cutscene", 912) && obj_plat_player.grounded && global.flag[1455] < 50) {
 	cutscenecon = 1;
 
 	with (npc_aqua)
@@ -529,20 +529,20 @@ if (cutscenecon == 0 && scr_trigcheck_ext("cutscene", 910) && obj_plat_player.gr
 		with (npc_aqua) {
 			if (con == 1) {
 				con = 2;
-				force_animation(7722);
+				force_animation(7736);
 
 				if (timer >= 225 && timer < 305) {
 					with (manager) {
 						with (su_actor) {
 							x -= 6;
-							force_animation(7221, 8);
+							force_animation(7235, 8);
 							scr_script_delayed(turn, 8, true);
 						}
 
 						with (ra_actor) {
 							turn(true);
 							x -= 6;
-							force_animation(1567, 8);
+							force_animation(1569, 8);
 						}
 					}
 				}
@@ -629,7 +629,7 @@ if (cutscenecon == 0 && scr_trigcheck_ext("cutscene", 910) && obj_plat_player.gr
 			scr_lerpcol("true_image_blend", 16777215, 8421504, 30);
 			con = 3;
 			physics = 0;
-			force_animation(7722);
+			force_animation(7736);
 			depth = obj_plat_player.depth + 10001;
 		}
 	});

@@ -20,7 +20,7 @@ if (up_h()) {
 		linex2 = x;
 		liney2 = y;
 		inst = instance_create(linex1, liney1, obj_scissors_line);
-		inst.image_xscale = 12;
+		inst.image_xscale = spd * 5;
 		inst.image_yscale = 2;
 		inst.image_angle = point_direction(linex1, liney1, linex2, liney2);
 		inst.image_blend = c_red;

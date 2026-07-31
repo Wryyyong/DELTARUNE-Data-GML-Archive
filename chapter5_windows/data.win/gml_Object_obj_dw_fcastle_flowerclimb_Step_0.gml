@@ -1,6 +1,6 @@
 if (!init) {
 	init = 1;
-	towery = 919;
+	towery = 921;
 	cameray_set(array_get(scr_cameraideal(obj_mainchara.x, obj_mainchara.y), 1));
 
 	with (obj_mainchara)
@@ -16,7 +16,7 @@ if (!init) {
 towery.spin = 0;
 timer += 1;
 
-if (con == 0 && scr_trigcheck_ext("end", 1164)) {
+if (con == 0 && scr_trigcheck_ext("end", 1166)) {
 	con = 1;
 	timer = 0;
 	scr_debug_print("end! transition to next scene.");
@@ -46,7 +46,7 @@ with (obj_climbstarter) {
 	}
 }
 
-if (scr_trigcheck_ext("area_" + string(last_area + 1), 1164)) {
+if (scr_trigcheck_ext("area_" + string(last_area + 1), 1166)) {
 	with (obj_cloud_controller_new) {
 		minspeed = -0.05;
 		maxspeed = -8;

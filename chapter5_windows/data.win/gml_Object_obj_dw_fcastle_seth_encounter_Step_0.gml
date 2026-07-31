@@ -46,7 +46,7 @@ makebeets = function() {
 			skip = true;
 
 		if (!skip) {
-			var this = scr_marker_ext(mx, my, 7244, 2, 2, 0, undefined, undefined, undefined, 1, undefined, undefined, true);
+			var this = scr_marker_ext(mx, my, 7258, 2, 2, 0, undefined, undefined, undefined, 1, undefined, undefined, true);
 
 			with (this) {
 				con = 0;
@@ -194,7 +194,7 @@ if (con == 1) {
 		x: sx,
 		y: sy
 	};
-	seth = scr_marker_ext(sethEndPoint.x, sethEndPoint.y, 4412, 2, 2, undefined, 1, undefined, undefined, undefined, undefined, undefined, true);
+	seth = scr_marker_ext(sethEndPoint.x, sethEndPoint.y, 4422, 2, 2, undefined, 1, undefined, undefined, undefined, undefined, undefined, true);
 
 	with (seth) {
 		ystart = y;
@@ -248,7 +248,7 @@ if (con == 1) {
 					image_index = 1;
 					snd_play(snd_bell_bounce_short, 0.8, 1.2);
 
-					with (scr_marker_fancy((x + 40) - 4, y + 16 + 2, 4625)) {
+					with (scr_marker_fancy((x + 40) - 4, y + 16 + 2, 4635)) {
 						vspeed = -4;
 						gravity = 0.3;
 						hspeed = 1;
@@ -359,7 +359,7 @@ if (con == 5) {
 					image_index = 1;
 					snd_play(snd_bell_bounce_short, 0.8, 1.2);
 
-					with (scr_marker_fancy((x + 40) - 4, y + 16 + 2, 4625)) {
+					with (scr_marker_fancy((x + 40) - 4, y + 16 + 2, 4635)) {
 						vspeed = -4;
 						gravity = 0.3;
 						hspeed = 1;

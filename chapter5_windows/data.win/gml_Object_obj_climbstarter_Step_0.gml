@@ -124,7 +124,7 @@ if (con == 1) {
 				yy += 40;
 
 			var su = instance_create(xx, yy, obj_climb_susie);
-			su.caterpillartarget = 1164;
+			su.caterpillartarget = 1166;
 			su.depth = obj_climb_kris.depth + 1;
 			xx = obj_climb_kris.x + 40;
 			yy = obj_climb_kris.y;

@@ -41,8 +41,8 @@ if (bcon == 9.99) {
 	global.cinstance[0].rsprite = spr_susie_sheeh;
 	var krstart = findspriteinfo(spr_krisl_dark, "CUT_AFTERBATTLE1");
 	var flstart = findspriteinfo(spr_flowery_pose_point_cooler, "CUT_AFTERBATTLE1", #FF0033);
-	setxy(krstart.x, krstart.y, 1198);
-	setxy(sustart.x, sustart.y, 1389);
+	setxy(krstart.x, krstart.y, 1200);
+	setxy(sustart.x, sustart.y, 1391);
 	flowerycaterpillar.follow = false;
 	setxy(flstart.x, flstart.y, flowerycaterpillar);
 

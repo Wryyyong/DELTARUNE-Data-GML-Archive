@@ -1,1 +1,1 @@
-held_item_index = 1526;
+held_item_index = 1528;

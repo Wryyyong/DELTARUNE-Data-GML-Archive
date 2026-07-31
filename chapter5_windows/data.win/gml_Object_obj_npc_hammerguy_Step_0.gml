@@ -16,7 +16,6 @@ if (myinteract == 3) {
 		talk_con = 2;
 
 		if (global.choice == 0) {
-			talk_con = 3;
 			k_d();
 
 			with (instance_create(0, 0, obj_fusionmenu))

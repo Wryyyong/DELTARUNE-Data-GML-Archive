@@ -10,17 +10,17 @@ if (init == 0) {
 	}
 
 	if (name == "susie") {
-		uspr = 4088;
+		uspr = 4089;
 		dspr = 486;
-		lspr = 4651;
-		rspr = 4699;
+		lspr = 4652;
+		rspr = 4700;
 	}
 
 	if (name == "ralsei") {
-		uspr = 3913;
+		uspr = 3914;
 		dspr = 2318;
 		lspr = 2864;
-		rspr = 4162;
+		rspr = 4163;
 	}
 
 	init = 1;

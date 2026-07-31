@@ -18,7 +18,7 @@ function scr_caterinterp(arg0 = "none") {
 }
 
 function scr_caterpillar_interpolate_old() {
-	var _newfacing = direction_to_object_bbox(id, 1198, true);
+	var _newfacing = direction_to_object_bbox(id, 1200, true);
 	remx[0] = obj_mainchara.x;
 	remy[0] = obj_mainchara.y;
 	facing[0] = _newfacing;

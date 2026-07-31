@@ -9,7 +9,7 @@ if (fallmode == 2) {
 		with (obj_mainchara)
 			scr_depth_alt();
 
-		camera_set_view_target(view_camera[0], 1198);
+		camera_set_view_target(view_camera[0], 1200);
 	} else if (instance_exists(obj_mainchara)) {
 		var caterpillar = instance_create(x, y, obj_caterpillarchara);
 		caterpillar.name = name;

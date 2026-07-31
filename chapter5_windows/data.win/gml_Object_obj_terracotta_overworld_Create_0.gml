@@ -4,7 +4,7 @@ var pds = pacedistance;
 var tb = turnbehaviour;
 event_inherited();
 myencounter = 207;
-__silhouette = 5451;
+__silhouette = 5463;
 sprite_index = spr_terracotta_walk_down;
 touchsprite = spr_terracotta_attack;
 pacetype = 25;

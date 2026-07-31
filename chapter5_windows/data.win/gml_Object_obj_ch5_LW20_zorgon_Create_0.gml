@@ -1,10 +1,10 @@
 image_speed = 0;
 _input_enabled = false;
-_sprite_left = 3122;
+_sprite_left = 3127;
 _sprite_right = 99;
-_sprite_down = 2254;
-_sprite_up = 4344;
-directional_sprites = [2254, 99, 4344, 3122];
+_sprite_down = 2256;
+_sprite_up = 4354;
+directional_sprites = [2256, 99, 4354, 3127];
 press_l = -1;
 press_r = -1;
 press_u = -1;

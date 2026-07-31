@@ -11,7 +11,7 @@ if (global.darkzone == 0) {
 	image_alpha = 0.5;
 
 	if (instance_exists(obj_mainchara)) {
-		var dist = distance_to_object_bbox(id, 1198);
+		var dist = distance_to_object_bbox(id, 1200);
 
 		if (dist <= 40)
 			image_alpha = (1 - (dist / 40)) + 0.5;

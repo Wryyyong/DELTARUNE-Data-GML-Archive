@@ -466,8 +466,8 @@ if (con == 220 && !d_ex()) {
 	scr_flag_set(1391, 2);
 	scr_flag_set(1912, 1);
 	snd_play_flowery(204, 0.3);
-	snd_play_flowery(228, 0.3);
-	snd_play_flowery(244, 0.3);
+	snd_play_flowery(229, 0.3);
+	snd_play_flowery(245, 0.3);
 
 	with (_shine_marker)
 		instance_destroy();

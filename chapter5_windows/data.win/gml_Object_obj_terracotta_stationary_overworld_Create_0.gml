@@ -1,5 +1,5 @@
 event_inherited();
-__silhouette = 5451;
+__silhouette = 5463;
 performs_culling_checks = true;
 refl_idx = instance_count;
 cull_buffer = 40;
@@ -80,7 +80,7 @@ if (attack_pattern == -1) {
 delayedslam = function() {
 	if (global.interact == 0) {
 		for (var i = 0; i < 5; i++)
-			snd_play_delayed(309, 1 + (3 * i), 1 - (0.1 * i), 0.9 - (0.2 * i));
+			snd_play_delayed(310, 1 + (3 * i), 1 - (0.1 * i), 0.9 - (0.2 * i));
 
 		scr_shakescreen();
 	}

@@ -180,7 +180,7 @@ function scr_spell(arg0, arg1) {
 		case 6:
 			healnum = round(scr_heal_amount_modify_by_equipment((global.battlemag[1] + global.battlemag[2]) * 3.5));
 
-			if (global.flag[1569] == 1)
+			if (global.flag[852] == 1)
 				healnum = round((global.battlemag[1] + global.battlemag[2]) * 6);
 
 			if (global.chapter == 4 && i_ex(obj_titan_enemy)) {
@@ -319,7 +319,7 @@ function scr_spell(arg0, arg1) {
 
 			healnum = ceil(scr_heal_amount_modify_by_equipment((global.battlemag[arg1] * 5) + 15 + (2 * global.flag[1045])));
 
-			if (global.flag[1569] == 1)
+			if (global.flag[852] == 1)
 				healnum = ceil(scr_heal_amount_modify_by_equipment((global.battlemag[arg1] * 7) + 15 + (2 * global.flag[1045])));
 
 			if (i_ex(obj_hammer_of_justice_enemy)) {

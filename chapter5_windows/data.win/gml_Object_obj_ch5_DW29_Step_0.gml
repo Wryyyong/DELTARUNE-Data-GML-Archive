@@ -551,7 +551,7 @@ if (con == 15 && customcon == 1 && !d_ex()) {
 		c_wait(30);
 
 	c_sel(fl);
-	c_spriteimage(3558, 0);
+	c_spriteimage(3564, 0);
 	c_animate(0, 7, 0.5);
 	c_lerp_var_instance(fl_actor, "x", fl_actor.x, 1757, 16, 3, "inout");
 	c_customfunc(function() {
@@ -626,7 +626,7 @@ if (petal_burst) {
 	var _burst = instance_create(fl_actor.x + 47, fl_actor.y + 31, obj_petal_burst);
 	_burst.depth = fl_actor.depth;
 	_burst.direction = 10;
-	_burst.sprites = [4524, 3787, 5857];
+	_burst.sprites = [4534, 3796, 5869];
 	_burst.count = 20;
 	_burst.strength = 0.5;
 }
@@ -639,6 +639,7 @@ with (obj_doom) {
 if (wind_con >= 1) {
 	if (wind_con == 1) {
 		wind_con = 1.1;
+		audio_sound_gain(snd_strongwind_loop, 1, 0);
 		wind_sound = snd_play(snd_strongwind_loop, 0.1, 1);
 	} else if (wind_con == 1.1) {
 		wind_con = 1.2;

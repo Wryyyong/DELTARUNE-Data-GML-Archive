@@ -14,7 +14,7 @@ if (i_ex(obj_climb_kris)) {
 		if (permanent) {
 			if ((obj_climb_kris.dir % 2) == 0) {
 				if (obj_climb_kris.naturalybias != (nudge * (obj_climb_kris.dir - 1)))
-					scr_lerpvar_instance(1164, "naturalybias", obj_climb_kris.naturalybias, nudge * (obj_climb_kris.dir - 1), 30, 0, "out");
+					scr_lerpvar_instance(1166, "naturalybias", obj_climb_kris.naturalybias, nudge * (obj_climb_kris.dir - 1), 30, 0, "out");
 			}
 
 			timer = 0;

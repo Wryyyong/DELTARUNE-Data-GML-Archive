@@ -48,7 +48,7 @@ if (myinteract == 3.2) {
 
 	if (c_held > 5 || (button1_p() && buff > 2)) {
 		safe_delete(obj_couchwriter);
-		scr_doom(191, 15);
+		scr_doom(192, 15);
 	}
 }
 
@@ -67,7 +67,7 @@ if (myinteract == 3.2 && !i_ex(obj_couchwriter)) {
 	myinteract = 4;
 
 	if (global.flag[1017] == 1)
-		idle = 4193;
+		idle = 4194;
 	else
 		idle = 1544;
 }

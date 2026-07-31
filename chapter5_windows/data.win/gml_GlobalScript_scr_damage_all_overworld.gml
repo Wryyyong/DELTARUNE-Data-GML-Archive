@@ -77,7 +77,7 @@ function scr_damage_all_overworld() {
 					var nowriter = false;
 
 					if (i_ex(obj_plat_player)) {
-						trg = 910;
+						trg = 912;
 
 						if (ti > 0) {
 							with (obj_plat_follower) {
@@ -88,7 +88,7 @@ function scr_damage_all_overworld() {
 									trg = self;
 							}
 
-							if (trg == 910) {
+							if (trg == 912) {
 								if (hpdiff == maxhpdiff) {
 									with (dmgwriter)
 										damage = maxhpdiff;
@@ -98,7 +98,7 @@ function scr_damage_all_overworld() {
 							}
 						}
 					} else if (i_ex(obj_climb_kris)) {
-						trg = 1164;
+						trg = 1166;
 
 						if (ti > 0) {
 							with (obj_climb_susie) {
@@ -109,7 +109,7 @@ function scr_damage_all_overworld() {
 									trg = self;
 							}
 
-							if (trg == 1164) {
+							if (trg == 1166) {
 								if (hpdiff == maxhpdiff) {
 									with (dmgwriter)
 										damage = maxhpdiff;

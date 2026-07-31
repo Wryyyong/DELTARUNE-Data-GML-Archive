@@ -13,6 +13,9 @@ remove_npc = function(arg0, arg1, arg2) {
 		instance_destroy();
 };
 
+_ballperson = -4;
+_nubert = -4;
+
 if (scr_recruited_all_previous()) {
 	if (scr_flag_get(1749) < 7 && scr_flag_get(816) > 0)
 		exit;

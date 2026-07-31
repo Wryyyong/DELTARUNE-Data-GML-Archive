@@ -124,7 +124,7 @@ if (global.plot >= 310 && global.plot < 330) {
 		spear.depth += 240;
 		var x_offset = 0;
 
-		if (spear_sprite == 3889)
+		if (spear_sprite == 3890)
 			x_offset = 10;
 
 		var spear_block = instance_create(spear.x + x_offset, spear.y + 20, obj_solidblocksized);

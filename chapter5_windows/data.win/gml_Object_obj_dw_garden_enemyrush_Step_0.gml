@@ -34,7 +34,7 @@ if (scr_debug()) {
 
 		var dothis = function() {
 			var pos = findspriteinfo(spr_krisu_dark);
-			setxy(pos.x, pos.y, 1198);
+			setxy(pos.x, pos.y, 1200);
 
 			with (obj_caterpillarchara)
 				setxy(pos.x, pos.y);
@@ -55,7 +55,7 @@ if (scr_debug()) {
 			snd_free_all();
 			scr_musicer("flowery.ogg", 0.8);
 			var setkris = findspriteinfo(spr_krisu_dark, "HAT1_ASSETS");
-			setxy(setkris.x, setkris.y, 1198);
+			setxy(setkris.x, setkris.y, 1200);
 			var encounterno = 226;
 			var flend = findspriteinfo(spr_flowery_walk_right_jacket, undefined, c_fuchsia);
 
@@ -159,7 +159,7 @@ if (cutscene == 3) {
 	c_msgsprite(su, 592);
 	c_facenext("ralsei", "1");
 	c_msgnextloc("\\E1* Umm^1, well.../%", "obj_dw_garden_enemyrush_slash_Step_0_gml_192_0");
-	c_msgsprite(ra, 8258);
+	c_msgsprite(ra, 8273);
 	c_talk();
 	c_sel(ra);
 	c_facing("d");
@@ -210,7 +210,7 @@ if (cutscene == 3) {
 			var fl_1 = findspriteinfo(spr_flowery_pose_point_cooler, "CUT2_ASSETS", c_white);
 			var fl_2 = findspriteinfo(spr_flowery_pose_point_cooler, "CUT_FLAPPEARS", #FF7F7F);
 			scr_lerpvar("x", fl_1.x, fl_2.x, 18, 2, "out");
-			scr_delay_var("sprite_index", 3247, 9);
+			scr_delay_var("sprite_index", 3253, 9);
 		}
 	});
 	var surunfrom1 = findspriteinfo(spr_susie_sheeh_flip, "CUT2_ASSETS", #FF9999);
@@ -256,7 +256,7 @@ if (cutscene == 3) {
 	c_wait(8);
 	c_speaker("susie");
 	c_msgsetloc(0, "\\EC* Kris^1, we aren't seriously gonna let this guy.../", "obj_dw_garden_enemyrush_slash_Step_0_gml_339_0");
-	c_msgsprite(su, 2689);
+	c_msgsprite(su, 2691);
 	c_facenext("no_name", 0);
 	c_msgnextloc("* (Flowery joined the party!)", "obj_dw_garden_enemyrush_slash_Step_0_gml_341_0");
 	c_talk();
@@ -429,7 +429,7 @@ if (hatcon == 1) {
 	c_delayfacing(suwait + 1, "r");
 	c_wait(max(suwait, flwait, krwait) + 1);
 	c_wait(8);
-	c_sprite_set(su, 7323, 0, 0);
+	c_sprite_set(su, 7337, 0, 0);
 	c_speaker("susie");
 	c_msgsetloc(0, "\\E6* Uhh^1, hey^1, is Ralsei OK?/%", "obj_dw_garden_enemyrush_slash_Step_0_gml_544_0");
 	c_talk_wait();
@@ -515,7 +515,7 @@ if (hatcon == 6) {
 	c_delayfacing(suwait + 1, "r");
 	c_wait(max(suwait, flwait, krwait) + 1);
 	c_wait(8);
-	c_sprite_set(su, 7323, 0, 0);
+	c_sprite_set(su, 7337, 0, 0);
 	c_speaker("susie");
 	c_msgsetloc(0, "\\E6* Ralsei^1, you^1, uh^1, ok?/%", "obj_dw_garden_enemyrush_slash_Step_0_gml_641_0");
 	c_talk_wait();
@@ -706,7 +706,7 @@ if (cutscene == 7) {
 	var rawalkto = findspriteinfo(spr_ralseil, "CUT_AFTERBATTLE1", c_yellow);
 	c_sel(ra);
 	c_setxy(rawalkto.x, rawalkto.y);
-	c_sprite_set(ra, 3788, 0, 0);
+	c_sprite_set(ra, 3797, 0, 0);
 	c_speaker("ralsei");
 	c_msgsetloc(0, "\\ED* Y..^1. you can't just give yourself 999 in everything!!/%", "obj_dw_garden_enemyrush_slash_Step_0_gml_893_0");
 	c_talk_wait();
@@ -762,7 +762,7 @@ if (cutscene == 7) {
 	c_wait_box(4);
 	c_sel(ra);
 	c_visible(1);
-	c_sprite_set(ra, 3788);
+	c_sprite_set(ra, 3797);
 	var flloc_1 = findspriteinfo(spr_flowery_walk_downleft, "CUT_AFTERBATTLE1", c_blue);
 	c_sel(fl);
 	c_setxy(flloc_1.x, flloc_1.y);
@@ -817,7 +817,7 @@ if (cutscene == 7) {
 	var camloc_almsotover = findspriteinfo(spr_debug_cameraregionpreview, "CUT_AFTERBATTLE1", #65FF72);
 	c_pan_fancy(camloc_almsotover.x, camloc_almsotover.y, 30);
 	c_wait(30);
-	c_sprite_set(ra, 1077, 0, 0);
+	c_sprite_set(ra, 1078, 0, 0);
 	c_speaker("ralsei");
 	c_msgsetloc(0, "\\EE* S-stupid Flowery..^1. why does he have to be so.../", "obj_dw_garden_enemyrush_slash_Step_0_gml_1060_0");
 	c_facenext("susie", "C");
@@ -826,7 +826,7 @@ if (cutscene == 7) {
 		with (su_actor)
 			setxy(x - 10, y - 6);
 
-		sprite_set(su_actor, 7431);
+		sprite_set(su_actor, 7445);
 	});
 	c_msgnextloc("\\EL* ..^1. WAS pretty cool how he beat those guys though./", "obj_dw_garden_enemyrush_slash_Step_0_gml_1063_0");
 	c_msgsprite(su, 576);
@@ -849,7 +849,7 @@ if (cutscene == 7) {
 		with (su_actor)
 			setxy(x - 10, y - 6);
 
-		sprite_set(su_actor, 7431);
+		sprite_set(su_actor, 7445);
 	});
 	c_msgnextloc("\\EA* Maybe he's^1, uh^1, a useful jerk...?/", "obj_dw_garden_enemyrush_slash_Step_0_gml_1080_0");
 	c_msgsprite(su, 587);
@@ -859,7 +859,7 @@ if (cutscene == 7) {
 	});
 	c_facenext("ralsei", "D");
 	c_msgnextloc("\\ED* .../%", "obj_dw_garden_enemyrush_slash_Step_0_gml_1087_0");
-	c_msgsprite(ra, 7975);
+	c_msgsprite(ra, 7990);
 	c_talk();
 	c_wait_talk();
 	var suendpoint = findspriteinfo(spr_susie_walk_right_dw, "CUT_AFTERBATTLE1");
@@ -871,8 +871,8 @@ if (cutscene == 7) {
 	c_autowalk(1);
 	c_autodepth(1);
 	c_walkdirect(raendpoint.x, raendpoint.y, rawait);
-	c_sprite_set(ra, 7975, 0, 0.25);
-	c_delay_sprite(rawait + 1, ra, 3105, 0, 0);
+	c_sprite_set(ra, 7990, 0, 0.25);
+	c_delay_sprite(rawait + 1, ra, 3110, 0, 0);
 	c_sel(su);
 	c_walkdirect(suendpoint.x, suendpoint.y, suwait);
 	c_delayfacing(suwait + 1, "r");
@@ -880,7 +880,7 @@ if (cutscene == 7) {
 	c_wait(waittime);
 	c_speaker("ralsei");
 	c_msgsetloc(0, "\\EC* ..^1. let's just go./%", "obj_dw_garden_enemyrush_slash_Step_0_gml_1118_0");
-	c_msgsprite(ra, 3105);
+	c_msgsprite(ra, 3110);
 	c_talk();
 	c_wait_talk();
 	c_sel(kr);
@@ -931,7 +931,7 @@ if (bcon == 3.2 && !b_ex()) {
 
 	if (timer == 6) {
 		if (flvoice())
-			snd_play_flowery(317);
+			snd_play_flowery(318);
 
 		flowerybattle.sprite_index = spr_flowery_pose;
 

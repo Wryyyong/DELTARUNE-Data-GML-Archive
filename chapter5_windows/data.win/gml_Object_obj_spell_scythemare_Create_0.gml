@@ -18,4 +18,4 @@ num = 0;
 laugh = false;
 last_spin = 0;
 last_altspin = 0;
-pacify_sound = 664;
+pacify_sound = 665;

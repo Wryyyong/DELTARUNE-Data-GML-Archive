@@ -29,7 +29,7 @@ if (con == 1) {
 			var obj = 71;
 
 			if (fatal == false)
-				obj = 228;
+				obj = 229;
 
 			bullet = instance_create((x + 16) - 2 - 4, y + 16, obj);
 			bullet.image_angle = 180;

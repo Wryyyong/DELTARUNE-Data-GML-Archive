@@ -736,7 +736,7 @@ if (type == 144) {
 			friction = speed / _lifetime;
 
 			for (m = image_angle; m < 360; m += 90)
-				scr_script_delayed(scr_fire_bullet, _lifetime, xtarg + lengthdir_x(16, m), ytarg + lengthdir_y(16, m), 1427, m, 5 - sqrt(other.ratio), 4966, true, true);
+				scr_script_delayed(scr_fire_bullet, _lifetime, xtarg + lengthdir_x(16, m), ytarg + lengthdir_y(16, m), 1429, m, 5 - sqrt(other.ratio), 4977, true, true);
 
 			scr_doom(id, _lifetime);
 		}
@@ -836,7 +836,7 @@ if (type == 145) {
 			spinspeed = 0;
 			scr_script_delayed(scr_lerpvar, delay, "x", x, _x, 15, 1, "out");
 			scr_script_delayed(scr_lerpvar, delay, "y", y, _y, 15, 1, "out");
-			snd_play_delayed(496, delay, 0.8, 1.7);
+			snd_play_delayed(497, delay, 0.8, 1.7);
 			scr_script_delayed(scr_lerpvar, delay, "image_xscale", 1, 1.5, 8);
 			scr_script_delayed(scr_lerpvar, delay, "image_yscale", 1, 1.5, 8);
 			scr_script_delayed(scr_lerpvar, delay, "image_xscale", 2, 0.5, 18);
@@ -1846,13 +1846,21 @@ if (type == 202) {
 			case 0:
 				var _d_tuning = 0.95;
 				var _s_tuning = 1.1;
+				var _speed_multiplier = 1;
+
+				if (global.flag[1914] == 2) {
+					_speed_multiplier = 1.225;
+					_d_tuning = _d_tuning / _speed_multiplier;
+					_s_tuning = _s_tuning * _speed_multiplier;
+				}
+
 				var _speed_v = _s_tuning * 1;
 				var _speed_h = _speed_v * 1.15;
 				var _speed_h1_final = 1.5;
 				var _speed_h2_final = 2;
 				var _speed_v_final = 2.5;
 				ds_list_add(obj_purplecontrols.ds_bullet_list, 2, 270, _d_tuning * 0.525, _speed_v * 1.2, 1, 270, _d_tuning * 0.525, _speed_v * 1.2, 0, 270, _d_tuning * 0.8, _speed_v * 1.2, 1, 180, _d_tuning * 0.45, _speed_h * 1.25, 7, 180, 0, _speed_h * 1.25, 4, 180, _d_tuning * 0.9, _speed_h * 1.25, 6, 90, 0, _speed_v * 1.4, 2, 90, _d_tuning * 0.45, _speed_v * 1.4, 1, 90, _d_tuning * 0.45, _speed_v * 1.4, 8, 90, 0, _speed_v * 1.4, 0, 90, _d_tuning * 0.8, _speed_v * 1.4, 1, 0, _d_tuning * 0.15, _speed_h * 1.4, 7, 0, _d_tuning * 0.25, _speed_h * 1.4, 4, 0, _d_tuning * 0.5, _speed_h * 1.4, 1, 90, _d_tuning * 0.9, _speed_v * 1.3, 6, 180, 0, _speed_v * (2/3), 1, 180, _d_tuning * 0.9, _speed_v * (2/3), 6, 270, 0, _speed_v * (2/3), 1, 270, _d_tuning * 0.9, _speed_v * (2/3), 6, 0, 0, _speed_v * (2/3), 1, 0, _d_tuning * 1.7, _speed_v * (2/3), 4, 0, _d_tuning * 0.15, _speed_h * _speed_h1_final, 4, 0, _d_tuning * 0.15, _speed_h * ((_speed_h1_final * 0.8571428571428571) + (_speed_h2_final * 0.14285714285714285)), 4, 0, _d_tuning * 0.15, _speed_h * ((_speed_h1_final * 0.7142857142857143) + (_speed_h2_final * 0.2857142857142857)), 4, 0, _d_tuning * 0.05, _speed_h * ((_speed_h1_final * 0.5714285714285714) + (_speed_h2_final * 0.42857142857142855)), 0, 90, 0, _speed_v * _speed_v_final, 0, 270, 0, _speed_v * _speed_v_final, 4, 0, _d_tuning * 0.05, _speed_h * ((_speed_h1_final * 0.42857142857142855) + (_speed_h2_final * 0.5714285714285714)), 0, 90, 0, _speed_v * _speed_v_final, 0, 270, 0, _speed_v * _speed_v_final, 4, 0, _d_tuning * 0.05, _speed_h * ((_speed_h1_final * 0.2857142857142857) + (_speed_h2_final * 0.7142857142857143)), 0, 90, 0, _speed_v * _speed_v_final, 0, 270, 0, _speed_v * _speed_v_final, 4, 0, _d_tuning * 0.05, _speed_h * ((_speed_h1_final * 0.14285714285714285) + (_speed_h2_final * 0.8571428571428571)), 0, 90, 0, _speed_v * _speed_v_final, 0, 270, 0, _speed_v * _speed_v_final, 4, 0, _d_tuning * 0.05, _speed_h * _speed_h2_final, 0, 90, 0, _speed_v * _speed_v_final, 0, 270, 99, _speed_v * _speed_v_final);
-				global.turntimer = 385;
+				global.turntimer = floor(0.5 + (385 / _speed_multiplier));
 				btimer = 32;
 				break;
 
@@ -1865,13 +1873,21 @@ if (type == 202) {
 
 				var _d_tuning = 0.95;
 				var _s_tuning = 1.1;
+				var _speed_multiplier = 1;
+
+				if (global.flag[1914] == 2) {
+					_speed_multiplier = 1.1666666666666667;
+					_d_tuning = _d_tuning / _speed_multiplier;
+					_s_tuning = _s_tuning * _speed_multiplier;
+				}
+
 				var _speed_v = _s_tuning * 1;
 				var _speed_h = _speed_v * 1.2;
 				var _speed_strays = 1.4;
 				var _speed_bursts = 1.65;
 				var _d_bursts = 0.12;
 				ds_list_add(obj_purplecontrols.ds_bullet_list, 0, 270, _d_tuning * 0.5, _speed_v * _speed_strays, 1, 270, _d_tuning * 0.25, _speed_v * _speed_strays, 2, 0, 0, _speed_h * _speed_strays, 8, 270, _d_tuning * 0.25, _speed_v * _speed_strays, 2, 270, _d_tuning * 0.25, _speed_v * _speed_strays, 1, 0, _d_tuning * 0.25, _speed_h * _speed_strays, 7, 0, 0, _speed_h * _speed_strays, 0, 90, _d_tuning * 0.25, _speed_v * _speed_strays, 0, 0, _d_tuning * 0.25, _speed_h * _speed_strays, 1, 90, _d_tuning * 0.25, _speed_v * _speed_strays, 7, 90, 0, _speed_v * _speed_strays, 2, 180, _d_tuning * 0.25, _speed_h * _speed_strays, 2, 90, _d_tuning * 0.25, _speed_v * _speed_strays, 1, 180, _d_tuning * 0.25, _speed_h * _speed_strays, 6, 180, _d_tuning * 0.25, _speed_h * _speed_strays, 0, 180, _d_tuning * 0.5, _speed_h * _speed_strays, 1, 0, 0, _speed_h * _speed_bursts, 1, 180, _d_tuning * _d_bursts, _speed_h * _speed_bursts, 1, 0, 0, _speed_h * _speed_bursts, 1, 180, _d_tuning * _d_bursts, _speed_h * _speed_bursts, 1, 0, 0, _speed_h * _speed_bursts, 1, 180, _d_tuning * 0.5, _speed_h * _speed_bursts, choose(6, 8), choose(90, 270), 0, _speed_v * _speed_bursts, 1, 90, 0, _speed_v * _speed_bursts, 1, 270, _d_tuning * _d_bursts, _speed_v * _speed_bursts, 1, 90, 0, _speed_v * _speed_bursts, 1, 270, _d_tuning * _d_bursts, _speed_v * _speed_bursts, 1, 90, 0, _speed_v * _speed_bursts, 1, 270, 99, _speed_v * _speed_bursts);
-				global.turntimer = 200;
+				global.turntimer = floor(0.5 + (200 / _speed_multiplier));
 				btimer = 32;
 				break;
 
@@ -2261,11 +2277,14 @@ if (type == 203) {
 		}
 
 		btimer_start = btimer;
-		show_debug_message("THIS IS PATTERN OF BOMBINGS: " + string(difficulty));
 
 		switch (difficulty) {
 			case 0:
-				ds_list_add(obj_purplecontrols.ds_bullet_list, 0, 1.05, 0, 0, 0, 1.05, 0, 0, 0, 0.98, 0, 0, 0, 0, 0, 1.1, 0, 0, 0, 0, 0, 0.98, 0, 0, 0, 0, 0, 0.97, 0, 0, 0, 0, 0, 0, 0, 1.25, 1, 0);
+				if (!(global.flag[1914] == 2))
+					ds_list_add(obj_purplecontrols.ds_bullet_list, 0, 1.05, 0, 0, 0, 1.05, 0, 0, 0, 0.98, 0, 0, 0, 0, 0, 1.1, 0, 0, 0, 0, 0, 0.98, 0, 0, 0, 0, 0, 0.97, 0, 0, 0, 0, 0, 0, 0, 1.25, 1, 0);
+				else
+					ds_list_add(obj_purplecontrols.ds_bullet_list, 0, 1.05, 0, 0, 0, 0, 0, 0, 0, 1.05, 0, 0, 0, 0.98, 0, 0, 0, 0, 0, 1.1, 0, 0, 0, 0, 0, 0.98, 0, 0, 0, 0, 0, 0.97, 0, 0, 0, 0, 0, 0, 0, 1.25, 1, 0);
+
 				break;
 
 			case 1:
@@ -2277,11 +2296,19 @@ if (type == 203) {
 				break;
 
 			case 3:
-				ds_list_add(obj_purplecontrols.ds_bullet_list, 0, 0, 0, 1.05, 0, 0, 0, 0, 0, 1.05, 0, 0, 0, 0, 0, 1.05, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0.975, 0, 0, 0, 0, 0, 0, 0, 0.875, 2, 1.5, 1, 0);
+				if (!(global.flag[1914] == 2))
+					ds_list_add(obj_purplecontrols.ds_bullet_list, 0, 0, 0, 1.05, 0, 0, 10, 0, 0, 1.05, 0, 0, 0, 0, 0, 1.05, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 10, 0, 0, 0.975, 0, 0, 0, 0, 0, 0, 0, 0.875, 2, 1.5, 1, 0);
+				else
+					ds_list_add(obj_purplecontrols.ds_bullet_list, 0, 0, 0, 1.05, 0, 0, 0, 0, 0, 1.05, 0, 0, 0, 0, 0, 1.05, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 0.975, 0, 0, 0, 0, 0, 0, 0, 0.5, 2, 1.5, 1, 0);
+
 				break;
 
 			case 4:
-				ds_list_add(obj_purplecontrols.ds_bullet_list, 0, 0.85, 0, 0.7, 0, 0.6, 0, 0.6, 0, 0, 0, 0.8, 0, 0, 0, 0.65, 0, 0, 0, 0, 0, 0.9, 2, 1.5, 1, 0);
+				if (!(global.flag[1914] == 2))
+					ds_list_add(obj_purplecontrols.ds_bullet_list, 0, 0.85, 0, 0.7, 0, 0.6, 0, 0.6, 0, 0, 0, 0.8, 0, 0, 0, 0.65, 0, 0, 0, 0, 0, 0.9, 2, 1.5, 1, 0);
+				else
+					ds_list_add(obj_purplecontrols.ds_bullet_list, 0, 0.85, 0, 0.7, 0, 0.6, 0, 0, 0, 0.75, 0, 0, 0, 0.75, 0, 0, 0, 0, 0, 0.9, 0, 0, 0, 0, 0, 0.9, 2, 1.5, 1, 0);
+
 				break;
 		}
 
@@ -2289,7 +2316,39 @@ if (type == 203) {
 		var i = 0;
 
 		repeat (floor(ds_list_size(obj_purplecontrols.ds_bullet_list) / 2)) {
-			global.turntimer += round(0.5 + ((45 * ds_list_find_value(obj_purplecontrols.ds_bullet_list, 1 + i)) / _bullet_interval_modifier));
+			var _the_value = ds_list_find_value(obj_purplecontrols.ds_bullet_list, i);
+
+			if (_the_value >= 10) {
+				if (global.flag[1914] == 1) {
+					ds_list_delete(obj_purplecontrols.ds_bullet_list, i);
+					ds_list_delete(obj_purplecontrols.ds_bullet_list, i);
+					i -= 2;
+				} else {
+					ds_list_replace(obj_purplecontrols.ds_bullet_list, i, _the_value - 10);
+				}
+			}
+
+			i += 2;
+		}
+
+		i = 0;
+
+		repeat (floor(ds_list_size(obj_purplecontrols.ds_bullet_list) / 2)) {
+			var _timeadd = round(0.5 + ((45 * ds_list_find_value(obj_purplecontrols.ds_bullet_list, 1 + i)) / _bullet_interval_modifier));
+			global.turntimer += _timeadd;
+
+			if (ds_list_find_value(obj_purplecontrols.ds_bullet_list, 0 + i) == 0) {
+				if (global.flag[1914] == 1 && _timeadd > 1)
+					global.turntimer += 4;
+				else if (global.flag[1914] == 2 && _timeadd > 1)
+					global.turntimer -= 2;
+			}
+
+			if (ds_list_find_value(obj_purplecontrols.ds_bullet_list, 0 + i) == 2 || ds_list_find_value(obj_purplecontrols.ds_bullet_list, 0 + i) == 3) {
+				if (global.flag[1914] == 1 && _timeadd > 1)
+					global.turntimer += 4;
+			}
+
 			i += 2;
 		}
 	}
@@ -2302,7 +2361,26 @@ if (type == 203) {
 				do {
 					if (btimer >= (btimer_start + _startdelay)) {
 						if (ds_list_size(obj_purplecontrols.ds_bullet_list) > 0) {
-							btimer -= round(0.5 + ((45 * ds_list_find_value(obj_purplecontrols.ds_bullet_list, 1)) / _bullet_interval_modifier));
+							var _timeadd = round(0.5 + ((45 * ds_list_find_value(obj_purplecontrols.ds_bullet_list, 1)) / _bullet_interval_modifier));
+							btimer -= _timeadd;
+							show_debug_message("_timeadd: " + string(_timeadd) + ", btimer: " + string(btimer));
+
+							if (ds_list_find_value(obj_purplecontrols.ds_bullet_list, 0) == 0) {
+								if (global.flag[1914] == 1 && _timeadd > 1) {
+									btimer -= 4;
+									show_debug_message("btimer DECREASED: " + string(btimer));
+								} else if (global.flag[1914] == 2 && _timeadd > 1) {
+									btimer += 2;
+									show_debug_message("btimer INCREASED: " + string(btimer));
+								}
+							}
+
+							if (ds_list_find_value(obj_purplecontrols.ds_bullet_list, 0) == 2 || ds_list_find_value(obj_purplecontrols.ds_bullet_list, 0) == 3) {
+								if (global.flag[1914] == 1 && _timeadd > 1) {
+									btimer -= 4;
+									show_debug_message("btimer DECREASED: " + string(btimer));
+								}
+							}
 
 							switch (ds_list_find_value(obj_purplecontrols.ds_bullet_list, 0)) {
 								case 0:
@@ -2981,7 +3059,7 @@ if (type == 300) {
 					t70_bullet.looplocked = true;
 
 				with (t70_bullet)
-					scr_bullet_inherit(820);
+					scr_bullet_inherit(822);
 			}
 		}
 
@@ -3167,7 +3245,7 @@ if (type == 314) {
 		mytimer = 0;
 
 		if (i_ex(obj_orange_enemy)) {
-			orange = 402;
+			orange = 403;
 			xstart = x;
 			ystart = y;
 		}
@@ -4010,7 +4088,7 @@ if (type == 642) {
 
 									with (scr_fire_bullet(x, y + 80, obj_bullet_trash, 0, 0, spr_bullet_trashbag)) {
 										image_angle = irandom(360);
-										scr_bullet_inherit_from(id, 960);
+										scr_bullet_inherit_from(id, 962);
 										hspeed = -1 - lengthdir_x(a * 1.5, ((180 + (30 * b) + (30 * a)) - ((a == 2) * 15)) + _angle);
 										vspeed = -12 - lengthdir_y(a * 1.5, ((180 + (30 * b) + (30 * a)) - ((a == 2) * 15)) + _angle);
 										gravity_direction = 270;
@@ -4032,7 +4110,7 @@ if (type == 642) {
 								var _a = (sin(global.time) * 2) + 3;
 								var _b = (cos(global.time) * 3) + 2;
 								image_angle = irandom(360);
-								scr_bullet_inherit_from(id, 960);
+								scr_bullet_inherit_from(id, 962);
 								hspeed = -1 - _a;
 								vspeed = -12 - lengthdir_y(_a * 1.5, 180 + (30 * _a));
 								gravity_direction = 270;
@@ -4246,7 +4324,7 @@ if (type == 646) {
 		made = true;
 
 		with (instance_create(x - 24, y + 63, obj_bulletparent_fancy)) {
-			scr_script_delayed(snd_play, 15, 397, 1, 1.5);
+			scr_script_delayed(snd_play, 15, 398, 1, 1.5);
 			scr_darksize();
 			timer = -20;
 			counter = 0;

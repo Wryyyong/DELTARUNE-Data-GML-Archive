@@ -37,6 +37,9 @@ with (stall_readable) {
 		x = 668;
 }
 
+bird_npc = -4;
+donut_npc = -4;
+
 if (scr_flag_get(1324) == 1) {
 	bird_npc = scr_marker(687, 88, spr_normalnpc);
 

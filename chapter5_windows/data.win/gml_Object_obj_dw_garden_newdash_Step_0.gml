@@ -4,7 +4,7 @@ if (!init)
 if (con == 0) {
 	if (global.flag[netskie_encounterflag] == 1)
 		con = 2.1;
-	else if (scr_trigcheck("netskie") || scr_trigcheck_ext("netskied", 1660))
+	else if (scr_trigcheck("netskie") || scr_trigcheck_ext("netskied", 1662))
 		add_bottom_chest();
 }
 
@@ -41,10 +41,10 @@ with (obj_treasure_fox) {
 	}
 }
 
-if (con <= 3 && scr_trigcheck_ext("tea", 1660)) {
+if (con <= 3 && scr_trigcheck_ext("tea", 1662)) {
 	con = 4;
 	timer = 0;
-	var sprites = findsprite_all(4140);
+	var sprites = findsprite_all(4150);
 
 	for (var i = 0; i < array_length(sprites); i++)
 		layer_sprite_change(sprites[i], spr_enemy_floradin_spared);

@@ -17,7 +17,7 @@ if (!init) {
 				other.add_reflection(id);
 		}
 
-		add_reflection(1203);
+		add_reflection(1205);
 	}
 
 	if (global.flag[PINK_FLAG] > 0) {
@@ -90,11 +90,11 @@ if (cutscenecon == 1) {
 	c_facenext("susie", "6");
 	c_msgnextloc("\\E6* Maybe like..^1. a secret guy?/", "obj_dw_fcastle_top_pinkdoor_slash_Step_0_gml_87_0");
 	c_sel(su);
-	c_spritenext(2116);
+	c_spritenext(2118);
 	c_facenext("ralsei", "J");
 	c_msgnextloc("\\EJ* Perhaps..^1. a brand new friend?/", "obj_dw_fcastle_top_pinkdoor_slash_Step_0_gml_91_0");
 	c_sel(ra);
-	c_spritenext(7387);
+	c_spritenext(7401);
 	c_facenext("susie", "7");
 	c_msgnextloc("\\E7* Yeah^1, maybe a new dad for Lancer?/", "obj_dw_fcastle_top_pinkdoor_slash_Step_0_gml_95_0");
 	c_sel(su);

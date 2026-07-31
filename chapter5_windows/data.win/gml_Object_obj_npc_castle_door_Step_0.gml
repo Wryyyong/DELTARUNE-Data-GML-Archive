@@ -72,6 +72,16 @@ if (con == 90 && !i_ex(obj_npc_castle_grand_glow))
 if (con == 100 && !d_ex()) {
 	con = -1;
 	global.interact = 0;
+
+	with (_ballperson) {
+		image_speed = 0;
+		image_index = 0;
+	}
+
+	with (_nubert) {
+		image_speed = 0;
+		image_index = 0;
+	}
 }
 
 if (npc_animate) {

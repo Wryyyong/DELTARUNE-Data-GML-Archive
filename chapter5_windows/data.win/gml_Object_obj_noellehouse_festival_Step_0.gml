@@ -1466,6 +1466,26 @@ if (con == 100 && !d_ex()) {
 
 	with (kris_marker)
 		instance_destroy();
+
+	with (bratty_marker) {
+		image_speed = 0;
+		image_index = 0;
+	}
+
+	with (catty_marker) {
+		image_speed = 0;
+		image_index = 0;
+	}
+
+	with (milk_marker) {
+		image_speed = 0;
+		image_index = 0;
+	}
+
+	with (snail_marker) {
+		image_speed = 0;
+		image_index = 0;
+	}
 }
 
 if (npc_animate) {

@@ -2,19 +2,19 @@ with (obj_slashpusher) {
 	if (minigame_tag != 0) {
 		if (minigame_pos == 1) {
 			sprite_index = spr_plat_slashpusher_circle;
-			petal_sprite = 8463;
+			petal_sprite = 8478;
 		} else if (minigame_pos == 2) {
 			sprite_index = spr_plat_slashpusher_semiclosed_yellow;
-			petal_sprite = 4905;
+			petal_sprite = 4916;
 		} else {
 			sprite_index = spr_plat_slashpusher_closed_yellow;
-			petal_sprite = 3391;
+			petal_sprite = 3397;
 		}
 	}
 }
 
 if (i_ex(obj_plat_player)) {
-	if (obj_plat_player.grounded && minigame_state == 5 && scr_trigcheck_ext("minigamewin", 910)) {
+	if (obj_plat_player.grounded && minigame_state == 5 && scr_trigcheck_ext("minigamewin", 912)) {
 		finish_minigame();
 	} else if (minigame_state > 0 && minigame_state <= 5 && obj_plat_player.grounded) {
 		minigame_state = 0;

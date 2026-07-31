@@ -83,14 +83,14 @@ function scr_rhythmgame_load_events(arg0) {
 				scr_music_event_add(17, "sprite_index", spr_ralsei_sing_polite_closed, true);
 				scr_music_event_add(74.6, "sprite_index", spr_ralsei_sing_clap, true);
 				scr_music_event_add(86.95, "sprite_index", spr_ralsei_sing_polite_closed, true);
-				scr_music_event_add(158.92, "mid", 7618, true);
-				scr_music_event_add(158.92, "idle", 873, true);
+				scr_music_event_add(158.92, "mid", 7632, true);
+				scr_music_event_add(158.92, "idle", 874, true);
 				scr_music_event_add(158.92, "animspeed", 2, true);
 				scr_music_event_add(158.92, "sprite_index", spr_ralsei_sing_rude, true);
 				scr_music_event_add(162.16, "sprite_index", spr_ralsei_sing_cuss, true);
 				scr_music_event_add(162.16, "shakeamt", 10, true);
 				scr_music_event_add(162.16, "animspeed", 2, true);
-				scr_music_event_add(165.4, "mid", 1333, true);
+				scr_music_event_add(165.4, "mid", 1334, true);
 				scr_music_event_add(165.4, "idle", 238, true);
 				scr_music_event_add(165.4, "sprite_index", spr_ralsei_sing_clap, true);
 			}

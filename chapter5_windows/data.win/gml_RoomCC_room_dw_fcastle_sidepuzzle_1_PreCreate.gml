@@ -1,2 +1,2 @@
-platforms = [3865, 5989];
+platforms = [3874, 6001];
 bitmask_index = 0;

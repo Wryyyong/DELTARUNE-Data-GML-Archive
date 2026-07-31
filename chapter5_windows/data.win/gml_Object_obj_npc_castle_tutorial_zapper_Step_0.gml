@@ -7,14 +7,14 @@ with (obj_mainchara)
 if (_timer == 1) {
 	scr_lerp_instance_var(_sprite, "image_index", 0, 2, 3);
 	scr_lerp_instance_var(_sprite, "x", _sprite.xstart, _sprite.xstart - 28, 4, 3, "in");
-	audio_play_sound(424, 1, 0, _gain);
+	audio_play_sound(425, 1, 0, _gain);
 }
 
 if (_timer == 4) {
 	with (obj_castle_tutorial)
 		shake_stand();
 
-	audio_play_sound(311, 1, 0, _gain);
+	audio_play_sound(312, 1, 0, _gain);
 }
 
 if (_timer == 5) {

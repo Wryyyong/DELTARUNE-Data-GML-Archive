@@ -112,7 +112,7 @@ if (active == 1 && obj_board_camera.con == 0) {
 	if (gamestart == 2) {
 		with (obj_board_weedmow) {
 			var doomtime = irandom(15);
-			scr_script_delayed(instance_create, doomtime, x, y, 283);
+			scr_script_delayed(instance_create, doomtime, x, y, 284);
 			scr_script_delayed(snd_stop, doomtime, 458);
 			scr_script_delayed(snd_play, doomtime, snd_board_bomb);
 			scr_doom(id, doomtime);

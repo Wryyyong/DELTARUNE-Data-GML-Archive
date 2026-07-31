@@ -1545,6 +1545,15 @@ if (defeat_cutscene_version == 0) {
 			if (endtimer == 1) {
 				global.fighting = 0;
 
+				if (global.hp[1] < 1)
+					global.hp[1] = 1;
+
+				if (global.hp[2] < 1)
+					global.hp[2] = 1;
+
+				if (global.hp[3] < 1)
+					global.hp[3] = 1;
+
 				if (i_ex(obj_ch2_scene25))
 					obj_ch2_scene25.forcend = 1;
 			}
@@ -1704,6 +1713,16 @@ if (defeat_cutscene_version == 1) {
 
 			if (endtimer >= 42) {
 				global.fighting = 0;
+
+				if (global.hp[1] < 1)
+					global.hp[1] = 1;
+
+				if (global.hp[2] < 1)
+					global.hp[2] = 1;
+
+				if (global.hp[3] < 1)
+					global.hp[3] = 1;
+
 				instance_destroy(obj_battlecontroller);
 			}
 		}

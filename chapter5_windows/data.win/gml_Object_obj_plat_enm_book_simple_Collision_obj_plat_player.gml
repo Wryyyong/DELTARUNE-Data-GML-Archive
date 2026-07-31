@@ -9,7 +9,7 @@ if (!other.hurt && !other.targetmode && !other.invincible && other.sprite_index 
 		get_hurt(20, hk, vk, other.damage);
 		do_hitstop(4);
 
-		with (scr_plat_vfx(7343)) {
+		with (scr_plat_vfx(7357)) {
 			image_xscale = choose(1, -1);
 			image_yscale = choose(1, -1);
 			image_angle = choose(0, 90, 180, 270);

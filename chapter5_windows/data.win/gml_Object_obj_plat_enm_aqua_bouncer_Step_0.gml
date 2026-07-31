@@ -3,6 +3,10 @@ event_inherited();
 if (global.pause_plat) {
 	alarm[2]++;
 	alarm[3]++;
+
+	if (!paused)
+		on_pause();
+
 	exit;
 }
 

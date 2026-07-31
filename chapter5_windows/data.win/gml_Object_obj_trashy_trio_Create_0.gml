@@ -169,7 +169,7 @@ with (ball_marker) {
 					snd_play(motor_upper_2_bc);
 
 					with (instance_create((x - 142) + point_hand_right[0], (y - 138) + point_hand_right[1], obj_bullet_ballperson)) {
-						scr_bullet_inherit_from(id, 960);
+						scr_bullet_inherit_from(id, 962);
 						image_speed = 0;
 						hspeed = -(3 + (sin(random(1.5707963267948966)) * 7.5));
 						vspeed = -8;

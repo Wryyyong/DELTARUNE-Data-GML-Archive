@@ -156,7 +156,7 @@ draw_set_alpha(1);
 draw_enable_alphablend(true);
 
 if (_border_image != _border_image_temp || _border_crossfade) {
-	if (_border_image_temp == 8041) {
+	if (_border_image_temp == 8056) {
 		if (_is_cliff_border) {
 			_vert_y = 0;
 			var sunyy = 0;
@@ -198,7 +198,7 @@ if (_border_image != _border_image_temp || _border_crossfade) {
 		draw_set_alpha(_border_image_temp_alpha);
 		scr_draw_background_ps4(_border_image_temp, 0, _vert_y);
 
-		if (_border_image_temp == 8041) {
+		if (_border_image_temp == 8056) {
 			var bottom_vert_y = _vert_y + 1350;
 			scr_draw_background_ps4(border_dw_garden_cliff_lattice_bottom, 0, bottom_vert_y);
 			scr_draw_background_ps4(border_dw_garden_cliff_bottom, 0, bottom_vert_y);
@@ -327,7 +327,7 @@ if (!global.screen_border_active) {
 	if (instance_exists(obj_savepoint))
 		global.disable_border = false;
 
-	if (room_id == PLACE_CONTACT || room_id == 1543 || room_id == PLACE_MENU || room_id == room_gameover || room_id == PLACE_DOG)
+	if (room_id == PLACE_CONTACT || room_id == 1545 || room_id == PLACE_MENU || room_id == room_gameover || room_id == PLACE_DOG)
 		global.disable_border = true;
 
 	draw_set_alpha(1);

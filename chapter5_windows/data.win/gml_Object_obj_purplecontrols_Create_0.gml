@@ -41,6 +41,7 @@ array_stars_x[5] = 0;
 array_stars_y[5] = 0;
 pattern_phase = 0;
 pattern_time = 0;
+pattern_direction = 270;
 rotate_travel = 0;
 rotate_speed = 0;
 heart_angle = 0;

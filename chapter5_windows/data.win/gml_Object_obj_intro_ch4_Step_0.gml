@@ -59,9 +59,9 @@ if (!files_exist && !debug_force_nofiles) {
 		chapter4_text_alpha = 0;
 		var _delay_sound_time = 20;
 		var snd = snd_play_complex(0, 0, undefined);
-		snd_add_complex(snd, 4, 429, 1, 0.95, 0, -1, 0);
-		snd_add_complex(snd, 0, 340, 0.6, 0.4, (_delay_sound_time - 1) + 2, -1, 0);
-		snd_add_complex(snd, 3, 371, 0.7, 0.95, (_delay_sound_time - 1) + 0, -1, 0);
+		snd_add_complex(snd, 4, 430, 1, 0.95, 0, -1, 0);
+		snd_add_complex(snd, 0, 341, 0.6, 0.4, (_delay_sound_time - 1) + 2, -1, 0);
+		snd_add_complex(snd, 3, 372, 0.7, 0.95, (_delay_sound_time - 1) + 0, -1, 0);
 		snd_play_delay(break_noise, _delay_sound_time, 0.5, 1);
 		snd_play_delay(break_noise, _delay_sound_time, 0.5, 0.94);
 		var _shattersprite = IMAGE_LOGO_CENTER_SHATTER_PIECES;
@@ -151,9 +151,9 @@ if (!files_exist && !debug_force_nofiles) {
 
 			var _delay_sound_time = 20;
 			var snd = snd_play_complex(0, 0, undefined);
-			snd_add_complex(snd, 4, 429, 1, 0.95, 0, -1, 0);
-			snd_add_complex(snd, 0, 340, 0.6, 0.4, (_delay_sound_time - 1) + 2, -1, 0);
-			snd_add_complex(snd, 3, 371, 0.7, 0.95, (_delay_sound_time - 1) + 0, -1, 0);
+			snd_add_complex(snd, 4, 430, 1, 0.95, 0, -1, 0);
+			snd_add_complex(snd, 0, 341, 0.6, 0.4, (_delay_sound_time - 1) + 2, -1, 0);
+			snd_add_complex(snd, 3, 372, 0.7, 0.95, (_delay_sound_time - 1) + 0, -1, 0);
 			snd_play_delay(break_noise, _delay_sound_time, 0.5, 0.5);
 			snd_play_delay(break_noise, _delay_sound_time, 0.5, 0.44);
 			var _shattersprite = spr_intro_prophecy_shatter;

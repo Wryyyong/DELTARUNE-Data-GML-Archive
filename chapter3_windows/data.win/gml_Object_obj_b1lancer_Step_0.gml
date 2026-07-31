@@ -97,6 +97,40 @@ if (active == 1) {
 			scr_shakeobj();
 
 		scr_delay_var("subcon", subcon + 1, 15);
+		var poof = false;
+		var pots = [];
+
+		if (i_ex(pot1))
+			array_push(pots, pot1);
+
+		if (i_ex(pot2))
+			array_push(pots, pot2);
+
+		if (i_ex(pot3))
+			array_push(pots, pot3);
+
+		if (i_ex(pot4))
+			array_push(pots, pot4);
+
+		for (var i = 0; i < array_length(pots); i++) {
+			poof = true;
+
+			with (pots[i]) {
+				instance_create_depth(x, y, depth - 1, obj_board_smokepuff);
+				instance_destroy();
+			}
+		}
+
+		if (poof) {
+			snd_play(snd_board_splash);
+
+			with (obj_board_lancerswitch) {
+				instance_create_depth(x, y, depth - 1, obj_board_smokepuff);
+				x = room_width * 40;
+				visible = false;
+			}
+		}
+
 		subcon = -1;
 	}
 
@@ -652,7 +686,7 @@ if (active == 1) {
 			scr_lerpvar("x", x, xdest, 45, -1, "in");
 			scr_lerpvar("y", y, ydest, 45, -1, "out");
 			scr_lerpvar("image_speed", 0.05, 0.25, 30, 2, "out");
-			poof = instance_create(x, y, obj_board_smokepuff);
+			var poof = instance_create(x, y, obj_board_smokepuff);
 			poof.depth = depth + 20;
 		}
 

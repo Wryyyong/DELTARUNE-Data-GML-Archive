@@ -13,7 +13,7 @@ if (shader_enabled) {
 
 	gpu_set_colorwriteenable(true, true, true, true);
 	surface_reset_target();
-	pal_swap_set(1493, 1);
+	pal_swap_set(1495, 1);
 	draw_surface(surf_recolour, camerax(), cameray());
 	pal_swap_reset();
 }

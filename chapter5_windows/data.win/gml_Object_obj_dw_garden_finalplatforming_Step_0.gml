@@ -20,10 +20,10 @@ if (!init) {
 	music_top_y = scr_genmarker("music_boundary_top").y;
 	music_bottom_y = scr_genmarker("music_boundary_bottom").y;
 	music_switch_y = mean(music_top_y, music_bottom_y);
-	var target = 1198;
+	var target = 1200;
 
 	if (instance_exists(obj_plat_player))
-		target = 910;
+		target = 912;
 
 	if (instance_exists(target)) {
 		var musname = mus_get_name();
@@ -71,7 +71,7 @@ if (con == 0 && i_ex(obj_mainchara) && scr_trigcheck("cut1")) {
 		con = 1;
 }
 
-if ((con == 0 || con == 10) && i_ex(obj_climb_kris) && scr_trigcheck_ext("climbend", 1164)) {
+if ((con == 0 || con == 10) && i_ex(obj_climb_kris) && scr_trigcheck_ext("climbend", 1166)) {
 	if (scr_flag_get(1889) < 2)
 		con = 11;
 }
@@ -250,7 +250,7 @@ if (con == 3) {
 	c_facenext("susie", "C");
 	c_msgnextloc("\\EC* .../", "obj_dw_garden_finalplatforming_slash_Step_0_gml_323_0");
 	c_sel(su);
-	c_spritenext(3205);
+	c_spritenext(3211);
 	c_msgcmd("addxy", 4, 0);
 
 	if (global.flag[1311] == 1) {
@@ -262,7 +262,7 @@ if (con == 3) {
 	}
 
 	c_sel(ra);
-	c_spritenext(global.flag[24] ? 524 : 1073);
+	c_spritenext(global.flag[24] ? 524 : 1074);
 
 	if (scr_flag_get(24) == 0) {
 		c_facenext("susie", "I");
@@ -273,7 +273,7 @@ if (con == 3) {
 		c_facenext("ralsei", "A");
 		c_msgnextloc("\\EA* Right^1! Um^1, perhaps we can use our..^1. climbing ability!?/%", "obj_dw_garden_finalplatforming_slash_Step_0_gml_337_0");
 		c_sel(ra);
-		c_spritenext(global.flag[24] ? 536 : 1067);
+		c_spritenext(global.flag[24] ? 536 : 1068);
 	} else {
 		c_facenext("susie", "J");
 		c_msgnextloc("\\EJ* Kris^1! C'mon^1! Let's go up there after them!/%", "obj_dw_garden_finalplatforming_slash_Step_0_gml_350_0");
@@ -281,7 +281,7 @@ if (con == 3) {
 		c_msgcmd("addxy", -4, 0);
 		c_spritenext(608);
 		c_sel(ra);
-		c_spritenext(global.flag[24] ? 536 : 1067);
+		c_spritenext(global.flag[24] ? 536 : 1068);
 
 		with (obj_climbstartertrig) {
 			if (y > 5000) {

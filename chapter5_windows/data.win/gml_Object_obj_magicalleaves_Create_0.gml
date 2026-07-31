@@ -11,7 +11,7 @@ _ROT2 = 6;
 leaves = [];
 
 for (var i = 0; i < 20; i++) {
-	var leafmarker = [choose(4948, 5606, 3864), x + random_range(0, 40), y + random_range(0, 40), x + random_range(-100, 140), y + random_range(-100, 140), random_range(0, 360), random_range(0, 360)];
+	var leafmarker = [choose(4959, 5618, 3873), x + random_range(0, 40), y + random_range(0, 40), x + random_range(-100, 140), y + random_range(-100, 140), random_range(0, 360), random_range(0, 360)];
 	array_push(leaves, leafmarker);
 }
 

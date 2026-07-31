@@ -77,7 +77,7 @@ if (scr_flag_get(1324) == 0) {
 		scr_depth();
 	}
 
-	var burgerpants_marker = scr_marker_fancy(767, 103, 2586);
+	var burgerpants_marker = scr_marker_fancy(767, 103, 2588);
 
 	with (burgerpants_marker) {
 		scr_depth();

@@ -1,4 +1,4 @@
 render_in_front = true;
-front_sprite = [5134];
-sprite = [2120];
+front_sprite = [5146];
+sprite = [2122];
 back_sprite = [];

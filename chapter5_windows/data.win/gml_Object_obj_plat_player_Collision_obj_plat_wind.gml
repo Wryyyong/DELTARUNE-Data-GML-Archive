@@ -11,7 +11,7 @@ if (other.controllable) {
 		var maxspeed = obj_dw_fcastle_top_descent.maxspeed;
 		vspeed = clamp(vspeed - 0.3 - 0.3 - (holding * 0.35), minspeed, maxspeed);
 	} else {
-		var holding = (button2_h() == 1 || up_h()) - down_h();
+		var holding = (key_jump != 0 || up_h()) - down_h();
 		var minspeed = lengthdir_y(other.winddirection, other.strength) * 3;
 		var maxspeed = minspeed * 0.8;
 		vspeed = clamp(vspeed - 0.3 - 0.35 - (holding * 0.35), minspeed, maxspeed);

@@ -14,5 +14,9 @@ for (var i = 0; i < array_length(light_colors); i++) {
 	light.set_color(light_colors[i]);
 }
 
-if (global.plot < 560)
+if (global.plot < 560) {
+	if (scr_litemcheck(19) == 1)
+		scr_litemremove(19);
+
 	var lwf01_event = instance_create(0, 0, obj_ch5_LWF01);
+}

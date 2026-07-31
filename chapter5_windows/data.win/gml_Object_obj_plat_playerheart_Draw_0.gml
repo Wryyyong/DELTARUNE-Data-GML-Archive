@@ -1,4 +1,4 @@
-var _player = 910;
+var _player = 912;
 
 if (!instance_exists(_player))
 	exit;

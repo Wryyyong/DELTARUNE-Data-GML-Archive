@@ -1,3 +1,10 @@
+var _worried = false;
+
+with (obj_yellow_enemy) {
+	if (global.monsterhp[myself] == 1)
+		_worried = true;
+}
+
 timer++;
 
 if (timer == 1) {
@@ -8,13 +15,22 @@ if (timer == 1) {
 }
 
 if (timer == 41) {
-	sprite_index = spr_blue_cloud_rain;
+	if (_worried)
+		sprite_index = spr_blue_cloud_rain_worried;
+	else
+		sprite_index = spr_blue_cloud_rain;
+
 	snd_loop(snd_rain_short);
 }
 
 if (timer == 67) {
 	snd_stop(snd_rain_short);
-	sprite_index = spr_blue_cloud;
+
+	if (_worried)
+		sprite_index = spr_blue_cloud_worried;
+	else
+		sprite_index = spr_blue_cloud;
+
 	instance_create(obj_yellow_enemy.x, obj_yellow_enemy.y + 60, obj_dmgwriter);
 
 	with (obj_dmgwriter) {
@@ -27,8 +43,15 @@ if (timer == 67) {
 
 	heal_lerp = 0;
 
-	with (obj_yellow_enemy)
-		sprite_index = spr_yellow_looksup;
+	if (_worried) {
+		with (obj_yellow_enemy) {
+			sprite_index = spr_yellow_depressed;
+			siner = 3;
+		}
+	} else {
+		with (obj_yellow_enemy)
+			sprite_index = spr_yellow_looksup;
+	}
 
 	healanim = instance_create(obj_yellow_enemy.x, obj_yellow_enemy.y, obj_healanim);
 	healanim.target = obj_yellow_enemy.id;

@@ -1,6 +1,6 @@
 event_inherited();
-collisionObject = 1198;
-targetObject = 1198;
+collisionObject = 1200;
+targetObject = 1200;
 hasTargetObject = true;
 overrideDefaultValues = true;
 leaveAreaPixelLeeway = 40;

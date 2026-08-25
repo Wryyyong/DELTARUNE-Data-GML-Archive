@@ -1,0 +1,16 @@
+surf = -4;
+persistent_surf = -4;
+heartx = obj_heart.x;
+hearty = obj_heart.y;
+timer = 0;
+siner = 0;
+hitspeed = 1;
+size = 10;
+trailx = 0;
+traily = 0;
+dripleft = 0;
+dripright = 0;
+heart_hspeed = 0;
+heart_vspeed = 0;
+dripper = 1;
+splatter = false;

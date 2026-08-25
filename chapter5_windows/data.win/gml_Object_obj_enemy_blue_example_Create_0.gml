@@ -1,0 +1,13 @@
+con = 0;
+timer = 0;
+mode = 0;
+siner = 0;
+scr_darksize();
+image_speed = 0;
+modeinit = 0;
+instance_create(320, 170, obj_growtangle);
+xstart = 468;
+ystart = 96;
+x = xstart;
+y = ystart;
+createbullet = 0;

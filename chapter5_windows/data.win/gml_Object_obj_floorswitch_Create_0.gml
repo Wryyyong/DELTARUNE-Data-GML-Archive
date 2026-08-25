@@ -1,0 +1,11 @@
+actsound = 0;
+image_speed = 0;
+image_index = 0;
+is_targeted = false;
+pressed = 0;
+presscount = 0;
+init = 0;
+force_press = false;
+scr_size(2, 2);
+scr_depth(id, -120);
+con = 1;

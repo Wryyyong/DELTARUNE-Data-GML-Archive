@@ -1,0 +1,14 @@
+height = 0;
+rotation = 0;
+transition = (room == room_dw_fcastle_flowery) ? 0 : 30;
+bg_change = 0;
+trackpos = 0;
+brightness = 0;
+bg_con = 0;
+sunrise = -4;
+siner = 0;
+active = (room == room_dw_fcastle_flowery) ? false : true;
+border_show = false;
+climb_transition = 0;
+c_light = 16744053;
+c_dark = 8198418;

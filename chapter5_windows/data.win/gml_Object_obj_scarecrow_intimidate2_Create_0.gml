@@ -1,0 +1,16 @@
+con = 0;
+parentid = -4;
+timer = 0;
+siner = random(100);
+mercy = 0;
+loudringing = 0;
+image_alpha = 0;
+image_xscale = 0;
+image_yscale = 0.5;
+image_alpha2 = 0;
+image_alpha3 = 0;
+image_alpha4 = 0;
+perfecthits = 0;
+bar_x = 0;
+snd_play_x(snd_ghostappear, 1, 1.2);
+snd_play_x(snd_ghostappear, 1, 1.1);

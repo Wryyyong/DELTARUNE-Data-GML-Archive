@@ -1,0 +1,46 @@
+height = 4300;
+final_height = 0;
+rotation = 0;
+min_size = 0.5;
+radius = 200;
+velocity = 10;
+spin = 5;
+scale = 2;
+height_speed = -6;
+base_color = 16777215;
+secondary_color = 4235519;
+riser = 0;
+timer = 0;
+truex = 0;
+truey = 0;
+xoff = 0;
+yoff = 0;
+faux_depth = 1;
+xoffset = 7;
+yoffset = 4;
+climb = false;
+count = 8;
+sprites = [4523, 4523, 3786, 3786, 5856, 5856];
+sprite = [];
+ioff = [];
+subx = [];
+suby = [];
+flip = [];
+
+for (var i = 0; i < count; i++) {
+	sprite[i] = sprites[irandom(5)];
+	ioff[i] = random(image_number);
+	var _len = scr_ease_out(random(1), 2) * 40;
+	var _dir = random(360);
+	subx[i] = lengthdir_x(_len, _dir) / 2;
+	suby[i] = lengthdir_y(_len, _dir) * 1.5;
+	flip[i] = choose(-1, 1);
+}
+
+init = false;
+tower_height = 0;
+lifetime = 100;
+debug_view = false;
+image_alpha = 0;
+overlay = false;
+simple = false;

@@ -1,0 +1,12 @@
+event_inherited();
+t = 0;
+owner = -4;
+alarm[0] = 15;
+alarm[1] = 1;
+retreat = false;
+image_xscale = 2;
+image_yscale = 2;
+rspeed = 0;
+physics = 0;
+gravity = 0;
+depth = 1900;

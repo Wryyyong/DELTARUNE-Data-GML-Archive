@@ -1,0 +1,9 @@
+harmless = true;
+pickup_style = 2;
+reveal_fox = true;
+is_fox = true;
+move_pattern = 4;
+amp_h = 100;
+amp = 80;
+freq = 0.02;
+flag = 1737;

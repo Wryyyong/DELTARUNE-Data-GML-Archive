@@ -1,0 +1,13 @@
+event_inherited();
+image_xscale = 1.5;
+image_yscale = 1.5;
+parent = -4;
+wobble = 0;
+destroyonhit = false;
+wobblerate = 1 + random(0.1);
+bounce = 0;
+bouncespeed = 0;
+grav = 0.139;
+basey = y;
+grazepoints = 3;
+timepoints = 0.5;

@@ -1,0 +1,15 @@
+height = 0;
+rotation = 0;
+spin = 1;
+rise = 1;
+extraspin = 0;
+knockback = 0;
+width = 240;
+height = 320;
+init = false;
+rise_change = 0;
+final_rise = 0;
+final_spin = 0;
+mus = mus_initloop("Flowerman_Arrangement.ogg");
+mus_play(mus);
+flower_surface = -4;

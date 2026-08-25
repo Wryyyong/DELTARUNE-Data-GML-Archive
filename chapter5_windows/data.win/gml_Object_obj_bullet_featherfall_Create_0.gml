@@ -1,0 +1,18 @@
+event_inherited();
+state = 0;
+basex = x;
+basey = y;
+swing = random(2 * pi);
+rate = 0.4;
+v_speed = 0;
+h_speed = 0;
+arc = 75;
+dist = 40;
+image_xscale = 2;
+image_yscale = 2;
+image_alpha = 0;
+damage = 92;
+target = 4;
+extrav = 0;
+timepoints = 0.5;
+grazepoints = 10;

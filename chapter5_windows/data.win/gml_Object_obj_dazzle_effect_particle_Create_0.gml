@@ -1,0 +1,12 @@
+sparkle = false;
+siner = 0;
+sizer = 0;
+surface_mode = true;
+creator = -4;
+image_alpha = 0.5;
+image_speed = 0;
+saved_speed = 0;
+init = false;
+hue = 128;
+sat = 128;
+val = 128;

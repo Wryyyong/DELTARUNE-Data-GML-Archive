@@ -1,0 +1,16 @@
+event_inherited();
+maxlifetime = 90;
+image_xscale = 1;
+image_yscale = 1;
+mode = 0;
+mother = -4;
+act_to_change = -4;
+xdraw = x;
+ydraw = y;
+visual_scale = 1;
+pulse = 0;
+tunnel_lane_layer = 0;
+lane_x = 0;
+lane_y = 0;
+heart_angle = 0;
+tension_value = 1;

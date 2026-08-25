@@ -1,0 +1,18 @@
+event_inherited();
+shotdelay = 30;
+shotdelay_start = 10;
+bullet_speed = 10;
+bullet_lifetime = 100;
+aiming = false;
+rapiddelay = 5;
+rapidcount = 1;
+volleys = [[1]];
+bullet_turn_speed = 10;
+bullet_turn_amount = 90;
+is_flower_gun = false;
+index = -1;
+pusher_angle = 0;
+pusher_strength = 0;
+alternate_ralsei_hook = false;
+movemarker = "";
+no_act = false;

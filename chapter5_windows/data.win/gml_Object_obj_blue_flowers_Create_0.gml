@@ -1,0 +1,9 @@
+depth = 80000;
+image_speed = 0.05;
+image_xscale = 2;
+image_yscale = 2;
+shader = 42;
+u_texel = shader_get_uniform(shader, "texel");
+u_timer = shader_get_uniform(shader, "timer");
+u_frequency = shader_get_uniform(shader, "frequency");
+timer = 0;

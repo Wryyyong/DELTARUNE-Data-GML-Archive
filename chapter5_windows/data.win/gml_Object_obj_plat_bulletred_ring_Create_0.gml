@@ -1,0 +1,17 @@
+event_inherited();
+neutralizable = true;
+performs_culling_checks = true;
+cull_buffer = 20;
+lifetime = -1;
+timer = 0;
+init = false;
+original_damage = 0;
+image_speed = 0;
+damage = 25;
+image_xscale = 2;
+image_yscale = 2;
+idx = -1;
+stored_speed = 0;
+back_marker = instance_create(x, y, obj_marker);
+spawn_bullets = false;
+bullet_spawner = 0;

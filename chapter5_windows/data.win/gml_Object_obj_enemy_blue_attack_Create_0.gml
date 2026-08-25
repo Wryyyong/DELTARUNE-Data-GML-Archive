@@ -1,0 +1,11 @@
+con = 0;
+type = 1;
+flowerwait = 20;
+image_speed = 0.25;
+footoffsetx = 54;
+footoffsety = 126;
+floatheight = 40;
+bulletCount = 7;
+createbullet = 0;
+scr_darksize();
+image_alpha = 0;

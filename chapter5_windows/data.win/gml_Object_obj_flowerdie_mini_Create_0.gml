@@ -1,0 +1,11 @@
+image_angle = irandom(360);
+scale = 1;
+t = 0;
+paused = true;
+colored = false;
+shader = 38;
+size = 2;
+dir = irandom(359);
+con = 0;
+timer = 0;
+image_start_speed = image_speed;

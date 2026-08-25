@@ -1,0 +1,10 @@
+rhythm = -4;
+init = false;
+lantern_con = 0;
+trackpos = 0;
+lantern_timer = 0;
+darkness_surf = -4;
+pumpkin_power = 1;
+pumpkin_cap = 0;
+pumpkin_fame = 0;
+last_pitch = 1;

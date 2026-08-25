@@ -1,0 +1,48 @@
+snd_stop(global.batmusic[1]);
+global.batmusic[0] = snd_init("miniboss_new_section_idea_wip.ogg");
+global.batmusic[1] = mus_loop_ext(global.batmusic[0], 1, 1);
+rtimer = 0;
+attacked = 0;
+turns = 0;
+rr = 0;
+mytarget = 0;
+abletotarget = 0;
+uppercut_life_previous = 0;
+
+if (i_ex(obj_orange_enemy))
+	uppercut_life_previous = obj_orange_enemy.uppercut_life;
+
+orange_succeeded_getting_food_count = 0;
+orange_failed_getting_food_count = 0;
+afterbulletcon = 0;
+afterbullettimer = 0;
+still_battlemsg = 0;
+talked = 0;
+talktimer = 0;
+balloonorder = 0;
+ballooncon = 0;
+balloonend = 1;
+talkedcon = 0;
+ralseitalks = 0;
+susietalks = 0;
+seen_balloon_con = 0;
+battleresult = 0;
+heroes_shake = 0;
+setbattlemsg = false;
+attackturn = 0;
+phase = 0;
+endcon = 0;
+endtimer = 0;
+debugvar = false;
+admirecount = 0;
+condescendcount = 0;
+admireending = false;
+condescendending = false;
+treasurehunter = false;
+heartspeed = false;
+powerup = 0;
+admiregreenonly = false;
+condescendorangeonly = false;
+have_catched_all_food_each_turn = 0;
+healing_egg_con = 0;
+healing_egg_timer = 0;

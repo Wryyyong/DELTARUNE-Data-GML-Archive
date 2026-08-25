@@ -1,0 +1,14 @@
+con = 0;
+timer = 0;
+mode = 0;
+siner = 0;
+scr_darksize();
+image_speed = 0;
+modeinit = 0;
+xstart = 468;
+ystart = 96;
+x = xstart;
+y = ystart;
+createbullet = 0;
+type = 0;
+typeinit = 0;

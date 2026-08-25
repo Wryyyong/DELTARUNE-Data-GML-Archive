@@ -1,0 +1,17 @@
+timer = 0;
+timer2 = 15;
+timer3 = 0;
+con = 0;
+con2 = 0;
+con3 = 0;
+image_alpha = 0;
+whitealpha = 0;
+speed = 6.2;
+friction = 0.14;
+image_speed = 0.2;
+image_xscale = 2;
+image_yscale = 2;
+snd_play_x(snd_magicsprinkle, 0.4, 0.5);
+snd_play_x(snd_magicsprinkle, 0.4, 0.375);
+snd_play_x(snd_magicsprinkle, 0.4, 0.25);
+snd_play_x(snd_magicsprinkle, 0.4, 0.1888);

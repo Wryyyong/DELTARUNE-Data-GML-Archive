@@ -1,0 +1,13 @@
+rot = 0;
+height = 0;
+mid = 0;
+width = 0;
+pop = irandom(10) * 2;
+angle = 0;
+reverse = false;
+siner = 0;
+rad = 0;
+init = false;
+camy = 0;
+image_xscale = 2;
+image_yscale = 2;

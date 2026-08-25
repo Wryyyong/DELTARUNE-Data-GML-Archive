@@ -1,0 +1,10 @@
+event_inherited();
+door_scale = 1;
+fusuma_offset = 1;
+left_door_offset = 5;
+right_door_offset = 27;
+__framesprite = 7426;
+__left_door_sprite = 6026;
+__left_mask_sprite = 1915;
+__right_door_sprite = 6884;
+__right_mask_sprite = 5328;

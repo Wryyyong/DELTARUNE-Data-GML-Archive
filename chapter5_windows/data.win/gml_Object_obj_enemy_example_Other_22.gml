@@ -1,0 +1,12 @@
+global.monsterx[myself] = x + (sprite_width / 2);
+global.monstery[myself] = y + (sprite_height / 2);
+scr_monstersetup();
+global.canact[myself][0] = 1;
+global.actname[myself][0] = stringsetloc("Check", "obj_enemy_example_slash_Other_22_gml_9_0");
+global.actdesc[myself][0] = stringsetloc("Useless#analysis", "obj_enemy_example_slash_Other_22_gml_10_0");
+global.canactsus[myself][0] = 1;
+global.actnamesus[myself][0] = stringsetloc("S-Action", "obj_enemy_example_slash_Other_22_gml_13_0");
+global.actsimulsus[myself][0] = 1;
+global.canactral[myself][0] = 1;
+global.actnameral[myself][0] = stringsetloc("R-Action", "obj_enemy_example_slash_Other_22_gml_17_0");
+global.actsimulral[myself][0] = 1;

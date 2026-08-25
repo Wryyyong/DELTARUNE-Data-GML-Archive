@@ -1,0 +1,10 @@
+kawkaw = -4;
+fakehat = -4;
+con = 0;
+timer = 0;
+scr_size(2, 2);
+mysolid = instance_create(x - 5, y + 12, obj_solidblocksized);
+scr_sizeexact(56, 20, mysolid);
+myint = instance_create(x - 5, y + 12, obj_trigger_interact);
+scr_sizeexact(56, 20, myint);
+scr_depth();

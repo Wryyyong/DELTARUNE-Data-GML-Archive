@@ -1,0 +1,9 @@
+fakeheight = 0;
+fakegrav = 0.5;
+fakeyspeed = 0;
+rotation_speed = 0;
+state = 0;
+bounces = 0;
+targeted = false;
+image_xscale = 2;
+image_yscale = 2;

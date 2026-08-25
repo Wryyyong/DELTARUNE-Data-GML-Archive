@@ -1,0 +1,1 @@
+extflag = "fusuma_scroll";

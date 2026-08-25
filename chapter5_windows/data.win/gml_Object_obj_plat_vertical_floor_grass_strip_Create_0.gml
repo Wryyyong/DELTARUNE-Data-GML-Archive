@@ -1,0 +1,10 @@
+owner = -4;
+index = 0;
+u_color_uv = shader_get_uniform(shd_colormask, "color_uv");
+surf = -4;
+col_x = 25;
+col_y = 1;
+tanim = instance_find(obj_plat_tileset_anim, 0);
+yscale = 0;
+yscale_mult = 0;
+remdepth = 0;

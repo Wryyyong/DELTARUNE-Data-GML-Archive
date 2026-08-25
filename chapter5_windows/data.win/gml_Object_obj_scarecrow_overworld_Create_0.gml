@@ -1,0 +1,11 @@
+event_inherited();
+myencounter = 200;
+touchsprite = spr_scarecrow_taunt;
+radius = 200;
+pacetype = 0;
+pacespeed = 0;
+chasetype = 10;
+ignoresolid = 0;
+wasalerted = false;
+cancelwalk = 1;
+image_speed = 0.25;

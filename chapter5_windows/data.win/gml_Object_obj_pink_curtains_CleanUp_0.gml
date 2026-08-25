@@ -1,0 +1,9 @@
+surface_free(surface_effect);
+ds_list_destroy(l_patterns);
+ds_list_destroy(l_timings);
+ds_list_destroy(l_audience_y);
+ds_list_destroy(l_audience_sway);
+ds_list_destroy(l_audience_angle);
+ds_list_destroy(l_audience_showup);
+ds_list_destroy(l_audience_hater);
+ds_list_destroy(l_audience_shoottime);

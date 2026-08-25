@@ -1,0 +1,10 @@
+image_xscale = 2;
+image_yscale = image_xscale;
+stamp_alpha = 6.5;
+glow_alpha = 0.5;
+y = ystart - 3;
+change = 0;
+paw_frame = 0;
+init = 0;
+timer = 0;
+scr_make_ripple(x, y + 6, 180, 5864191, 320, 40, 25, 1999000, 0, 0, 0.2, 0, 2);

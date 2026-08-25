@@ -1,0 +1,2 @@
+doorRoom = room_dw_fcastle_right_puzzle;
+doorEntrance = 3;

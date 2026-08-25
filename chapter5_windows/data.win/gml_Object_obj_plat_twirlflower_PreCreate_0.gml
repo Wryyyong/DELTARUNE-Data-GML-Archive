@@ -1,0 +1,10 @@
+event_inherited();
+wind_influenced = false;
+can_cut_down = true;
+max_yoffset = 20000;
+windmovesiner = 0;
+can_hook = true;
+min_x = -1;
+max_x = -1;
+ralsei_yoffset = 20;
+short = false;

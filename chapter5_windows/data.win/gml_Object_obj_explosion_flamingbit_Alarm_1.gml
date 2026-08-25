@@ -1,0 +1,9 @@
+var _fire = instance_create_depth((x - 4) + irandom(8), (y - 4) + irandom(8), depth, obj_slidedust);
+_fire.image_xscale = choose(4, 3);
+_fire.image_yscale = _fire.image_xscale;
+_fire.sprite_index = spr_dust1;
+_fire.image_blend = #FF8800;
+_fire.image_speed = choose(0.5, 0.334, 0.25, 0.2, 0.167);
+_fire.alarm[5] = _fire.image_number * (1 / _fire.image_speed);
+_fire.vspeed = -2;
+alarm[1] = 10 + irandom(10);

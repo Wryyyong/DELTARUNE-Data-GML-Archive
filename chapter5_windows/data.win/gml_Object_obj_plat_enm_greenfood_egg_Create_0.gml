@@ -1,0 +1,12 @@
+event_inherited();
+movecon = 0;
+fusuma = -4;
+contact_damage = 0;
+bounces = 2;
+bounce = 0;
+timer = 0;
+idxbounce = 0;
+lastgrounded = false;
+deathflowercount = 2;
+flower_despawn = false;
+sped_up = false;

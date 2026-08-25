@@ -1,0 +1,12 @@
+w = 38;
+h = 46;
+animindex = 0;
+siner = 0;
+timer = 0;
+surf = -4;
+sprite_index = spr_pxwhite;
+scr_depth();
+secondincrement = 0;
+secondanimframe = 0;
+wasframe = 0;
+submerged = false;

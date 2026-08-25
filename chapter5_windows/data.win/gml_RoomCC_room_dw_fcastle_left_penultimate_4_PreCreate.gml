@@ -1,0 +1,1 @@
+winddirection = 0;

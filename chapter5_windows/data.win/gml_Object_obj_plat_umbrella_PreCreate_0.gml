@@ -1,0 +1,15 @@
+event_inherited();
+wind_influenced = false;
+can_cut_down = true;
+max_yoffset = 20000;
+windmovesiner = 0;
+can_hook = true;
+min_x = -1;
+max_x = -1;
+behaviour_mode = 0;
+siner_amp = 120;
+siner_freq = 1;
+siner_angle = 0;
+siner_circle_ratio = 0;
+carrying_bullet_sprite = -4;
+siner_phase_offset_degrees = 0;

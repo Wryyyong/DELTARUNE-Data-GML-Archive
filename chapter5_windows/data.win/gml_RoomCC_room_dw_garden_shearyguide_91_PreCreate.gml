@@ -1,0 +1,1 @@
+layername = "TILES_BATTLEBORDER_ANIM";

@@ -1,0 +1,11 @@
+timerinseconds = timer / 30;
+ones = floor(timerinseconds % 10);
+tens = timerinseconds div 10;
+timerms = frac(timerinseconds) * 100;
+frac1 = timerms div 10;
+frac2 = timerms % 10;
+col = 65280;
+friction = 0.4;
+vspeed = -7;
+image_xscale = 2;
+image_yscale = 2;

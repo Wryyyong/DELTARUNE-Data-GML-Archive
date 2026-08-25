@@ -1,0 +1,16 @@
+image_xscale = 1;
+image_yscale = 1;
+depth = 2450;
+shader = 38;
+colored = false;
+size = 2;
+move_lerp_timer = 0;
+move_lerp_time = 0;
+start_x = 0;
+target_x = 0;
+start_y = 0;
+target_y = 0;
+alpha_lerp_timer = 0;
+alpha_lerp_time = 2 + irandom(4);
+image_alpha = 0;
+mode = 0;

@@ -1,0 +1,1 @@
+extflag = "documents_fusuma";

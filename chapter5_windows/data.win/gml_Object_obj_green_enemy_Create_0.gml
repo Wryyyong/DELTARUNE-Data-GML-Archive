@@ -1,0 +1,17 @@
+scr_enemy_object_init();
+recruitcount = 5;
+talkmax = 90;
+image_speed = 0.16666666666666666;
+idlesprite = spr_green_together;
+hurtsprite = spr_green_hurt;
+sparedsprite = spr_green_together;
+custom_draw_example = 0;
+bouncecon = 0;
+bouncetimer = 0;
+siner = 0;
+timerb = 0;
+feastcount = 0;
+table_sound_con = 0;
+table_sound_timer = 0;
+healing_egg_con = 0;
+healing_egg_timer = 0;

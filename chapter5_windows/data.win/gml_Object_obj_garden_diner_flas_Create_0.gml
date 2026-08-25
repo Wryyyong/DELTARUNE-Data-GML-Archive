@@ -1,0 +1,17 @@
+turnofflayers("debug");
+con = 0;
+timer = 0;
+scr_depth();
+depth -= 2000;
+masterdepth = depth;
+fl = scr_marker_ext(x, y, spr_flowery_diner_leanforward, 2, 2, 0, undefined, undefined, masterdepth + 1);
+as = scr_marker_ext(x, y, spr_asgore_diner_solo, 2, 2, 0, undefined, undefined, masterdepth - 10);
+bg = scr_marker_ext(x, y, sprite_index, 2, 2, 0, undefined, undefined, masterdepth + 100);
+headphones = scr_marker_ext(x, y, spr_headphones, 2, 2, 0, undefined, undefined, as.depth - 1);
+headphones.visible = false;
+mg = scr_marker_ext(x, y, spr_diner_seat_mid, 2, 2, 0, undefined, undefined, fl.depth - 1);
+fg = scr_marker_ext(x, y, spr_diner_seat_bot, 2, 2, 0, undefined, undefined, as.depth - 1);
+juice = scr_marker_ext(x, y, spr_dw_garden_diner_orangejuice_full, 2, 2, undefined, undefined, undefined, undefined, mg.depth - 1);
+juice.visible = false;
+fl.depth = mg.depth - 1;
+flowerylanded = false;

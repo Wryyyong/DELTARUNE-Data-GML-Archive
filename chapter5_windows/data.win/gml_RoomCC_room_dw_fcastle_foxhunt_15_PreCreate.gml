@@ -1,0 +1,9 @@
+freq = 0.12;
+amp = 60;
+amp_h = 0;
+move_pattern = 1;
+offset = 270;
+flag = 1737;
+fox_index = 2;
+is_fox = true;
+skipdepth = true;

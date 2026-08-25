@@ -1,0 +1,1 @@
+myattackchoice = turns % 4;

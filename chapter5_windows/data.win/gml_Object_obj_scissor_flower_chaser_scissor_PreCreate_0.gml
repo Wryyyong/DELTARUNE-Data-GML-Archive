@@ -1,0 +1,14 @@
+event_inherited();
+startdirection = 0;
+startspeed = 2;
+encounterno = 0;
+encounterflag = 0;
+remainafterreturn = false;
+flower_range = 400;
+despawn_when_stuck = false;
+has_bulletarea = false;
+flower_blend = 0;
+flower_patch_size = 2;
+is_fox = false;
+ignore_targetflag = false;
+arena_puzzle_index = 0;

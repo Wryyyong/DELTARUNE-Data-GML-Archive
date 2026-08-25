@@ -1,0 +1,11 @@
+event_inherited();
+attack_pattern = 0;
+timer_offset = 0;
+attack_speed = 1;
+move_forward = 0;
+afterdir = 0;
+pushable = false;
+dropflag = -1;
+dropflagbit = 0;
+extflag = "";
+antisoftlock_support = false;

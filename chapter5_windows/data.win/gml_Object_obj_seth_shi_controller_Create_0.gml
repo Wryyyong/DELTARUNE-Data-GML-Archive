@@ -1,0 +1,11 @@
+timer = 0;
+con = 0;
+myattackchoice = 0;
+image_yscale = 2;
+image_xscale = 2;
+image_speed = 0.16666666666666666;
+aqua_marker = instance_create_depth(x + 400, y, depth - 999999, obj_marker);
+aqua_marker.sprite_index = spr_enemy_aqua_idle;
+aqua_marker.image_speed = 0.16666666666666666;
+aqua_marker.image_xscale = 2;
+aqua_marker.image_yscale = 2;

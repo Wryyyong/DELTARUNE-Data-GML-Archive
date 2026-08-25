@@ -1,0 +1,14 @@
+event_inherited();
+orangeheartControlled = false;
+var word1 = stringsetloc("KNIFE", "obj_orangeheart_bullet_word_slash_Create_0_gml_7_0");
+var word2 = stringsetloc("AQUA", "obj_orangeheart_bullet_word_slash_Create_0_gml_8_0");
+var word3 = stringsetloc("DARK", "obj_orangeheart_bullet_word_slash_Create_0_gml_9_0");
+var word4 = stringsetloc("DREAM", "obj_orangeheart_bullet_word_slash_Create_0_gml_10_0");
+var word5 = stringsetloc("IMAGE", "obj_orangeheart_bullet_word_slash_Create_0_gml_11_0");
+var word6 = stringsetloc("QUANTITY", "obj_orangeheart_bullet_word_slash_Create_0_gml_12_0");
+word = choose(word1, word2, word3, word4, word5, word6);
+image_angle = 270;
+image_xscale = 0.57;
+image_yscale = 1;
+depth = obj_growtangle.depth - 1;
+wordtroller = -4;

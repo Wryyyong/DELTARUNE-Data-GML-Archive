@@ -1,0 +1,16 @@
+damage = 2;
+creator = -4;
+ignore_creator = false;
+lifetime = 0;
+fadeondeath = false;
+destroyoffscreen = true;
+autodepth = false;
+rotation = 0;
+random_image = false;
+init = 0;
+height = 0;
+psuedo_gravity = 0;
+dir_rotation = 0;
+animation = false;
+speed_animate = 0;
+hurt_delay = 0;

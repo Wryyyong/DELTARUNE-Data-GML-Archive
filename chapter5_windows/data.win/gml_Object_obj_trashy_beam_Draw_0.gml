@@ -1,0 +1,11 @@
+var _size = size + (sin(global.time * 2) * 2);
+image_xscale = length;
+image_yscale = _size - 3;
+gpu_set_blendmode(bm_add);
+d_circle_color((x + 3) - _size, y - 8, max(_size - 2, 0), 10897953, 10897953, false);
+draw_sprite_ext(sprite_index, 0, x - _size, y - 8, image_xscale, max(image_yscale - 2, 0), image_angle, #214AA6, 1);
+d_circle_color((x + 3) - _size - 2, y - 8, max(_size - 4, 0), 14279497, 14279497, false);
+draw_sprite_ext(sprite_index, 0, x - _size, y - 8, image_xscale, max(image_yscale - 4, 0), image_angle, #49E3D9, 1);
+d_circle_color((x + 3) - _size - 2, y - 8, max(_size - 8, 0), 16777215, 16777215, false);
+draw_sprite_ext(sprite_index, 0, x - _size, y - 8, image_xscale, max(image_yscale - 8, 0), image_angle, c_white, 1);
+gpu_set_blendmode(bm_normal);

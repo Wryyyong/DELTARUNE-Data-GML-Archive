@@ -1,0 +1,10 @@
+event_inherited();
+strength = 5;
+index = 0;
+move_speed = 0;
+move_mode = false;
+triggered_move = false;
+continuous_mode = false;
+continuous_duration = 60;
+continuous_speed = 2;
+extra_tag = 0;

@@ -1,0 +1,13 @@
+event_inherited();
+freq = 1;
+amp = 40;
+offset = 0;
+is_fox = false;
+move_pattern = 0;
+amp_h = -1;
+reveal_fox = true;
+harmless = false;
+pickup_style = 0;
+flag = -1;
+fox_index = 0;
+skipdepth = false;

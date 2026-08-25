@@ -1,0 +1,14 @@
+scr_darksize();
+image_speed = 0.25;
+xstart = 472;
+ystart = 96;
+x = xstart;
+y = ystart;
+con = 0;
+timer = 0;
+mode = 0;
+wavesiner = 0;
+mode2siner = 0;
+mode2count = 0;
+remmode = 0;
+candyRandX = -1;

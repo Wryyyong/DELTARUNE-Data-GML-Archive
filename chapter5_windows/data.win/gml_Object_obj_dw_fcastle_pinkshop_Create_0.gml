@@ -227,7 +227,20 @@ menupopup = function(arg0 = 3, arg1 = 100, arg2 = 3) {
 				other.depth = depth + 10;
 
 			if (con == 0) {
-				if (instance_exists(obj_choicer_neo) || scr_getmsgno_d() == trig)
+				var targetmessagenumber = trig;
+				var goahead = false;
+
+				if (instance_exists(obj_choicer_neo))
+					goahead = true;
+
+				with (obj_dialoguer) {
+					with (writer) {
+						if (msgno >= targetmessagenumber)
+							goahead = true;
+					}
+				}
+
+				if (goahead)
 					con = 1;
 			}
 

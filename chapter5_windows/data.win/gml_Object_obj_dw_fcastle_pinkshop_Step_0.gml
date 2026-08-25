@@ -560,6 +560,7 @@ if (con == 50) {
 	var rawait = scr_returnwait_instance(ra1, ra2, 6);
 	var krwait = scr_returnwait_instance(kr1, kr2, 6);
 	var dawait = max(krwait, suwait, rawait);
+	dawait = min(dawait, 30);
 	c_sel(ra);
 	c_walkto(ra2, dawait, "u");
 	c_sel(su);
@@ -575,24 +576,19 @@ if (con == 50) {
 	});
 	c_wait(15);
 	c_wait(15);
-	scr_speaker("blue");
-	msgsetsubloc(0, "~1* Did you choose wisely?/", (global.lang == "ja") ? "\\m5\t\t\t" : "\\m5\t\t", (global.lang == "ja") ? "&\t\t\t\t" : "&\t\t", "obj_dw_fcastle_pinkshop_slash_Step_0_gml_571_0");
-	msgnextsubloc("~1* It seems that there are~2no more pink shards./", (global.lang == "ja") ? "\\m5\t\t\t" : "\\m5\t\t", (global.lang == "ja") ? "&\t\t\t\t" : "&\t\t", "obj_dw_fcastle_pinkshop_slash_Step_0_gml_572_0");
-	msgnextsubloc("~1* Therefore^1, this is as far~2as we can help you in~2this dream.../", (global.lang == "ja") ? "\\m5\t\t\t" : "\\m5\t\t", (global.lang == "ja") ? "&\t\t\t\t" : "&\t\t", "obj_dw_fcastle_pinkshop_slash_Step_0_gml_573_0");
-	msgnextsubloc("~1* ..^1. unless someone else~2decides to come to your aid./%", (global.lang == "ja") ? "\\m5\t\t\t" : "\\m5\t\t", (global.lang == "ja") ? "&\t\t\t\t" : "&\t\t", "obj_dw_fcastle_pinkshop_slash_Step_0_gml_574_0");
+	c_speaker("blue");
+	c_msgsetsubloc(0, "~1* Did you choose wisely?/", (global.lang == "ja") ? "\\m5\t\t\t" : "\\m5\t\t", (global.lang == "ja") ? "&\t\t\t\t" : "&\t\t", "obj_dw_fcastle_pinkshop_slash_Step_0_gml_571_0");
+	c_msgnextsubloc("~1* It seems that there are~2no more pink shards./", (global.lang == "ja") ? "\\m5\t\t\t" : "\\m5\t\t", (global.lang == "ja") ? "&\t\t\t\t" : "&\t\t", "obj_dw_fcastle_pinkshop_slash_Step_0_gml_572_0");
+	c_msgnextsubloc("~1* Therefore^1, this is as far~2as we can help you in~2this dream.../", (global.lang == "ja") ? "\\m5\t\t\t" : "\\m5\t\t", (global.lang == "ja") ? "&\t\t\t\t" : "&\t\t", "obj_dw_fcastle_pinkshop_slash_Step_0_gml_573_0");
+	c_msgnextsubloc("~1* ..^1. unless someone else~2decides to come to your aid./%", (global.lang == "ja") ? "\\m5\t\t\t" : "\\m5\t\t", (global.lang == "ja") ? "&\t\t\t\t" : "&\t\t", "obj_dw_fcastle_pinkshop_slash_Step_0_gml_574_0");
 	c_msgfunc(function() {
-		with (a_blue) {
+		with (a_blue)
 			scr_lerpvar("image_alpha", 1, 0, 30, 1, "in");
-			scr_doom(id, 30);
-		}
-
-		delay_function(function() {
-			c_waitcustom_end();
-		}, 30);
 	});
 	c_talk();
 	c_wait_talk();
-	c_waitcustom();
+	c_wait_if(a_blue, "image_alpha", "<=", 0.01);
+	c_var_instance(a_blue, "x", room_width * 4);
 	var su3 = {
 		x: kr2.x - 6,
 		y: kr2.y + 32

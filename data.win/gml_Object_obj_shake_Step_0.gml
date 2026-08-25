@@ -1,10 +1,31 @@
+enum e__VW {
+	XView,
+	YView,
+	WView,
+	HView,
+	Angle,
+	HBorder,
+	VBorder,
+	HSpeed,
+	VSpeed,
+	Object,
+	Visible,
+	XPort,
+	YPort,
+	WPort,
+	HPort,
+	Camera,
+	SurfaceID
+}
+
 if (active == 0) {
-	camerax = __view_get(0, camera);
-	cameray = __view_get(1, camera);
+	beenset = 1;
+	mycamerax = __view_get(e__VW.XView, camera);
+	mycameray = __view_get(e__VW.YView, camera);
 
 	if (global.flag[12] == 0) {
-		__view_set(0, camera, camerax + shakex);
-		__view_set(1, camera, cameray + shakey);
+		__view_set(e__VW.XView, camera, mycamerax + shakex);
+		__view_set(e__VW.YView, camera, mycameray + shakey);
 	}
 
 	shakesign = -shakesign;

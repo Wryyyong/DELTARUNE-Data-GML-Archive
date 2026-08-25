@@ -6,7 +6,6 @@ for (var __i = 0; __i < __numlayers; __i++) {
 	var __els = layer_get_all_elements(__layer_id);
 	var __numels = array_length_1d(__els);
 	var __name = layer_get_name(__layer_id);
-	show_debug_message("layer: " + string(__i) + " " + __name + "[" + string(__numels) + "]");
 	var __pos = string_pos("_lang_", __name);
 
 	if (__pos > 0 && string_length(__name) > (__pos + 8)) {
@@ -22,11 +21,10 @@ for (var __i = 0; __i < __numlayers; __i++) {
 		var __id = __els[__j];
 		var __eltype = layer_get_element_type(__id);
 
-		if (__eltype == 2) {
-			var __inst = layer_instance_get_instance(__id);
-			__name = object_get_name(__inst.object_index);
-			show_debug_message("  instance:" + string(__j) + ": " + __name);
-		} else if (__eltype == 4) {
+		if (__eltype == 2)
+			continue;
+
+		if (__eltype == 4) {
 			var __spr = layer_sprite_get_sprite(__id);
 			__name = sprite_get_name(__spr);
 			show_debug_message("  sprite: " + string(__j) + ": " + __name);
@@ -45,7 +43,6 @@ for (var __i = 0; __i < __numlayers; __i++) {
 		} else if (__eltype == 6) {
 			show_debug_message("  particlesystem: " + string(__j));
 		} else if (__eltype == 7) {
-			show_debug_message("  tile: " + string(__j));
 		} else {
 			show_debug_message("  unknown: " + string(__j));
 		}

@@ -1,3 +1,23 @@
+enum e__VW {
+	XView,
+	YView,
+	WView,
+	HView,
+	Angle,
+	HBorder,
+	VBorder,
+	HSpeed,
+	VSpeed,
+	Object,
+	Visible,
+	XPort,
+	YPort,
+	WPort,
+	HPort,
+	Camera,
+	SurfaceID
+}
+
 grazed = 0;
 grazepoints = 10;
 timepoints = 0;
@@ -22,7 +42,7 @@ ltimer = 0;
 btimer = 0;
 endcon = 0;
 racecon = 0;
-yy = __view_get(1, 0);
-xx = __view_get(0, 0);
+yy = __view_get(e__VW.YView, 0);
+xx = __view_get(e__VW.XView, 0);
 topy = yy + 120;
 bottomy = yy + 250;

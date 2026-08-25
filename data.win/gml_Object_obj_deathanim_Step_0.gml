@@ -15,11 +15,11 @@ if (t == 0) {
 
 	for (i = 0; i <= xs; i += 1) {
 		for (j = 0; j <= ys; j += 1) {
-			bl[i, j] = i * bsize;
-			bh[i, j] = j * bsize;
-			bx[i, j] = x + (i * bsize * imgx);
-			bspeed[i, j] = 0;
-			bsin[i, j] = (4 + (j * 3)) - i;
+			bl[i][j] = i * bsize;
+			bh[i][j] = j * bsize;
+			bx[i][j] = x + (i * bsize * imgx);
+			bspeed[i][j] = 0;
+			bsin[i][j] = (4 + (j * 3)) - i;
 		}
 	}
 }
@@ -32,11 +32,11 @@ if (t >= 1) {
 
 	for (i = 0; i <= xs; i += 1) {
 		for (j = 0; j <= ys; j += 1) {
-			if (bsin[i, j] <= 0)
-				bspeed[i, j] += 1;
+			if (bsin[i][j] <= 0)
+				bspeed[i][j] += 1;
 
-			bx[i, j] += bspeed[i, j];
-			bsin[i, j] -= 1;
+			bx[i][j] += bspeed[i][j];
+			bsin[i][j] -= 1;
 		}
 	}
 }

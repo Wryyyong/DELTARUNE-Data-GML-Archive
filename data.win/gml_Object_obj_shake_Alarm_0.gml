@@ -1,6 +1,26 @@
+enum e__VW {
+	XView,
+	YView,
+	WView,
+	HView,
+	Angle,
+	HBorder,
+	VBorder,
+	HSpeed,
+	VSpeed,
+	Object,
+	Visible,
+	XPort,
+	YPort,
+	WPort,
+	HPort,
+	Camera,
+	SurfaceID
+}
+
 if (global.flag[12] == 0) {
-	__view_set(0, camera, camerax + (shakex * shakesign));
-	__view_set(1, camera, cameray + (shakey * shakesign));
+	__view_set(e__VW.XView, camera, mycamerax + (shakex * shakesign));
+	__view_set(e__VW.YView, camera, mycameray + (shakey * shakesign));
 }
 
 if (permashake == 0) {

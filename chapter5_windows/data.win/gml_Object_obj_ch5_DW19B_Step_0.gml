@@ -31,10 +31,11 @@ if (con == 1) {
 	prison_marker.reflect_jump_y = prison_marker.sprite_height;
 
 	with (obj_castlereflect_manager) {
-		add_sprite_offset(7807, -22, -18);
+		add_sprite_offset(7808, -22, -18);
 		add_sprite_offset(2591, -24, -18);
-		add_sprite_offset(5745, -22, -18);
-		add_sprite_offset(7884, 6, 0);
+		add_sprite_offset(867, -200, 0);
+		add_sprite_offset(5746, -22, -18);
+		add_sprite_offset(7885, 6, 0);
 		add_reflection(other.aqua_marker);
 		add_reflection(other.seth_marker);
 		add_reflection(other.prison_marker);
@@ -64,7 +65,7 @@ if (con == 1) {
 	c_msgsetloc(0, "\\EO* ..^1. your dad./", "obj_ch5_DW19B_slash_Step_0_gml_104_0");
 	c_facenext("susie", "R");
 	c_msgnextloc("\\ER* Nah^1, I guess..^1. that's not gonna work now^1, huh?/%", "obj_ch5_DW19B_slash_Step_0_gml_106_0");
-	c_sel_spritenext(su, 7407, 0);
+	c_sel_spritenext(su, 7408, 0);
 	c_talk_wait();
 	c_sel_spriteimage(su, 844, 0);
 	c_wait(30);
@@ -95,7 +96,7 @@ if (con == 1) {
 	c_mus2("free");
 	c_mus2("initloop", "flowery.ogg", 0);
 	c_mus2("volume", 0.8, 0);
-	c_sel_sprite(fl, 8043);
+	c_sel_sprite(fl, 8044);
 	c_sndplay(snd_spearappear);
 	c_var_lerp_to_instance(flowery_actor, "x", pos_flowery2.x, 20, 2, "out");
 	c_customfunc(function() {
@@ -107,15 +108,15 @@ if (con == 1) {
 	c_speaker("flowery");
 	c_msgsetloc(0, "\\E2\\Vv* Heh^1, what a predictable creature./", "obj_ch5_DW19B_slash_Step_0_gml_166_0");
 	c_msgnextloc("\\E3\\Vh* You know every Castle has a jail^1, right?/", "obj_ch5_DW19B_slash_Step_0_gml_167_0");
-	c_msgsprite(fl, 6172, 0, 0.25);
+	c_msgsprite(fl, 6173, 0, 0.25);
 	c_msgcmd("autowalk", false);
 	c_msgcmd("autofacing", false);
 	c_msgnextloc("\\E0* And just like all Castles.../", "obj_ch5_DW19B_slash_Step_0_gml_171_0");
 	c_msgcmd("imagespeed", 0);
 	c_msgnextloc("\\E7* You're never getting out./%", "obj_ch5_DW19B_slash_Step_0_gml_173_0");
-	c_msgsprite(fl, 8512, 1, 0);
+	c_msgsprite(fl, 8513, 1, 0);
 	c_talk_wait();
-	c_sel_sprite(fl, 4294);
+	c_sel_sprite(fl, 4295);
 	c_autowalk(true);
 	c_autofacing(false);
 	c_sel_walkdirect(fl, pos_flowery.x + 10, pos_flowery.y, 50);
@@ -226,7 +227,7 @@ if (con == 5 && customcon == 1 && global.choice != -1) {
 
 	if (global.choice == 0) {
 		c_sel_sprite(su, 2265);
-		c_sel_sprite(kr, 5904);
+		c_sel_sprite(kr, 5905);
 		c_snd_play(snd_swallow);
 		c_snd_play(snd_power);
 		c_speaker("no_name");
@@ -253,13 +254,13 @@ if (con == 5 && customcon == 1 && global.choice != -1) {
 	c_msgsetloc(0, "\\E2* Alright^1, that's gotta have helped somehow./%", "obj_ch5_DW19B_slash_Step_0_gml_357_0");
 	c_talk_wait();
 	c_pan_fancy(cam_region2.x, cam_region2.y, 30);
-	c_sel_sprite(fl, 3338);
+	c_sel_sprite(fl, 3339);
 	c_wait(30);
 	c_speaker("flowery");
 	c_msgsetloc(0, "\\E3\\V8* Heh^1. Once again.../", "obj_ch5_DW19B_slash_Step_0_gml_367_0");
 	c_msgnextloc("\\E2\\Vv* You don't think we didn't predict that?/%", "obj_ch5_DW19B_slash_Step_0_gml_368_0");
 	c_msgcmd("autowalk", false);
-	c_spritenext(6172, 0, 0.25);
+	c_spritenext(6173, 0, 0.25);
 	c_talk_wait();
 	c_image_speed(0);
 	c_spriteimage(6414, 0, 0);
@@ -306,7 +307,7 @@ if (con == 5 && customcon == 1 && global.choice != -1) {
 	}
 
 	c_wait(25);
-	c_sel_spriteimage(fl, 3389, 0, 0.25, true);
+	c_sel_spriteimage(fl, 3390, 0, 0.25, true);
 	c_sndplay(snd_spearappear);
 	c_var_lerp_to_instance(flowery_actor, "x", pos_flowery.x + 300, 30);
 	c_customfunc(function() {
@@ -416,7 +417,7 @@ if (con == 5 && customcon == 1 && global.choice != -1) {
 	c_msgnextsubloc("~1* Uuu^1, I know how^1, I know how!/%", (global.lang == "ja") ? "\\m0\t\t\t" : "\\m0\t\t", (global.lang == "ja") ? "&\t\t\t\t" : "&\t\t", "obj_ch5_DW19B_slash_Step_0_gml_513_0");
 	c_talk_wait();
 	c_sel_sprite(su, 582);
-	c_markerwalkdirect(seth_marker, pos_seth2.x, pos_seth2.y, 60, 4189);
+	c_markerwalkdirect(seth_marker, pos_seth2.x, pos_seth2.y, 60, 4190);
 	c_wait(10);
 	c_var_instance(aqua_marker, "jump_end", true);
 	c_var_instance(aqua_marker, "sprite_index", spr_aqua_wave);
@@ -437,12 +438,12 @@ if (con == 5 && customcon == 1 && global.choice != -1) {
 	c_talk_wait();
 	c_var_add_instance(seth_marker, "y", -8);
 	c_var_instance(seth_marker, "sprite_index", spr_seth_walk_up);
-	c_markerwalkdirect(seth_marker, pos_seth2.x + 24, pos_seth2.y - 30, 5, 6274);
+	c_markerwalkdirect(seth_marker, pos_seth2.x + 24, pos_seth2.y - 30, 5, 6275);
 	c_wait(6);
 	c_var_instance(seth_marker, "sprite_index", spr_seth_grabbars);
 	c_speaker("seth");
 	c_msgsetsubloc(0, "~1* Those are our ENEMIES^1,~2get out of there!!/", (global.lang == "ja") ? "\\m1\t\t\t" : "\\m1\t\t", (global.lang == "ja") ? "&\t\t\t\t" : "&\t\t", "obj_ch5_DW19B_slash_Step_0_gml_549_0");
-	c_msgcmd("var", aqua_marker, "sprite_index", 3436);
+	c_msgcmd("var", aqua_marker, "sprite_index", 3437);
 	c_msgcmd("var", seth_marker, "image_index", 0);
 	c_msgcmd("shaketarget", seth_marker);
 	c_facenext("susie", "2");
@@ -450,7 +451,7 @@ if (con == 5 && customcon == 1 && global.choice != -1) {
 	c_msgsprite(su, 1771);
 	c_facenext("aqua", 0);
 	c_msgnextsubloc("~1* Uuu^1, really?/%", (global.lang == "ja") ? "\\m0\t\t\t" : "\\m0\t\t", (global.lang == "ja") ? "&\t\t\t\t" : "&\t\t", "obj_ch5_DW19B_slash_Step_0_gml_557_0");
-	c_msgcmd("var", aqua_marker, "sprite_index", 7199);
+	c_msgcmd("var", aqua_marker, "sprite_index", 7200);
 	c_talk_wait();
 	c_var_instance(aqua_marker, "jumping", 0);
 	c_var_instance(aqua_marker, "sprite_index", spr_enemy_aqua_spin);
@@ -477,20 +478,20 @@ if (con == 5 && customcon == 1 && global.choice != -1) {
 	c_msgcmd("var", seth_marker, "sprite_index", 6337);
 	c_msgcmd("shaketarget", seth_marker);
 	c_msgnextsubloc("~1* You..^1. you can't be friends~2with both THEM and ME!^1!~2Pick ONE!!!/", (global.lang == "ja") ? "\\m1\t\t\t" : "\\m1\t\t", (global.lang == "ja") ? "&\t\t\t\t" : "&\t\t", "obj_ch5_DW19B_slash_Step_0_gml_588_0");
-	c_msgcmd("var", seth_marker, "sprite_index", 6274);
+	c_msgcmd("var", seth_marker, "sprite_index", 6275);
 	c_msgcmd("shaketarget", seth_marker);
 	c_facenext("aqua", 0);
 	c_msgnextsubloc("~1* Uuu..^1. I can only choose one~2friend^1? Seth or Susie?/", (global.lang == "ja") ? "\\m0\t\t\t" : "\\m0\t\t", (global.lang == "ja") ? "&\t\t\t\t" : "&\t\t", "obj_ch5_DW19B_slash_Step_0_gml_592_0");
-	c_msgcmd("var", aqua_marker, "sprite_index", 4056);
+	c_msgcmd("var", aqua_marker, "sprite_index", 4057);
 	c_msgnextsubloc("~1* Uuu..^1. but..^1. hmm..^1. you're~2both purple.../", (global.lang == "ja") ? "\\m0\t\t\t" : "\\m0\t\t", (global.lang == "ja") ? "&\t\t\t\t" : "&\t\t", "obj_ch5_DW19B_slash_Step_0_gml_594_0");
 	c_msgcmd("var", aqua_marker, "jump_end", true);
-	c_msgcmd("var", aqua_marker, "sprite_index", 7441);
+	c_msgcmd("var", aqua_marker, "sprite_index", 7442);
 	c_msgnextsubloc("~1* Uuu^1, wait^1! I decided^1! I~2choose.../%", (global.lang == "ja") ? "\\m0\t\t\t" : "\\m0\t\t", (global.lang == "ja") ? "&\t\t\t\t" : "&\t\t", "obj_ch5_DW19B_slash_Step_0_gml_597_0");
 	c_msgcmd("shaketarget", seth_marker);
-	c_msgcmd("var", aqua_marker, "sprite_index", 3337);
+	c_msgcmd("var", aqua_marker, "sprite_index", 3338);
 	c_msgcmd("var", aqua_marker, "image_speed", 0.25);
 	c_talk_wait();
-	c_markerwalkdirect(seth_marker, pos_seth3.x, pos_seth2.y - 30, 15, 3844, 0.5);
+	c_markerwalkdirect(seth_marker, pos_seth3.x, pos_seth2.y - 30, 15, 3845, 0.5);
 	c_wait(16);
 	c_var_instance(seth_marker, "sprite_index", spr_seth_walk_up);
 	c_var_instance(seth_marker, "image_speed", 0);
@@ -704,10 +705,10 @@ if (con == 5 && customcon == 1 && global.choice != -1) {
 	c_talk_wait();
 	c_flipinstance(seth_marker, "x");
 	c_var_instance(seth_marker, "sprite_index", spr_seth_walk_left);
-	c_markerwalkdirect(seth_marker, kr_actor.x - 120, (pos_seth2.y - 30) + 8, 20, 4543, 0.4);
+	c_markerwalkdirect(seth_marker, kr_actor.x - 120, (pos_seth2.y - 30) + 8, 20, 4544, 0.4);
 	c_wait(21);
 	c_var_instance(seth_marker, "sprite_index", spr_seth_walk_up);
-	c_markerwalkdirect(seth_marker, kr_actor.x - 120, kr_actor.y - 6, 8, 6274, 0.4);
+	c_markerwalkdirect(seth_marker, kr_actor.x - 120, kr_actor.y - 6, 8, 6275, 0.4);
 	c_wait(9);
 	c_var_instance(seth_marker, "sprite_index", spr_seth_battle);
 	c_flipinstance(seth_marker, "x");
@@ -718,10 +719,10 @@ if (con == 5 && customcon == 1 && global.choice != -1) {
 	c_speaker("seth");
 	c_msgsetsubloc(0, "~1* Before you made the Dark~2World...?/", (global.lang == "ja") ? "\\m1\t\t\t" : "\\m1\t\t", (global.lang == "ja") ? "&\t\t\t\t" : "&\t\t", "obj_ch5_DW19B_slash_Step_0_gml_824_0");
 	c_msgnextsubloc("~1* That if..^1. I helped you out^1,~2you'd make it worth my while?/", (global.lang == "ja") ? "\\m1\t\t\t" : "\\m1\t\t", (global.lang == "ja") ? "&\t\t\t\t" : "&\t\t", "obj_ch5_DW19B_slash_Step_0_gml_825_0");
-	c_msgcmd("var", seth_marker, "sprite_index", 8350);
+	c_msgcmd("var", seth_marker, "sprite_index", 8351);
 	c_msgnextsubloc("~1* Well..^1. pay up^1! I want..^1.~2THAT!/%", (global.lang == "ja") ? "\\m1\t\t\t" : "\\m1\t\t", (global.lang == "ja") ? "&\t\t\t\t" : "&\t\t", "obj_ch5_DW19B_slash_Step_0_gml_827_0");
 	c_msgcmd("flipinstance", seth_marker, "x");
-	c_msgcmd("var", seth_marker, "sprite_index", 5690);
+	c_msgcmd("var", seth_marker, "sprite_index", 5691);
 	c_msgcmd("var", seth_marker, "image_index", 0);
 	c_msgfunc(function() {
 		with (seth_marker) {
@@ -760,7 +761,7 @@ if (con == 6 && customcon == 1 && global.choice != -1) {
 	}
 
 	c_wait(20);
-	c_sel_sprite(kr, 7884);
+	c_sel_sprite(kr, 7885);
 	c_imageindex(4);
 	c_autowalk(false);
 	c_snd_play(snd_noise);

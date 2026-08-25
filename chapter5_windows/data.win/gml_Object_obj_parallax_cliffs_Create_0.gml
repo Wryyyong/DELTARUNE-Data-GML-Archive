@@ -73,7 +73,7 @@ if (music_mode || non_music_shade_mode) {
 horizon_offset_platswap = 40;
 horizon_offset_default = 235;
 siner = 0;
-palette = 3586;
+palette = 3587;
 i_pal = shader_get_uniform(shd_palettemapper, "iPalette");
 i_idx = shader_get_uniform(shd_palettemapper, "paletteIdx");
 i_width = shader_get_uniform(shd_palettemapper, "paletteWidth");
@@ -128,33 +128,33 @@ var _focal = -26;
 struct_layer_count = 0;
 var y_scaler = (1680 / room_height) * 0.5;
 depth = 16036000;
-make_struct_bg(5535, 0, 157 + extra_y_offset, y_scaler, infinity, shift);
-make_struct_bg(8304, 1, _focal + extra_y_offset, y_scaler, 8000, shift);
-make_struct_bg(5770, 1, _focal + extra_y_offset, y_scaler, 4000, shift);
+make_struct_bg(5536, 0, 157 + extra_y_offset, y_scaler, infinity, shift);
+make_struct_bg(8305, 1, _focal + extra_y_offset, y_scaler, 8000, shift);
+make_struct_bg(5771, 1, _focal + extra_y_offset, y_scaler, 4000, shift);
 make_struct_bg(6372, 1, _focal + extra_y_offset, y_scaler, 2000, shift);
-make_struct_bg(4163, 1, _focal + extra_y_offset, y_scaler, 1000, shift);
+make_struct_bg(4164, 1, _focal + extra_y_offset, y_scaler, 1000, shift);
 make_struct_bg(3177, 1, _focal + extra_y_offset, y_scaler, 600, shift);
 make_struct_bg(1600, 1, _focal + extra_y_offset, y_scaler, 400, shift);
-make_struct_bg(5492, 1, _focal + extra_y_offset, y_scaler, 250, shift);
+make_struct_bg(5493, 1, _focal + extra_y_offset, y_scaler, 250, shift);
 make_struct_bg(987, 1, _focal + extra_y_offset, y_scaler, 150, shift);
 
 if (has_castle)
-	layers[n++] = scr_parallax_background_distance(7761, 0, 0, 15, 0.8, 16034000, infinity, layer_begin, layer_end, shift);
+	layers[n++] = scr_parallax_background_distance(7762, 0, 0, 15, 0.8, 16034000, infinity, layer_begin, layer_end, shift);
 
 if (has_cave_walls) {
 }
 
 if (has_fountain)
-	fountain = scr_marker_ext(0, 0, 7850, 2, 2, 1, 0, 16777215, 16034001, undefined, undefined, 1, 0);
+	fountain = scr_marker_ext(0, 0, 7851, 2, 2, 1, 0, 16777215, 16034001, undefined, undefined, 1, 0);
 
 if (has_moving_sky) {
-	sky = scr_parallax_background_distance(8226, 0, 0, -50, 0, 16037001, infinity, layer_begin, layer_end, shift);
-	sky3 = scr_parallax_background_distance(5088, 0, 0, -50, 0, 16037001, infinity, layer_begin, layer_end, shift);
-	sky2 = scr_parallax_background_distance(5765, 0, 0, -50, 0, 16037000, infinity, layer_begin, layer_end, shift);
+	sky = scr_parallax_background_distance(8227, 0, 0, -50, 0, 16037001, infinity, layer_begin, layer_end, shift);
+	sky3 = scr_parallax_background_distance(5089, 0, 0, -50, 0, 16037001, infinity, layer_begin, layer_end, shift);
+	sky2 = scr_parallax_background_distance(5766, 0, 0, -50, 0, 16037000, infinity, layer_begin, layer_end, shift);
 }
 
 if (dark_flowers)
-	layers[n++] = scr_parallax_background_distance(7334, 0, 1, -300, 0.9, 15900000, 20, layer_begin, layer_end, shift);
+	layers[n++] = scr_parallax_background_distance(7335, 0, 1, -300, 0.9, 15900000, 20, layer_begin, layer_end, shift);
 
 moving_layers = instance_create_depth(0, 0, sun_depth, obj_parallax_cliffs_moving_layers);
 moving_layers.daddy = id;

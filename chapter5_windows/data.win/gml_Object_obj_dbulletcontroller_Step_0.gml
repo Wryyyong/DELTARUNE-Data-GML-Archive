@@ -89,12 +89,16 @@ if (type == 30.1) {
 			rab.x += 50 + random(30);
 
 		scr_bullet_inherit(rab);
+		rab.grazepoints = 5;
+		rab.timepoints = 1;
 		btimer = 0;
 	}
 
 	if (btimer == special && i_ex(obj_netskie_enemy)) {
 		rab = instance_create(obj_growtangle.x + obj_growtangle.sprite_width + 10, obj_growtangle.y, obj_rabbitbullet);
 		scr_bullet_inherit(rab);
+		rab.grazepoints = 5;
+		rab.timepoints = 1;
 
 		if (obj_netskie_enemy.netskie_count < 7) {
 			rab.sprite_index = spr_rabbitbullet_netskie;
@@ -732,7 +736,7 @@ if (type == 144) {
 			friction = speed / _lifetime;
 
 			for (m = image_angle; m < 360; m += 90)
-				scr_script_delayed(scr_fire_bullet, _lifetime, xtarg + lengthdir_x(16, m), ytarg + lengthdir_y(16, m), 1427, m, 5 - sqrt(other.ratio), 4965, true, true);
+				scr_script_delayed(scr_fire_bullet, _lifetime, xtarg + lengthdir_x(16, m), ytarg + lengthdir_y(16, m), 1427, m, 5 - sqrt(other.ratio), 4966, true, true);
 
 			scr_doom(id, _lifetime);
 		}

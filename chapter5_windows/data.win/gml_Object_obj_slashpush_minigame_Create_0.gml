@@ -19,7 +19,7 @@ finish_minigame = function() {
 
 		with (obj_slashpusher) {
 			sprite_index = spr_plat_slashpusher_circle;
-			petal_sprite = 8462;
+			petal_sprite = 8463;
 			minigame_pos = 0;
 			minigame_tag = 0;
 		}

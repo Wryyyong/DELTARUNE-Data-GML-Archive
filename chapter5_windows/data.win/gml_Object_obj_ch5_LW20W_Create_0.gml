@@ -91,6 +91,7 @@ if (global.tempflag[55] == 0) {
 		y = shadow_y_noelle;
 	}
 
+	_shadow_noelle.depth = _noelle_marker.depth - 1;
 	_trigger = instance_create(250, 80, obj_trigger);
 
 	with (_trigger)

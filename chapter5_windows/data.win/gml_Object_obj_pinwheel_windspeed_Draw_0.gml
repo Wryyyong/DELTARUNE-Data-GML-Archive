@@ -8,7 +8,7 @@ var stem_level_offset = 0;
 var stemsprite = 2814;
 
 if (boosting_up) {
-	stemsprite = 7999;
+	stemsprite = 8000;
 	stem_level_offset = -1;
 }
 

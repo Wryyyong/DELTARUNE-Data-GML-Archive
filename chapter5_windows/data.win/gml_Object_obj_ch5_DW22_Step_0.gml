@@ -35,8 +35,8 @@ if (con == 0) {
 
 if (con == 2 && !d_ex()) {
 	with (obj_castlereflect_manager) {
-		add_sprite_offset(6241, -2, 0);
-		add_sprite_offset(3991, 4, 0);
+		add_sprite_offset(6242, -2, 0);
+		add_sprite_offset(3992, 4, 0);
 		add_sprite_offset(2815, 4, 0);
 		add_sprite_offset(3102, 2, 0);
 		add_sprite_offset(2175, -1, 0);
@@ -44,11 +44,11 @@ if (con == 2 && !d_ex()) {
 		add_sprite_offset(1169, 2, 0);
 		add_sprite_offset(2798, 2, 0);
 		add_sprite_offset(2596, -2, 0);
-		add_sprite_offset(8355, -8, 0);
-		add_sprite_offset(4275, -9, 0);
+		add_sprite_offset(8356, -8, 0);
+		add_sprite_offset(4276, -9, 0);
 		add_sprite_offset(1288, -9, 0);
-		add_sprite_offset(3485, -9, 0);
-		add_sprite_offset(6990, -2, 0);
+		add_sprite_offset(3486, -9, 0);
+		add_sprite_offset(6991, -2, 0);
 	}
 
 	con = 10;

@@ -66,10 +66,10 @@ if (global.plot >= 151) {
 	var spritesArray = layer_get_all_elements("debug_assets");
 
 	for (var i = 0; i < array_length(spritesArray); i++) {
-		if (layer_sprite_get_sprite(spritesArray[i]) == 385)
+		if (layer_sprite_get_sprite(spritesArray[i]) == 386)
 			bibliox = scr_makenpc_fromasset(spritesArray[i]);
 
-		if (layer_sprite_get_sprite(spritesArray[i]) == 5587)
+		if (layer_sprite_get_sprite(spritesArray[i]) == 5588)
 			cup = scr_makenpc_fromasset(spritesArray[i]);
 	}
 }

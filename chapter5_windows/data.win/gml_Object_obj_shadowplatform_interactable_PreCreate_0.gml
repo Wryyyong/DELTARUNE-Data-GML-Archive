@@ -1,3 +1,3 @@
 event_inherited();
-platforms = [7486];
+platforms = [7487];
 bitmask_index = 0;

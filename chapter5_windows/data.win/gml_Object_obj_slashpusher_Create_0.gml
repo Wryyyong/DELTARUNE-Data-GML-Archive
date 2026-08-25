@@ -31,7 +31,7 @@ image_angle = 0;
 if (image_index == 1) {
 	directional = true;
 	sprite_index = spr_plat_slashpusher_circle;
-	petal_sprite = 8462;
+	petal_sprite = 8463;
 } else {
 	image_index = (angle + 12.25 + 360) / 22.5;
 }

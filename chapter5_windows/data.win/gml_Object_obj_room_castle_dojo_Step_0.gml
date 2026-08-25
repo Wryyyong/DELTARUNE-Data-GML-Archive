@@ -21,22 +21,32 @@ if (con == 0 && !d_ex() && global.interact == 0) {
 	c_wait_box(1);
 	c_customfunc(function() {
 		npc_animate_target = _lanino_npc;
+		_elnina_npc.image_speed = 0;
+		_elnina_npc.image_index = 0;
 	});
 	c_wait_box(2);
 	c_customfunc(function() {
 		npc_animate_target = _elnina_npc;
+		_lanino_npc.image_speed = 0;
+		_lanino_npc.image_index = 0;
 	});
 	c_wait_box(3);
 	c_customfunc(function() {
 		npc_animate_target = _lanino_npc;
+		_elnina_npc.image_speed = 0;
+		_elnina_npc.image_index = 0;
 	});
 	c_wait_box(4);
 	c_customfunc(function() {
 		npc_animate_target = _elnina_npc;
+		_lanino_npc.image_speed = 0;
+		_lanino_npc.image_index = 0;
 	});
 	c_wait_box(5);
 	c_customfunc(function() {
 		npc_animate_target = _lanino_npc;
+		_elnina_npc.image_speed = 0;
+		_elnina_npc.image_index = 0;
 	});
 	c_wait_talk();
 	c_waitcustom();
@@ -61,18 +71,26 @@ if (con == 10 && !d_ex() && global.interact == 0) {
 	c_wait_box(1);
 	c_customfunc(function() {
 		npc_animate_target = _elnina_npc;
+		_lanino_npc.image_speed = 0;
+		_lanino_npc.image_index = 0;
 	});
 	c_wait_box(2);
 	c_customfunc(function() {
 		npc_animate_target = _lanino_npc;
+		_elnina_npc.image_speed = 0;
+		_elnina_npc.image_index = 0;
 	});
 	c_wait_box(3);
 	c_customfunc(function() {
 		npc_animate_target = _elnina_npc;
+		_lanino_npc.image_speed = 0;
+		_lanino_npc.image_index = 0;
 	});
 	c_wait_box(4);
 	c_customfunc(function() {
 		npc_animate_target = _lanino_npc;
+		_elnina_npc.image_speed = 0;
+		_elnina_npc.image_index = 0;
 	});
 	c_wait_talk();
 	c_waitcustom();
@@ -170,14 +188,20 @@ if (con == 40 && !d_ex() && global.interact == 0) {
 	c_wait_box(1);
 	c_customfunc(function() {
 		npc_animate_target = _elnina_npc;
+		_lanino_npc.image_speed = 0;
+		_lanino_npc.image_index = 0;
 	});
 	c_wait_box(2);
 	c_customfunc(function() {
 		npc_animate_target = _lanino_npc;
+		_elnina_npc.image_speed = 0;
+		_elnina_npc.image_index = 0;
 	});
 	c_wait_box(3);
 	c_customfunc(function() {
 		npc_animate_target = _elnina_npc;
+		_lanino_npc.image_speed = 0;
+		_lanino_npc.image_index = 0;
 	});
 	c_wait_talk();
 	c_waitcustom();
@@ -202,18 +226,26 @@ if (con == 45 && !d_ex() && global.interact == 0) {
 	c_wait_box(1);
 	c_customfunc(function() {
 		npc_animate_target = _elnina_npc;
+		_lanino_npc.image_speed = 0;
+		_lanino_npc.image_index = 0;
 	});
 	c_wait_box(2);
 	c_customfunc(function() {
 		npc_animate_target = _lanino_npc;
+		_elnina_npc.image_speed = 0;
+		_elnina_npc.image_index = 0;
 	});
 	c_wait_box(3);
 	c_customfunc(function() {
 		npc_animate_target = _elnina_npc;
+		_lanino_npc.image_speed = 0;
+		_lanino_npc.image_index = 0;
 	});
 	c_wait_box(4);
 	c_customfunc(function() {
 		npc_animate_target = _lanino_npc;
+		_elnina_npc.image_speed = 0;
+		_elnina_npc.image_index = 0;
 	});
 	c_wait_talk();
 	c_waitcustom();
@@ -238,6 +270,10 @@ if (con == 100 && !d_ex()) {
 	}
 
 	npc_animate_target = -4;
+	_elnina_npc.image_speed = 0;
+	_elnina_npc.image_index = 0;
+	_lanino_npc.image_speed = 0;
+	_lanino_npc.image_index = 0;
 	global.interact = 0;
 }
 

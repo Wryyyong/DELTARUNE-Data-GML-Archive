@@ -53,7 +53,7 @@ var _count = 32;
 var light = 16777215;
 var dark = 13212566;
 var mycol = merge_color(c_white, c_gray, bowlindex / 15);
-var mysprite = 5450;
+var mysprite = 5451;
 var sinamt = sin(siner / 20) * 6 * clamp(1 - (bowlindex / 7), 0, 1);
 
 if (con == 0)

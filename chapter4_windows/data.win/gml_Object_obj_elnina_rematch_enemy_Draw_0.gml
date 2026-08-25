@@ -19,7 +19,7 @@ laughtimer--;
 
 if (laughtimer == 0) {
 	talking = 0;
-	head = 1067;
+	head = 1068;
 }
 
 if (preset == 0) {

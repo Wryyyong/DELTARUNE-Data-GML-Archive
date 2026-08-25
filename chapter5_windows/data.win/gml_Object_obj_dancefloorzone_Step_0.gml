@@ -18,10 +18,10 @@ wasactive = active;
 with (obj_mainchara)
 	other.active = battlemode;
 
-var rasprite = 5779;
+var rasprite = 5780;
 
 if (scr_flag_get(1311) == 1)
-	rasprite = 3609;
+	rasprite = 3610;
 
 var sprind = [["kris", 2146], ["susie", 1513], ["ralsei", rasprite]];
 

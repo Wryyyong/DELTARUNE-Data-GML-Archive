@@ -55,7 +55,7 @@ _bgm_volume = 0;
 bgm_submerge = false;
 lowpitch = 1;
 highpitch = 1;
-water = scr_marker_fancy(710, -120, 5717);
+water = scr_marker_fancy(710, -120, 5718);
 
 with (water) {
 	depth = 1100000;

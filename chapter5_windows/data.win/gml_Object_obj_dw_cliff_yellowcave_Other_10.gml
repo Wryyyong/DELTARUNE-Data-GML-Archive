@@ -117,6 +117,9 @@ scr_setnpclogic(npc_umbrella, {
 			msgsetloc(0, "* What the xof!^1? You don't have enough dollars!?/", "obj_dw_cliff_yellowcave_slash_Other_10_gml_119_0");
 			msgnextloc("* Oh..^1. you must be a beggar^1, too.../", "obj_dw_cliff_yellowcave_slash_Other_10_gml_120_0");
 			msgnextloc("* \\M5Oh..^1. your tail must be as big and fluffy as mine.../%", "obj_dw_cliff_yellowcave_slash_Other_10_gml_121_0");
+
+			if (queue_tail != -1)
+				scr_delay_var("queue_tail", true, 2);
 		}
 
 		return 0;
@@ -124,6 +127,10 @@ scr_setnpclogic(npc_umbrella, {
 		msgsetloc(0, "* What are you doing^1, you charlatan!^1? Don't you see!?/", "obj_dw_cliff_yellowcave_slash_Other_10_gml_125_0");
 		msgnextloc("* \\M5My big fluffy tail is too big to fit through the door.../", "obj_dw_cliff_yellowcave_slash_Other_10_gml_126_0");
 		msgnextloc("* I need to pay to get it shrunk..^1. oh^1, what a predicament...!/%", "obj_dw_cliff_yellowcave_slash_Other_10_gml_127_0");
+
+		if (queue_tail != -1)
+			scr_delay_var("queue_tail", true, 2);
+
 		return 0;
 	}
 });

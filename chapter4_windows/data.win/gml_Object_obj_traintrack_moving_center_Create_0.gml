@@ -1,5 +1,5 @@
 event_inherited();
-track_sprite = 5740;
+track_sprite = 5741;
 
 switch (image_angle) {
 	case 0:

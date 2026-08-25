@@ -36,10 +36,10 @@ if (ncon && instance_exists(obj_dialoguer)) {
 			draw3 = true;
 	}
 
-	var spr = 1489;
+	var spr = 1490;
 
 	if (global.lang == "ja")
-		spr = 1422;
+		spr = 1423;
 
 	var vpos = [138, 298, 342];
 

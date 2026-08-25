@@ -253,7 +253,7 @@ if (maketenna) {
 
 				if (draw == "pushing") {
 					draw_sprite_ext(spr_dw_ranking_doors, 0, -40, -12, 2, 2, 0, c_white, 1);
-					var pushing = 8038;
+					var pushing = 8039;
 
 					if (global.lang == "ja")
 						pushing = 2811;

@@ -76,7 +76,7 @@ get_hurt = function(arg0) {
 			knocked_back = 1;
 			h_knockback = dirsign * (base_knockback + speedboost);
 
-			if (obj_plat_player.grounded)
+			if (instance_exists(obj_plat_player) && obj_plat_player.grounded)
 				v_knockback = -12 + (speedboost / 2);
 			else
 				v_knockback = 6;

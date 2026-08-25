@@ -459,7 +459,7 @@ if (cutscene == 20) {
 	c_msgsetloc(0, "\\EN* Hey^1, you guys think Noelle would like..^1. these?/", "obj_dw_garden_flowerygardening_slash_Step_0_gml_529_0");
 	c_facenext("ralsei", "2");
 	c_msgnextloc("\\E2* Of course^1! They're really pretty^1! Just^1, um.../", "obj_dw_garden_flowerygardening_slash_Step_0_gml_531_0");
-	c_msgsprite(ra, 6755);
+	c_msgsprite(ra, 6756);
 	c_msgsprite(su, 579);
 	c_msgsprite(kr, 368);
 	c_msgnextloc("\\Ee* Maybe flowers..^1. from the Light World^1, would be better...?/", "obj_dw_garden_flowerygardening_slash_Step_0_gml_536_0");
@@ -474,15 +474,15 @@ if (cutscene == 20) {
 	c_msgsprite(ra, 526);
 	c_msgsprite(su, 844);
 	c_msgnextloc("\\E2* Love..^1. is a wonderful thing./", "obj_dw_garden_flowerygardening_slash_Step_0_gml_549_0");
-	c_msgsprite(ra, 6755);
-	c_msgsprite(su, 7584);
+	c_msgsprite(ra, 6756);
+	c_msgsprite(su, 7585);
 	c_facenext("susie", "5");
 	c_msgnextloc("\\E5* Hey^1, since when were YOU the expert^1, dumbass?/", "obj_dw_garden_flowerygardening_slash_Step_0_gml_554_0");
 	c_msgsprite(ra, 452);
-	c_msgsprite(su, 7604);
+	c_msgsprite(su, 7605);
 	c_msgnextloc("\\E7* Unless you were dating around that empty Castle Town?/", "obj_dw_garden_flowerygardening_slash_Step_0_gml_558_0");
 	c_msgsprite(ra, 528);
-	c_msgsprite(su, 6285, 1);
+	c_msgsprite(su, 6286, 1);
 	var opt1 = stringsetloc("Yeah he was", "obj_dw_garden_flowerygardening_slash_Step_0_gml_561_0");
 	var opt2 = stringsetloc("Nah he wasn't", "obj_dw_garden_flowerygardening_slash_Step_0_gml_562_0");
 	global.choice = -1;

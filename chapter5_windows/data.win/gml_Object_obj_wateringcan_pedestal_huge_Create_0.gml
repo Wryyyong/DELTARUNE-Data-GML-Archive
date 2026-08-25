@@ -52,7 +52,7 @@ with (reflection) {
 
 				var targx = other.x + 130;
 				var targy = other.y;
-				var sprkr = 7278;
+				var sprkr = 7279;
 				var sprsu = 809;
 				var sprra = 2805;
 				var heioff = 80;
@@ -60,11 +60,11 @@ with (reflection) {
 				if (is_pouring) {
 					if (can_xscale == 1) {
 						sprkr = 3082;
-						sprsu = 8339;
-						sprra = 8273;
+						sprsu = 8340;
+						sprra = 8274;
 					} else {
-						sprkr = 7278;
-						sprsu = 5201;
+						sprkr = 7279;
+						sprsu = 5202;
 						sprra = 864;
 					}
 
@@ -77,15 +77,15 @@ with (reflection) {
 
 					if (global.facing == 0) {
 						sprkr = 1252;
-						sprsu = 7324;
-						sprra = 6854;
+						sprsu = 7325;
+						sprra = 6855;
 					} else if (global.facing == 1) {
 						sprkr = 3082;
-						sprsu = 7945;
+						sprsu = 7946;
 						sprra = 1813;
 					} else if (global.facing == 2) {
 						sprkr = 1070;
-						sprsu = 7657;
+						sprsu = 7658;
 						sprra = 1336;
 					}
 

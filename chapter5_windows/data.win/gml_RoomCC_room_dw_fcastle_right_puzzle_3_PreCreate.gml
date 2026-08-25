@@ -1,1 +1,1 @@
-platforms = [7486, 7460];
+platforms = [7487, 7461];

@@ -145,7 +145,7 @@ if (global.interact == 0 && !global.pause_plat && con < 207 && scr_trigcheck_ext
 	aqua_time = (-aqua_vspeed / aqua_grav) * 2;
 	c_customfunc(function(arg0) {
 		arg0.image_speed = (5 / aqua_time) * 2;
-		arg0.set_sprite(3476);
+		arg0.set_sprite(3477);
 		snd_play(snd_wing);
 		arg0.vspeed = aqua_vspeed;
 		arg0.entity_gravity = aqua_grav;
@@ -313,14 +313,14 @@ if (con >= 210.2 && con < 210.5) {
 	c_plat_goal_reached(su_actor);
 	c_plat_goal_reached(ra_actor);
 	c_sndplay(snd_swing);
-	c_plat_animate(su_actor, 8084);
+	c_plat_animate(su_actor, 8085);
 	c_plat_animate(ra_actor, 2415);
-	c_plat_animate(kr_actor, 5475);
+	c_plat_animate(kr_actor, 5476);
 	c_wait(15);
 	c_sndplay(snd_feather_get);
-	c_plat_animate(su_actor, 6035);
-	c_plat_animate(ra_actor, 7396);
-	c_plat_animate(kr_actor, 6176);
+	c_plat_animate(su_actor, 6036);
+	c_plat_animate(ra_actor, 7397);
+	c_plat_animate(kr_actor, 6177);
 	c_wait(45);
 	c_speaker("no_name");
 

@@ -1,4 +1,4 @@
 wall_layers = [];
 front_sprite = [];
-sprite = [4656];
+sprite = [4657];
 back_sprite = [];

@@ -40,3 +40,4 @@ dualhealcount = 0;
 dualhealcon = 0;
 dealhealtimer = 0;
 scr_setchar(1, 1);
+recruitable = false;

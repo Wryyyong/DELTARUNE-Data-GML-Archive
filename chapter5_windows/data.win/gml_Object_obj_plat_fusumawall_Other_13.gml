@@ -26,7 +26,7 @@ if (ds_list_size(li) > 0) {
 }
 
 ds_list_destroy(li);
-scr_delay_var("mask_index", 5033, 2);
+scr_delay_var("mask_index", 5034, 2);
 var cx = bbox_left + (0.5 * (bbox_right - bbox_left));
 var cy = bbox_top + (0.5 * (bbox_bottom - bbox_top));
 

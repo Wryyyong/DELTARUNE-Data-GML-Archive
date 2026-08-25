@@ -22,32 +22,32 @@ if (extflag == "treasure") {
 
 	switch (sprite_index) {
 		case spr_dw_church_2x2shelf_blue:
-			myicon = 4914;
+			myicon = 4915;
 			mycol = 5711637;
 			break;
 
 		case spr_dw_church_2x2shelf_red:
-			myicon = 5273;
+			myicon = 5274;
 			mycol = 1905236;
 			break;
 
 		case spr_dw_church_2x2shelf_green:
-			myicon = 4602;
+			myicon = 4603;
 			mycol = 16896;
 			break;
 
 		case spr_dw_church_2x2shelf_pink:
-			myicon = 3195;
+			myicon = 3196;
 			mycol = 9717932;
 			break;
 
 		case spr_dw_church_2x2shelf_purple:
-			myicon = 1379;
+			myicon = 1380;
 			mycol = 5114958;
 			break;
 
 		case spr_dw_church_2x2shelf_orange:
-			myicon = 1379;
+			myicon = 1380;
 			mycol = 77861;
 			alt = 1;
 			break;
@@ -84,7 +84,7 @@ if (extflag == "treasure") {
 		var sprangle = 0;
 		var scale = 2;
 		var circlespr = myicon;
-		var arrowspr = 4478;
+		var arrowspr = 4479;
 		var _space = 24;
 		var sinstrength = 0;
 		var sintimevar = 15;

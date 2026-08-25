@@ -1,5 +1,5 @@
 floor_layers = ["TILES_Grass2"];
 wall_layers = ["TILES_Bricks2"];
-front_sprite = [3886];
+front_sprite = [3887];
 sprite = [];
 back_sprite = [];

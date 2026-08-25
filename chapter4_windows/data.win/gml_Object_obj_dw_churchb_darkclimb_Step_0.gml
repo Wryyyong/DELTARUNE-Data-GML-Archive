@@ -533,7 +533,7 @@ if (suendcon == 1) {
 		snd_play_delay(snd_noise, jumptime);
 		var pos = scr_heromarker("susie", "top");
 		scr_jump_to_point(pos[0], pos[1], 12, jumptime, true);
-		scr_delay_var("sprite_index", 422, jumptime + 1);
+		scr_delay_var("sprite_index", 423, jumptime + 1);
 		scr_delay_var("image_index", 0, jumptime + 1);
 		scr_delay_var("image_speed", 0, jumptime + 1);
 	}
@@ -615,7 +615,7 @@ if (con == 33) {
 
 		with (su_actor) {
 			scr_delay_var("friction", 0.5, krdist - 10);
-			scr_delay_var("sprite_index", 71, krdist - 5);
+			scr_delay_var("sprite_index", 72, krdist - 5);
 			scr_delay_var("image_speed", 0, krdist - 5);
 			scr_delay_var("image_index", 0, krdist - 5);
 			scr_delay_var("image_index", 1, krdist - 3);

@@ -167,6 +167,20 @@ function scr_textsound() {
 				} else {
 					snd_play(textsound);
 				}
+			} else if (textsound == snd_txtjack_high_cute || textsound == snd_txtjack_low2) {
+				if (textsound == snd_txtjack_high_cute) {
+					audio_stop_sound(snd_txtjack_high_cute);
+					qv = snd_play(snd_txtjack_high_cute);
+					qp = 0.75 + random(0.5);
+					snd_pitch(qv, qp);
+					sound_timer = 3;
+				} else if (textsound == snd_txtjack_low2) {
+					audio_stop_sound(snd_txtjack_low2);
+					qv = snd_play(snd_txtjack_low2);
+					qp = 0.75 + random(0.5);
+					snd_pitch(qv, qp);
+					sound_timer = 3;
+				}
 			} else {
 				snd_play(textsound);
 			}

@@ -4,11 +4,11 @@ if (!init) {
 	init = 1;
 
 	with (obj_castlereflect_manager) {
-		add_sprite_offset(5515, 8, 0);
-		add_sprite_offset(8232, 8, 0);
-		add_sprite_offset(7620, 2, 0);
+		add_sprite_offset(5516, 8, 0);
+		add_sprite_offset(8233, 8, 0);
+		add_sprite_offset(7621, 2, 0);
 		add_sprite_offset(3161, 11, 0);
-		add_sprite_offset(5722, 0, -10, 6);
+		add_sprite_offset(5723, 0, -10, 6);
 	}
 
 	if (instance_exists(npc_shinobeetle)) {
@@ -262,7 +262,7 @@ if (con == 1) {
 	c_var_instance(orange_marker, "sprite_index", spr_orange_cry_yell_right);
 	c_var_instance(green_marker, "sprite_index", spr_enemy_green_walk);
 	c_sel_sprite(su, 1026);
-	c_sel_sprite(ra, 7196);
+	c_sel_sprite(ra, 7197);
 	c_speaker("orange");
 	c_msgsetsubloc(0, "~1* THEY WERE PICKING ON ME!!!/%", (global.lang == "ja") ? "\\m2\t\t\t" : "\\m2\t\t", (global.lang == "ja") ? "&\t\t\t\t" : "&\t\t", "obj_ch5_DWCR03_slash_Step_0_gml_301_0");
 	c_talk_wait();
@@ -273,7 +273,7 @@ if (con == 1) {
 	c_sel_walkdirect(ra, ra_pos2.x, ra_pos2.y, 20);
 	c_pan(cam_2.x, cam_2.y, 20);
 	c_wait(20);
-	c_sel_sprite(su, 6821);
+	c_sel_sprite(su, 6822);
 	c_sel_sprite(ra, 517);
 	c_snd_play(snd_xylophone_blink);
 	c_mus2("pitch", 1.04, 10);
@@ -334,12 +334,12 @@ if (con == 1) {
 	c_autofacing(false);
 	c_sel_walk(ra, "l", 2, 14);
 	c_sel_walk(su, "l", 2, 5);
-	c_sel_sprite(su, 6821);
+	c_sel_sprite(su, 6822);
 	c_autofacing(false);
 	c_wait(14);
 	c_sel(ra);
 	c_autowalk(false);
-	c_sel_spriteimage(ra, 7660, 0, 0.4);
+	c_sel_spriteimage(ra, 7661, 0, 0.4);
 	c_snd_play(snd_xylophone_blink);
 	c_mus2("pitch", 1.2, 10);
 	c_var_instance(green_marker, "sprite_index", spr_green_upset_stages);
@@ -444,7 +444,7 @@ if (con == 1) {
 	c_var_add_instance(green_marker, "x", 8);
 	c_var_add_instance(green_marker, "y", 4);
 	var _walkbackdist = 16;
-	c_sel_sprite(su, 8313);
+	c_sel_sprite(su, 8314);
 	c_autowalk(true);
 	c_autofacing(false);
 	c_walk("r", 1, _walkbackdist);
@@ -462,9 +462,9 @@ if (con == 1) {
 	c_msgsetloc(0, "\\EV* .../", "obj_ch5_DWCR03_slash_Step_0_gml_531_0");
 	c_facenext("ralsei", "O");
 	c_msgnextloc("\\EO* (We..^1. disappointed Green by fighting...)/", "obj_ch5_DWCR03_slash_Step_0_gml_533_0");
-	c_msgcmd("var", orange_marker, "sprite_index", 6054);
+	c_msgcmd("var", orange_marker, "sprite_index", 6055);
 	c_sel(su);
-	c_spritenext(5693);
+	c_spritenext(5694);
 	c_sel(ra);
 	c_spritenext(581);
 	c_facenext("orange", 0);
@@ -658,7 +658,7 @@ if (con == 4) {
 	});
 	c_var_instance(green_marker, "sprite_index", spr_enemy_green_witharmandpan);
 	c_snd_play_x(snd_wing, 0.7, 1.2);
-	egg_marker = scr_marker_centered(gr_pos1.x - 48, gr_pos1.y + 34, 7088, 2, 2, undefined, undefined, undefined, 96000);
+	egg_marker = scr_marker_centered(gr_pos1.x - 48, gr_pos1.y + 34, 7089, 2, 2, undefined, undefined, undefined, 96000);
 	egg_marker.flipfinish = -1;
 	egg_marker.targety = or_pos2.y;
 
@@ -709,7 +709,7 @@ if (con == 4) {
 		var _h = instance_create(orange_marker.x, orange_marker.y, obj_healanim);
 		_h.target = orange_marker;
 	});
-	orange_marker2 = scr_marker_centered(or_pos2.x, or_pos2.y, 8247, 2, 2, 0);
+	orange_marker2 = scr_marker_centered(or_pos2.x, or_pos2.y, 8248, 2, 2, 0);
 	orange_marker2.visible = false;
 	orange_marker2.reflect_jump_y = 0;
 	orange_marker2.jumping = 1;
@@ -875,7 +875,7 @@ if (con == 4.1) {
 			step_func = method(id, _jumpOnce);
 		}
 	});
-	orange_marker2 = scr_marker_centered(or_pos2.x, or_pos2.y + 160, 8247, 2, 2, 0);
+	orange_marker2 = scr_marker_centered(or_pos2.x, or_pos2.y + 160, 8248, 2, 2, 0);
 	orange_marker2.visible = false;
 	orange_marker2.reflect_jump_y = 99999;
 	orange_marker2.jumping = 1;

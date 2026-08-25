@@ -1,2 +1,2 @@
-prebake_sprite = 3876;
+prebake_sprite = 3877;
 extflag = "";

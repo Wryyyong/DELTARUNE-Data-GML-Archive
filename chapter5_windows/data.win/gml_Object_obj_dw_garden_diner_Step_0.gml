@@ -324,7 +324,7 @@ if (cutscene == 3) {
 			image_speed = 0.2;
 			scr_delay_var("image_speed", 0, dist + 1);
 			scr_delay_var("image_index", 0, dist + 1);
-			scr_delay_var("sprite_index", 7454, dist + 1);
+			scr_delay_var("sprite_index", 7455, dist + 1);
 		}
 	});
 	c_customfunc(function() {

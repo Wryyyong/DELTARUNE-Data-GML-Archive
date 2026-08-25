@@ -11,7 +11,7 @@ if (!init) {
 		physics = 0;
 		loop = true;
 		ground_decel = 1;
-		force_animation(3476);
+		force_animation(3477);
 		timer = 0;
 		custom_behaviour(function() {
 			if (!global.pause_plat) {
@@ -29,13 +29,13 @@ if (!init) {
 					if (timer >= 85) {
 						if (timer == 85) {
 							snd_play(snd_pirouette);
-							force_animation(4551);
+							force_animation(4552);
 						}
 
 						if (timer < 105) {
 							image_xscale = 2 * -cos(degtorad((720 * (timer - 85)) / 20));
 						} else if (timer == 105) {
-							force_animation(3476);
+							force_animation(3477);
 							image_xscale = 2;
 						}
 
@@ -188,12 +188,12 @@ if (shicon == 1) {
 				var after_sprite = sprite_index;
 
 				if (name == "ralsei") {
-					after_sprite = 4371;
+					after_sprite = 4372;
 					parent = obj_mainchara;
 					var target = 24;
 					global.cinstance[1] = id;
 				} else {
-					after_sprite = 8042;
+					after_sprite = 8043;
 					parent = obj_mainchara;
 					global.cinstance[0] = id;
 				}
@@ -254,7 +254,9 @@ if (shicon == 2) {
 			cutscene = 0;
 			dashing = 0;
 			entity_gravity = 1.25;
-			gravity = 1.25;
+
+			if (!global.pause_plat)
+				gravity = 1.25;
 		}
 
 		camlerp = 10;
@@ -286,7 +288,9 @@ if (shicon == 2) {
 
 			with (obj_plat_player) {
 				entity_gravity = 1.25;
-				gravity = 1.25;
+
+				if (!global.pause_plat)
+					gravity = 1.25;
 			}
 		}
 	}

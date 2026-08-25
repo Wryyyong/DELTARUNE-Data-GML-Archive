@@ -32,9 +32,9 @@ tres = -4;
 var spritesArray = layer_get_all_elements("DEBUG_ASSETS");
 
 for (var i = 0; i < array_length(spritesArray); i++) {
-	if (layer_sprite_get_sprite(spritesArray[i]) == 2044)
+	if (layer_sprite_get_sprite(spritesArray[i]) == 2045)
 		npc = scr_makenpc_fromasset(spritesArray[i]);
 
-	if (layer_sprite_get_sprite(spritesArray[i]) == 783)
+	if (layer_sprite_get_sprite(spritesArray[i]) == 784)
 		tres = scr_makenpc_fromasset(spritesArray[i]);
 }

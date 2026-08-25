@@ -20,7 +20,7 @@ with (teacup_collider) {
 
 refresh_cups = function() {
 	if (scr_flag_get(1390) >= 1) {
-		var teacup_sprite = (scr_flag_get(1390) == 2) ? 7238 : 7534;
+		var teacup_sprite = (scr_flag_get(1390) == 2) ? 7239 : 7535;
 
 		if (_cup_marker == -4) {
 			_cup_marker = scr_marker(1774, 84, teacup_sprite);

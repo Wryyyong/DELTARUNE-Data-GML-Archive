@@ -443,6 +443,13 @@ if (con == 75 && !d_ex() && global.interact == 0) {
 if (con == 100 && !d_ex() && !i_ex(obj_cutscene_master)) {
 	con = -1;
 	global.interact = 0;
+	npc_animate = false;
+	npc_animate_target = -4;
+
+	with (_rudinn_marker) {
+		image_speed = 0;
+		image_index = 0;
+	}
 }
 
 if (npc_animate) {

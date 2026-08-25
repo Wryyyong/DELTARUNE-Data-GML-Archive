@@ -99,7 +99,7 @@ if (movecon == 0) {
 
 			if (yel.finaltimer == 120) {
 				animstate = 7;
-				force_animation(5599);
+				force_animation(5600);
 				sprite_image_index = 0;
 				image_speed = 0;
 			}
@@ -115,7 +115,7 @@ if (movecon == 0) {
 				sprite_image_index = 1;
 
 			if (yel.finaltimer == 227) {
-				force_animation(7739);
+				force_animation(7740);
 				image_speed = 0.25;
 				animstate = 7;
 			}

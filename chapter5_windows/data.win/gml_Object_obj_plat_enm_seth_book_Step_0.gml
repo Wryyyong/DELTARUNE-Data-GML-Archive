@@ -9,9 +9,9 @@ if (is_stunned) {
 
 	with (obj_dw_fcastle_orange_gauntlet) {
 		with (npc_seth) {
-			if (sprite_draw != 6736) {
+			if (sprite_draw != 6737) {
 				x += 20;
-				force_animation(6736);
+				force_animation(6737);
 			}
 		}
 	}
@@ -55,7 +55,7 @@ if (spawntimer >= lerp(60, 45, difficulty_scaling)) {
 					if (animstate < 2) {
 						aqua_anchor_x += 3;
 						aqua_anchor_y += 3;
-						force_animation(7721);
+						force_animation(7722);
 					}
 				}, 28);
 			}

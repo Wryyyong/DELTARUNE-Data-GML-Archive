@@ -14,7 +14,7 @@ if (instance_exists(other.owner) && instance_exists(obj_plat_player)) {
 	}
 }
 
-with (scr_plat_vfx(5554)) {
+with (scr_plat_vfx(5555)) {
 	die_animend = 1;
 	depth -= 1;
 }

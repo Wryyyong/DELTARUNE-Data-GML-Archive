@@ -25,7 +25,7 @@ if (index == 0) {
 
 shadowcast = -4;
 interactzone = -4;
-leafsprites = [8412, 5260, 3455];
+leafsprites = [8413, 5261, 3456];
 x_history = [];
 y_history = [];
 

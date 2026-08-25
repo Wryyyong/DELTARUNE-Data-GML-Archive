@@ -486,7 +486,6 @@ if (con == 7 && customcon == 1) {
 		c_snd_play(snd_weaponpull);
 	}
 
-	c_var_instance(id, "wind_con", 1);
 	c_sel(kr);
 	c_sprite(spr_kris_idleu_windr);
 	c_autowalk(false);
@@ -542,14 +541,17 @@ if (con == 15 && customcon == 1 && !d_ex()) {
 	c_pannable(1);
 	c_pan(1320, 0, move_speed);
 	c_var_instance(battle_transition, "con", 2);
-	c_wait(move_speed + 1);
+	c_wait(10);
+	c_var_instance(id, "wind_con", 1);
+	c_wait((move_speed + 1) - 10);
 	c_wait(30);
+	c_var_instance(id, "wind_con", 2);
 
 	if (!_shortened_mode)
 		c_wait(30);
 
 	c_sel(fl);
-	c_spriteimage(3557, 0);
+	c_spriteimage(3558, 0);
 	c_animate(0, 7, 0.5);
 	c_lerp_var_instance(fl_actor, "x", fl_actor.x, 1757, 16, 3, "inout");
 	c_customfunc(function() {
@@ -569,6 +571,7 @@ if (con == 15 && customcon == 1 && !d_ex()) {
 
 if (con == 20 && customcon == 1 && !d_ex()) {
 	con = -1;
+	c_var_instance(id, "wind_con", 3);
 	snd_free_all();
 	scr_tempsave();
 	global.tempflag[98] = 1;
@@ -623,7 +626,7 @@ if (petal_burst) {
 	var _burst = instance_create(fl_actor.x + 47, fl_actor.y + 31, obj_petal_burst);
 	_burst.depth = fl_actor.depth;
 	_burst.direction = 10;
-	_burst.sprites = [4523, 3786, 5856];
+	_burst.sprites = [4524, 3787, 5857];
 	_burst.count = 20;
 	_burst.strength = 0.5;
 }
@@ -631,4 +634,22 @@ if (petal_burst) {
 with (obj_doom) {
 	if (i_ex(obj_battlecontroller))
 		sprite_index = spr_nothing;
+}
+
+if (wind_con >= 1) {
+	if (wind_con == 1) {
+		wind_con = 1.1;
+		wind_sound = snd_play(snd_strongwind_loop, 0.1, 1);
+	} else if (wind_con == 1.1) {
+		wind_con = 1.2;
+		snd_volume(wind_sound, 0.5, 20);
+		snd_pitch_time(wind_sound, 2, _shortened_mode ? 40 : 110);
+	} else if (wind_con == 2) {
+		wind_con = 2.1;
+		var _winddown = _shortened_mode ? 20 : 50;
+		snd_volume(wind_sound, 0, _winddown);
+	} else if (wind_con == 3) {
+		wind_con = 0;
+		snd_stop(wind_sound);
+	}
 }

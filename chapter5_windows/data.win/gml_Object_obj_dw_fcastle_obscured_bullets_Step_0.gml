@@ -529,13 +529,13 @@ if (cutscenecon == 0 && scr_trigcheck_ext("cutscene", 910) && obj_plat_player.gr
 		with (npc_aqua) {
 			if (con == 1) {
 				con = 2;
-				force_animation(7721);
+				force_animation(7722);
 
 				if (timer >= 225 && timer < 305) {
 					with (manager) {
 						with (su_actor) {
 							x -= 6;
-							force_animation(7220, 8);
+							force_animation(7221, 8);
 							scr_script_delayed(turn, 8, true);
 						}
 
@@ -629,7 +629,7 @@ if (cutscenecon == 0 && scr_trigcheck_ext("cutscene", 910) && obj_plat_player.gr
 			scr_lerpcol("true_image_blend", 16777215, 8421504, 30);
 			con = 3;
 			physics = 0;
-			force_animation(7721);
+			force_animation(7722);
 			depth = obj_plat_player.depth + 10001;
 		}
 	});

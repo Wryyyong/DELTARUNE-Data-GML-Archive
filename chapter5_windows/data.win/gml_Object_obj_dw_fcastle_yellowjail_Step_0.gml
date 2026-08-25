@@ -6,7 +6,7 @@ if (!init) {
 			add_reflection(other.npc_kaw.marker);
 			add_reflection(other.npc_shi_l.marker);
 			add_sprite_offset(292, -6, 0);
-			add_sprite_offset(8344, 14, 0);
+			add_sprite_offset(8345, 14, 0);
 		}
 	}
 

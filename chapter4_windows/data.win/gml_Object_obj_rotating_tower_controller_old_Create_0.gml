@@ -50,13 +50,13 @@ if (room == room_dw_3d_tower_test) {
 if (room == room_dw_titan_tower_test)
 	wide_tower = true;
 
-var _towersprite = 5715;
+var _towersprite = 5716;
 
 if (tower_type == 2)
-	_towersprite = 4169;
+	_towersprite = 4170;
 
 if (wide_tower == true)
-	_towersprite = 861;
+	_towersprite = 862;
 
 for (i = 0; i < towerpiececount; i++) {
 	tower_piece_sprite[i] = _towersprite;

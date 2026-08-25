@@ -186,6 +186,7 @@ if (explode == 3) {
 }
 
 if (explode == 5) {
+	global.flag[7] = 0;
 	global.interact = 0;
 	explode = 6;
 	scr_flag_set_ext(_ROOM_FLAG, _BIT_SIGN_EXPLODED, 1);

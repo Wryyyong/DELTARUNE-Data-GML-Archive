@@ -10,8 +10,7 @@ if (con == 0 && global.interact == 0) {
 
 if (con == 2) {
 	con = 3;
-	var ralsei_sleep_sprite = (scr_flag_get(307) == 1) ? 3411 : 6053;
-	var ralsei_wake_sprite = (scr_flag_get(307) == 1) ? 7640 : 1141;
+	var ralsei_sleep_sprite = (scr_flag_get(307) == 1) ? 3412 : 6054;
 	cutscene_master = scr_cutscene_make();
 	scr_maincharacters_actors();
 	c_sel(kr);
@@ -47,12 +46,13 @@ if (_button_prompt && customcon == 1) {
 if (con == 10 && !d_ex() && customcon == 1) {
 	con = 100;
 	customcon = 0;
+	var ralsei_wake_sprite = (scr_flag_get(307) == 1) ? 7641 : 1141;
 	c_waitcustom_end();
 	c_customfunc(function() {
 		susie_snore_stop();
 	});
 	c_sel(ra);
-	c_sprite(spr_flowerbed_ralsei_wake);
+	c_sprite(ralsei_wake_sprite);
 	c_sel(su);
 	c_sprite(spr_flowerbed_susie_wake);
 	c_halt();

@@ -74,6 +74,28 @@ create_npcs = function() {
 		image_xscale = 2;
 		image_yscale = 2.6;
 	}
+
+	if (scr_flag_get(1222) > 0) {
+		var tenna_statue = scr_dark_marker(525, 89, spr_ch3_gachapon_prize_goldstatue_64);
+
+		with (tenna_statue)
+			scr_depth();
+
+		var tenna_readable = instance_create(tenna_statue.x, tenna_statue.y + 40, obj_readable_room1);
+
+		with (tenna_readable) {
+			extflag = "mike_tenna";
+			image_xscale = 3;
+			image_yscale = 4;
+		}
+
+		var tenna_collider = instance_create(tenna_statue.x, tenna_statue.y + 51, obj_solidblockDark);
+
+		with (tenna_collider) {
+			image_xscale = 1.5;
+			image_yscale = 2;
+		}
+	}
 };
 
 if (scr_flag_get(1771) == 1) {
@@ -100,6 +122,14 @@ show_convo = function(arg0, arg1) {
 
 		case "mike_l":
 			con = 30;
+			break;
+
+		case "mike_tenna":
+			con = 40;
+
+			if (arg1 >= 1)
+				con = 45;
+
 			break;
 	}
 };

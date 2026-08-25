@@ -413,8 +413,8 @@ if (con == 0) {
 			fake_height = 0;
 			hspeed = 0;
 			vspeed = 0;
-			scr_vfxsprite(4016, x + (sprite_width / 2) + 60, bbox_bottom - 5, depth + 1, 0.3, undefined, undefined);
-			scr_vfxsprite(4016, (x + (sprite_width / 2)) - 30, bbox_bottom - 5, depth + 1, 0.3, undefined, undefined);
+			scr_vfxsprite(4017, x + (sprite_width / 2) + 60, bbox_bottom - 5, depth + 1, 0.3, undefined, undefined);
+			scr_vfxsprite(4017, (x + (sprite_width / 2)) - 30, bbox_bottom - 5, depth + 1, 0.3, undefined, undefined);
 		}
 	}
 }

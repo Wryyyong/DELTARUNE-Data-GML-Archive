@@ -145,7 +145,7 @@ if (init == 0) {
 
 		with (obj_castlereflect_manager) {
 			add_reflection(other.npc_rudinn.marker);
-			add_sprite_offset(6096, -2, 0);
+			add_sprite_offset(6097, -2, 0);
 		}
 	}
 
@@ -274,12 +274,12 @@ if (init == 0) {
 	with (obj_castlereflect_manager) {
 		add_reflection(539);
 		add_sprite_offset(1470, 14, 0);
-		add_sprite_offset(5579, 14, 0);
+		add_sprite_offset(5580, 14, 0);
 		add_sprite_offset(21, 29, 0);
-		add_sprite_offset(3420, 16, -12);
-		add_sprite_offset(4417, 10, 0);
-		add_sprite_offset(4248, 20, 0);
-		substitute_sprite(3420, 1052);
+		add_sprite_offset(3421, 16, -12);
+		add_sprite_offset(4418, 10, 0);
+		add_sprite_offset(4249, 20, 0);
+		substitute_sprite(3421, 1052);
 	}
 }
 
@@ -748,7 +748,7 @@ if (yellow_con == 1) {
 		snd_play(snd_wing);
 
 		with (npc_shadowguy) {
-			scr_delay_var("sprite_index", 8075, restoretime - closetime);
+			scr_delay_var("sprite_index", 8076, restoretime - closetime);
 			scr_delay_var("image_index", 0, restoretime - closetime);
 		}
 	}

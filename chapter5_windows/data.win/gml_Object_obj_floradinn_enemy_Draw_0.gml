@@ -1,33 +1,33 @@
-var _idlesprite = 4139;
-var _hurtsprite = 5202;
-var _sparesprite = 3736;
-var _disappointed = 4078;
-var _flipped = 5130;
-var _weaponraise = 6810;
+var _idlesprite = 4140;
+var _hurtsprite = 5203;
+var _sparesprite = 3737;
+var _disappointed = 4079;
+var _flipped = 5131;
+var _weaponraise = 6811;
 
 if (global.mercymod[myself] >= global.mercymax[myself]) {
-	_idlesprite = 3736;
-	_sparesprite = 3736;
+	_idlesprite = 3737;
+	_sparesprite = 3737;
 	_hurtsprite = 460;
-	_disappointed = 7794;
-	_flipped = 3413;
-	_weaponraise = 8010;
+	_disappointed = 7795;
+	_flipped = 3414;
+	_weaponraise = 8011;
 }
 
 if (flattened) {
-	_idlesprite = 7805;
-	_hurtsprite = 6784;
-	_disappointed = 8287;
+	_idlesprite = 7806;
+	_hurtsprite = 6785;
+	_disappointed = 8288;
 	_flipped = 1348;
-	_weaponraise = 7288;
+	_weaponraise = 7289;
 
 	if (global.mercymod[myself] >= global.mercymax[myself]) {
-		_idlesprite = 3380;
-		_sparesprite = 3380;
+		_idlesprite = 3381;
+		_sparesprite = 3381;
 		_hurtsprite = 6440;
-		_disappointed = 3905;
-		_flipped = 7993;
-		_weaponraise = 7372;
+		_disappointed = 3906;
+		_flipped = 7994;
+		_weaponraise = 7373;
 	}
 }
 

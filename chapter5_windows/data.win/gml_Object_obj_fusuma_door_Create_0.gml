@@ -21,7 +21,7 @@ if (!instance_exists(obj_culling_manager))
 
 con = 0;
 far_background = false;
-__framesprite = 5932;
+__framesprite = 5933;
 __left_door_sprite = 2190;
 __left_mask_sprite = 1112;
 __right_door_sprite = 2988;

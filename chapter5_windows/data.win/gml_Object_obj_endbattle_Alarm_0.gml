@@ -11,6 +11,9 @@ with (obj_mainchara) {
 		obj_plat_camera.target = 910;
 
 		with (obj_plat_player) {
+			act_enabled = false;
+			scr_delay_var("act_enabled", true, 2);
+
 			with (instance_place(x, y + 60, obj_plat_twirlflower))
 				other.checkpoint_y = ystart - 64;
 		}

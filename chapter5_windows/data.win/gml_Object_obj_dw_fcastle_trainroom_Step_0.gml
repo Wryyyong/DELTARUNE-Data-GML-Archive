@@ -103,7 +103,7 @@ if (conversation_timer >= 45 && !d_plat_exists(4)) {
 
 		with (obj_plat_follower) {
 			if (name == "susie")
-				force_animation(6035);
+				force_animation(6036);
 		}
 
 		var delay = 60;
@@ -129,7 +129,7 @@ if (conversation_timer >= 45 && !d_plat_exists(4)) {
 			if (name == "susie") {
 				force_animation(602);
 			} else {
-				force_animation(5960);
+				force_animation(5961);
 				sprite_offset_y -= 4;
 			}
 		}
@@ -157,7 +157,7 @@ if (conversation_timer >= 45 && !d_plat_exists(4)) {
 			if (name == "susie") {
 				force_animation(633);
 			} else {
-				force_animation(5960);
+				force_animation(5961);
 				sprite_offset_y -= 4;
 			}
 		}
@@ -185,7 +185,7 @@ if (conversation_timer >= 45 && !d_plat_exists(4)) {
 			if (name == "susie") {
 				force_animation(603);
 			} else {
-				force_animation(7396);
+				force_animation(7397);
 				sprite_offset_y -= 4;
 			}
 		}
@@ -223,9 +223,9 @@ if (conversation_timer >= 45 && !d_plat_exists(4)) {
 
 		with (obj_plat_follower) {
 			if (name == "susie") {
-				force_animation(6997);
+				force_animation(6998);
 			} else {
-				force_animation(7396);
+				force_animation(7397);
 				sprite_offset_y -= 4;
 			}
 		}

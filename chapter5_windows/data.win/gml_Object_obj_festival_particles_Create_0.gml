@@ -2,7 +2,7 @@ depth = 4000;
 ps = part_system_create();
 part_system_automatic_draw(ps, false);
 ptconfetti = part_type_create();
-part_type_sprite(ptconfetti, 3548, true, false, true);
+part_type_sprite(ptconfetti, 3549, true, false, true);
 part_type_speed(ptconfetti, 1, 2, 0, 0);
 part_type_direction(ptconfetti, -45, -90, 0, 0.1);
 part_type_life(ptconfetti, 50, 350);

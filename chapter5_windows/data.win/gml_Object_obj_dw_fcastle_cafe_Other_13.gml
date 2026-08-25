@@ -1438,7 +1438,7 @@ if (cutscene == 90) {
 	c_wait_talk();
 	var grwait = scr_returnwait_instance(start_pos_green, target_pos_green, 16);
 	c_customfunc(function(arg0) {
-		var ranch_sprite = (global.lang == "ja") ? 2147 : 7195;
+		var ranch_sprite = (global.lang == "ja") ? 2147 : 7196;
 		_ranch_marker = scr_dark_marker(gr_actor.x + 40, gr_actor.y + 24, ranch_sprite);
 		var target = gr_actor;
 
@@ -1500,7 +1500,7 @@ if (cutscene == 90) {
 	c_sprite(spr_enemy_green_witharmandpan);
 	c_imageindex(0);
 	c_customfunc(function() {
-		var ranch_sprite = (global.lang == "ja") ? 7195 : 2912;
+		var ranch_sprite = (global.lang == "ja") ? 7196 : 2912;
 		_dressing_marker = scr_dark_marker(gr_actor.x + 40, gr_actor.y + 24, ranch_sprite);
 	});
 	c_wait(30);
@@ -2060,20 +2060,20 @@ if (cutscene == 120) {
 	c_msgsetsubloc(0, "~1* Orange^1, I sketched an ideal~2body type for you as~2a human!/", (global.lang == "ja") ? "\\m1\t\t\t" : "\\m1\t\t", (global.lang == "ja") ? "&\t\t\t\t" : "&\t\t", "obj_dw_fcastle_cafe_slash_Other_13_gml_2484_0");
 	c_facenext("orange", 0);
 	c_msgnextsubloc("~1* R-really...^1? I'll look./", (global.lang == "ja") ? "\\m2\t\t\t" : "\\m2\t\t", "obj_dw_fcastle_cafe_slash_Other_13_gml_2486_0");
-	c_msgsprite(ar, 7620);
+	c_msgsprite(ar, 7621);
 	c_msgnextsubloc("~1* W-wow^1, the eyes are so big!/", (global.lang == "ja") ? "\\m2\t\t\t" : "\\m2\t\t", "obj_dw_fcastle_cafe_slash_Other_13_gml_2488_0");
-	c_msgsprite(ar, 5124);
+	c_msgsprite(ar, 5125);
 	c_msgnextsubloc("~1* And the ears^1, so triangular~2and..^1. on top of the~2head?/", (global.lang == "ja") ? "\\m2\t\t\t" : "\\m2\t\t", (global.lang == "ja") ? "&\t\t\t\t" : "&\t\t", "obj_dw_fcastle_cafe_slash_Other_13_gml_2490_0");
-	c_msgsprite(ar, 3578);
+	c_msgsprite(ar, 3579);
 	c_facenext("seth", 0);
 	c_msgnextsubloc("~1* Yes^1! Heheh^1, I did a lot of~2research on this one./", (global.lang == "ja") ? "\\m1\t\t\t" : "\\m1\t\t", (global.lang == "ja") ? "&\t\t\t\t" : "&\t\t", "obj_dw_fcastle_cafe_slash_Other_13_gml_2493_0");
-	c_msgsprite(se, 7304);
+	c_msgsprite(se, 7305);
 	c_facenext("orange", 0);
 	c_msgnextsubloc("~1* ..^1. Seth^1, you idiot^1! This~2doesn't look like me~2at all!!/", (global.lang == "ja") ? "\\m2\t\t\t" : "\\m2\t\t", (global.lang == "ja") ? "&\t\t\t\t" : "&\t\t", "obj_dw_fcastle_cafe_slash_Other_13_gml_2496_0");
 	c_msgsprite(ar, 2497);
 	c_facenext("seth", 0);
 	c_msgnextsubloc("~1* W..^1. what!^1? Of course it~2doesn't^1! W-why is she~2mad!?/%", (global.lang == "ja") ? "\\m1\t\t\t" : "\\m1\t\t", (global.lang == "ja") ? "&\t\t\t\t" : "&\t\t", "obj_dw_fcastle_cafe_slash_Other_13_gml_2499_0");
-	c_msgsprite(se, 6736);
+	c_msgsprite(se, 6737);
 	c_msgfunc(function() {
 		with (se_actor)
 			scr_shakeobj();
@@ -2100,7 +2100,7 @@ if (cutscene == 120) {
 	c_msgsprite(bl, 6415);
 	c_facenext("orange", 0);
 	c_msgnextsubloc("~1* Seth's a bully..^1. (sniff)..^1.~2they didn't draw my abs./%", (global.lang == "ja") ? "\\m2\t\t\t" : "\\m2\t\t", (global.lang == "ja") ? "&\t\t\t\t" : "&\t\t", "obj_dw_fcastle_cafe_slash_Other_13_gml_2529_0");
-	c_msgsprite(ar, 6327);
+	c_msgsprite(ar, 6328);
 	c_talk();
 	c_wait_box(3);
 	c_wait_talk();

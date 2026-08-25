@@ -35,15 +35,15 @@ npc2 = -4;
 npc3 = -4;
 
 for (var i = 0; i < array_length(spritesArray); i++) {
-	if (layer_sprite_get_sprite(spritesArray[i]) == 2095 && layer_sprite_get_xscale(spritesArray[i]) == 2)
+	if (layer_sprite_get_sprite(spritesArray[i]) == 2096 && layer_sprite_get_xscale(spritesArray[i]) == 2)
 		npc1 = scr_makenpc_fromasset(spritesArray[i]);
 
-	if (layer_sprite_get_sprite(spritesArray[i]) == 3021 && layer_sprite_get_xscale(spritesArray[i]) == -2) {
+	if (layer_sprite_get_sprite(spritesArray[i]) == 3022 && layer_sprite_get_xscale(spritesArray[i]) == -2) {
 		npc2 = scr_makenpc_fromasset(spritesArray[i]);
 		npc2.y = npc2.y - 1000;
 	}
 
-	if (layer_sprite_get_sprite(spritesArray[i]) == 1615 && layer_sprite_get_xscale(spritesArray[i]) == 2)
+	if (layer_sprite_get_sprite(spritesArray[i]) == 1616 && layer_sprite_get_xscale(spritesArray[i]) == 2)
 		npc3 = scr_makenpc_fromasset(spritesArray[i]);
 }
 

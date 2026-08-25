@@ -75,7 +75,7 @@ with (obj_actor) {
 
 		if (__mysandid < array_length(other.b_step)) {
 			if (_step != other.b_step[__mysandid] && (_step % 2) == 1) {
-				var footspr = 7980;
+				var footspr = 7981;
 				var loc = {
 					x: x,
 					y: y
@@ -128,7 +128,7 @@ with (obj_actor) {
 				if (!_mainactor) {
 					switch (sprite_index) {
 						case spr_yellow_walk_down:
-							footspr = 4657;
+							footspr = 4658;
 							loc.x += 24;
 							loc.y += 132;
 							break;
@@ -140,13 +140,13 @@ with (obj_actor) {
 							break;
 
 						case spr_yellow_walk_right:
-							footspr = 6012;
+							footspr = 6013;
 							loc.x += 34;
 							loc.y += 132;
 							break;
 
 						case spr_yellow_walk_left:
-							footspr = 5203;
+							footspr = 5204;
 							loc.x += 20;
 							loc.y += 132;
 							break;

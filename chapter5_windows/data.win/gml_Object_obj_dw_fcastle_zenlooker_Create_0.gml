@@ -17,7 +17,7 @@ for (var i = 0; i < array_length(bgspr); i++) {
 	}
 }
 
-zenlookerspr = 7717;
+zenlookerspr = 7718;
 makex = findspriteinfo(zenlookerspr).x - 640 - 20;
 zenlooker = -4;
 madelooker = false;

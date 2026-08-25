@@ -606,7 +606,7 @@ if (con == 7) {
 			step_func = function() {
 				if (x == xTo && y == yTo) {
 					snd_play(snd_badexplosion);
-					scr_vfxsprite(4209, x, y, -9999, 1, 0, 0, 0);
+					scr_vfxsprite(4210, x, y, -9999, 1, 0, 0, 0);
 
 					with (door_sprite)
 						visible = false;
@@ -630,7 +630,7 @@ if (con == 7) {
 	c_customfunc(function() {
 		snd_stop(snd_badexplosion);
 		snd_play(snd_badexplosion);
-		scr_vfxsprite(4209, (obj_glowtile_puzzle_new.bbox_left + obj_glowtile_puzzle_new.bbox_right) * 0.5, obj_glowtile_puzzle_new.bbox_top, -9999, 1, 0, 0, 0);
+		scr_vfxsprite(4210, (obj_glowtile_puzzle_new.bbox_left + obj_glowtile_puzzle_new.bbox_right) * 0.5, obj_glowtile_puzzle_new.bbox_top, -9999, 1, 0, 0, 0);
 
 		with (obj_glowtile_puzzle_new)
 			visible = false;
@@ -650,7 +650,7 @@ if (con == 7) {
 	c_msgsetloc(0, "\\E2\\Vz* How was that?/%", "obj_ch5_DW05_slash_Step_0_gml_807_0");
 	c_talk_wait();
 	c_sel(asg);
-	c_spriteimage(6302, 0, 0);
+	c_spriteimage(6303, 0, 0);
 	c_autowalk(false);
 	c_autofacing(false);
 	c_visible(true);
@@ -672,7 +672,7 @@ if (con == 7) {
 	c_msgnextloc("\\E0\\Vz* Hey^1, Goregore^1! What'd you think of my zazz?/", "obj_ch5_DW05_slash_Step_0_gml_829_0");
 	c_facenext("asgore", "B");
 	c_msgnextloc("\\EB* ..^1. oh!/%", "obj_ch5_DW05_slash_Step_0_gml_831_0");
-	c_msgsprite(asg, 6302, 1, 0);
+	c_msgsprite(asg, 6303, 1, 0);
 	c_talk_wait();
 
 	if (global.lang == "ja") {

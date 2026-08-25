@@ -239,7 +239,7 @@ with (floradinn) {
 		var suwait = scr_returnwait_instance(su1, su2, 8);
 		c_walkto(su2, suwait);
 		c_wait(suwait + 1);
-		c_sprite_set(su, 7324);
+		c_sprite_set(su, 7325);
 		c_customfunc(function() {
 			su_actor.x = round(su_actor.x);
 			su_actor.y = round(su_actor.y);

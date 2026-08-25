@@ -299,12 +299,12 @@ bellstatue = -4;
 var spritesArray = layer_get_all_elements("DEBUG_ASSETS");
 
 for (var i = 0; i < array_length(spritesArray); i++) {
-	if (layer_sprite_get_sprite(spritesArray[i]) == 4620) {
+	if (layer_sprite_get_sprite(spritesArray[i]) == 4621) {
 		bellstatue = scr_makenpc_fromasset(spritesArray[i]);
 		bellstatue.timer = 0;
 	}
 
-	if (layer_sprite_get_sprite(spritesArray[i]) == 2044)
+	if (layer_sprite_get_sprite(spritesArray[i]) == 2045)
 		wafernpc = scr_makenpc_fromasset(spritesArray[i]);
 }
 

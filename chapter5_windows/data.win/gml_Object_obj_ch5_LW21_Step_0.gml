@@ -213,7 +213,7 @@ if (con == 9 && customcon == 1 && !d_ex()) {
 	c_sprite(spr_kris_soul_garbage_together);
 	c_setxy(1169, 92);
 	c_customfunc(function() {
-		anim_player.init(kr_actor, 6275, trash_put_frames);
+		anim_player.init(kr_actor, 6276, trash_put_frames);
 		anim_player.start();
 	});
 	c_wait_if(kr_actor, "image_index", ">=", 9);
@@ -471,7 +471,7 @@ if (con == 9 && customcon == 1 && !d_ex()) {
 	c_wait(90);
 	c_customfunc(function() {
 		anim_player.reset();
-		anim_player.init(kr_actor, 6100, trash_go_in_frames);
+		anim_player.init(kr_actor, 6101, trash_go_in_frames);
 		anim_player.start();
 	});
 	c_wait_if(kr_actor, "image_index", "=", 4);
@@ -483,7 +483,7 @@ if (con == 9 && customcon == 1 && !d_ex()) {
 	c_wait(30);
 	c_customfunc(function() {
 		anim_player.reset();
-		anim_player.init(kr_actor, 5483, trash_take_frames);
+		anim_player.init(kr_actor, 5484, trash_take_frames);
 		anim_player.start();
 	});
 	c_wait_if(kr_actor, "image_index", "=", 7);
@@ -510,7 +510,7 @@ if (con == 9 && customcon == 1 && !d_ex()) {
 			fade_out();
 
 		anim_player.reset();
-		anim_player.init(kr_actor, 3663, fall_back_anim_frames);
+		anim_player.init(kr_actor, 3664, fall_back_anim_frames);
 		anim_player.start();
 	});
 	c_wait_if(kr_actor, "image_index", "=", 3);

@@ -93,7 +93,7 @@ blast_seth_aqua_offscreen = function() {
 		entity_gravity = 1;
 		wallcollision = 0;
 		physics = 0;
-		force_animation(3880);
+		force_animation(3881);
 	}
 
 	with (npc_aqua) {
@@ -105,7 +105,7 @@ blast_seth_aqua_offscreen = function() {
 		entity_gravity = 1;
 		wallcollision = 0;
 		physics = 0;
-		force_animation(4551);
+		force_animation(4552);
 	}
 };
 

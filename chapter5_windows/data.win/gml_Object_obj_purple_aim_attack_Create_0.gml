@@ -1,6 +1,7 @@
 depth = obj_growtangle.depth - 0.1;
 image_xscale = 2;
 image_yscale = 2;
+grazepoints = 12;
 state = "idle";
 countdown = 0;
 battle_data = ds_list_create();
@@ -24,6 +25,34 @@ explode = function() {
 
 		if (target == 3)
 			scr_damage_all();
+	}
+
+	var _collision = false;
+
+	with (obj_grazebox) {
+		if (place_meeting(x, y, other.id))
+			_collision = true;
+	}
+
+	var _grazetpfactor = 1;
+	var _grazetimefactor = 1;
+
+	with (obj_grazebox) {
+		_grazetpfactor = grazetpfactor;
+		_grazetimefactor = grazetimefactor;
+	}
+
+	if (_collision) {
+		if (global.inv < 0) {
+			scr_tensionheal(grazepoints * _grazetpfactor);
+			global.turntimer -= _grazetimefactor;
+
+			with (obj_battlecontroller)
+				grazenoise = 1;
+
+			with (obj_grazebox)
+				grazetimer = 10;
+		}
 	}
 
 	alarm[0] = 25;

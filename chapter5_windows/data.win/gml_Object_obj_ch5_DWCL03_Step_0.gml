@@ -8,28 +8,28 @@ if (!init) {
 		add_sprite_offset(6695, 200, 0);
 		add_sprite_offset(2138, -9, 0);
 		add_sprite_offset(2428, -9, 0);
-		add_sprite_offset(4830, -9, 0);
+		add_sprite_offset(4831, -9, 0);
 		add_sprite_offset(6710, -9, 0);
 		add_sprite_offset(279, -8, 0);
-		add_sprite_offset(3418, -10, 0);
-		add_sprite_offset(3485, -5, 0);
+		add_sprite_offset(3419, -10, 0);
+		add_sprite_offset(3486, -5, 0);
 		add_sprite_offset(2667, 1, 0);
-		add_sprite_offset(5548, 0, 0);
-		add_sprite_offset(7694, 0, 0);
+		add_sprite_offset(5549, 0, 0);
+		add_sprite_offset(7695, 0, 0);
 		add_sprite_offset(3068, -8, 0);
 		add_sprite_offset(265, -5, 0);
-		add_sprite_offset(7403, 1, 0);
-		add_sprite_offset(3842, 2, 0);
-		add_sprite_offset(5309, -8, 0);
+		add_sprite_offset(7404, 1, 0);
+		add_sprite_offset(3843, 2, 0);
+		add_sprite_offset(5310, -8, 0);
 		add_sprite_offset(984, -8, 0);
-		add_sprite_offset(5093, 2, 0);
+		add_sprite_offset(5094, 2, 0);
 		add_sprite_offset(1539, -5, 0);
-		add_sprite_offset(4928, -5, 0);
+		add_sprite_offset(4929, -5, 0);
 		add_sprite_offset(1115, -5, 0);
-		add_sprite_offset(7203, -5, 0);
-		add_sprite_offset(6162, -5, 0);
-		add_sprite_offset(6725, -12, 0);
-		add_sprite_offset(5604, -15, 0);
+		add_sprite_offset(7204, -5, 0);
+		add_sprite_offset(6163, -5, 0);
+		add_sprite_offset(6726, -12, 0);
+		add_sprite_offset(5605, -15, 0);
 		add_sprite_offset(525, -15, 0);
 	}
 }
@@ -128,7 +128,7 @@ if (con == 0.5) {
 	c_wait(_falltime);
 	c_sndplay(snd_noise);
 	c_var_instance(yellow_actor, "sprite_index", spr_yellow_shoot);
-	c_sel_spriteimage(bl, 5309, 0, 0.25);
+	c_sel_spriteimage(bl, 5310, 0, 0.25);
 	c_wait(30);
 	c_actortokris();
 	c_actortocaterpillar();
@@ -237,9 +237,9 @@ if (con == 1) {
 	c_talk_wait();
 	c_sel(bl);
 	c_autowalk(true);
-	c_sel_sprite(kr, 3677);
+	c_sel_sprite(kr, 3678);
 	c_setxy(stealthpos1.x, stealthpos1.y);
-	c_sel_sprite(su, 4928);
+	c_sel_sprite(su, 4929);
 	c_setxy(stealthpos1.x + su_off.x, stealthpos1.y + su_off.y);
 	c_sel_sprite(ra, 2505);
 	c_setxy(stealthpos1.x + ra_off.x, stealthpos1.y + ra_off.y);
@@ -288,7 +288,7 @@ if (con == 1) {
 
 	c_image_speed(0.1);
 	c_wait(10);
-	c_sprite_set(bl, 7694, 0, 0);
+	c_sprite_set(bl, 7695, 0, 0);
 	c_speaker("blue");
 	c_msgsetsubloc(0, "~1* There^1, there^1, Yellow.../%", (global.lang == "ja") ? "\\m5\t\t\t" : "\\m5\t\t", (global.lang == "ja") ? "&\t\t\t\t" : "&\t\t", "obj_ch5_DWCL03_slash_Step_0_gml_333_0");
 	c_talk_wait();
@@ -360,10 +360,10 @@ if (con == 1) {
 	c_sel_spritenext(bl, 1288, 1);
 	c_facenext("yellow", 0);
 	c_msgnextsubloc("~1* ..^1. me./", (global.lang == "ja") ? "\\m4\t\t\t" : "\\m4\t\t", (global.lang == "ja") ? "&\t\t\t\t" : "&\t\t", "obj_ch5_DWCL03_slash_Step_0_gml_475_0");
-	c_sel_spritenext(ye, 7073, 0);
+	c_sel_spritenext(ye, 7074, 0);
 	c_msgvar_instance(hat, "visible", false);
 	c_msgvar_instance(id, "hat_con", -1);
-	c_msgvar_instance(hat, "sprite_index", 3468);
+	c_msgvar_instance(hat, "sprite_index", 3469);
 	c_facenext("blue", 0);
 	c_msgnextsubloc("~1* Would you arrest me^1, Yellow?/", (global.lang == "ja") ? "\\m5\t\t\t" : "\\m5\t\t", (global.lang == "ja") ? "&\t\t\t\t" : "&\t\t", "obj_ch5_DWCL03_slash_Step_0_gml_483_0");
 	c_sel_spritenext(bl, 1288, 4);
@@ -371,7 +371,7 @@ if (con == 1) {
 		party_sneak(0.5555555555555556);
 	});
 	c_facenext("yellow", 0);
-	c_sel_spritenext(ye, 5093, 0, 0.1);
+	c_sel_spritenext(ye, 5094, 0, 0.1);
 	c_msgnextsubloc("~1* Never./", (global.lang == "ja") ? "\\m4\t\t\t" : "\\m4\t\t", (global.lang == "ja") ? "&\t\t\t\t" : "&\t\t", "obj_ch5_DWCL03_slash_Step_0_gml_488_0");
 	c_msgfunc(function() {
 		party_sneak(2/3);
@@ -417,12 +417,12 @@ if (con == 1) {
 	c_msgsetsubloc(0, "~1* Ahh^1, you three^1! Sorry 'bout~2the mix'em'up earlier!/", (global.lang == "ja") ? "\\m4\t\t\t" : "\\m4\t\t", (global.lang == "ja") ? "&\t\t\t\t" : "&\t\t", "obj_ch5_DWCL03_slash_Step_0_gml_536_0");
 	c_facenext("susie", "7");
 	c_msgnextloc("\\E7* Hey^1, no problem^1. It's all good./", "obj_ch5_DWCL03_slash_Step_0_gml_539_0");
-	c_sel_spritenext(su, 7203);
+	c_sel_spritenext(su, 7204);
 	c_facenext("blue", 0);
 	c_msgnextsubloc("~1* .../", (global.lang == "ja") ? "\\m5\t\t\t" : "\\m5\t\t", (global.lang == "ja") ? "&\t\t\t\t" : "&\t\t", "obj_ch5_DWCL03_slash_Step_0_gml_542_0");
 	c_facenext("susie", "7");
 	c_msgnextloc("\\E7* We're gonna go now./%", "obj_ch5_DWCL03_slash_Step_0_gml_544_0");
-	c_sel_spritenext(su, 6162);
+	c_sel_spritenext(su, 6163);
 	c_talk_wait();
 	c_sel(bl);
 	c_spriteimage(1288, 2, 0);
@@ -438,20 +438,20 @@ if (con == 1) {
 	c_autofacing(false);
 	c_walkto_actor(kr, -20, 0, 4);
 	c_wait(5);
-	c_sel_spriteimage(bl, 5810, 3);
+	c_sel_spriteimage(bl, 5811, 3);
 	c_speaker("blue");
 	c_msgsetsubloc(0, "~1* You three fooled Yellow^1,~2didn't you./", (global.lang == "ja") ? "\\m5\t\t\t" : "\\m5\t\t", (global.lang == "ja") ? "&\t\t\t\t" : "&\t\t", "obj_ch5_DWCL03_slash_Step_0_gml_565_0");
 	c_facenext("yellow", 0);
 	c_msgnextsubloc("~1* What!^1? I was foolered!?/%", (global.lang == "ja") ? "\\m4\t\t\t" : "\\m4\t\t", (global.lang == "ja") ? "&\t\t\t\t" : "&\t\t", "obj_ch5_DWCL03_slash_Step_0_gml_580_0");
-	c_sel_spritenext(ye, 8018, 0);
+	c_sel_spritenext(ye, 8019, 0);
 	c_talk_wait();
 	c_sel(ye);
-	c_spriteimage(7923, 2, 0);
+	c_spriteimage(7924, 2, 0);
 	c_snd_play_x(snd_jump, 1, 1);
 	c_jump(yelpos3.x - 10, yelpos3.y, 20, 15);
 	c_var_lerp_to_instance(spotlightC, "x", _scenex + 150, 15);
 	c_wait(10);
-	c_sel_sprite(ra, 7196);
+	c_sel_sprite(ra, 7197);
 	c_var_lerp_add("x", 10, 6, 2, "out");
 	c_sel_facing(kr, "l");
 	c_walkto_actor(kr, 20, 0, 4);
@@ -461,7 +461,7 @@ if (con == 1) {
 	c_var_lerp_add("x", 10, 6, 2, "out");
 	c_wait(1);
 	c_wait(9);
-	c_sel_sprite(ye, 3510);
+	c_sel_sprite(ye, 3511);
 	c_speaker("yellow");
 	c_msgsetsubloc(0, "~1* Justice don't got no patience~2for foolers!!/", (global.lang == "ja") ? "\\m4\t\t\t" : "\\m4\t\t", (global.lang == "ja") ? "&\t\t\t\t" : "&\t\t", "obj_ch5_DWCL03_slash_Step_0_gml_609_0");
 	c_facenext("blue", 0);
@@ -470,7 +470,7 @@ if (con == 1) {
 	c_msgcmd("facing", "r");
 	c_sel_spritenext(su, 1027, 0, 0.25);
 	c_msgvar_add("x", 20);
-	c_sel_spritenext(bl, 5309, 0, 0.25);
+	c_sel_spritenext(bl, 5310, 0, 0.25);
 	c_talk();
 	c_wait(9);
 	c_wait_talk();
@@ -633,40 +633,76 @@ if (con == 5) {
 	c_msgnextsubloc("~1* Then I..^1. then I gots no ~2choice.../%", (global.lang == "ja") ? "\\m4\t\t\t" : "\\m4\t\t", (global.lang == "ja") ? "&\t\t\t\t" : "&\t\t", "obj_ch5_DWCL03_slash_Step_0_gml_779_0");
 	c_sel(ye);
 	c_msgcmd("addxy", -10, 0);
-	c_msgsprite(yellow_actor, 5235, 0, 0);
+	c_msgsprite(yellow_actor, 5236, 0, 0);
 	c_talk_wait();
 	c_speaker("yellow");
 	c_msgsetsubloc(0, "~1* If Blue's a criminelll ~2stealer..^1. then I.../%", (global.lang == "ja") ? "\\m4\t\t\t" : "\\m4\t\t", (global.lang == "ja") ? "&\t\t\t\t" : "&\t\t", "obj_ch5_DWCL03_slash_Step_0_gml_787_0");
-	c_msgsprite(yellow_actor, 5235, 1, 0);
-	c_msgsprite(blue_actor, 5367, 0, 0);
+	c_msgsprite(yellow_actor, 5236, 1, 0);
+	c_msgsprite(blue_actor, 5368, 0, 0);
 	c_sel(bl);
 	c_msgcmd("addxy", -17, 0);
 	c_talk_wait();
 
-	shakedraw_func = function() {
-		var _xwas = x;
-		var _ywas = y;
+	shakestep_func = function() {
+		if (_rx != -4) {
+			x = _rx;
+			_rx = -4;
+		}
+
+		if (_ry != -4) {
+			y = _ry;
+			_ry = -4;
+		}
+
 		var _xshake = irandom_range(-shakeamt, shakeamt);
 		var _yshake = irandom_range(-shakeamt, shakeamt);
+
+		if (_xshake != 0)
+			_rx = x;
+
+		if (_yshake != 0)
+			_ry = y;
+
 		x += _xshake;
 		y += _yshake;
 
 		if (gunhold != -4) {
 			with (gunhold) {
+				if (!variable_instance_exists(id, "_rx")) {
+					_rx = -4;
+					_ry = -4;
+				}
+
+				if (_rx != -4) {
+					x = _rx;
+					_rx = -4;
+				}
+
+				if (_ry != -4) {
+					y = _ry;
+					_ry = -4;
+				}
+
+				if (_xshake != 0)
+					_rx = x;
+
+				if (_yshake != 0)
+					_ry = y;
+
 				visible = false;
-				var _gxwas = x;
-				var _gywas = y;
 				x += _xshake;
 				y += _yshake;
-				draw_self();
-				x = _gxwas;
-				y = _gywas;
 			}
+		}
+	};
+
+	shakedraw_func = function() {
+		if (gunhold != -4) {
+			with (gunhold)
+				draw_self();
 		}
 
 		draw_self();
-		x = _xwas;
-		y = _ywas;
 	};
 
 	c_sel(ye);
@@ -677,18 +713,21 @@ if (con == 5) {
 	c_var("shakeamt", 2);
 	c_var("skipnormaldraw", true);
 	yellow_actor.gunhold = -4;
+	yellow_actor._rx = -4;
+	yellow_actor._ry = -4;
+	c_set_func(yellow_actor, "step_func", shakestep_func);
 	c_set_func(yellow_actor, "draw_func", shakedraw_func);
 	c_var_instance(yellow_actor, "gunhold", biggun);
 	c_speaker("yellow");
 	c_msgsetsubloc(0, "~1* Then I...!!!/", (global.lang == "ja") ? "\\m4\t\t\t" : "\\m4\t\t", (global.lang == "ja") ? "&\t\t\t\t" : "&\t\t", "obj_ch5_DWCL03_slash_Step_0_gml_817_0");
 	c_facenext("blue", 0);
 	c_msgnextsubloc("~1* Yellow^1, dear^1. You're holding ~2the gun the wrong way./", (global.lang == "ja") ? "\\m5\t\t\t" : "\\m5\t\t", (global.lang == "ja") ? "&\t\t\t\t" : "&\t\t", "obj_ch5_DWCL03_slash_Step_0_gml_822_0");
-	c_sel_spritenext(bl, 5309, 0, 0.25);
+	c_sel_spritenext(bl, 5310, 0, 0.25);
 	c_msgcmd("addxy", 20, 0);
 	c_facenext("yellow", 0);
 	c_msgnextsubloc("~1* No^1, I ain't!/", (global.lang == "ja") ? "\\m4\t\t\t" : "\\m4\t\t", (global.lang == "ja") ? "&\t\t\t\t" : "&\t\t", "obj_ch5_DWCL03_slash_Step_0_gml_828_0");
-	c_sel_spritenext(bl, 5309, 0, 0);
-	c_sel_spritenext(ye, 4135, 0, 0.25);
+	c_sel_spritenext(bl, 5310, 0, 0);
+	c_sel_spritenext(ye, 4136, 0, 0.25);
 	c_msgnextsubloc("~1* I don't wanna be a JUSTICE~2if I gotta punish Blue!/%", (global.lang == "ja") ? "\\m4\t\t\t" : "\\m4\t\t", (global.lang == "ja") ? "&\t\t\t\t" : "&\t\t", "obj_ch5_DWCL03_slash_Step_0_gml_831_0");
 	c_talk_wait();
 	c_wait(10);
@@ -791,14 +830,14 @@ if (con == 5) {
 	}
 
 	c_var_instance(id, "hat_con", 1);
-	c_sel_sprite(ye, 7282);
+	c_sel_sprite(ye, 7283);
 	c_shakeobj();
 	c_wait(30);
 	c_speaker("blue");
 	c_msgsetsubloc(0, "~1* Let this bouquet's fragrance ~2speak for itself./%", (global.lang == "ja") ? "\\m5\t\t\t" : "\\m5\t\t", (global.lang == "ja") ? "&\t\t\t\t" : "&\t\t", "obj_ch5_DWCL03_slash_Step_0_gml_956_0");
 	c_talk_wait();
 	c_var_instance(id, "hat_con", 1);
-	c_sel_sprite(ye, 7282);
+	c_sel_sprite(ye, 7283);
 	c_shakeobj();
 	c_speaker("yellow");
 	c_msgsetsubloc(0, "~1* What the!!/%", (global.lang == "ja") ? "\\m4\t\t\t" : "\\m4\t\t", (global.lang == "ja") ? "&\t\t\t\t" : "&\t\t", "obj_ch5_DWCL03_slash_Step_0_gml_965_0");
@@ -810,7 +849,7 @@ if (con == 5) {
 	c_speaker("yellow");
 	c_msgsetsubloc(0, "~1* Who the!!!/%", (global.lang == "ja") ? "\\m4\t\t\t" : "\\m4\t\t", (global.lang == "ja") ? "&\t\t\t\t" : "&\t\t", "obj_ch5_DWCL03_slash_Step_0_gml_975_0");
 	c_talk_wait();
-	c_sel_sprite(ye, 7246);
+	c_sel_sprite(ye, 7247);
 	c_setxy(post_yellow_pos1.x - 30, post_yellow_pos1.y - 40);
 	c_shakeobj();
 	hat2 = scr_dark_marker_fancy(post_yellow_pos1.x - 30, (post_yellow_pos1.y - 40) + 120, spr_yellow_hat);
@@ -873,14 +912,14 @@ if (con == 5) {
 	c_talk_wait();
 	c_wait(10);
 	c_snd_play(snd_noise);
-	c_sel_spriteimage(bl, 5810, 0);
+	c_sel_spriteimage(bl, 5811, 0);
 	c_sel_spriteimage(ye, 525, 0);
 	c_wait(20);
 	c_var_lerp_to_instance(yellow_actor, "image_index", 2, 16);
 	c_wait(6);
 	c_snd_play(snd_bump);
 	c_wait(30);
-	c_sel_spriteimage(bl, 5309, 0, 0.25);
+	c_sel_spriteimage(bl, 5310, 0, 0.25);
 	c_addxy(20, 0);
 	c_wait(30);
 	c_wait_if(blue_actor, "image_index", "<", 0.4);
@@ -897,7 +936,7 @@ if (con == 5) {
 	c_msgnextsubloc("~1* Let's forget all this ~2fightin' nonsense!/", (global.lang == "ja") ? "\\m4\t\t\t" : "\\m4\t\t", (global.lang == "ja") ? "&\t\t\t\t" : "&\t\t", "obj_ch5_DWCL03_slash_Step_0_gml_1094_0");
 	c_msgnextsubloc("~1* I gotta find a new vase for ~2my noggin!/%", (global.lang == "ja") ? "\\m4\t\t\t" : "\\m4\t\t", (global.lang == "ja") ? "&\t\t\t\t" : "&\t\t", "obj_ch5_DWCL03_slash_Step_0_gml_1095_0");
 	c_talk_wait();
-	c_sel_sprite(ye, 7499);
+	c_sel_sprite(ye, 7500);
 	c_autowalk(true);
 	c_autofacing(false);
 	c_sel_walkdirect(ye, post_blue_pos1.x + 100, post_yellow_pos1.y, 60);
@@ -906,12 +945,12 @@ if (con == 5) {
 	c_autowalk(true);
 	c_autofacing(false);
 	c_wait(21);
-	c_sel_sprite(bl, 6073);
+	c_sel_sprite(bl, 6074);
 	c_addxy(5, 0);
 	c_autowalk(false);
 	c_autodepth(true);
 	c_sel_sprite(su, 2994);
-	c_sel_sprite(ra, 6002);
+	c_sel_sprite(ra, 6003);
 	c_wait(40);
 	c_sel(ye);
 	c_visible(false);
@@ -993,7 +1032,7 @@ if (con == 5) {
 	c_sel(su);
 	c_msgcmd("facing", "u");
 	c_msgcmd("autofacing", true);
-	c_msgsprite(bl, 6073, 1, 0);
+	c_msgsprite(bl, 6074, 1, 0);
 	c_talk_wait();
 	c_sel_spriteimage(bl, 1969, 4, 0.4);
 	c_addxy(-14, 0);

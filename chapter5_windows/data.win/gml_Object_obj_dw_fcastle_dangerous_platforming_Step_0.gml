@@ -121,8 +121,8 @@ if (!init) {
 			add_reflection(other.npc_seth_atgun);
 
 		add_sprite_offset(3179, -20, 0);
-		add_sprite_offset(4168, -34, 0);
-		add_sprite_offset(7501, -4, 0);
+		add_sprite_offset(4169, -34, 0);
+		add_sprite_offset(7502, -4, 0);
 	}
 }
 

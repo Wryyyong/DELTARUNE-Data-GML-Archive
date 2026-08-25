@@ -250,7 +250,7 @@ if (con == 3) {
 	c_facenext("susie", "C");
 	c_msgnextloc("\\EC* .../", "obj_dw_garden_finalplatforming_slash_Step_0_gml_323_0");
 	c_sel(su);
-	c_spritenext(3204);
+	c_spritenext(3205);
 	c_msgcmd("addxy", 4, 0);
 
 	if (global.flag[1311] == 1) {

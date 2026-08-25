@@ -95,17 +95,19 @@ switch (talkcon) {
 			peek_out(npc_aqua, 130);
 
 			with (npc_aqua)
-				force_animation(3337, 130);
+				force_animation(3338, 130);
 
 			scr_script_delayed(seth_peek_delay, 130);
 		}
 
 		if (stood_on_ralsei) {
+			rude_buster_use_cooldown = -1;
 			scr_speaker("aqua");
 			msgsetsubloc(0, "~1* Uuu^1, Kris and Ralsei^1! So cool!", (global.lang == "ja") ? "\\m0\t\t\t" : "\\m0\t\t", (global.lang == "ja") ? "&\t\t\t\t" : "&\t\t", "obj_plat_enm_sethglasses_miniboss_slash_Other_20_gml_118_0");
 			scr_anyface_next("seth", 0);
 			msgnextsubloc("~1* STOP COMPLIMENTING THEM!", (global.lang == "ja") ? "\\m1\t\t\t" : "\\m1\t\t", (global.lang == "ja") ? "&\t\t\t\t" : "&\t\t", "obj_plat_enm_sethglasses_miniboss_slash_Other_20_gml_120_0");
 		} else {
+			rude_buster_use_cooldown = -1;
 			scr_speaker("aqua");
 			msgsetsubloc(0, "~1* Uu^1, Kris^1! Stand on him and attack!", (global.lang == "ja") ? "\\m0\t\t\t" : "\\m0\t\t", (global.lang == "ja") ? "&\t\t\t\t" : "&\t\t", "obj_plat_enm_sethglasses_miniboss_slash_Other_20_gml_123_0");
 			scr_anyface_next("seth", 0);
@@ -134,7 +136,7 @@ switch (talkcon) {
 		}
 
 		with (npc_aqua)
-			force_animation(3337);
+			force_animation(3338);
 
 		scr_speaker("seth");
 		msgsetsubloc(0, "\\cs~1* Aqua^1, double swipe^1! \\ca* Uuu^1, okay!", (global.lang == "ja") ? "\\m1\t\t\t" : "\\m1\t\t", (global.lang == "ja") ? "\\m0\t\t\t" : "\\m0\t\t", "obj_plat_enm_sethglasses_miniboss_slash_Other_20_gml_150_0");

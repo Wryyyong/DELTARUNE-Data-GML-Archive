@@ -1,5 +1,5 @@
 wall_layers = ["TILES_Cliffwall1", "TILES_Cliffwall2"];
 can_render_grass = false;
-front_sprite = [3503];
-sprite = [4821];
+front_sprite = [3504];
+sprite = [4822];
 back_sprite = [];

@@ -127,7 +127,7 @@ if (damagecon == 1) {
 }
 
 if (damagecon == 2) {
-	with (scr_marker_ext(x, y, 7524, 2, 2, 0, undefined, undefined, undefined, undefined, undefined, undefined, true)) {
+	with (scr_marker_ext(x, y, 7525, 2, 2, 0, undefined, undefined, undefined, undefined, undefined, undefined, true)) {
 		timer = 0;
 
 		step_func = function() {

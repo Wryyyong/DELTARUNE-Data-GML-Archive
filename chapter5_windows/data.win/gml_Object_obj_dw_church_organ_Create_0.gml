@@ -3,7 +3,7 @@ var loc = findspriteinfo(spr_debug_cameraregionpreview, "PianoMarkers");
 notes = instance_create(loc.x, loc.y, obj_dw_church_organ_notes);
 notes.depth = 500;
 myint[0] = instance_create(x, y, obj_trigger_interact);
-var ints = findspriteinfo_all(7188, "ASSETS", 3355443);
+var ints = findspriteinfo_all(7189, "ASSETS", 3355443);
 
 for (var i = 0; i < array_length(ints); i++) {
 	myint[i].x = ints[i].x;
@@ -44,7 +44,7 @@ kris = {
 susie = {
 	inst: stringsetloc("Rock Guitar", "obj_dw_church_organ_slash_Create_0_gml_56_0"),
 	snd: 157,
-	spr: 6860,
+	spr: 6861,
 	unlocked: true
 };
 ralsei = {
@@ -56,25 +56,25 @@ ralsei = {
 noelle = {
 	inst: stringsetloc("Music Box", "obj_dw_church_organ_slash_Create_0_gml_58_0"),
 	snd: 229,
-	spr: 3628,
+	spr: 3629,
 	unlocked: true
 };
 diamond = {
 	inst: stringsetloc("Violin", "obj_dw_church_organ_slash_Create_0_gml_59_0"),
 	snd: 706,
-	spr: 5474,
+	spr: 5475,
 	unlocked: true
 };
 heart = {
 	inst: stringsetloc("Bass", "obj_dw_church_organ_slash_Create_0_gml_60_0"),
 	snd: 748,
-	spr: 3396,
+	spr: 3397,
 	unlocked: true
 };
 clover = {
 	inst: stringsetloc("Acoustic Guitar", "obj_dw_church_organ_slash_Create_0_gml_61_0"),
 	snd: 206,
-	spr: 8246,
+	spr: 8247,
 	unlocked: true
 };
 rabbit = {
@@ -92,13 +92,13 @@ spade = {
 pawn = {
 	inst: stringsetloc("Snare", "obj_dw_church_organ_slash_Create_0_gml_65_0"),
 	snd: 721,
-	spr: 6934,
+	spr: 6935,
 	unlocked: true
 };
 boxingglove = {
 	inst: stringsetloc("Bass Drum", "obj_dw_church_organ_slash_Create_0_gml_66_0"),
 	snd: 8,
-	spr: 8379,
+	spr: 8380,
 	unlocked: true
 };
 puzzle = {
@@ -110,43 +110,43 @@ puzzle = {
 sweet = {
 	inst: stringsetloc("Square Wave", "obj_dw_church_organ_slash_Create_0_gml_68_0"),
 	snd: 120,
-	spr: 7613,
+	spr: 7614,
 	unlocked: true
 };
 capn = {
 	inst: stringsetloc("Saw Wave", "obj_dw_church_organ_slash_Create_0_gml_69_0"),
 	snd: 65,
-	spr: 6138,
+	spr: 6139,
 	unlocked: true
 };
 k_k = {
 	inst: stringsetloc("Noise Wave", "obj_dw_church_organ_slash_Create_0_gml_70_0"),
 	snd: 133,
-	spr: 5601,
+	spr: 5602,
 	unlocked: true
 };
 whip = {
 	inst: stringsetloc("Tamborine", "obj_dw_church_organ_slash_Create_0_gml_71_0"),
 	snd: 439,
-	spr: 5740,
+	spr: 5741,
 	unlocked: scr_enemyrecruitcheck("man")
 };
 cat = {
 	inst: stringsetloc("Synthetic Meow", "obj_dw_church_organ_slash_Create_0_gml_72_0"),
 	snd: 93,
-	spr: 7766,
+	spr: 7767,
 	unlocked: scr_enemyrecruitcheck("tas")
 };
 cheese = {
 	inst: stringsetloc("Bongo", "obj_dw_church_organ_slash_Create_0_gml_73_0"),
 	snd: 141,
-	spr: 6131,
+	spr: 6132,
 	unlocked: scr_enemyrecruitcheck("mau")
 };
 virus = {
 	inst: stringsetloc("Pulse Wave", "obj_dw_church_organ_slash_Create_0_gml_74_0"),
 	snd: 652,
-	spr: 4200,
+	spr: 4201,
 	unlocked: scr_enemyrecruitcheck("vir")
 };
 ihealth = {
@@ -158,13 +158,13 @@ ihealth = {
 platter = {
 	inst: stringsetloc("Crash Cymbal", "obj_dw_church_organ_slash_Create_0_gml_76_0"),
 	snd: 625,
-	spr: 7314,
+	spr: 7315,
 	unlocked: scr_enemyrecruitcheck("swa")
 };
 plug = {
 	inst: stringsetloc("FM Bass", "obj_dw_church_organ_slash_Create_0_gml_77_0"),
 	snd: 195,
-	spr: 5540,
+	spr: 5541,
 	unlocked: true
 };
 dolphin = {

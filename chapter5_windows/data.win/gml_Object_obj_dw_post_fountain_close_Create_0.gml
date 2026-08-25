@@ -360,7 +360,7 @@ clash_effect = function(arg0) {
 };
 
 scr_parallax_background(320, 0, 0, 2000100, 0.15);
-scr_parallax_background(6851, 1, 0, 2000100, 0.25);
+scr_parallax_background(6852, 1, 0, 2000100, 0.25);
 pillarspeed_1 = 50;
 pillarspeed_1b = 65;
 pillarspeed_2 = 90;

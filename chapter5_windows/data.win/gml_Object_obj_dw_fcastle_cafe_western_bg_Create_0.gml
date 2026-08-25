@@ -1,4 +1,4 @@
-bg_sprites = [6092, 7880, 4152];
+bg_sprites = [6093, 7881, 4153];
 bg_layer_names = ["fg", "md", "md_back", "bg"];
 bg_ids = [];
 bg_speeds = [-1, -2, -4, -8];

@@ -117,10 +117,10 @@ if ((tower_circumference % tile_width_fine) != 0) {
 
 horizontaltilecount = tower_circumference / tile_width_fine;
 tile_angle_difference = 360 / horizontaltilecount;
-var default_tile = 5450;
+var default_tile = 5451;
 
 if (appearance == 2)
-	default_tile = 5450;
+	default_tile = 5451;
 
 var a = 16;
 var _index = 0;
@@ -146,7 +146,7 @@ if (use_collision_map) {
 	tm_collision = scr_layer_tilemap_get_id_fixed(collision_id);
 }
 
-var tileset = 5953;
+var tileset = 5954;
 tile_x = array_create(horizontaltilecount, 0);
 tile_angle = array_create(horizontaltilecount, 0);
 tile_xscale = array_create(horizontaltilecount, 0);
@@ -229,7 +229,7 @@ if (appearance == -1) {
 	}
 }
 
-default_tile = 5450;
+default_tile = 5451;
 eye_sprite_width = 0;
 eye_sprite_height = 0;
 

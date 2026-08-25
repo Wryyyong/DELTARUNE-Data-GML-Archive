@@ -14,6 +14,8 @@ battle_transition = -4;
 wind_con = 0;
 wind_sound = 0;
 wind_timer = 0;
+wind_length = 0;
+wind_duration = 0;
 _flowery_trigger_a = instance_create(400, 990, obj_trigger);
 
 with (_flowery_trigger_a) {
@@ -152,7 +154,11 @@ if (scr_flag_get(1877) > 0 || _shortened_mode) {
 	fl_actor.sprite_index = spr_flowery_float;
 	c_customfunc(function() {
 		regain_control();
-		global.facing = 1;
+
+		if (!i_ex(obj_dw_fcastle_flowery_gameover))
+			global.facing = 1;
+		else
+			global.facing = 0;
 	});
 
 	if (scr_flag_get(1877) == 2 || _shortened_mode) {

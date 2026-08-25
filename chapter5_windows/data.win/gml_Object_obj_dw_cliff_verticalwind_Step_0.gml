@@ -64,7 +64,7 @@ if (con == 1) {
 	scr_get_plat_followers();
 	c_wait(15);
 	c_mus("free");
-	c_var_instance(496, "aquasprite", 6787);
+	c_var_instance(496, "aquasprite", 6788);
 	c_var_instance(496, "aqua_image_speed", 0.25);
 	c_speaker("aqua");
 	c_msgsetsubloc(0, "~1* Uuu^1, look^1! They're following^1,~2they're following!/", (global.lang == "ja") ? "\\m0\t\t\t" : "\\m0\t\t", (global.lang == "ja") ? "&\t\t\t\t" : "&\t\t", "obj_dw_cliff_verticalwind_slash_Step_0_gml_75_0");

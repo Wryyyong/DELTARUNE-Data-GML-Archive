@@ -14,13 +14,13 @@ frame = 3;
 stillflying = false;
 showfinaltime = 0;
 startuptime = 3;
-mainsprite = 4980;
+mainsprite = 4981;
 cutscene_mode = 0;
 introcutscene = 0;
 override_pan = false;
 
 if (simple_mode)
-	mainsprite = 7706;
+	mainsprite = 7707;
 
 image_speed = 0;
 

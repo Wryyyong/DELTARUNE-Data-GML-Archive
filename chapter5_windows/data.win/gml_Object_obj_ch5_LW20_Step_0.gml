@@ -607,6 +607,13 @@ if (con == 2) {
 	}
 
 	c_sprite(spr_susie_noelle_lift_head_turn);
+
+	if (failed_w) {
+		c_customfunc(function() {
+			face_extended = 1;
+		});
+	}
+
 	c_speaker("susie");
 	c_msgsetloc(0, "\\Eu* I thought it was one of the best days ever.../", "obj_ch5_LW20_slash_Step_0_gml_889_0");
 	c_msgnextloc("\\Eo* But^1, I guess it's still getting better./", "obj_ch5_LW20_slash_Step_0_gml_890_0");
@@ -687,10 +694,20 @@ if (con == 2) {
 	c_msgsetloc(0, "\\ER* ..^1. you mean^1, like ran away from home...?/", "obj_ch5_LW20_slash_Step_0_gml_986_0");
 	c_facenext("noelle", "8");
 	c_msgnextloc("\\E8* I guess.../", "obj_ch5_LW20_slash_Step_0_gml_988_0");
+
+	if (failed_w) {
+		c_customfunc(function() {
+			global.msg[global.msgno] = string_replace(global.msg[global.msgno], "\\E8", "\\EA");
+		});
+	}
+
 	c_msgnextloc("\\EA* But^1, I'm too weak to do that./%", "obj_ch5_LW20_slash_Step_0_gml_989_0");
 	c_talk();
 	c_wait_box(2);
-	c_sprite(spr_susie_noelle_lift_look_neutral);
+
+	if (!failed_w)
+		c_sprite(spr_susie_noelle_lift_look_neutral);
+
 	c_wait_box(3);
 	c_sprite(spr_susie_noelle_lift_close_eyes_neutral);
 	c_wait_talk();
@@ -808,7 +825,7 @@ if (con == 2) {
 			};
 		}
 
-		scr_smallface(0, 4202, 5, sf.x, sf.y, small_text_a);
+		scr_smallface(0, 4203, 5, sf.x, sf.y, small_text_a);
 		sf = {
 			x: 470,
 			y: 234
@@ -821,7 +838,7 @@ if (con == 2) {
 			};
 		}
 
-		scr_smallface(1, 4202, 3, sf.x, sf.y, small_text_b);
+		scr_smallface(1, 4203, 3, sf.x, sf.y, small_text_b);
 		c_speaker("susie");
 		c_msgsetloc(0, "\\E9* Heheheh^1, gotcha.\\f0/", "obj_ch5_LW20_slash_Step_0_gml_1133_0");
 		c_msgnextloc("\\Eo* Just wanted to see if I could make your heart beat any faster.\\f1/%", "obj_ch5_LW20_slash_Step_0_gml_1134_0");
@@ -1682,7 +1699,7 @@ if (exit_attempt) {
 		global.facing = 0;
 	}
 
-	if (exit_con == 4) {
+	if (exit_con == 4 && global.interact == 0) {
 		if (left_h() || right_h() || up_h() || down_h()) {
 			kris_move_timer++;
 

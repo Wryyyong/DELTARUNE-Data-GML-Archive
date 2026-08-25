@@ -29,9 +29,9 @@ reticle_draw_marker.draw_func = function() {
 };
 
 init = false;
-left_idle_sprite = 3522;
+left_idle_sprite = 3523;
 right_idle_sprite = 2934;
-left_walk_bow_sprite = 8383;
+left_walk_bow_sprite = 8384;
 right_walk_bow_sprite = 115;
 ralsei_watering_timer = 0;
 flowermarker = -4;

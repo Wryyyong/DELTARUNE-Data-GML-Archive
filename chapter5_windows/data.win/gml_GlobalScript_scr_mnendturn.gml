@@ -63,6 +63,13 @@ function scr_mnendturn() {
 			}
 		}
 
+		if (i_ex(obj_flowery_enemy)) {
+			with (obj_flowery_enemy) {
+				if (phase == 5)
+					event_user(0);
+			}
+		}
+
 		if (global.charmove[0] == 0 || global.charauto[global.char[0]] == 1)
 			global.charturn = 1;
 

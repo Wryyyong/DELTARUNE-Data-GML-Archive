@@ -70,7 +70,7 @@ with (susie) {
 			scr_delay_var("con", 1, movewait + 1);
 			scr_delay_var("image_speed", 0, movewait + 1);
 			scr_delay_var("image_index", 0, movewait + 1);
-			scr_delay_var("sprite_index", 430, movewait + 1);
+			scr_delay_var("sprite_index", 431, movewait + 1);
 			global.flag[1572] = 1;
 		}
 	}
@@ -86,7 +86,7 @@ with (susie) {
 			scr_delay_var("con", 2, movewait + 1);
 			scr_delay_var("image_speed", 0, movewait + 1);
 			scr_delay_var("image_index", 0, movewait + 1);
-			scr_delay_var("sprite_index", 430, movewait + 1);
+			scr_delay_var("sprite_index", 431, movewait + 1);
 			global.flag[1572] = 2;
 		}
 	}
@@ -97,10 +97,10 @@ if (econ == 0) {
 		var spritesArray = layer_get_all_elements("BELL_ENEMYBELL");
 
 		for (var i = 0; i < array_length(spritesArray); i++) {
-			if (layer_sprite_get_sprite(spritesArray[i]) == 4550)
+			if (layer_sprite_get_sprite(spritesArray[i]) == 4551)
 				chaseloc = scr_assetgetinfo(spritesArray[i]);
 
-			if (layer_sprite_get_sprite(spritesArray[i]) == 5177) {
+			if (layer_sprite_get_sprite(spritesArray[i]) == 5178) {
 				fakebellbit = scr_marker_fromasset(spritesArray[i], 899999);
 				fakebellbit.image_alpha = 1;
 				fakebellbit.image_blend = #679CBC;
@@ -113,7 +113,7 @@ if (econ == 0) {
 				}
 			}
 
-			if (layer_sprite_get_sprite(spritesArray[i]) == 4862) {
+			if (layer_sprite_get_sprite(spritesArray[i]) == 4863) {
 				if (!instance_exists(fakebelloverlay)) {
 					fakebelloverlay = scr_marker_fromasset(spritesArray[i], 899990);
 					fakebelloverlay.image_alpha = 1;

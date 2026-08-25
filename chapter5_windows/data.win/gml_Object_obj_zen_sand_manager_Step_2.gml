@@ -90,7 +90,7 @@ with (obj_actor) {
 
 		if (__mysandid < array_length(other.b_step)) {
 			if (_step != other.b_step[__mysandid] && (_step % 2) == 1) {
-				var footspr = 7980;
+				var footspr = 7981;
 				var loc = {
 					x: x,
 					y: y
@@ -101,7 +101,7 @@ with (obj_actor) {
 					case "susie":
 						domake = false;
 
-						if (sprite_index == rsprite || sprite_index == dsprite || sprite_index == usprite || sprite_index == lsprite || sprite_index == spr_susie_walk_right_worried_dw) {
+						if (sprite_index == rsprite || sprite_index == dsprite || sprite_index == usprite || sprite_index == lsprite || sprite_index == spr_susie_walk_right_worried_dw || sprite_index == spr_susie_walk_down_dw_shock) {
 							loc.x = x + 26;
 							loc.y = y + 84;
 							domake = true;
@@ -109,13 +109,20 @@ with (obj_actor) {
 						}
 
 						_facing = scr_actor_get_facing(sprite_index);
+
+						if (sprite_index == spr_susie_walk_right_worried_dw)
+							_facing = 1;
+
+						if (sprite_index == spr_susie_walk_down_dw_shock)
+							_facing = 0;
+
 						footspr = other.su_prints[_facing];
 						break;
 
 					case "ralsei":
 						domake = false;
 
-						if (sprite_index == rsprite || sprite_index == dsprite || sprite_index == usprite || sprite_index == lsprite || sprite_index == spr_ralsei_walk_right_worried) {
+						if (sprite_index == rsprite || sprite_index == dsprite || sprite_index == usprite || sprite_index == lsprite || sprite_index == spr_ralsei_walk_right_worried || sprite_index == spr_ralsei_walk_down_shock) {
 							loc.x = x + 22;
 							loc.y = y + 78;
 							domake = true;
@@ -123,6 +130,13 @@ with (obj_actor) {
 						}
 
 						_facing = scr_actor_get_facing(sprite_index);
+
+						if (sprite_index == spr_ralsei_walk_right_worried)
+							_facing = 1;
+
+						if (sprite_index == spr_ralsei_walk_down_shock)
+							_facing = 0;
+
 						footspr = other.ra_prints[_facing];
 						break;
 

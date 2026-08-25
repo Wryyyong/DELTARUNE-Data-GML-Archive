@@ -66,7 +66,7 @@ if (true_engaged && (facing % 2) != 1) {
 
 if (mode == 1) {
 	with (obj_mainchara) {
-		var spr = (other.facing == 1) ? 4916 : 6276;
+		var spr = (other.facing == 1) ? 4917 : 6277;
 		dsprite = spr;
 		rsprite = spr;
 		lsprite = spr;

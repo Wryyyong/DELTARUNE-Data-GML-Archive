@@ -117,7 +117,7 @@ if (shuricon == 0) {
 		scr_delay_var("shuricon", 1, 120);
 		scr_speaker("susie");
 		var small_text = stringsetloc("I'm trying!?", "obj_dw_fcastle_top_ascent_slash_Step_0_gml_118_0");
-		scr_smallface(0, 7010, 0, "mid", "topmid", small_text);
+		scr_smallface(0, 7011, 0, "mid", "topmid", small_text);
 		msgsetsubloc(0, "\\E6* Go faster!?\\f0", (global.lang == "ja") ? stringset("&\t\t\t") : stringset("&"), "obj_dw_fcastle_top_ascent_slash_Step_0_gml_120_0");
 		d_make_plat(0, 0);
 		scr_flag_set_ext(PROGRESS_FLAG, _SHURIKEN_BIT, 1, 3);
@@ -127,7 +127,7 @@ if (shuricon == 0) {
 		shuricon = 1.1;
 		scr_delay_var("shuricon", 2, 120);
 		var small_text = stringsetloc("How!?", "obj_dw_fcastle_top_ascent_slash_Step_0_gml_128_0");
-		scr_smallface(0, 7010, 1, "mid", "topmid", small_text);
+		scr_smallface(0, 7011, 1, "mid", "topmid", small_text);
 		scr_speaker("susie");
 		msgsetsubloc(0, "\\E6* Faster this time!?\\f0", (global.lang == "ja") ? stringset("&\t\t\t") : stringset("&"), "obj_dw_fcastle_top_ascent_slash_Step_0_gml_131_0");
 		d_make_plat(0, 0);
@@ -137,7 +137,7 @@ if (shuricon == 0) {
 	if (scr_trigcheck_ext("shuri_1", 910) && obj_plat_player.grounded) {
 		shuricon = 1.1;
 		var small_text = stringsetloc("No!?", "obj_dw_fcastle_top_ascent_slash_Step_0_gml_138_0");
-		scr_smallface(0, 7010, 2, "mid", "topmid", small_text);
+		scr_smallface(0, 7011, 2, "mid", "topmid", small_text);
 		scr_speaker("susie");
 		msgsetsubloc(0, "\\E7* Rocket boost!\\f0", (global.lang == "ja") ? stringset("&\t\t\t") : stringset("&"), "obj_dw_fcastle_top_ascent_slash_Step_0_gml_141_0");
 		d_make_plat(0, 0);
@@ -378,14 +378,14 @@ if (furthest_room_progress < 9 && furthest_room_progress >= 8.5 && obj_plat_play
 	c_plat_turn(kr_actor, "l");
 	c_plat_turn(ra_actor, "l");
 	c_plat_turn(su_actor, "l");
-	c_plat_animate(su_actor, 8084);
+	c_plat_animate(su_actor, 8085);
 	c_plat_animate(ra_actor, 2415);
-	c_plat_animate(kr_actor, 5475);
+	c_plat_animate(kr_actor, 5476);
 	c_wait(15);
 	c_sndplay(snd_feather_get);
-	c_plat_animate(su_actor, 6035);
-	c_plat_animate(ra_actor, 7808);
-	c_plat_animate(kr_actor, 6176);
+	c_plat_animate(su_actor, 6036);
+	c_plat_animate(ra_actor, 7809);
+	c_plat_animate(kr_actor, 6177);
 	c_wait(45);
 
 	if (failcounter >= 3) {
@@ -400,7 +400,7 @@ if (furthest_room_progress < 9 && furthest_room_progress >= 8.5 && obj_plat_play
 		c_sel(ra);
 		c_facenext("susie", 9);
 		c_msgnextsubloc("\\E9* Nothing's tough for us^1, right?/%", (global.lang == "ja") ? stringset("&\t\t\t") : stringset("&"), "obj_dw_fcastle_top_ascent_slash_Step_0_gml_410_0");
-		c_spritenext(6906);
+		c_spritenext(6907);
 		c_talk_wait();
 	}
 
@@ -574,7 +574,7 @@ if (furthest_room_progress < 9 && furthest_room_progress >= 8.5 && obj_plat_play
 	c_msgsetsubloc(0, "\\E9* Show me cool stuff like that earlier^1, k?/", (global.lang == "ja") ? stringset("&\t\t\t") : stringset("&"), "obj_dw_fcastle_top_ascent_slash_Step_0_gml_404_0");
 	c_facenext("ralsei", "Q");
 	c_msgnextsubloc("\\EQ* Haha^1, of course^1, Susie!/%", (global.lang == "ja") ? stringset("&\t\t\t") : stringset("&"), "obj_dw_fcastle_top_ascent_slash_Step_0_gml_406_0");
-	c_spritenext(5960);
+	c_spritenext(5961);
 	c_talk_wait();
 	c_plat_stop_animation(su_actor);
 	c_plat_stop_animation(ra_actor);

@@ -39,7 +39,7 @@ pattern_expire = function() {
 	pattern_ran_out = true;
 
 	if (!instance_exists(obj_plat_barrier)) {
-		c_speaker("no_name");
+		scr_speaker("no_name");
 		msgset(0, bullet_pattern_expired_string);
 		d_make_plat(false, 4, undefined, undefined, true);
 	}

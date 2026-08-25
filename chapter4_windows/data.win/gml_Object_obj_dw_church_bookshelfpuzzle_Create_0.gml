@@ -6,22 +6,22 @@ var s = [];
 var spritesArray = layer_get_all_elements("debug_assets");
 
 for (var i = 0; i < array_length(spritesArray); i++) {
-	if (layer_sprite_get_sprite(spritesArray[i]) == 1279)
+	if (layer_sprite_get_sprite(spritesArray[i]) == 1280)
 		p[0] = scr_assetgetinfo(spritesArray[i]);
 
-	if (layer_sprite_get_sprite(spritesArray[i]) == 5438)
+	if (layer_sprite_get_sprite(spritesArray[i]) == 5439)
 		p[1] = scr_assetgetinfo(spritesArray[i]);
 
-	if (layer_sprite_get_sprite(spritesArray[i]) == 2302)
+	if (layer_sprite_get_sprite(spritesArray[i]) == 2303)
 		p[2] = scr_assetgetinfo(spritesArray[i]);
 
-	if (layer_sprite_get_sprite(spritesArray[i]) == 4971)
+	if (layer_sprite_get_sprite(spritesArray[i]) == 4972)
 		s[0] = scr_assetgetinfo(spritesArray[i]);
 
-	if (layer_sprite_get_sprite(spritesArray[i]) == 4233)
+	if (layer_sprite_get_sprite(spritesArray[i]) == 4234)
 		s[1] = scr_assetgetinfo(spritesArray[i]);
 
-	if (layer_sprite_get_sprite(spritesArray[i]) == 2268)
+	if (layer_sprite_get_sprite(spritesArray[i]) == 2269)
 		s[2] = scr_assetgetinfo(spritesArray[i]);
 }
 
@@ -112,14 +112,14 @@ teletimer = 0;
 
 if (revroom) {
 	for (var i = 0; i < array_length(spritesArray); i++) {
-		if (layer_sprite_get_sprite(spritesArray[i]) == 783) {
+		if (layer_sprite_get_sprite(spritesArray[i]) == 784) {
 			if (layer_sprite_get_blend(spritesArray[i]) == 16056319) {
 				var trpos = scr_assetgetinfo(spritesArray[i]);
 				setxy(trpos[2], trpos[3], treasuremarker);
 			}
 		}
 
-		if (layer_sprite_get_sprite(spritesArray[i]) == 3353) {
+		if (layer_sprite_get_sprite(spritesArray[i]) == 3354) {
 			telescope = scr_makenpc_fromasset(spritesArray[i]);
 
 			with (telescope) {

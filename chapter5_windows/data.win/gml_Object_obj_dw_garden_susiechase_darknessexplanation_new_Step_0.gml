@@ -75,7 +75,7 @@ timer++;
 angleoffset -= 1;
 
 if ((timer % 10) == 0) {
-	with (scr_marker_fancy(0, 0, 5791)) {
+	with (scr_marker_fancy(0, 0, 5792)) {
 		dad = other;
 		index = other.timer / 10;
 		angleinit = 0;

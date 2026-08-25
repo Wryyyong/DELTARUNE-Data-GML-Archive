@@ -70,13 +70,13 @@ if (con == 1) {
 	c_plat_moveto(su_actor, "cut2su");
 	c_wait(5);
 	c_plat_goal_reached(su_actor);
-	c_plat_animate(su_actor, 8060);
+	c_plat_animate(su_actor, 8061);
 	c_wait(25);
-	c_plat_animate(su_actor, 3802);
+	c_plat_animate(su_actor, 3803);
 	c_speaker("susie");
 	c_msgsetsubloc(0, "\\EF* ?/%", (global.lang == "ja") ? stringset("&\t\t\t") : stringset("&"), "obj_ch5_DWCL01_slash_Step_0_gml_84_0");
 	c_talk_wait();
-	c_plat_animate(npc_yellow, 7327);
+	c_plat_animate(npc_yellow, 7328);
 	c_var_instance(npc_yellow, "visible", true);
 	var yy = npc_yellow.y;
 	c_var_instance(npc_yellow, "y", yy - 600);
@@ -105,7 +105,7 @@ if (con == 1) {
 	}
 
 	c_var_instance(npc_hat, "con", 1);
-	c_plat_animate(npc_yellow, 3854);
+	c_plat_animate(npc_yellow, 3855);
 	c_customfunc(function(arg0) {
 		snd_play(snd_whack_absurdlyloud, 0.2, 0.8);
 
@@ -160,10 +160,10 @@ if (con == 1) {
 			hspeed = 12;
 	}, npc_yellow);
 	c_plat_animate(su_actor, 1027);
-	c_plat_animate(ra_actor, 7633);
+	c_plat_animate(ra_actor, 7634);
 	c_var_instance(ra_actor, "image_speed", 0);
 	c_var_instance(ra_actor, "image_index", 0);
-	c_plat_animate(kr_actor, 5479);
+	c_plat_animate(kr_actor, 5480);
 	c_wait(16);
 	c_var_instance(ra_actor, "image_index", 1);
 	c_sel(kr);
@@ -208,7 +208,7 @@ if (con == 1) {
 
 	c_msgnextsubloc("~1* So listen up^1. You got one last~2excuse./%", (global.lang == "ja") ? "\\m4\t\t\t" : "\\m4\t\t", (global.lang == "ja") ? "&\t\t\t\t" : "&\t\t", "obj_ch5_DWCL01_slash_Step_0_gml_216_0");
 	c_sel(ye);
-	c_spritenext(6772);
+	c_spritenext(6773);
 	c_msgfunc(function() {
 		npc_yellow.x += 13;
 	});
@@ -269,11 +269,11 @@ if (con == 1) {
 	c_facenext("ralsei", "K");
 	c_msgnextsubloc("\\EK* It was just flowers that looked like us!/", (global.lang == "ja") ? stringset("&\t\t\t") : stringset("&"), "obj_ch5_DWCL01_slash_Step_0_gml_289_0");
 	c_sel(ra);
-	c_spritenext(7118);
+	c_spritenext(7119);
 	c_facenext("yellow", 0);
 	c_msgnextsubloc("~1* Flowers!^1? But.../", (global.lang == "ja") ? "\\m4\t\t\t" : "\\m4\t\t", (global.lang == "ja") ? "&\t\t\t\t" : "&\t\t", "obj_ch5_DWCL01_slash_Step_0_gml_293_0");
 	c_sel(ye);
-	c_spritenext(8018);
+	c_spritenext(8019);
 	c_msgnextsubloc("~1* Y'all don't look a bit like~2flowers./", (global.lang == "ja") ? "\\m4\t\t\t" : "\\m4\t\t", (global.lang == "ja") ? "&\t\t\t\t" : "&\t\t", "obj_ch5_DWCL01_slash_Step_0_gml_296_0");
 	c_facenext("susie", "7");
 	c_msgnextsubloc("\\E7* Neither do you./", (global.lang == "ja") ? stringset("&\t\t\t") : stringset("&"), "obj_ch5_DWCL01_slash_Step_0_gml_298_0");
@@ -283,7 +283,7 @@ if (con == 1) {
 	c_facenext("yellow", 0);
 	c_msgnextsubloc("~1* Well darn my socks^1! Ain't that so./%", (global.lang == "ja") ? "\\m4\t\t\t" : "\\m4\t\t", (global.lang == "ja") ? "&\t\t\t\t" : "&\t\t", "obj_ch5_DWCL01_slash_Step_0_gml_303_0");
 	c_sel(ye);
-	c_spritenext(8429);
+	c_spritenext(8430);
 	c_talk_wait();
 	c_customfunc(destroy_guns);
 	c_sprite(spr_yellow_walk_right);
@@ -404,7 +404,7 @@ if (con == 1) {
 
 	c_msgnextsubloc("~1* And for that I deserve..^1. a~2criminell's JUSTICE./%", (global.lang == "ja") ? "\\m4\t\t\t" : "\\m4\t\t", (global.lang == "ja") ? "&\t\t\t\t" : "&\t\t", "obj_ch5_DWCL01_slash_Step_0_gml_455_0");
 	c_sel(ra);
-	c_spritenext(4130);
+	c_spritenext(4131);
 	c_sel(su);
 	c_spritenext(2573);
 	c_talk_wait();
@@ -456,12 +456,12 @@ if (con == 1) {
 	c_speaker("yellow");
 	c_msgsetsubloc(0, "~1* I was SO tricky^1, SO evil^1, I even~2trickified myself.../", (global.lang == "ja") ? "\\m4\t\t\t" : "\\m4\t\t", (global.lang == "ja") ? "&\t\t\t\t" : "&\t\t", "obj_ch5_DWCL01_slash_Step_0_gml_522_0");
 	c_msgnextsubloc("~1* Into thinkin' I was ever a~2JUSTICE./", (global.lang == "ja") ? "\\m4\t\t\t" : "\\m4\t\t", (global.lang == "ja") ? "&\t\t\t\t" : "&\t\t", "obj_ch5_DWCL01_slash_Step_0_gml_523_0");
-	c_spritenext(5841, 2, 0);
+	c_spritenext(5842, 2, 0);
 	c_sel(ra);
 	c_spritenext(2959);
 	c_sel(ye);
 	c_msgnextsubloc("~1* Oh^1, IT'S WORSE^1! I gotta be~2punished eternal-style now.../%", (global.lang == "ja") ? "\\m4\t\t\t" : "\\m4\t\t", (global.lang == "ja") ? "&\t\t\t\t" : "&\t\t", "obj_ch5_DWCL01_slash_Step_0_gml_528_0");
-	c_spritenext(5841, 3, 0);
+	c_spritenext(5842, 3, 0);
 	c_talk_wait();
 	c_var_instance(npc_yellow, "key_right_override", 1);
 	c_wait(20);

@@ -130,10 +130,10 @@ with (obj_wateringcan) {
 		wateringtimer = 0;
 		dogsound = -4;
 		sprite_index = spr_wateringcan_dog;
-		left_idle_sprite = 8284;
-		right_idle_sprite = 8521;
-		left_walk_bow_sprite = 5720;
-		right_walk_bow_sprite = 5850;
+		left_idle_sprite = 8285;
+		right_idle_sprite = 8522;
+		left_walk_bow_sprite = 5721;
+		right_walk_bow_sprite = 5851;
 	}
 
 	if (held && waterduration > 0) {

@@ -120,10 +120,10 @@ if (con == 1) {
 		}
 	} else {
 		var thisID = floor((x / 80) + (y / 80));
-		var scatter = 791;
+		var scatter = 792;
 
 		if ((thisID % 2) == 1)
-			scatter = 4202;
+			scatter = 4203;
 
 		with (scr_marker_ext(x, y + 80, scatter)) {
 			image_speed = 0.3;

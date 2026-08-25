@@ -94,7 +94,7 @@ if (cutscenecon == 1) {
 	c_facenext("ralsei", "J");
 	c_msgnextloc("\\EJ* Perhaps..^1. a brand new friend?/", "obj_dw_fcastle_top_pinkdoor_slash_Step_0_gml_91_0");
 	c_sel(ra);
-	c_spritenext(7386);
+	c_spritenext(7387);
 	c_facenext("susie", "7");
 	c_msgnextloc("\\E7* Yeah^1, maybe a new dad for Lancer?/", "obj_dw_fcastle_top_pinkdoor_slash_Step_0_gml_95_0");
 	c_sel(su);

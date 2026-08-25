@@ -134,103 +134,8 @@ if (global.monster[myself] == 1) {
 		headballooncon = 1;
 	}
 
-	if (bonsaicon == 2) {
-		with (obj_terracota_leaf_bullet) {
-			mask_index = spr_nothing;
-			image_alpha -= 0.1;
-
-			if (image_alpha <= 0)
-				instance_destroy();
-		}
-
-		with (obj_terracota_leaf_bullet2) {
-			mask_index = spr_nothing;
-			image_alpha -= 0.1;
-
-			if (image_alpha <= 0)
-				instance_destroy();
-		}
-
-		with (obj_terracota_flower_bullet) {
-			mask_index = spr_nothing;
-			image_alpha -= 0.1;
-
-			if (image_alpha <= 0)
-				instance_destroy();
-		}
-
-		with (obj_terracota_split_flower_bullet) {
-			mask_index = spr_nothing;
-			image_alpha -= 0.1;
-
-			if (image_alpha <= 0)
-				instance_destroy();
-		}
-
-		with (obj_terracota_wateringcan_bullet) {
-			mask_index = spr_nothing;
-			image_alpha -= 0.1;
-
-			if (image_alpha <= 0)
-				instance_destroy();
-		}
-
-		with (obj_terracota_pine_bullet) {
-			mask_index = spr_nothing;
-			image_alpha -= 0.1;
-
-			if (image_alpha <= 0)
-				instance_destroy();
-		}
-
-		with (obj_terracota_wateringcan) {
-			mask_index = spr_nothing;
-			image_alpha -= 0.2;
-
-			if (image_alpha <= 0)
-				instance_destroy();
-
-			timer = 0;
-		}
-	}
-
 	if (global.mnfight == 2 && global.turntimer <= 1) {
 		if (setbattlemsg == false) {
-			if (bonsaicon == 2) {
-				scr_recruit();
-				event_user(10);
-
-				with (bg)
-					instance_destroy();
-
-				with (obj_writer)
-					instance_destroy();
-
-				bonsaicon = 0;
-				scr_wincombat();
-				snd_stop(snd_bell_bounce_short);
-
-				with (obj_pine_tree_telegraph)
-					instance_destroy();
-
-				with (obj_collidebullet)
-					instance_destroy();
-
-				with (obj_bulletparent)
-					instance_destroy();
-
-				with (obj_bulletgenparent)
-					instance_destroy();
-
-				with (obj_darkener)
-					darken = 0;
-
-				with (obj_heart) {
-					instance_create(x, y, obj_returnheart);
-					instance_destroy();
-				}
-			}
-
 			global.typer = 6;
 			global.fc = 0;
 			rr = choose(0, 1, 2, 3);
@@ -269,6 +174,66 @@ if (global.monster[myself] == 1) {
 			setbattlemsg = true;
 			attackalreadyseenbyplayer = true;
 		}
+	}
+}
+
+if (bonsaicon == 2) {
+	with (obj_terracota_leaf_bullet) {
+		mask_index = spr_nothing;
+		image_alpha -= 0.1;
+
+		if (image_alpha <= 0)
+			instance_destroy();
+	}
+
+	with (obj_terracota_leaf_bullet2) {
+		mask_index = spr_nothing;
+		image_alpha -= 0.1;
+
+		if (image_alpha <= 0)
+			instance_destroy();
+	}
+
+	with (obj_terracota_flower_bullet) {
+		mask_index = spr_nothing;
+		image_alpha -= 0.1;
+
+		if (image_alpha <= 0)
+			instance_destroy();
+	}
+
+	with (obj_terracota_split_flower_bullet) {
+		mask_index = spr_nothing;
+		image_alpha -= 0.1;
+
+		if (image_alpha <= 0)
+			instance_destroy();
+	}
+
+	with (obj_terracota_wateringcan_bullet) {
+		mask_index = spr_nothing;
+		image_alpha -= 0.1;
+
+		if (image_alpha <= 0)
+			instance_destroy();
+	}
+
+	with (obj_terracota_pine_bullet) {
+		mask_index = spr_nothing;
+		image_alpha -= 0.1;
+
+		if (image_alpha <= 0)
+			instance_destroy();
+	}
+
+	with (obj_terracota_wateringcan) {
+		mask_index = spr_nothing;
+		image_alpha -= 0.2;
+
+		if (image_alpha <= 0)
+			instance_destroy();
+
+		timer = 0;
 	}
 }
 

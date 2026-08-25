@@ -140,7 +140,7 @@ if (scr_flag_get(1324) == 1) {
 		}
 
 		with (doggreater_npc) {
-			scr_delay_var("sprite_index", 8063, 8);
+			scr_delay_var("sprite_index", 8064, 8);
 			scr_delay_var("sprite_index", 1380, 30);
 		}
 

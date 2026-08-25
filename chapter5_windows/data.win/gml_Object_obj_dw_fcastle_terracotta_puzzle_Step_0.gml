@@ -3,7 +3,7 @@ if (init == 0) {
 
 	with (obj_castlereflect_manager) {
 		add_reflection(1245);
-		substitute_sprite(1114, 6814);
+		substitute_sprite(1114, 6815);
 		substitute_sprite(2142, 1487);
 		add_sprite_offset(2142, 2, 0);
 	}

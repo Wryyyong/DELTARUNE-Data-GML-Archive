@@ -193,7 +193,7 @@ if (foxcon == 1) {
 	}
 }
 
-if (!puzzle_solved && global.flag[1362] && !d_ex()) {
+if (!puzzle_solved && global.flag[1362] && global.interact == 0 && !d_ex()) {
 	global.interact = 1;
 
 	with (obj_darkcontroller)
@@ -292,15 +292,15 @@ if (cutscenecon == 1 && !d_ex()) {
 		c_speaker("flowery");
 		c_msgsetloc(0, "\\E0\\VT* Hey Goregore.../", "obj_dw_garden_mushrooms_slash_Step_0_gml_322_0");
 		c_msgnextloc("\\E0\\Vk* Didn't you always wanna see a Cowboy show in realife?/", "obj_dw_garden_mushrooms_slash_Step_0_gml_323_0");
-		c_msgcmd("sprite", 8217);
+		c_msgcmd("sprite", 8218);
 		c_facenext("asgore", "2");
 		c_msgnextloc("\\E2* I suppose^1, it was a dream of mine^1, once.../", "obj_dw_garden_mushrooms_slash_Step_0_gml_326_0");
-		c_sel_spritenext(asg, 5660);
-		c_sel_spritenext(fl, 6126);
+		c_sel_spritenext(asg, 5661);
+		c_sel_spritenext(fl, 6127);
 		c_facenext("flowery", "0");
 		c_msgnextloc("\\E0\\V5* Heh^1, well.../", "obj_dw_garden_mushrooms_slash_Step_0_gml_330_0");
 		c_msgnextloc("\\E2\\VC* He's showing right now./%", "obj_dw_garden_mushrooms_slash_Step_0_gml_331_0");
-		c_msgcmd("sprite", 3680);
+		c_msgcmd("sprite", 3681);
 		c_talk_wait();
 		c_var_lerp_instance(marker_curtain, "x", marker_curtain.xstart, marker_curtain.xstart - 160, 40, 2, "out");
 		c_wait(50);

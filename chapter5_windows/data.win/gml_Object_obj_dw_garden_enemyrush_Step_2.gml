@@ -125,6 +125,9 @@ if (bcon == 12) {
 }
 
 if (stayinteract) {
+	with (obj_mainchara)
+		threebuffer = 20;
+
 	global.interact = 1;
 
 	with (obj_darkcontroller)

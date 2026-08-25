@@ -25,7 +25,7 @@ randomize_confetti = function() {
 	if (zen_mode) {
 		for (var c = 0; c < confetti_amount; c++) {
 			flip = (c % 2) * -1;
-			confetti_random[c] = [choose(7933, 7933, 7933), irandom(2), random(24) * flip, random(17) * flip];
+			confetti_random[c] = [choose(7934, 7934, 7934), irandom(2), random(24) * flip, random(17) * flip];
 		}
 	} else if (red_mode) {
 		for (var c = 0; c < confetti_amount; c++) {
@@ -35,7 +35,7 @@ randomize_confetti = function() {
 	} else {
 		for (var c = 0; c < confetti_amount; c++) {
 			flip = (c % 2) * -1;
-			confetti_random[c] = [choose(4968, 6985, 586), irandom(2), random(24) * flip, random(17) * flip];
+			confetti_random[c] = [choose(4969, 6986, 586), irandom(2), random(24) * flip, random(17) * flip];
 		}
 	}
 };

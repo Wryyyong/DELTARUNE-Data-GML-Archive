@@ -1,6 +1,6 @@
 if (global.plot < 80) {
 	with (obj_border_controller) {
-		set_border(border_lw_town, 1);
+		set_border(border_lw_town_morning, 1);
 		show_border(0.05);
 	}
 }

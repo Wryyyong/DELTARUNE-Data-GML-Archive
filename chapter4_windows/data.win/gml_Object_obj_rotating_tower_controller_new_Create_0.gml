@@ -117,13 +117,13 @@ if ((tower_circumference % tile_width_fine) != 0) {
 
 horizontaltilecount = tower_circumference / tile_width_fine;
 tile_angle_difference = 360 / horizontaltilecount;
-var default_tile = 5182;
+var default_tile = 5183;
 
 if (tiledefaultclimbable)
-	default_tile = 2716;
+	default_tile = 2717;
 
 if (appearance == 2)
-	default_tile = 4169;
+	default_tile = 4170;
 
 var a = 16;
 var _index = 0;
@@ -149,10 +149,10 @@ if (use_collision_map) {
 	tm_collision = scr_layer_tilemap_get_id_fixed(collision_id);
 }
 
-var tileset = 3605;
+var tileset = 3606;
 
 if (appearance == 1)
-	tileset = 5103;
+	tileset = 5104;
 
 for (ii = 0; ii < verticaltilecount; ii++) {
 	if (use_collision_map) {
@@ -233,13 +233,13 @@ for (ii = 0; ii < verticaltilecount; ii++) {
 		_b = 0;
 }
 
-default_tile = 4085;
+default_tile = 4086;
 
 if (appearance == 1)
-	default_tile = 5410;
+	default_tile = 5411;
 
 if (appearance == 2)
-	default_tile = 5548;
+	default_tile = 5549;
 
 eye_sprite_width = sprite_get_width(spr_climb_eyeenemy_noeye);
 eye_sprite_height = sprite_get_height(spr_climb_eyeenemy_noeye);
@@ -521,10 +521,10 @@ if (turnobjectsintotilevariants == true) {
 }
 
 if (appearance == 0)
-	default_tile = 2716;
+	default_tile = 2717;
 
 if (appearance == 1)
-	default_tile = 5410;
+	default_tile = 5411;
 
 if (appearance != 1) {
 	if (tiledefaultclimbable == false) {

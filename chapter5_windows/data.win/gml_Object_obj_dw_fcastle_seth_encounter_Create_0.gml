@@ -26,7 +26,7 @@ var shino1 = findsprite(spr_shinobeetle_pose, "DEBUG_ASSETS", #FFFF96);
 var shino2 = findsprite(spr_shinobeetle_pose, "DEBUG_ASSETS", #96FFFF);
 var locs = [shino1, shino2];
 turnofflayers("SETH_POINTS");
-sethpoints = findspriteinfo_all(4543, "SETH_POINTS");
+sethpoints = findspriteinfo_all(4544, "SETH_POINTS");
 
 sortByX = function(arg0, arg1) {
 	return arg0.x - arg1.x;

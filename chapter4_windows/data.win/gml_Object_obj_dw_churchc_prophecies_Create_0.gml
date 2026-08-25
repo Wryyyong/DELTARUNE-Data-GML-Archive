@@ -22,7 +22,7 @@ water = [];
 var spritesArray = layer_get_all_elements("DEBUG_ASSETS");
 
 for (var i = 0; i < array_length(spritesArray); i++) {
-	if (layer_sprite_get_sprite(spritesArray[i]) == 1960)
+	if (layer_sprite_get_sprite(spritesArray[i]) == 1961)
 		npc = scr_makenpc_fromasset(spritesArray[i]);
 }
 

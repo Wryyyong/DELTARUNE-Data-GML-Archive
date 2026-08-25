@@ -86,7 +86,7 @@ bushLeft.marker.visible = false;
 bushtalk = 0;
 bushRight = scr_makenpc_fromasset(findsprite(spr_pxwhite, "NPCs", #E9FF47));
 bushRight.marker.visible = false;
-var _bushes = findsprite_all(5964, "ASSETS_DAPLANTZ");
+var _bushes = findsprite_all(5965, "ASSETS_DAPLANTZ");
 bushMarkers = [];
 var dadep = layer_get_depth("ASSETS_BIG_PLANTS");
 

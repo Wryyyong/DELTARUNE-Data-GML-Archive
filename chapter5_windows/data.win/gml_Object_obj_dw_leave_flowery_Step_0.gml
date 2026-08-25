@@ -36,11 +36,11 @@ if (con == 10) {
 		with (kr_actor)
 			auto_depth = false;
 
-		call_later(_wait_time, time_source_units_frames, function() {
+		scr_script_delayed(function() {
 			scr_set_facing_sprites("susie");
 			scr_move_to_point_over_time(tx, ty, 20);
-		}, false);
-		call_later(_wait_time + 20, time_source_units_frames, function() {
+		}, _wait_time);
+		scr_script_delayed(function() {
 			auto_depth = false;
 			auto_walk = false;
 			sprite_index = spr_susie_grab;
@@ -53,16 +53,16 @@ if (con == 10) {
 				snd_play(snd_whip_crack_only);
 				scr_lerp_instance_var(white_out, "image_alpha", 0.4, 0, 10);
 			}
-		}, false);
+		}, _wait_time + 20);
 		var timeadd = 8;
 
 		if (global.flag[1358] > 1)
 			timeadd = 15;
 
-		call_later(_wait_time + 20 + timeadd, time_source_units_frames, function() {
+		scr_script_delayed(function() {
 			with (obj_dw_leave_flowery)
 				stopcon = 1;
-		}, false);
+		}, _wait_time + 20 + timeadd);
 	}
 
 	contimer = 0;

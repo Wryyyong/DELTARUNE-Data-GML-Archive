@@ -28,7 +28,7 @@ if (con == 10) {
 		add_reflection(other.yellow);
 		add_sprite_offset(2596, -2, 0);
 		add_sprite_offset(55, -20, 0);
-		add_sprite_offset(5841, -34, -20);
+		add_sprite_offset(5842, -34, -20);
 	}
 
 	yellow.image_speed = 0;
@@ -136,7 +136,7 @@ if (con == 12) {
 	c_sprite_set(yellow, 55);
 	c_msgsetsubloc(0, "~1* Aww^1, muskets^1. I can't get in~2the ol' Yeller room.../", (global.lang == "ja") ? "\\m4\t\t\t" : "\\m4\t\t", (global.lang == "ja") ? "&\t\t\t\t" : "&\t\t", "obj_dw_fcastle_left_twodoors_slash_Step_0_gml_114_0");
 	c_msgnextsubloc("~1* Maybe..^1. maybe I don't even~2deserve goin' in here./%", (global.lang == "ja") ? "\\m4\t\t\t" : "\\m4\t\t", (global.lang == "ja") ? "&\t\t\t\t" : "&\t\t", "obj_dw_fcastle_left_twodoors_slash_Step_0_gml_115_0");
-	c_msgsprite(yellow, 5841, 2, 0);
+	c_msgsprite(yellow, 5842, 2, 0);
 	c_msgsprite(su, 1027, 0, 0);
 	c_msgsprite(ra, 1447, 0, 0);
 	c_msgfunc(function() {
@@ -154,7 +154,7 @@ if (con == 12) {
 	var suwait = scr_returnwait_instance(su2, su3, 6);
 	c_walkto(su3, suwait, "r");
 	c_wait(suwait + 1);
-	c_sprite_set(su, 7322);
+	c_sprite_set(su, 7323);
 	c_wait(8);
 	c_speaker("susie");
 	c_msgsetloc(0, "\\E2* Hey man^1. It's all good^1. You totally deserve it./", "obj_dw_fcastle_left_twodoors_slash_Step_0_gml_136_0");
@@ -225,7 +225,7 @@ if (con == 12) {
 	c_customfunc(function() {
 		with (yellow) {
 			sprite_index = spr_yellow_surprise_up;
-			myhat = scr_marker_fancy(x, y, 6325);
+			myhat = scr_marker_fancy(x, y, 6326);
 
 			with (myhat) {
 				dad = other;

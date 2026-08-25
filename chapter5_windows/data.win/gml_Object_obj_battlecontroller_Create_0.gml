@@ -262,3 +262,4 @@ disablesusieralseiattack = false;
 skipsusieturn = false;
 skipralseiturn = false;
 bonsai_stop = false;
+bonsai_timer = 0;

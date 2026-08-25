@@ -1,4 +1,4 @@
-fusuma_bg = scr_parallax_background_distance_vtile(6139, 0, 0, 0, 0.5, 16043000, 70);
+fusuma_bg = scr_parallax_background_distance_vtile(6140, 0, 0, 0, 0.5, 16043000, 70);
 
 with (obj_musicer)
 	instance_destroy();

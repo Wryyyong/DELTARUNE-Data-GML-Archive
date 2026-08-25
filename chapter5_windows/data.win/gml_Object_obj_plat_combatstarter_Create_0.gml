@@ -89,7 +89,7 @@ shatter = function() {
 	with (obj_platswap_statue)
 		can_hit = 0;
 
-	scr_plat_vfx(3352);
+	scr_plat_vfx(3353);
 
 	for (var i = 0; i < 360; i += 30) {
 		with (instance_create(x, y, obj_animation)) {

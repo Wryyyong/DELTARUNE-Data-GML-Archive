@@ -140,11 +140,11 @@ if (i_ex(obj_plat_player)) {
 		c_facenext("aqua", 0);
 		c_msgnextsubloc("~1* Aqua^1? Who's Aqua?/", (global.lang == "ja") ? "\\m0\t\t\t" : "\\m0\t\t", (global.lang == "ja") ? "&\t\t\t\t" : "&\t\t", "obj_dw_cliff_cutdown_tutorial_slash_Step_0_gml_122_0");
 		c_sel(aq);
-		c_spritenext(7709);
+		c_spritenext(7710);
 		c_facenext("seth", 0);
 		c_msgnextsubloc("~1* That's YOU^1! You're \"aqua\"-colored^1,~2so.../", (global.lang == "ja") ? "\\m1\t\t\t" : "\\m1\t\t", (global.lang == "ja") ? "&\t\t\t\t" : "&\t\t", "obj_dw_cliff_cutdown_tutorial_slash_Step_0_gml_128_0");
 		c_sel(st);
-		c_spritenext(7304, 0, 0);
+		c_spritenext(7305, 0, 0);
 		c_facenext("aqua", 0);
 		c_msgnextsubloc("~1* Wrong^1! I'm \"Blue!\"/", (global.lang == "ja") ? "\\m0\t\t\t" : "\\m0\t\t", (global.lang == "ja") ? "&\t\t\t\t" : "&\t\t", "obj_dw_cliff_cutdown_tutorial_slash_Step_0_gml_134_0");
 		c_sel(aq);
@@ -152,11 +152,11 @@ if (i_ex(obj_plat_player)) {
 		c_facenext("seth", 0);
 		c_msgnextsubloc("~1* No^1, no^1, there's already a \"Blue,^1\"~2remember?/", (global.lang == "ja") ? "\\m1\t\t\t" : "\\m1\t\t", (global.lang == "ja") ? "&\t\t\t\t" : "&\t\t", "obj_dw_cliff_cutdown_tutorial_slash_Step_0_gml_140_0");
 		c_sel(st);
-		c_spritenext(6736);
+		c_spritenext(6737);
 		c_facenext("aqua", 0);
 		c_msgnextsubloc("~1* Huh?/", (global.lang == "ja") ? "\\m0\t\t\t" : "\\m0\t\t", (global.lang == "ja") ? "&\t\t\t\t" : "&\t\t", "obj_dw_cliff_cutdown_tutorial_slash_Step_0_gml_146_0");
 		c_sel(aq);
-		c_spritenext(5805);
+		c_spritenext(5806);
 		npc_aqua.bouncestarty = npc_aqua.y;
 		npc_aqua.bouncedir = -1;
 		npc_aqua.finishcon = 0;
@@ -222,11 +222,11 @@ if (i_ex(obj_plat_player)) {
 		c_plat_stop_animation(ra_actor);
 		c_wait(15);
 		c_var_instance(npc_aqua, "image_xscale", 2);
-		c_sel_sprite(aq, 5805);
+		c_sel_sprite(aq, 5806);
 		c_speaker("aqua");
 		c_msgsetsubloc(0, "~1* \"Seth\"? ..^1. what color is that?/%", (global.lang == "ja") ? "\\m0\t\t\t" : "\\m0\t\t", (global.lang == "ja") ? "&\t\t\t\t" : "&\t\t", "obj_dw_cliff_cutdown_tutorial_slash_Step_0_gml_227_0");
 		c_talk_wait();
-		c_sel_sprite(st, 7304);
+		c_sel_sprite(st, 7305);
 		c_wait(3);
 		c_imageindex(1);
 		c_speaker("seth");
@@ -262,7 +262,7 @@ if (i_ex(obj_plat_player)) {
 
 		c_plat_turn(npc_aqua);
 		c_plat_action(npc_aqua, method(npc_aqua, aqua_bounce2));
-		c_sel_sprite(aq, 3476);
+		c_sel_sprite(aq, 3477);
 		c_sel_sprite(st, 90);
 		c_shakeobj();
 		c_talk();
@@ -288,7 +288,7 @@ if (i_ex(obj_plat_player)) {
 		c_wait_if(npc_aqua, "x", "<", npc_seth.x - 100);
 		c_plat_stop_action(npc_seth);
 		c_var_instance(npc_seth, "image_xscale", 2);
-		c_sel_sprite(st, 4543);
+		c_sel_sprite(st, 4544);
 		c_plat_moveto(npc_seth, "cut1st");
 		c_plat_goal_reached(npc_seth);
 		c_var_instance(npc_seth, "physics", false);
@@ -306,11 +306,11 @@ if (i_ex(obj_plat_player)) {
 		c_speaker("seth");
 		c_msgsetsubloc(0, "~1* W..^1. WAIT A SECOND!!/%", (global.lang == "ja") ? "\\m1\t\t\t" : "\\m1\t\t", (global.lang == "ja") ? "&\t\t\t\t" : "&\t\t", "obj_dw_cliff_cutdown_tutorial_slash_Step_0_gml_315_0");
 		c_talk_wait();
-		c_sel_sprite(st, 4792);
+		c_sel_sprite(st, 4793);
 		c_imageindex(0);
 		c_imagespeed(0.25);
 		c_wait(20);
-		c_sel_sprite(st, 4543);
+		c_sel_sprite(st, 4544);
 		c_var_instance(npc_seth, "image_xscale", 2);
 		c_addxy(-5, -10);
 		c_var_instance(npc_seth, "physics", true);

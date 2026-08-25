@@ -237,7 +237,7 @@ force_animation = function(arg0, arg1, arg2 = false) {
 
 	forced_anim = true;
 
-	if (arg0 == 7808 || arg0 == 2415 || arg0 == 7396)
+	if (arg0 == 7809 || arg0 == 2415 || arg0 == 7397)
 		arg2 = true;
 
 	if (arg2) {
@@ -342,19 +342,19 @@ get_preset = function(arg0) {
 			caterpillardist = 6;
 			default_dist = caterpillardist;
 			name = "susie";
-			spr_idle = 8042;
+			spr_idle = 8043;
 			spr_run = 1190;
-			spr_halt = 8242;
+			spr_halt = 8243;
 			spr_turn = 1607;
-			spr_jump = 7013;
-			spr_fall = 6004;
+			spr_jump = 7014;
+			spr_fall = 6005;
 			spr_land = 1185;
 			spr_climb = 3152;
 
 			if (scr_use_unhappy_sprites()) {
-				spr_idle = 4946;
+				spr_idle = 4947;
 				spr_run = 2119;
-				spr_halt = 7637;
+				spr_halt = 7638;
 			}
 
 			mask_index = spr_idle;
@@ -371,29 +371,29 @@ get_preset = function(arg0) {
 			axethrow = 0;
 			name = "ralsei";
 			outlinecolor = 65280;
-			spr_idle = 4371;
-			spr_run = 3895;
-			spr_halt = 4781;
-			spr_turn = 8354;
-			spr_jump = 7433;
+			spr_idle = 4372;
+			spr_run = 3896;
+			spr_halt = 4782;
+			spr_turn = 8355;
+			spr_jump = 7434;
 			spr_fall = 6461;
 			spr_land = 6347;
-			spr_climb = 5760;
+			spr_climb = 5761;
 
 			if (scr_use_unhappy_sprites())
-				spr_idle = 6144;
+				spr_idle = 6145;
 
 			mask_index = spr_idle;
 			sprite_index = spr_idle;
 
 			if (scr_flag_get(1311) == 1) {
-				spr_run = 6954;
-				spr_halt = 5542;
-				spr_turn = 7549;
+				spr_run = 6955;
+				spr_halt = 5543;
+				spr_turn = 7550;
 				spr_jump = 316;
-				spr_fall = 5569;
+				spr_fall = 5570;
 				spr_land = 1575;
-				spr_climb = 5162;
+				spr_climb = 5163;
 			}
 
 			set_bbox_relative();
@@ -554,7 +554,7 @@ ralsei_fall_down = function(arg0) {
 
 	back_marker_scale = 1;
 	long = false;
-	force_animation(8083, undefined, true);
+	force_animation(8084, undefined, true);
 	__splats = arg0 > 0;
 	__splat_duration = arg0;
 	custom_behaviour(function() {
@@ -571,7 +571,7 @@ ralsei_fall_down = function(arg0) {
 			snd_play(snd_splat);
 			hspeed = 0;
 			vspeed = 0;
-			force_animation(4429, undefined, true);
+			force_animation(4430, undefined, true);
 			var _cooldown_text = stringsetloc("SPLAT", "obj_plat_follower_slash_Create_0_gml_579_0");
 			scr_plat_set_cooldown(_cooldown_text, __splat_duration);
 			custom_behaviour(function() {

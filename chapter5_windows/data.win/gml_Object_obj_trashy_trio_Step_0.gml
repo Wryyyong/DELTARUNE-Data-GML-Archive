@@ -20,6 +20,17 @@ enum e__VW {
 
 back = scr_approach(back, 0, 1);
 
+if (scr_debug()) {
+	if (keyboard_check_pressed(vk_control)) {
+		with (scr_mercyadd(myself, 98)) {
+			x += 40;
+			y -= 20;
+			ystart = x;
+			ystart = y;
+		}
+	}
+}
+
 if (global.monster[myself] == 1) {
 	if (global.mnfight == 2 && global.turntimer <= -15 && global.mercymod[myself] >= 99 && fight_type != "over") {
 		fight_type = "over";
@@ -526,6 +537,7 @@ if (global.monster[myself] == 1) {
 					instance_destroy();
 			}
 
+			global.flag[36] = 0;
 			scr_wincombat();
 		});
 		cantalk = true;

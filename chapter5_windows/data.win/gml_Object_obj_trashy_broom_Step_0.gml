@@ -27,11 +27,11 @@ if (active) {
 					with (other.writer) {
 						damage++;
 						damagemessage = "+" + string(damage) + "%";
-						global.mercymod[obj_trashy_trio.myself] = scr_approach(global.mercymod[obj_trashy_trio.myself], 100, 1);
+						global.mercymod[obj_trashy_trio.myself] = scr_approach(global.mercymod[obj_trashy_trio.myself], 99, 1);
 					}
 				}
 
-				if (global.mercymod[obj_trashy_trio.myself] >= 100) {
+				if (global.mercymod[obj_trashy_trio.myself] >= 99) {
 					with (obj_trashy_trio)
 						do_postturn = true;
 

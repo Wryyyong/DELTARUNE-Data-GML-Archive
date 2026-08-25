@@ -30,6 +30,17 @@ if (!init) {
 		scr_plat_wallcast();
 
 	if (global.flag[1454] < 40) {
+		var gm = scr_genmarker("no_early_jump");
+
+		with (gm) {
+			var block = instance_create(x, y, obj_plat_block);
+
+			with (block) {
+				image_yscale = 6;
+				visible = 0;
+			}
+		}
+
 		remove_evidence();
 
 		with (obj_plat_sinerbullet) {

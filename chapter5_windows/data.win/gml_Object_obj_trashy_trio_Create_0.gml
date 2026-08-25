@@ -286,6 +286,11 @@ with (ball_marker) {
 			d3d_set_fog(false, c_black, 0, 0);
 		}
 	};
+
+	clean_func = function() {
+		if (surface_exists(my_surface))
+			surface_free(my_surface);
+	};
 }
 
 with (trashy_marker) {

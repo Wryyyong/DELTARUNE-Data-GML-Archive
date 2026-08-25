@@ -3,3 +3,5 @@ with (obj_marker_fancy)
 
 with (obj_bullet_trash_small)
 	instance_destroy();
+
+msgset_clear();

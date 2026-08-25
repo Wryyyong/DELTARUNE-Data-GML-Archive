@@ -193,7 +193,7 @@ if (foxcon == 1) {
 	}
 }
 
-if (!puzzle_solved && global.flag[1362]) {
+if (!puzzle_solved && global.flag[1362] && !d_ex()) {
 	global.interact = 1;
 
 	with (obj_darkcontroller)
@@ -203,6 +203,14 @@ if (!puzzle_solved && global.flag[1362]) {
 	global.submenu = 0;
 	netskiecon = 1;
 	snd_play(snd_noise);
+
+	with (npc_floradinn) {
+		face0allowed = false;
+		face1allowed = false;
+		face2allowed = false;
+		face3allowed = false;
+	}
+
 	global.facing = 3;
 
 	with (npc_floradinn) {

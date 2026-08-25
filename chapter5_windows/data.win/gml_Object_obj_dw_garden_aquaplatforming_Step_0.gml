@@ -243,17 +243,22 @@ if (con == 210) {
 			}
 		}
 
-		if (enemywavetimer >= 2700) {
+		if (enemywavetimer >= 2700 && instance_exists(obj_plat_enm_aqua_miniboss)) {
 			with (obj_plat_enm_aqua_miniboss) {
-				hp = 999;
+				hp = 999999;
 				hit = 20;
 				con = 99;
 
 				with (obj_plat_bulletred) {
 					if (sprite_index == spr_faqua_knife_cracked) {
-						if (variable_instance_exists(id, "owner") && owner.id == other) {
-							event_user(10);
-							lifetime = 0;
+						if (variable_instance_exists(id, "owner")) {
+							if (!instance_exists(owner)) {
+								event_user(10);
+								lifetime = 0;
+							} else if (owner.id == other.id) {
+								event_user(10);
+								lifetime = 0;
+							}
 						}
 					}
 				}

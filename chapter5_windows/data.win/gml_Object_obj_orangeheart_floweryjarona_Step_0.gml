@@ -171,7 +171,10 @@ if (mode == 0) {
 			if (obj_orangeheart.dashing) {
 				attack_speed = scr_approach(attack_speed, attack_speed_limit, attack_speed_change);
 				x = obj_orangeheart.x + 20;
-				scr_tensionheal(12);
+
+				if (i_ex(obj_flowery_enemy))
+					scr_tensionheal(12 * obj_flowery_enemy.moar_tension);
+
 				do_hit_event();
 
 				if (abs(obj_debug_orangeheartcontroller.fakecamxspeedadditional) > 13) {
@@ -314,7 +317,9 @@ if (mode == 0) {
 
 			if (abs(obj_debug_orangeheartcontroller.fakecamxspeedadditional) > 13) {
 				snd_play(snd_parry_fast_nodelay, 1, 1);
-				scr_tensionheal(10);
+
+				if (i_ex(obj_flowery_enemy))
+					scr_tensionheal(10 * obj_flowery_enemy.moar_tension);
 			}
 
 			x = remx;
@@ -969,7 +974,9 @@ if (mode == 4) {
 			if (obj_orangeheart.dashing) {
 				attack_speed = scr_approach(attack_speed, attack_speed_limit, attack_speed_change);
 				x = obj_orangeheart.x + 20;
-				scr_tensionheal(12);
+
+				if (i_ex(obj_flowery_enemy))
+					scr_tensionheal(12 * obj_flowery_enemy.moar_tension);
 
 				if (ds_list_size(final_list)) {
 					do_hit_event();
@@ -1168,7 +1175,10 @@ if (mode == 4) {
 			damage_flash = 8;
 			snd_play(snd_punchheavythunder, undefined, 1.2);
 			snd_play(snd_parry_fast_nodelay, 1, 1);
-			scr_tensionheal(10);
+
+			if (i_ex(obj_flowery_enemy))
+				scr_tensionheal(10 * obj_flowery_enemy.moar_tension);
+
 			x = remx;
 			y = remy;
 			hspeed = 34;

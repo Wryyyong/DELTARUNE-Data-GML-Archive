@@ -59,6 +59,27 @@ if (init == false) {
 		ralseiflower.hero = 3;
 	}
 
+	if (global.tempflag[74] == 7)
+		moar_tension = 1.1;
+
+	if (global.tempflag[74] == 8)
+		moar_tension = 1.2;
+
+	if (global.tempflag[74] == 9)
+		moar_tension = 1.25;
+
+	if (global.tempflag[74] == 10)
+		moar_tension = 1.3;
+
+	if (global.tempflag[74] == 11)
+		moar_tension = 1.35;
+
+	if (global.tempflag[74] == 12)
+		moar_tension = 1.4;
+
+	if (global.tempflag[74] >= 13)
+		moar_tension = 1.5;
+
 	init = true;
 }
 

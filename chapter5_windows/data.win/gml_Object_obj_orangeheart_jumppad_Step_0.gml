@@ -10,7 +10,8 @@ var collide = collision_rectangle(bbox.x1, bbox.y1, bbox.x2, bbox.y2, obj_orange
 
 if (i_ex(collide)) {
 	if (dashing) {
-		scr_tensionheal(7.5);
+		if (i_ex(obj_flowery_enemy))
+			scr_tensionheal(7.5 * obj_flowery_enemy.moar_tension);
 
 		with (obj_orangeheart) {
 			height_frames = scr_approach(height_frames, 18, 4);

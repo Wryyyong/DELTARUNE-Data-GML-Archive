@@ -50,11 +50,41 @@ function scr_damage(arg0 = true) {
 		chartarget = 3;
 
 		if (global.chapter == 5 && i_ex(obj_flowery_enemy)) {
-			if (obj_flowery_enemy.partydefenselowered == true)
-				damage = ceil(damage * 1.1);
+			var dam_reduction = 0;
 
-			if (obj_flowery_enemy.remove_ralsei_con > 0)
-				damage = ceil(damage * 0.8);
+			if (global.tempflag[74] == 7)
+				dam_reduction = -0.05;
+
+			if (global.tempflag[74] == 8)
+				dam_reduction = -0.1;
+
+			if (global.tempflag[74] == 9)
+				dam_reduction = -0.12;
+
+			if (global.tempflag[74] == 10)
+				dam_reduction = -0.15;
+
+			if (global.tempflag[74] == 11)
+				dam_reduction = -0.18;
+
+			if (global.tempflag[74] == 12)
+				dam_reduction = -0.21;
+
+			if (global.tempflag[74] >= 13)
+				dam_reduction = -0.25;
+
+			if (obj_flowery_enemy.partydefenselowered == true) {
+				damage = ceil(damage * (1.1 + dam_reduction));
+				dam_reduction = 0;
+			}
+
+			if (obj_flowery_enemy.remove_ralsei_con > 0) {
+				damage = ceil(damage * (0.8 + dam_reduction));
+				dam_reduction = 0;
+			}
+
+			if (dam_reduction != 0)
+				damage = ceil(damage * (1 + dam_reduction));
 
 			if (obj_flowery_enemy.ralsei_removed == true && target == 2) {
 				target = choose(0, 1);

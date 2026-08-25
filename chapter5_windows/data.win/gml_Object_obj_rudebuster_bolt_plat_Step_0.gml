@@ -3,6 +3,15 @@ if (image_alpha < 1)
 else
 	image_alpha = 1;
 
+if (instance_exists(obj_encounterbasic)) {
+	image_alpha -= 0.5;
+
+	if (image_alpha <= 0) {
+		instance_destroy();
+		exit;
+	}
+}
+
 if (global.pause_plat) {
 	if (_hspeed == -999) {
 		_hspeed = hspeed;

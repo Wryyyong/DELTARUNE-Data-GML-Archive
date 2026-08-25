@@ -79,6 +79,26 @@ shadowblend_g = color_get_green(colour_shadowblend) / 255;
 shadowblend_b = color_get_blue(colour_shadowblend) / 255;
 
 generate_shadow_surface = function(arg0, arg1, arg2) {
+	var _surface_needed = false;
+
+	for (var i = 0; i < array_length(arg0); i++) {
+		if (layer_exists(layer_get_id(arg0[i])))
+			_surface_needed = true;
+	}
+
+	for (var i = 0; i < array_length(arg1); i++) {
+		if (layer_exists(layer_get_id(arg1[i])))
+			_surface_needed = true;
+	}
+
+	for (var i = 0; i < array_length(arg2); i++) {
+		if (i_ex(arg2[i]))
+			_surface_needed = true;
+	}
+
+	if (!_surface_needed)
+		return -4;
+
 	surface_depth_disable(true);
 	shader_replace_simple_set_hook(37);
 	var _surf = surface_create(room_width, room_height);

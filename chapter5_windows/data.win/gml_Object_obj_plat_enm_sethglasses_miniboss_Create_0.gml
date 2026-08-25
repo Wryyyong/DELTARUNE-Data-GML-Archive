@@ -9,6 +9,7 @@ set_bbox_relative();
 image_speed = 1;
 hit = 0;
 scr_plat_set_difference();
+bifurcate = ds_list_create();
 glasssurf = -4;
 auraalph = 0;
 npc_seth = -4;

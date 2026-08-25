@@ -905,7 +905,7 @@ if (global.monster[myself] == 1) {
 					flowery_aqua_float = true;
 			} else if ((ballooncon == 32 && balloonend == 1) || ballooncon == 34) {
 				global.typer = 50;
-				scr_enemyblcon(purple_marker.x - 18, purple_marker.y + 20, 10);
+				scr_enemyblcon(camerax() + 514, purple_marker.y + 20, 10);
 				ballooncon = 0;
 
 				with (obj_battleblcon)

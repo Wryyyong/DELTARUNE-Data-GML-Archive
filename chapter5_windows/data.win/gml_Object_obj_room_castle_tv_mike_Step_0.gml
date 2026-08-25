@@ -2,9 +2,14 @@ if (!secret_door) {
 	if (scr_flag_get(1771) >= 2) {
 		door_timer++;
 
-		if (door_timer > 900) {
+		if (door_timer > 900 || scr_flag_get(1771) >= 4) {
 			with (obj_dw_green_room_wall_fx) {
 				if (image_xscale == 4) {
+					if (scr_flag_get(1771) >= 4) {
+						bg_speed_y = 44;
+						other.secret_door = 1;
+					}
+
 					bg_speed_y = scr_approach(bg_speed_y, 0.5, 0.01);
 
 					if (bg_speed_y == 0.5)

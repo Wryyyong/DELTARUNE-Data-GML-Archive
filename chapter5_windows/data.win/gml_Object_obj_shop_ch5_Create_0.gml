@@ -3,11 +3,12 @@ enum UnknownEnum {
 	Value_1,
 	Value_2,
 	Value_3,
-	Value_4
+	Value_4,
+	Value_5
 }
 
-var bg = instance_create(0, 0, obj_shop_ch5_bg);
-bg.depth = depth + 10;
+_bg = instance_create(0, 0, obj_shop_ch5_bg);
+_bg.depth = depth + 10;
 idletimer = 0;
 idlefacer = 0;
 talkfacer = 0;
@@ -154,6 +155,11 @@ _exit_text = stringsetloc("* That's right^1, go outside.&* It's beautiful./%", "
 if (scr_flag_get(1846) >= 2)
 	_exit_text = stringsetloc("* Treasure this world^1, won't you?/%", "obj_shop_ch5_slash_Create_0_gml_189_0");
 
+_music_fade = false;
+_music_fade_out = false;
+_music_overlay = false;
+_music_alt[0] = -4;
+_music_alt[1] = -4;
 _talk_options = [stringsetloc("What is this place?", "obj_shop_ch5_slash_Create_0_gml_193_0"), stringsetloc("What's your name, human?", "obj_shop_ch5_slash_Create_0_gml_194_0"), stringsetloc("Human ears?", "obj_shop_ch5_slash_Create_0_gml_195_0"), stringsetloc("Other people?", "obj_shop_ch5_slash_Create_0_gml_196_0")];
 
 load_dialogue = function(arg0) {
@@ -233,6 +239,35 @@ load_dialogue = function(arg0) {
 				msgnextloc("* And Ory^1, I'll be making sure Asgore is watering you properly^1, OK!?/%", "obj_shop_ch5_slash_Create_0_gml_287_0");
 			}
 
+			break;
+
+		case UnknownEnum.Value_5:
+			if (scr_flag_get(1711) == 0)
+				scr_flag_set(1711, 1);
+
+			_music_fade = true;
+			_music_overlay = true;
+			global.flag[20] = 0;
+
+			with (_bg)
+				_overlay_active = true;
+
+			mus_volume(global.currentsong[1], 0, 1);
+			scr_speaker("no_name");
+			msgsetloc(0, "* (Suddenly^1, the shopkeeper's body took your hand^1, and talked in a low voice only you could hear...)/", "obj_shop_ch5_slash_Create_0_gml_313_0");
+			msgnextloc("\\M1\\cp* Kris^1, is your hand okay? It looks like..^1. you've got a cat bite^1, mew.\\cW/", "obj_shop_ch5_slash_Create_0_gml_314_0");
+			msgnextloc("\\cp* Cats can be nasty creatures^1, can't they^1, mew...?\\cW/", "obj_shop_ch5_slash_Create_0_gml_315_0");
+			msgnextloc("\\cp* ..^1. I once met someone who REALLY liked cats^1, mew.\\cW/", "obj_shop_ch5_slash_Create_0_gml_316_0");
+			msgnextloc("\\cp* They liked cats so much^1, they owned a whole hunting pack of them^1, mew!\\cW/", "obj_shop_ch5_slash_Create_0_gml_317_0");
+			msgnextloc("\\cp* Of course^1, cats are fickle creatures^1, but they were very good at finding protein.\\cW/", "obj_shop_ch5_slash_Create_0_gml_318_0");
+			msgnextloc("\\cp* Kris^1, if you have any protein^1, you must keep it hidden^1, and never let anyone see it.\\cW/", "obj_shop_ch5_slash_Create_0_gml_319_0");
+			msgnextloc("\\cp* The cats are not too smart^1, but once they find a target^1, they never stop chasing it until they get bored.\\cW/", "obj_shop_ch5_slash_Create_0_gml_320_0");
+			msgnextloc("\\cp* And when they find you^1, they bite..^1. very^1, VERY^1, hard.\\cW/", "obj_shop_ch5_slash_Create_0_gml_321_0");
+			msgnextloc("\\cp* Some people would do anything to get away from them^1, even change their appearance^1, or go into hiding...\\cW/", "obj_shop_ch5_slash_Create_0_gml_322_0");
+			msgnextloc("\\cp* Oh^1, Kris^1, it's terrible^1, mew. It's terrible...\\cW/", "obj_shop_ch5_slash_Create_0_gml_323_0");
+			msgnextloc("\\M2\\cp* Please be careful^1, Kris..^1. promise...\\cW/", "obj_shop_ch5_slash_Create_0_gml_324_0");
+			msgnextloc("\\M3* H..^1. huh? Wh..^1. why am I trembling? Was my body saying something...?/", "obj_shop_ch5_slash_Create_0_gml_325_0");
+			msgnextloc("* Hey^1, don't have any conversations without me!^1! Communication is key^1, right^1, body^1! Body!?/%", "obj_shop_ch5_slash_Create_0_gml_326_0");
 			break;
 	}
 

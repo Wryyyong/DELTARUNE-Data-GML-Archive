@@ -6,3 +6,6 @@ if (surface_exists(surf))
 
 part_type_destroy(pt_petal);
 part_type_destroy(pt_petal_whirl);
+
+if (surface_exists(surf_view1))
+	surface_free(surf_view1);

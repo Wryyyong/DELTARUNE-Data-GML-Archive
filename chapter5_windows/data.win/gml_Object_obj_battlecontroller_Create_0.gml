@@ -261,3 +261,4 @@ if (global.ambush == 2) {
 disablesusieralseiattack = false;
 skipsusieturn = false;
 skipralseiturn = false;
+bonsai_stop = false;

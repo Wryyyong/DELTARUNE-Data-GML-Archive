@@ -160,6 +160,8 @@ if (con == 1) {
 	c_var_instance(id, "interjection", 1);
 	c_wait_talk();
 	c_customfunc(function() {
+		interjection = -1;
+
 		with (roomcontroller) {
 			with (orange_bubble)
 				instance_destroy();
@@ -172,6 +174,8 @@ if (con == 1) {
 	c_var_instance(id, "interjection", 2);
 	c_wait_talk();
 	c_customfunc(function() {
+		interjection = -1;
+
 		with (roomcontroller) {
 			with (orange_bubble)
 				instance_destroy();

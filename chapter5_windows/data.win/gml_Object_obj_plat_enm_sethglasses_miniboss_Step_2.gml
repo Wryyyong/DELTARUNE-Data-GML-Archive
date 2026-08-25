@@ -72,7 +72,7 @@ if (con < 100) {
 if ((con >= 9 && image_angle == 0) || con >= 99)
 	exit;
 
-var bifurcate = ds_list_create();
+ds_list_clear(bifurcate);
 left_lens_hitbox.image_angle = image_angle;
 right_lens_hitbox.image_angle = image_angle;
 left_lens_hitbox.x = x - lengthdir_x(92, image_angle);
@@ -82,7 +82,7 @@ bifurcate_hitbox.y = y - lengthdir_y(92, image_angle);
 bifurcate_hitbox.image_angle = image_angle;
 
 with (bifurcate_hitbox)
-	instance_place_list(x, y, 38, bifurcate, false);
+	instance_place_list(x, y, 38, other.bifurcate, false);
 
 for (var i = 0; i < ds_list_size(bifurcate); i++) {
 	left_lens_opacity = 0.2;
@@ -98,7 +98,7 @@ bifurcate_hitbox.y = y + lengthdir_y(92, image_angle);
 bifurcate_hitbox.image_angle = image_angle;
 
 with (bifurcate_hitbox)
-	instance_place_list(x, y, 38, bifurcate, false);
+	instance_place_list(x, y, 38, other.bifurcate, false);
 
 for (var i = 0; i < ds_list_size(bifurcate); i++) {
 	var elem = ds_list_find_value(bifurcate, i);

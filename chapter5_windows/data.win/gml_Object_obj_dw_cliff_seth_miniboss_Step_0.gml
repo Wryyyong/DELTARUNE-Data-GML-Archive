@@ -674,123 +674,124 @@ if (i_ex(obj_plat_player)) {
 	}
 
 	if (con == 16) {
-		if (!global.pause_plat)
+		if (!global.pause_plat) {
 			timer++;
 
-		if (timer < 1000) {
-			if (timer >= 13 && (timer % 45) == 14) {
-				var dir = -1;
+			if (timer < 1000) {
+				if (timer >= 13 && (timer % 45) == 14) {
+					var dir = -1;
 
-				if ((timer % 90) >= 46)
-					dir = 1;
+					if ((timer % 90) >= 46)
+						dir = 1;
 
-				with (npc_seth)
-					scr_lerpvar("x", x, x + (24 * dir), 8, 1, "out");
+					with (npc_seth)
+						scr_lerpvar("x", x, x + (24 * dir), 8, 1, "out");
 
-				npc_seth.image_xscale = dir * 2;
+					npc_seth.image_xscale = dir * 2;
 
-				with (bullet_pattern_object)
-					jerky_motion(dir);
+					with (bullet_pattern_object)
+						jerky_motion(dir);
 
-				with (npc_aqua) {
-					image_xscale = -dir * 2;
-					sprite_image_index = 0;
-					image_speed = 0;
-					scr_lerpvar("sprite_image_index", 0, 3, 8);
-				}
-			}
-
-			npc_aqua.x = (npc_seth.x + (sin(timer / 3) * 4)) - 6;
-			npc_aqua.y = npc_seth.y - 70;
-
-			if (timer == 13) {
-				npc_aqua.visible = 1;
-
-				with (npc_aqua)
-					force_animation(6241);
-
-				with (npc_seth)
-					force_animation(8059);
-			}
-
-			if (timer == 72) {
-				scr_speaker("seth");
-				msgsetsubloc(0, "~1* G..^1. get off of me--!", (global.lang == "ja") ? "\\m1\t\t\t" : "\\m1\t\t", (global.lang == "ja") ? "&\t\t\t\t" : "&\t\t", "obj_dw_cliff_seth_miniboss_slash_Step_0_gml_841_0");
-				d_make_plat(0, 6, undefined, undefined, 1);
-			}
-
-			if (timer > 82 && !i_ex(obj_dialoguer_plat) && !global.pause_plat)
-				timer = 1000;
-		} else {
-			if (timer == 1001) {
-				snd_play(snd_boost);
-				npc_aqua.image_xscale = 2;
-
-				with (npc_aqua) {
-					with (scr_afterimage_monochrome(16776960, true)) {
-						sprite_index = other.sprite_draw;
-						image_index = other.sprite_image_index;
-						depth = other.depth - 1;
-						x -= ((0.5 * sprite_width) - 21);
-						y -= (0.5 * sprite_height);
+					with (npc_aqua) {
+						image_xscale = -dir * 2;
+						sprite_image_index = 0;
+						image_speed = 0;
+						scr_lerpvar("sprite_image_index", 0, 3, 8);
 					}
 				}
-			}
 
-			if (timer == 1031) {
-				var dir = -2;
-
-				with (npc_seth) {
-					force_animation(4983);
-					image_xscale = 2;
-					image_speed = 0;
-					sprite_image_index = 2;
-					scr_lerpvar("x", x, x + (28 * dir), 8, 1, "out");
-					scr_lerpvar("y", y, y + 60, 8, 1, "out");
-				}
-
-				with (bullet_pattern_object)
-					jerky_motion(-2);
-
-				with (npc_aqua) {
-					snd_play(snd_jump);
-					force_animation(3476);
-					vspeed = -12;
-					entity_gravity = 1.25;
-					physics = true;
-					gravity = 1.25;
-					hspeed = 8;
-					scr_delay_var("depth", 50000, 12);
-
-					if (x > (camerax() + (0.5 * camerawidth())))
-						scr_delay_var("image_xscale", 2, 12);
-					else
-						scr_delay_var("image_xscale", -2, 12);
-
-					scr_delay_var("image_blend", 16777215, 12);
-					image_speed = 0.25;
-				}
-			}
-
-			if (timer < 1031) {
-				npc_aqua.x = npc_seth.x;
+				npc_aqua.x = (npc_seth.x + (sin(timer / 3) * 4)) - 6;
 				npc_aqua.y = npc_seth.y - 70;
-			}
 
-			if (timer == 1061) {
-				con = 17;
-				scr_plat_barrier_disable();
+				if (timer == 13) {
+					npc_aqua.visible = 1;
 
-				with (npc_seth) {
-					x += 56;
-					force_animation(6736);
-					scr_lerpvar("y", y, y - 60, 20, 1, "out");
-					image_speed = 0;
+					with (npc_aqua)
+						force_animation(6241);
 
-					if (x > (camerax() + (0.5 * camerawidth())))
-						scr_delay_var("image_xscale", -2, 12);
+					with (npc_seth)
+						force_animation(8059);
+				}
 
-					scr_delay_var("image_speed", 0.25, 12);
+				if (timer == 72) {
+					scr_speaker("seth");
+					msgsetsubloc(0, "~1* G..^1. get off of me--!", (global.lang == "ja") ? "\\m1\t\t\t" : "\\m1\t\t", (global.lang == "ja") ? "&\t\t\t\t" : "&\t\t", "obj_dw_cliff_seth_miniboss_slash_Step_0_gml_841_0");
+					d_make_plat(0, 6, undefined, undefined, 1);
+				}
+
+				if (timer > 82 && !i_ex(obj_dialoguer_plat) && !global.pause_plat)
+					timer = 1000;
+			} else {
+				if (timer == 1001) {
+					snd_play(snd_boost);
+					npc_aqua.image_xscale = 2;
+
+					with (npc_aqua) {
+						with (scr_afterimage_monochrome(16776960, true)) {
+							sprite_index = other.sprite_draw;
+							image_index = other.sprite_image_index;
+							depth = other.depth - 1;
+							x -= ((0.5 * sprite_width) - 21);
+							y -= (0.5 * sprite_height);
+						}
+					}
+				}
+
+				if (timer == 1031) {
+					var dir = -2;
+
+					with (npc_seth) {
+						force_animation(4983);
+						image_xscale = 2;
+						image_speed = 0;
+						sprite_image_index = 2;
+						scr_lerpvar("x", x, x + (28 * dir), 8, 1, "out");
+						scr_lerpvar("y", y, y + 60, 8, 1, "out");
+					}
+
+					with (bullet_pattern_object)
+						jerky_motion(-2);
+
+					with (npc_aqua) {
+						snd_play(snd_jump);
+						force_animation(3476);
+						vspeed = -12;
+						entity_gravity = 1.25;
+						physics = true;
+						gravity = 1.25;
+						hspeed = 8;
+						scr_delay_var("depth", 50000, 12);
+
+						if (x > (camerax() + (0.5 * camerawidth())))
+							scr_delay_var("image_xscale", 2, 12);
+						else
+							scr_delay_var("image_xscale", -2, 12);
+
+						scr_delay_var("image_blend", 16777215, 12);
+						image_speed = 0.25;
+					}
+				}
+
+				if (timer < 1031) {
+					npc_aqua.x = npc_seth.x;
+					npc_aqua.y = npc_seth.y - 70;
+				}
+
+				if (timer == 1061) {
+					con = 17;
+					scr_plat_barrier_disable();
+
+					with (npc_seth) {
+						x += 56;
+						force_animation(6736);
+						scr_lerpvar("y", y, y - 60, 20, 1, "out");
+						image_speed = 0;
+
+						if (x > (camerax() + (0.5 * camerawidth())))
+							scr_delay_var("image_xscale", -2, 12);
+
+						scr_delay_var("image_speed", 0.25, 12);
+					}
 				}
 			}
 		}
@@ -799,15 +800,16 @@ if (i_ex(obj_plat_player)) {
 	var killed_ending = false;
 
 	if (con == 3 || con == 15) {
-		if (!global.pause_plat)
+		if (!global.pause_plat) {
 			timer++;
 
-		if (timer >= 80 && !i_ex(obj_plat_enm_sethglasses_miniboss)) {
-			con = 19;
-			timer = 0;
+			if (timer >= 80 && !i_ex(obj_plat_enm_sethglasses_miniboss)) {
+				con = 19;
+				timer = 0;
 
-			with (obj_darkcontroller)
-				charcon = 0;
+				with (obj_darkcontroller)
+					charcon = 0;
+			}
 		}
 	}
 

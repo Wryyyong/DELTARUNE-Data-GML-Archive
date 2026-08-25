@@ -188,7 +188,7 @@ if (con == 30 && customcon == 1 && !d_ex()) {
 	global.choicemsg[2] = stringset("");
 	global.choicemsg[3] = stringset("");
 	scr_speaker("catty");
-	msgsetloc(0, "\\E5* OMG^1, like^1, talk about second-paw embarassment!/", "obj_noellehouse_festival_slash_Step_0_gml_269_0");
+	msgsetloc(0, "\\E5* OMG^1, like^1, talk about second-paw embarrassment!/", "obj_noellehouse_festival_slash_Step_0_gml_269_0");
 	msgnextloc("\\E3* OMG^1, this is like NEVER LEAVE THE HOUSE AGAIN level pathetic!/", "obj_noellehouse_festival_slash_Step_0_gml_270_0");
 	msgnextloc("\\E2* It's like^1, kinda cute!/", "obj_noellehouse_festival_slash_Step_0_gml_271_0");
 	msgnextloc("\\E6* Y'know^1, like^1, a dying mouse^1? Umm..^1. I could like^1, save him./", "obj_noellehouse_festival_slash_Step_0_gml_272_0");

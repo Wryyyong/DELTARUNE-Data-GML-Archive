@@ -51,6 +51,7 @@ find_floortex = function(arg0, arg1) {
 			floortex = ds_list_find_value(li, i);
 	}
 
+	ds_list_destroy(li);
 	return floortex;
 };
 
@@ -64,6 +65,7 @@ floortex_line = function(arg0) {
 			floortex = ds_list_find_value(li, i);
 	}
 
+	ds_list_destroy(li);
 	return floortex;
 };
 

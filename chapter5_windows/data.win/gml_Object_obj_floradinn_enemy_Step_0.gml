@@ -197,6 +197,9 @@ if (global.myfight == 3) {
 		talktimer++;
 
 		if ((button3_h() && talktimer > 15) || !instance_exists(obj_writer)) {
+			with (obj_writer)
+				instance_destroy();
+
 			talktimer = 0;
 			acting = 1.03;
 			msgsetloc(0, "Do you^1, uh,&really have to,&flirt with someone?/%", "obj_floradinn_enemy_slash_Step_0_gml_197_0");
@@ -210,6 +213,9 @@ if (global.myfight == 3) {
 		talktimer++;
 
 		if ((button3_h() && talktimer > 15) || !instance_exists(obj_writer)) {
+			with (obj_writer)
+				instance_destroy();
+
 			talktimer = 0;
 			acting = 1.04;
 			msgsetloc(0, "..^1. if you&like them?/%", "obj_floradinn_enemy_slash_Step_0_gml_210_0");
@@ -223,6 +229,9 @@ if (global.myfight == 3) {
 		talktimer++;
 
 		if ((button3_h() && talktimer > 15) || !instance_exists(obj_writer)) {
+			with (obj_writer)
+				instance_destroy();
+
 			talktimer = 0;
 			acting = 1.05;
 			scr_battle_sprite_set("kris", spr_krisb_act_lookdown, 0, 1);
@@ -251,6 +260,9 @@ if (global.myfight == 3) {
 		talktimer++;
 
 		if ((button3_h() && talktimer > 15) || !instance_exists(obj_writer)) {
+			with (obj_writer)
+				instance_destroy();
+
 			talktimer = 0;
 			acting = 1.07;
 			msgsetloc(0, "Kris^1, um^1, how would&YOU show if you liked&someone?/%", "obj_floradinn_enemy_slash_Step_0_gml_250_0");
@@ -264,6 +276,9 @@ if (global.myfight == 3) {
 		talktimer++;
 
 		if ((button3_h() && talktimer > 15) || !instance_exists(obj_writer)) {
+			with (obj_writer)
+				instance_destroy();
+
 			talktimer = 0;
 			acting = 1.08;
 			scr_battle_sprite_set("kris", spr_krisb_act_lookdown2, 0, 1);
@@ -309,6 +324,9 @@ if (global.myfight == 3) {
 		talktimer++;
 
 		if ((button3_h() && talktimer > 15) || !instance_exists(obj_writer)) {
+			with (obj_writer)
+				instance_destroy();
+
 			talktimer = 0;
 			acting = 1.23;
 			msgsetloc(0, "So far,&all I know is&that someone.../%", "obj_floradinn_enemy_slash_Step_0_gml_311_0");
@@ -321,6 +339,9 @@ if (global.myfight == 3) {
 		talktimer++;
 
 		if ((button3_h() && talktimer > 15) || !instance_exists(obj_writer)) {
+			with (obj_writer)
+				instance_destroy();
+
 			talktimer = 0;
 			acting = 1.24;
 			msgsetloc(0, "..^1. someone's,&just gotta&like you first./%", "obj_floradinn_enemy_slash_Step_0_gml_324_0");
@@ -363,6 +384,9 @@ if (global.myfight == 3) {
 		talktimer++;
 
 		if ((button3_h() && talktimer > 15) || !instance_exists(obj_writer)) {
+			with (obj_writer)
+				instance_destroy();
+
 			talktimer = 0;
 			acting = 1.28;
 			global.typer = 50;
@@ -375,6 +399,9 @@ if (global.myfight == 3) {
 		talktimer++;
 
 		if ((button3_h() && talktimer > 15) || !instance_exists(obj_writer)) {
+			with (obj_writer)
+				instance_destroy();
+
 			talktimer = 0;
 			acting = 0;
 			actcon = 1;
@@ -396,6 +423,9 @@ if (global.myfight == 3) {
 		talktimer++;
 
 		if ((button3_h() && talktimer > 15) || !instance_exists(obj_writer)) {
+			with (obj_writer)
+				instance_destroy();
+
 			talktimer = 0;
 			acting = 1.43;
 			msgsetloc(0, "It may struggle&with the seasons,&but.../%", "obj_floradinn_enemy_slash_Step_0_gml_411_0");
@@ -409,6 +439,9 @@ if (global.myfight == 3) {
 		talktimer++;
 
 		if ((button3_h() && talktimer > 15) || !instance_exists(obj_writer)) {
+			with (obj_writer)
+				instance_destroy();
+
 			talktimer = 0;
 			acting = 1.44;
 			msgsetloc(0, "If you believe^1, it&will blossom with more&colors than the rainbow./%", "obj_floradinn_enemy_slash_Step_0_gml_426_0");
@@ -422,6 +455,9 @@ if (global.myfight == 3) {
 		talktimer++;
 
 		if ((button3_h() && talktimer > 15) || !instance_exists(obj_writer)) {
+			with (obj_writer)
+				instance_destroy();
+
 			talktimer = 0;
 			acting = 1.45;
 			var _txt = choose(stringsetloc("boyfriend", "obj_floradinn_enemy_slash_Step_0_gml_441_0"), stringsetloc("girlfriend", "obj_floradinn_enemy_slash_Step_0_gml_441_1"));
@@ -435,6 +471,9 @@ if (global.myfight == 3) {
 		talktimer++;
 
 		if ((button3_h() && talktimer > 15) || !instance_exists(obj_writer)) {
+			with (obj_writer)
+				instance_destroy();
+
 			talktimer = 0;
 			acting = 1.46;
 			msgsetloc(0, "N..^1. no./%", "obj_floradinn_enemy_slash_Step_0_gml_456_0");
@@ -448,6 +487,9 @@ if (global.myfight == 3) {
 		talktimer++;
 
 		if ((button3_h() && talktimer > 15) || !instance_exists(obj_writer)) {
+			with (obj_writer)
+				instance_destroy();
+
 			talktimer = 0;
 			acting = 1.47;
 			global.typer = 50;
@@ -535,6 +577,9 @@ if (global.myfight == 3) {
 		talktimer++;
 
 		if ((button3_h() && talktimer > 15) || !instance_exists(obj_writer)) {
+			with (obj_writer)
+				instance_destroy();
+
 			msgsetloc(0, ".../%", "obj_floradinn_enemy_slash_Step_0_gml_570_0");
 			global.typer = 75;
 			scr_heroblcon("susie");
@@ -547,6 +592,9 @@ if (global.myfight == 3) {
 		talktimer++;
 
 		if ((button3_h() && talktimer > 15) || !instance_exists(obj_writer)) {
+			with (obj_writer)
+				instance_destroy();
+
 			msgsetloc(0, "'cept^1, I&guess..^1. if.../%", "obj_floradinn_enemy_slash_Step_0_gml_584_0");
 			global.typer = 75;
 			scr_heroblcon("susie");
@@ -559,6 +607,9 @@ if (global.myfight == 3) {
 		talktimer++;
 
 		if ((button3_h() && talktimer > 15) || !instance_exists(obj_writer)) {
+			with (obj_writer)
+				instance_destroy();
+
 			msgsetloc(0, "If me and Noelle are...&a thing.../%", "obj_floradinn_enemy_slash_Step_0_gml_598_0");
 			global.typer = 75;
 			scr_heroblcon("susie");
@@ -583,6 +634,9 @@ if (global.myfight == 3) {
 		talktimer++;
 
 		if ((button3_h() && talktimer > 15) || !instance_exists(obj_writer)) {
+			with (obj_writer)
+				instance_destroy();
+
 			msgsetloc(0, "* Susie got psyched out^1! You just did a flower impression instead!/%", "obj_floradinn_enemy_slash_Step_0_gml_626_0");
 			scr_battletext_default();
 			scr_mercyadd(myself, 100);
@@ -640,6 +694,9 @@ if (global.myfight == 3) {
 		talktimer++;
 
 		if ((button3_h() && talktimer > 15) || !instance_exists(obj_writer)) {
+			with (obj_writer)
+				instance_destroy();
+
 			msgsetloc(0, "If you come to our side...&we can all be friends!/%", "obj_floradinn_enemy_slash_Step_0_gml_709_0");
 			global.typer = 74;
 			var heroballoon = scr_enemyblcon(obj_heroralsei.x + 100 + 30, obj_heroralsei.y + 40 + 20, 10);
@@ -653,6 +710,9 @@ if (global.myfight == 3) {
 		talktimer++;
 
 		if ((button3_h() && talktimer > 15) || !instance_exists(obj_writer)) {
+			with (obj_writer)
+				instance_destroy();
+
 			msgsetloc(0, "* (Floradinn agreed!)/%", "obj_floradinn_enemy_slash_Step_0_gml_725_0");
 			scr_battletext_default();
 			acting = 4.4;
@@ -689,6 +749,9 @@ if (global.myfight == 3) {
 		talktimer++;
 
 		if ((button3_h() && talktimer > 15) || !instance_exists(obj_writer)) {
+			with (obj_writer)
+				instance_destroy();
+
 			weaponraise = false;
 			flipped = false;
 			disappointed = true;

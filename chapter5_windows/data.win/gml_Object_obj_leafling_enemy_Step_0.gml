@@ -264,6 +264,9 @@ if (global.myfight == 3) {
 		talktimer++;
 
 		if ((button3_h() && talktimer > 15) || !instance_exists(obj_writer)) {
+			with (obj_writer)
+				instance_destroy();
+
 			acting = 0;
 			actcon = 1;
 

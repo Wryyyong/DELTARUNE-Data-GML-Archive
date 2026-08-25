@@ -1,5 +1,5 @@
-index = 12;
-strength = 5.9;
-stem_ease_y = ease_linear;
-stem_ease_x = ease_inout_back;
-orb_col = 4289901234;
+floor_layers = ["TILES_Grass", "TILES_Grass2", "TILES_Tracks"];
+wall_layers = ["TILES_Bricks"];
+front_sprite = [6158];
+sprite = [858];
+back_sprite = [];

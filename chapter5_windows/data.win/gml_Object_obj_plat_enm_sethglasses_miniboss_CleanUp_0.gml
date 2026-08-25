@@ -23,3 +23,6 @@ with (obj_plat_follower) {
 
 if (surface_exists(glasssurf))
 	surface_free(glasssurf);
+
+if (ds_exists(bifurcate, ds_type_list))
+	ds_list_destroy(bifurcate);

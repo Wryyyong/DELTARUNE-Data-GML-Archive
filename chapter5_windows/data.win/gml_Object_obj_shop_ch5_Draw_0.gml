@@ -1,7 +1,8 @@
 enum UnknownEnum {
 	Value_0,
 	Value_1,
-	Value_4 = 4
+	Value_4 = 4,
+	Value_5
 }
 
 if (menu == 1 || menu == 2) {
@@ -527,7 +528,10 @@ if (menu == 4) {
 	if (instance_exists(obj_writer) == false && selling == 0) {
 		if (sell != 2) {
 			if (scr_flag_get(1846) >= 2) {
-				load_dialogue(UnknownEnum.Value_4);
+				if (scr_flag_get(1895) > 0 && scr_flag_get(941) > 0 && scr_flag_get(1711) == 0)
+					load_dialogue(UnknownEnum.Value_5);
+				else
+					load_dialogue(UnknownEnum.Value_4);
 			} else {
 				var convo_index = sell - 3;
 				load_dialogue(convo_index);

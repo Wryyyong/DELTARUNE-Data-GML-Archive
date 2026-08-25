@@ -61,7 +61,7 @@ if (climbcon == 0 && instance_exists(obj_climb_kris)) {
 	global.flag[7] = 1;
 }
 
-if (climbcon == 1 && !instance_exists(obj_climb_kris)) {
+if (climbcon == 1 && !instance_exists(obj_climb_kris) && global.interact == 0) {
 	global.interact = 1;
 	climbcon = 2;
 	cutscene_master = scr_cutscene_make();

@@ -31,3 +31,5 @@ if (lifetime > 0) {
 	if (lifetime <= 0)
 		instance_destroy();
 }
+
+ds_list_destroy(_list);

@@ -1,1 +1,1 @@
-extflag = "railscene";
+extflag = "toomuchfun";

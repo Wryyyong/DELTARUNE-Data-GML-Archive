@@ -300,8 +300,6 @@ if (cutscenecon == 4 && waitforbattle > 0) {
 
 		with (obj_confetti_overworld)
 			instance_destroy();
-
-		global.flag[7] = 0;
 	}
 
 	waitforbattle++;
@@ -330,6 +328,7 @@ if (cutscenecon == 4 && waitforbattle > 0) {
 
 if (cutscenecon == 6 && !i_ex(obj_cutscene_master)) {
 	global.interact = 0;
+	global.flag[7] = 0;
 	cutscenecon = 7;
 	scr_flag_set_ext(grass1flag, tutorialbit, 1);
 
@@ -340,7 +339,9 @@ if (cutscenecon == 6 && !i_ex(obj_cutscene_master)) {
 	}
 
 	global.flag[1374] = 1;
-	var newshear = instance_create(camerax(), -100, obj_scissor_flower_chaser_scissor);
+	var newshear = instance_create_depth(camerax(), -100, 0, obj_scissor_flower_chaser_scissor, {
+		has_bulletarea: true
+	});
 	newshear.startspeed = 6;
 	newshear.flower_range = 20;
 	newshear.despawn_when_stuck = true;

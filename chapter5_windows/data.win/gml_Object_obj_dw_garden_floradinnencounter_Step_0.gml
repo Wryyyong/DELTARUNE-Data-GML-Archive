@@ -140,6 +140,9 @@ if (doing_the_intro && camerax() > 2160) {
 		instance_change(obj_blocktree_pink_bg, true);
 }
 
+if (waiting_exit && instance_exists(obj_testoverworldenemy))
+	waiting_exit = false;
+
 if (waiting_exit && !d_ex()) {
 	global.interact = 0;
 	waiting_exit = 0;

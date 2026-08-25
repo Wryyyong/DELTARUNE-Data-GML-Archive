@@ -1,3 +1,2 @@
-front_sprite = [7654];
-sprite = [3948];
-back_sprite = [];
+freq = 0.04;
+amp = 88;

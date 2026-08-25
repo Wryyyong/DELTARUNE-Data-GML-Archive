@@ -1,10 +1,13 @@
-if (cutscenecon >= 1 && cutscenecon <= 6) {
+if ((cutscenecon >= 1 && cutscenecon <= 6) || shrubcon != 0) {
 	with (obj_mainchara) {
-		drawbattlemode = 0;
 		battleheart.image_alpha = 0;
 		battlealpha = 0;
 		battlemode = 0;
-		cutscene = 1;
+
+		if (other.shrubcon == 0) {
+			drawbattlemode = 0;
+			cutscene = 1;
+		}
 	}
 }
 

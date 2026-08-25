@@ -1,1 +1,1 @@
-extflag = "blue_punish";
+extflag = "blue_platform";

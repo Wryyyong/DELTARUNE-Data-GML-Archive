@@ -1,3 +1,6 @@
+if (simple)
+	exit;
+
 if (hit <= 0) {
 	hit = 3;
 

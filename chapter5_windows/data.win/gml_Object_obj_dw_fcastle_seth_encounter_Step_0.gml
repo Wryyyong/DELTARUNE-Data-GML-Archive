@@ -389,8 +389,9 @@ if (con == 6) {
 	if (seth.donemoving == true) {
 		seth.sprite_index = spr_seth_point;
 		seth.image_index = 1;
+		scr_miniface_init_flowers();
 		scr_speaker("seth");
-		msgsetloc(0, "* Now!/%", "obj_dw_fcastle_seth_encounter_slash_Step_0_gml_512_0");
+		msgsetsubloc(0, "~1* Now!/%", (global.lang == "ja") ? "\\m1\t\t\t" : "\\m1\t\t", "obj_dw_fcastle_seth_encounter_slash_Step_0_gml_512_0");
 		d_make();
 		con = 7;
 	}

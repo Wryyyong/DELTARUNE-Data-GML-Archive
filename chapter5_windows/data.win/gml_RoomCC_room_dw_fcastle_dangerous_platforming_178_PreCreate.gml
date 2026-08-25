@@ -1,2 +1,1 @@
-freq = 0.04;
-amp = 88;
+appear_condition = global.flag[1454] == 100;

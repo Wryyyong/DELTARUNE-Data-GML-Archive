@@ -1,3 +1,2 @@
-nudgey = -60;
-nudgex = -120;
-mode = "Gradual - Left";
+xmin = 3320;
+ymax = 2840;

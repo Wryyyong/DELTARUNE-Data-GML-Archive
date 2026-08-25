@@ -1,2 +1,2 @@
-nudgey = -60;
-mode = "Gradual - Down";
+xmax = 3320;
+ymin = 1920;

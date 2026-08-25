@@ -1,2 +1,3 @@
-doorRoom = room_dw_fcastle_sandtrap;
-doorEntrance = 1;
+xmin = 1080;
+xmax = 1080;
+ymax = 2480;

@@ -1,1 +1,1 @@
-extflag = "toomuchfun_stop";
+extflag = "toomuchfun";

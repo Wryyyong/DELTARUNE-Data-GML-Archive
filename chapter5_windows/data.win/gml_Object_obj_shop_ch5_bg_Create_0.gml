@@ -20,3 +20,6 @@ for (var i = 0; i < 2; i++) {
 	array_push(sun_glow_markers, marker);
 	marker.visible = 0;
 }
+
+_overlay_active = false;
+_overlay_alpha = 1;

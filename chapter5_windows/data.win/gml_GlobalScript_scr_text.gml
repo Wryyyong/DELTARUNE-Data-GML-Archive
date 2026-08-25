@@ -6948,7 +6948,8 @@ function scr_text(arg0) {
 		case 1235:
 			if (global.choice == 0) {
 				scr_speaker("no_name");
-				msgsetloc(0, "* If you SPARE or PACIFY enough enemies of the same type^1, they will be RECRUITed./", "scr_text_slash_scr_text_gml_7511_0");
+				msgsetloc(0, "* If you SPARE enough enemies of the same type^1, they will be RECRUITed./", "scr_text_slash_scr_text_gml_7511_0");
+				msgnextloc("* Ralsei's PACIFY and Susie's SCYTHEMARE spell can RECRUIT TIRED enemies as well./", "scr_text_slash_scr_text_gml_7513_0_b");
 				msgnextloc("* RECRUITs will appear in your TOWN. Wonder what happens if you get them all...?/", "scr_text_slash_scr_text_gml_7512_0");
 				msgnextloc("* You can check the area's RECRUIT status at SAVE POINTS. Certain BOSSES are excluded./%", "scr_text_slash_scr_text_gml_7513_0");
 			}

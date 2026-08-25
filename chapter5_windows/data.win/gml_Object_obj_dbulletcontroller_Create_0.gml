@@ -2,8 +2,12 @@ type = 132;
 btimer = 99;
 timermax = 12;
 damage = -1;
-grazepoints = -1;
-timepoints = -1;
+grazepoints = 0;
+timepoints = 0;
+
+if (i_ex(obj_aqua_enemy))
+	timepoints = 1;
+
 inv = -1;
 grazed = -1;
 grazetimer = -1;

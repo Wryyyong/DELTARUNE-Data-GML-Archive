@@ -1,3 +1,6 @@
+if (instance_exists(obj_plat_player) && obj_plat_player.targetmode)
+	exit;
+
 var drawsurf = 0;
 
 if (global.darkzone == 0)

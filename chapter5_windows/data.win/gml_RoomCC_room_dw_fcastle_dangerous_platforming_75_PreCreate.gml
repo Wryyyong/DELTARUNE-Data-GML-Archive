@@ -1,1 +1,1 @@
-extflag = "cutykr1";
+extflag = "blue_socks";

@@ -1,3 +1,4 @@
-ymax = 2460;
-ymin = 2460;
-extflag = "grad2";
+ymax = 2320;
+mode = "Gradual - Right";
+gradual_extflag = "grad2";
+ymin = 2320;

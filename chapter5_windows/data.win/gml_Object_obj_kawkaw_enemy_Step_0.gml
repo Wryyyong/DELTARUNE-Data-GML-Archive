@@ -157,7 +157,7 @@ if (global.myfight == 3) {
 			global.faceaction[myself] = 0;
 		}
 
-		msgsetloc(0, "* You put your arms into a hoop!&* KawKaw takes it as affection!", "obj_kawkaw_enemy_slash_Step_0_gml_162_0");
+		msgsetloc(0, "* You put your arms into a hoop!&* Kawkaw takes it as affection!", "obj_kawkaw_enemy_slash_Step_0_gml_162_0");
 		scr_battletext_default();
 		acting = 2.1;
 		obj_herokris.x += 10;

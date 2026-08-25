@@ -132,7 +132,7 @@ if (transition_time <= 0) {
 			}
 
 			if (vspeed == 0) {
-				ground = scr_ground_checks(x, bbox_bottom, 706);
+				ground = scr_ground_checks(x, bbox_bottom, 708);
 				scr_plat_snap_to_ground();
 				grounded = true;
 				groundedprev = 1;
@@ -488,7 +488,7 @@ if (transition_time <= 0) {
 		}
 
 		if (instance_exists(obj_plat_camera)) {
-			camera_set_view_target(view_camera[0], 221);
+			camera_set_view_target(view_camera[0], 222);
 			obj_plat_camera.target = prop_player;
 		}
 

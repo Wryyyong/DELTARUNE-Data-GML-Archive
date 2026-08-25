@@ -1213,7 +1213,7 @@ right_flowery = function() {
 			with (obj_heroralsei) {
 				scr_script_delayed(snd_play, 9, snd_grab);
 				scr_script_delayed(scr_lerpvar, 9, "x", x, x - 180, 12);
-				scr_script_delayed(scr_battle_sprite_set, 9, "ralsei", 1447, 0.16666666666666666, true);
+				scr_script_delayed(scr_battle_sprite_set, 9, "ralsei", 1449, 0.16666666666666666, true);
 			}
 
 			talked = -1;
@@ -1424,10 +1424,10 @@ right_blue = function() {
 			talked = -1;
 			scr_var_delay("talked", 1, 60);
 			snd_volume(global.batmusic[3], 0, 60);
-			scr_script_delayed(snd_play_x, 10, 536, 0.8, 1);
-			scr_script_delayed(snd_play_x, 20, 536, 0.6, 1);
-			scr_script_delayed(snd_play_x, 30, 536, 0.4, 1);
-			scr_script_delayed(snd_play_x, 40, 536, 0.2, 1);
+			scr_script_delayed(snd_play_x, 10, 537, 0.8, 1);
+			scr_script_delayed(snd_play_x, 20, 537, 0.6, 1);
+			scr_script_delayed(snd_play_x, 30, 537, 0.4, 1);
+			scr_script_delayed(snd_play_x, 40, 537, 0.2, 1);
 
 			with (obj_trial_perp) {
 				if (perp_index != UnknownEnum.Value_3 && perp_index != UnknownEnum.Value_4)

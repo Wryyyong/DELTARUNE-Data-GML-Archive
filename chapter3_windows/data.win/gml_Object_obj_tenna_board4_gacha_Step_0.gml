@@ -17,12 +17,12 @@ if (catch_timer == 1) {
 	var xoffset = 0;
 	var yoffset = 0;
 
-	if (actor_target == 1409) {
+	if (actor_target == 1410) {
 		xoffset = 0;
 		yoffset = 0;
 	}
 
-	if (actor_target == 1411) {
+	if (actor_target == 1412) {
 		xoffset = -3;
 		yoffset = 0;
 	}

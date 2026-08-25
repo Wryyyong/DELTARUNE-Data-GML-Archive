@@ -172,13 +172,12 @@ if (con == 60 && global.choice != -1 && customcon == 1) {
 		c_talk();
 		c_wait_box(1);
 		c_sel(su);
-		c_sprite(spr_susie_walk_back_arm_lw);
-		c_flip("x");
+		c_addxy(3, 0);
+		c_sprite(spr_susie_walk_back_arm_lw_left);
 		c_wait_box(2);
 		c_sel(su);
+		c_addxy(-3, 0);
 		c_sprite(spr_susie_walk_left_lw);
-		c_flip("x");
-		c_addxy(2, 0);
 		c_wait_talk();
 		c_pannable(1);
 		c_panobj(kr_actor, 20);
@@ -249,15 +248,13 @@ if (con == 68 && global.choice != -1 && customcon == 1) {
 		c_sprite(spr_susie_walk_left_lw);
 		c_wait_box(4);
 		c_sel(su);
-		c_sprite(spr_susie_laugh_lw);
-		c_flip("x");
-		c_addxy(2, 0);
+		c_sprite(spr_susie_laugh_lw_left);
+		c_addxy(2, -1);
 		c_imagespeed(0.2);
 		c_wait_talk();
 		c_sel(su);
 		c_sprite(spr_susie_walk_left_lw);
-		c_flip("x");
-		c_addxy(2, 1);
+		c_addxy(-1, 1);
 		c_halt();
 	} else {
 		c_sel(su);

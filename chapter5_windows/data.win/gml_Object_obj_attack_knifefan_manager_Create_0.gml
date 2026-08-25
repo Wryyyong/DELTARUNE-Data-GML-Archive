@@ -27,7 +27,7 @@ knife_surface = -1;
 
 fan_knife = function(arg0, arg1, arg2) {
 	with (instance_create(x, y + 40, obj_bullet_knife)) {
-		scr_bullet_inherit_from(id, 820, -1, 4);
+		scr_bullet_inherit_from(id, 822, -1, 4);
 		scr_darksize();
 		damage = 94;
 

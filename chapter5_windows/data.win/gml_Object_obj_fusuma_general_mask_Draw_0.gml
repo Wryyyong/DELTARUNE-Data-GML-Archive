@@ -26,7 +26,7 @@ gpu_set_fog(1, c_black, 0, 0);
 
 with (obj_plat_enm_smallglove) {
 	if (visible && depth > other.depth)
-		draw_self_ext(7628, undefined, x - other.x, y - other.y);
+		draw_self_ext(7642, undefined, x - other.x, y - other.y);
 }
 
 with (obj_plat_enm_glovespawner) {

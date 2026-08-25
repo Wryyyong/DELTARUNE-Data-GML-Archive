@@ -3,19 +3,19 @@ if (next_up != -999) {
 
 	switch (next_up) {
 		case 1:
-			knight = 366;
+			knight = 367;
 			break;
 
 		case 2:
-			knight = 670;
+			knight = 672;
 			break;
 
 		case 3:
-			knight = 803;
+			knight = 806;
 			break;
 
 		case 5:
-			knight = 1174;
+			knight = 1175;
 			break;
 	}
 
@@ -42,12 +42,12 @@ if (next_up != -999) {
 		anchor_y = other.anchor_y;
 		event_user(0);
 
-		if (knight == 803) {
+		if (knight == 806) {
 			timer = -8;
 			fake_timer = -8;
 		}
 
-		if (knight == 1174) {
+		if (knight == 1175) {
 			with (instance_create_depth(x, y, depth, obj_knight_warp)) {
 				master = other.id;
 				event_user(1);

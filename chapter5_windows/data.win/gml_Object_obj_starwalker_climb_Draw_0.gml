@@ -1,8 +1,8 @@
-var target = 1198;
+var target = 1200;
 var overworld = true;
 
 if (!i_ex(obj_mainchara)) {
-	target = 910;
+	target = 912;
 	overworld = false;
 }
 

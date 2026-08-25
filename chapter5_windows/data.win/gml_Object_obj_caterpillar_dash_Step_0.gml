@@ -11,7 +11,7 @@ var _mainchara = -4;
 var impact = false;
 
 if (instance_exists(obj_mainchara_dash)) {
-	_mainchara = 1660;
+	_mainchara = 1662;
 	impact = _mainchara.impacted;
 	stopping = obj_mainchara_dash.stopping;
 }
@@ -110,7 +110,7 @@ if (stopping) {
 	image_index = 0;
 
 	if (!jumping && abs(hspeed) > 0 && (t % 2) == 0) {
-		with (scr_vfx_above(5967)) {
+		with (scr_vfx_above(5979)) {
 			depth = other.depth + 2;
 			y = other.bbox_bottom;
 			image_xscale = other.image_xscale;
@@ -186,7 +186,7 @@ if (_can_drown && collision_line(x, bbox_bottom - 6, x, bbox_bottom, obj_waterpi
 		snd_play(snd_splash);
 		drown = 1;
 
-		with (scr_vfx_above(7963))
+		with (scr_vfx_above(7978))
 			die_animend = 1;
 
 		visible = 0;

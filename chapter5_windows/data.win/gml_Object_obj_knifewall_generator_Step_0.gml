@@ -8,7 +8,7 @@ if ((timer % 6) == 0 && con != 3 && con != 4)
 	spawn_aqua_petals(x + aquax, (y + aquay) - 20, depth, 0.2, 0.6);
 
 if (con == 0) {
-	if (scr_trigcheck_ext("enable", 910)) {
+	if (scr_trigcheck_ext("enable", 912)) {
 		con = 1;
 		timer = 0;
 	}
@@ -18,16 +18,16 @@ if (con == 1) {
 	if (timer == 1) {
 		if (textcon == 0) {
 			textcon = 1;
-			aquasprite = 3450;
-			sethsprite = 7305;
+			aquasprite = 3456;
+			sethsprite = 7319;
 		}
 	}
 
 	if (!d_plat_exists(4) && timer >= 10) {
 		con = 2;
 		timer = 0;
-		aquasprite = 3542;
-		sethsprite = 2001;
+		aquasprite = 3548;
+		sethsprite = 2003;
 	}
 }
 
@@ -35,7 +35,7 @@ if (con == 2) {
 	if (timer == 1) {
 		for (var i = -10; i < 10; i++) {
 			create_fake_bullet(i);
-			aquasprite = 3477;
+			aquasprite = 3483;
 		}
 	}
 
@@ -44,7 +44,7 @@ if (con == 2) {
 
 		for (var i = ii; i <= (ii + 11); i++) {
 			create_bullet(i * 60);
-			aquasprite = 3542;
+			aquasprite = 3548;
 		}
 
 		timer = 0;
@@ -68,8 +68,8 @@ if ((con == 7 || con < 3) && scr_wind_direction() == 90 && !global.pause_plat) {
 		scr_doom(self, 200);
 	}
 
-	aquasprite = 4552;
-	sethsprite = 6737;
+	aquasprite = 4562;
+	sethsprite = 6749;
 	aqua_image_speed = 0.25;
 	seth_image_speed = 0.2;
 }
@@ -84,7 +84,7 @@ if (con == 3 && !global.pause_plat) {
 		with (obj_darkcontroller)
 			charcon = 0;
 
-		sethsprite = 7256;
+		sethsprite = 7270;
 		sethx += 18;
 		sethy += 20;
 
@@ -196,7 +196,7 @@ if (con == 7) {
 
 	if (array_length(arc_knives) > 0) {
 		if (timer == 27) {
-			aquasprite = 3992;
+			aquasprite = 4001;
 			aqua_image_speed = 0;
 			scr_lerpvar("aqua_idx", 1, 4, 5);
 		}

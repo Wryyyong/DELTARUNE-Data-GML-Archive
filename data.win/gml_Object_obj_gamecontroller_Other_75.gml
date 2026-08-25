@@ -39,8 +39,10 @@ switch (ds_map_find_value(async_load, "event_type")) {
 
 			gamepad_type = gamepad_description;
 
-			if (gamepad_type != global.gamepad_type)
+			if (gamepad_type != global.gamepad_type) {
 				global.gamepad_type = gamepad_type;
+				scr_controls_default();
+			}
 		}
 
 		break;

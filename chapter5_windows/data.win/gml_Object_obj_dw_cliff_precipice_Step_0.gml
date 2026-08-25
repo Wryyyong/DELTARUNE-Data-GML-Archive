@@ -105,7 +105,7 @@ if (scarecon == 5) {
 }
 
 if (fallcon == 0) {
-	if (scr_trigcheck_ext("fall1", 1164)) {
+	if (scr_trigcheck_ext("fall1", 1166)) {
 		fallcon = 0.1;
 		scr_delay_var("fallcon", 1, 20);
 	}
@@ -121,7 +121,7 @@ if (fallcon == 1) {
 }
 
 if (fallcon == 2) {
-	if (scr_trigcheck_ext("fall2", 1164)) {
+	if (scr_trigcheck_ext("fall2", 1166)) {
 		fallcon = 0.1;
 		scr_delay_var("fallcon", 3, 20);
 
@@ -146,7 +146,7 @@ if (fallcon == 4) {
 }
 
 if (fallcon == 5) {
-	if (scr_trigcheck_ext("fall3", 1164)) {
+	if (scr_trigcheck_ext("fall3", 1166)) {
 		with (obj_overworld_scarecrow)
 			makeidle();
 

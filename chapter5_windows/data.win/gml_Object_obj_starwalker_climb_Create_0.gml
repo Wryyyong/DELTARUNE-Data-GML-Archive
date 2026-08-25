@@ -44,13 +44,13 @@ with (shadow) {
 }
 
 depth = shadow.depth;
-var target = 1198;
+var target = 1200;
 
 if (!i_ex(target))
-	target = 1660;
+	target = 1662;
 
 if (!i_ex(target))
-	target = 910;
+	target = 912;
 
 for (i = 0; i < 6; i += 1) {
 	char_xcheck[i] = target.x;

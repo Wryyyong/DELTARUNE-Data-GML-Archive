@@ -164,7 +164,7 @@ if (scr_debug()) {
 }
 
 if (i_ex(obj_flowery_towery))
-	towery = 919;
+	towery = 921;
 else
 	towery = instance_create_depth(camerax() + 320, cameray(), depth + 1000, obj_flowery_towery);
 

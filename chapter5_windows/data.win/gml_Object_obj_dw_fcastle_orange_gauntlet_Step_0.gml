@@ -25,7 +25,7 @@ if (!init) {
 
 				if (jumpheight > 0) {
 					jumpheight = 0;
-					force_animation(3855);
+					force_animation(3864);
 					image_xscale = -2;
 				}
 			}
@@ -74,7 +74,7 @@ if (!init) {
 				if (jumpheight > 0) {
 					jumpheight = 0;
 					hspeed = 0;
-					force_animation(1288);
+					force_animation(1289);
 					sprite_image_index = 3;
 				}
 			}
@@ -117,7 +117,7 @@ if (global.pause_plat)
 if (global.interact == 0)
 	timer++;
 
-if (cutscenecon == 0 && scr_trigcheck_ext("gauntlet_start", 910)) {
+if (cutscenecon == 0 && scr_trigcheck_ext("gauntlet_start", 912)) {
 	scr_tempsave();
 	cutscenecon = 1;
 	cutscene_master = scr_cutscene_make();
@@ -171,14 +171,14 @@ if (cutscenecon == 0 && scr_trigcheck_ext("gauntlet_start", 910)) {
 		scr_plat_barrier_enable();
 
 		with (npc_orange)
-			force_animation(5125);
+			force_animation(5137);
 	});
 	c_talk_wait();
 	c_wait(15);
 	c_customfunc(function() {
 		with (npc_orange) {
 			depth = other.npc_aqua.depth;
-			force_animation(6056);
+			force_animation(6068);
 			scr_lerpvar("important_blend", important_blend, 0, 15);
 		}
 
@@ -186,7 +186,7 @@ if (cutscenecon == 0 && scr_trigcheck_ext("gauntlet_start", 910)) {
 			depth = other.npc_aqua.depth;
 			x = camerax() + 660;
 			hspeed = -8;
-			force_animation(4544);
+			force_animation(4554);
 			wallcollision = 0;
 			physics = 0;
 			entity_gravity = 0;
@@ -213,7 +213,7 @@ if (cutscenecon == 0 && scr_trigcheck_ext("gauntlet_start", 910)) {
 			wallcollision = 1;
 			physics = 1;
 			x -= 12;
-			force_animation(6620);
+			force_animation(6632);
 		}
 	});
 	c_wait(25);
@@ -250,7 +250,7 @@ if (cutscenecon == 6) {
 		snd_play(snd_whack_absurdlyloud, 0.2, 1);
 
 		with (npc_orange) {
-			force_animation(7621);
+			force_animation(7635);
 			hspeed = 4;
 			vspeed = 2;
 		}
@@ -279,7 +279,7 @@ if (cutscenecon == 6) {
 			vspeed = 12;
 			physics = 0;
 			wallcollision = 0;
-			force_animation(1787);
+			force_animation(1789);
 			image_xscale = -2;
 			scr_lerpvar("important_blend", important_blend, 0, 15);
 		}
@@ -294,7 +294,7 @@ if (cutscenecon == 6) {
 			physics = 0;
 			wallcollision = 0;
 			air_decel = 1;
-			force_animation(1288);
+			force_animation(1289);
 			image_speed = 0;
 			sprite_image_index = 2;
 			image_xscale = -2;
@@ -316,7 +316,7 @@ if (cutscenecon == 6) {
 	if (timer == (_delay + 79)) {
 		with (npc_yellow) {
 			x += 10;
-			force_animation(1608);
+			force_animation(1610);
 			image_speed = 0.25;
 			sprite_image_index = 0;
 		}
@@ -324,14 +324,14 @@ if (cutscenecon == 6) {
 
 	if (timer == (_delay + 99)) {
 		with (npc_yellow) {
-			force_animation(6497);
+			force_animation(6509);
 			image_xscale *= -1;
 		}
 	}
 
 	if (timer == (_delay + 105)) {
 		with (npc_orange)
-			force_animation(6056);
+			force_animation(6068);
 
 		cutscenecon = 1;
 	}
@@ -343,7 +343,7 @@ if (cutscenecon == 7) {
 		snd_play(snd_whack_absurdlyloud, 0.2, 1);
 
 		with (npc_orange) {
-			force_animation(7621);
+			force_animation(7635);
 			hspeed = 4;
 			vspeed = 2;
 		}
@@ -363,7 +363,7 @@ if (cutscenecon == 7) {
 
 	if (timer == _delay) {
 		with (npc_orange)
-			force_animation(6056);
+			force_animation(6068);
 
 		with (obj_plat_camera)
 			scr_lerpvar("y", y, y + 40, 30, 2, "inout");
@@ -389,7 +389,7 @@ if (cutscenecon == 8) {
 			entity_gravity = 1;
 			wallcollision = 0;
 			physics = 0;
-			force_animation(1617);
+			force_animation(1619);
 		}
 	}
 
@@ -403,7 +403,7 @@ if (cutscenecon == 8) {
 			important_blend = 0;
 			physics = false;
 			wallcollision = false;
-			force_animation(7455);
+			force_animation(7469);
 			scr_lerpvar("x", x, x - 160, 30);
 			image_speed = 0.25;
 		}
@@ -422,10 +422,10 @@ if (cutscenecon == 8) {
 if (cutscenecon == 10) {
 	if (timer == 11) {
 		with (npc_green) {
-			force_animation(7238);
+			force_animation(7252);
 			x += 2;
 			snd_play(snd_xylophone_blink, undefined, 1.375);
-			snd_play_delayed(383, 8);
+			snd_play_delayed(384, 8);
 			image_speed = 0.125;
 			scr_delay_var("image_speed", 0, 8);
 		}
@@ -442,7 +442,7 @@ if (cutscenecon == 10) {
 		scr_plat_barrier_disable();
 
 		with (obj_plat_camera) {
-			target = 910;
+			target = 912;
 			lerptime_h = 0;
 			lerptime_v = 0;
 			scr_delay_var("cutscene", 0, 30);

@@ -82,6 +82,11 @@ if (con == 100 && !d_ex() && !i_ex(obj_cutscene_master)) {
 	con = -1;
 	global.interact = 0;
 	npc_animate = false;
+
+	with (_top_chef) {
+		image_speed = 0;
+		image_index = 0;
+	}
 }
 
 if (npc_animate) {

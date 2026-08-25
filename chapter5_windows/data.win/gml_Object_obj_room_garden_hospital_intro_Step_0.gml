@@ -10,8 +10,8 @@ if (con == 0 && global.interact == 0) {
 
 if (con == 2) {
 	con = 100;
-	var ralsei_sleep_sprite = (scr_flag_get(307) == 1) ? 3412 : 6054;
-	var ralsei_wake_sprite = (scr_flag_get(307) == 1) ? 7641 : 1141;
+	var ralsei_sleep_sprite = (scr_flag_get(307) == 1) ? 3418 : 6066;
+	var ralsei_wake_sprite = (scr_flag_get(307) == 1) ? 7655 : 1142;
 	cutscene_master = scr_cutscene_make();
 	scr_maincharacters_actors();
 	fl = actor_count + 1;
@@ -34,6 +34,9 @@ if (con == 2) {
 	c_wait(60);
 	c_customfunc(function() {
 		susie_snore_start();
+
+		with (obj_border_controller)
+			show_border(0.011111111111111112);
 	});
 	c_var_lerp_instance(_blackall, "image_alpha", 1, 0, 90);
 	c_pannable(1);

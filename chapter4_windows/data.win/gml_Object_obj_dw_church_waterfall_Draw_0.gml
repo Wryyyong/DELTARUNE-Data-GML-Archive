@@ -1,7 +1,7 @@
 var movetime = 20;
 var waittime = 20;
 
-if (dosep == 1 || keyboard_check_pressed(ord("P"))) {
+if (dosep == 1) {
 	amt = 0;
 	dosep = 2;
 	scr_lerpvar("amt", 0, 1, movetime, 2, "in");

@@ -2,7 +2,8 @@ con = -1;
 _times_talked = 0;
 npc_animate = false;
 npc_animate_target = -4;
-var recruited = scr_flag_get(654) == 0;
+_chairiel_marker = -4;
+var recruited = scr_enemyrecruitcheck("sha");
 layer_set_visible("ASSETS_WINDOWS", recruited);
 
 if (global.plot >= 5) {

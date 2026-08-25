@@ -3,6 +3,9 @@ var _bounced_forcedir = -1;
 var _lane_distance = 40;
 
 if (made == 0) {
+	if (global.flag[1914] == 1)
+		fuse_time += 4;
+
 	var _overlap = false;
 
 	if (collision_point(dest_x, dest_y, obj_dokiheart, 1, 1)) {
@@ -227,6 +230,9 @@ if (air_time <= 0) {
 if (frames_since_airtime == 5) {
 	snd_play(snd_bump, 0.8, 0.98);
 	active = 1;
+
+	if (global.flag[1914] == 2)
+		quickburn_time = 2;
 }
 
 fuse_frame++;
@@ -297,6 +303,15 @@ switch (fuse_time) {
 fuse_time--;
 
 if (air_time <= 0) {
+	if (quickburn_time > 0.01) {
+		quickburn_time -= (1/3);
+
+		if (frac(quickburn_time) < 0.01 || frac(quickburn_time) > 0.99)
+			fuse_time -= 1;
+	} else {
+		quickburn_time = -1;
+	}
+
 	if (place_meeting(x, y, obj_heart)) {
 		if (mode == 1) {
 			if (frames_since_airtime >= 5)
@@ -316,6 +331,9 @@ if (air_time <= 0) {
 	}
 } else {
 	fuse_time = max(fuse_time, 1);
+
+	if (warn_time >= fuse_time)
+		warn_time = fuse_time;
 }
 
 var _fuselength_scale = 1;
@@ -367,13 +385,17 @@ if (fuse_time <= 0) {
 
 			with (instance_place(_xx, _yy, obj_dokiheart)) {
 				if (speed == 0) {
-					if (lifetime >= 30)
+					if (lifetime >= 24)
 						instance_destroy();
 				}
 			}
 
 			_boom = instance_create_depth(_xx, _yy, -10, obj_pinkbombexplosion);
 			_boom.sprite_index = spr_fusebomb_explosion_2;
+
+			if (!inside_the_grid && (_dir == 0 || _dir == 180))
+				_boom.mask_index = spr_fusebomb_explosion_2_oldmask;
+
 			_boom.image_angle = _dir + 270;
 			_boom.image_xscale = _boom.image_xscale * grow;
 			_boom.image_yscale = _boom.image_yscale * grow;

@@ -14,7 +14,7 @@ if (global.plot >= 190 && global.plot < 200) {
 	blackall.depth = -110;
 	blackall.image_blend = c_black;
 	blackall.sunshadows_exclude = true;
-	trash_marker = scr_marker_fancy(1170, 94, 3081);
+	trash_marker = scr_marker_fancy(1170, 94, 3086);
 	trash_marker.sunshadows_exclude = true;
 
 	with (trash_marker)

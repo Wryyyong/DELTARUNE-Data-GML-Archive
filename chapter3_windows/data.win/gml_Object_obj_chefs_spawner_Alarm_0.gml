@@ -1,7 +1,7 @@
 if (obj_chefs_game.gameover)
 	exit;
 
-var _obj = 781;
+var _obj = 784;
 
 if (mode == 0) {
 	var _max = obj_chefs_game.timer_max;
@@ -18,7 +18,7 @@ if (mode == 0) {
 	else
 		alarm[0] = freq;
 
-	_obj = 300;
+	_obj = 301;
 
 	if (no_fire)
 		exit;

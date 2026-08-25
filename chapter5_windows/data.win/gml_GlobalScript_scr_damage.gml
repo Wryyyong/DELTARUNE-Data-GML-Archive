@@ -100,6 +100,9 @@ function scr_damage(arg0 = true) {
 				obj_flowery_enemy.damage_taken_during_tutorial++;
 		}
 
+		if (global.chapter == 5 && i_ex(obj_pink_enemy) && global.flag[1914] == 2)
+			damage = round(damage * 1.21);
+
 		tdamage = damage;
 		var oldcalculation = 0;
 
@@ -168,10 +171,10 @@ function scr_damage(arg0 = true) {
 			var targetheight = 0;
 
 			if (i_ex(obj_plat_player)) {
-				targetobj = 910;
+				targetobj = 912;
 				targetheight = -24;
 			} else if (i_ex(obj_climb_kris)) {
-				targetobj = 1164;
+				targetobj = 1166;
 
 				with (obj_climb_susie) {
 					if (other.target == 1 && name == "susie")
@@ -189,7 +192,7 @@ function scr_damage(arg0 = true) {
 				dmgwriter.damage = hpdiff;
 				dmgwriter.type = doomtype;
 
-				if (targetobj == 1164 || targetobj.object_index == obj_climb_susie) {
+				if (targetobj == 1166 || targetobj.object_index == obj_climb_susie) {
 					dmgwriter.type = -1;
 					dmgwriter.damage = tdamage;
 
@@ -232,8 +235,15 @@ function scr_damage(arg0 = true) {
 
 		global.inv = global.invc * 40;
 
-		if (global.chararmor1[1] == 35 || global.chararmor2[1] == 35 || global.chararmor1[2] == 35 || global.chararmor2[2] == 35 || global.chararmor1[3] == 35 || global.chararmor2[3] == 35)
+		if (global.chapter == 5 && i_ex(obj_pink_enemy) && global.flag[1914] == 2)
+			global.inv = global.invc * 40 * 0.5;
+
+		if (global.chararmor1[1] == 35 || global.chararmor2[1] == 35 || global.chararmor1[2] == 35 || global.chararmor2[2] == 35 || global.chararmor1[3] == 35 || global.chararmor2[3] == 35) {
 			global.inv = global.invc * 40 * 1.2;
+
+			if (global.chapter == 5 && i_ex(obj_pink_enemy) && global.flag[1914] == 2)
+				global.inv = global.invc * 40 * 0.7;
+		}
 
 		gameover = 1;
 

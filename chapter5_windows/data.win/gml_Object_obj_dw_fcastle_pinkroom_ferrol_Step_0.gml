@@ -122,7 +122,7 @@ with (ferrol) {
 		if (timer == 2) {
 			mus_volume(global.currentsong[1], 0, 6);
 
-			with (scr_marker_fancy(0, 0, 6488)) {
+			with (scr_marker_fancy(0, 0, 6500)) {
 				con = 0;
 				depth = 900010;
 				alf = 0;
@@ -148,20 +148,20 @@ with (ferrol) {
 		}
 
 		if (timer < 33)
-			sprite_set(marker, 3235, undefined, lerp_inout_cubic(0.125, 0.625, timer / 33));
+			sprite_set(marker, 3241, undefined, lerp_inout_cubic(0.125, 0.625, timer / 33));
 
 		if (timer == 33)
-			sprite_set(marker, 6018, 0, 0);
+			sprite_set(marker, 6030, 0, 0);
 
 		if (timer == 37) {
 			snd_play(snd_wing);
-			sprite_set(marker, 6018, 1);
+			sprite_set(marker, 6030, 1);
 		}
 
 		if (timer == 39) {
 			snd_play(snd_metal_hit_strong);
 			snd_play(snd_metalhit);
-			sprite_set(marker, 6018, 2);
+			sprite_set(marker, 6030, 2);
 			scr_make_ripple(x + 110, y + 94, 29, 4267129, 960, 4, 80, 900000, undefined, undefined, undefined, 6, 1.5);
 			scr_make_ripple(x + 110, y + 94, 30, 9472767, 960, 4, 20, 900000, undefined, undefined, undefined, 6, 1.5);
 			scr_make_ripple(x + 110, y + 94, 31, 15330047, 768, 15, 20, 900000, undefined, undefined, undefined, 6, 1.5);
@@ -173,13 +173,13 @@ with (ferrol) {
 		}
 
 		if (timer == 41)
-			sprite_set(marker, 6018, 3);
+			sprite_set(marker, 6030, 3);
 
 		if (timer == 43)
-			sprite_set(marker, 6018, 4);
+			sprite_set(marker, 6030, 4);
 
 		if (timer == 45)
-			sprite_set(marker, 6018, 5);
+			sprite_set(marker, 6030, 5);
 
 		if (timer == 75)
 			mus_volume(global.currentsong[1], 1, 30);

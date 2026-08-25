@@ -62,7 +62,13 @@ if (con == 8 && !instance_exists(obj_cutscene_master)) {
 		snd_volume(global.currentsong[1], 1, 0);
 
 	snd_resume(global.currentsong[1]);
-	instance_activate_object(obj_readable_room1);
+	var moss_readable = instance_create(120, 200, obj_readable_room1);
+
+	with (moss_readable) {
+		image_xscale = 2.05;
+		image_yscale = 2;
+	}
+
 	global.interact = 0;
 	global.facing = 0;
 

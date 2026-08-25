@@ -11,6 +11,7 @@ fail_counter = 0;
 just_failed = false;
 just_succeeded = false;
 image_speed = 0.16666666666666666;
+prehealx = x;
 blockcon = 0;
 blocktimer = 0;
 healingraintimer = 0;
@@ -251,4 +252,12 @@ yellow_justice_check = function() {
 		global.actdesc[myself][1] = stringsetloc("Need more#EVIDENCE!", "obj_yellow_enemy_slash_Create_0_gml_322_0");
 		global.actcost[myself][1] = 2497.5;
 	}
+};
+
+callback_on_damage = function(arg0 = -1) {
+	var _maxhp = global.monstermaxhp[global.chartarget[arg0.myself]];
+	var _hp = global.monsterhp[global.chartarget[arg0.myself]];
+
+	if (_hp <= 1)
+		global.monsterhp[global.chartarget[arg0.myself]] = 1;
 };

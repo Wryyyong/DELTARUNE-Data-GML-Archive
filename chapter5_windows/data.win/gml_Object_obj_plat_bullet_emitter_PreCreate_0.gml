@@ -16,6 +16,6 @@ timer = 0;
 custom_prop1 = 0;
 custom_prop2 = 0;
 bullet_count = 0;
-bulletblue = 898;
+bulletblue = 900;
 bulletred = 38;
 shoot_once = false;

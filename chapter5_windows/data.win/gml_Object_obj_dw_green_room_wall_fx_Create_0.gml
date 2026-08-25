@@ -9,6 +9,7 @@ tile_speed = 1;
 wall_dark = 9997923;
 wall_light = 8643752;
 door_timer = 0;
+pattern_offset = 0;
 var max_amount = ((x + (image_xscale * 40)) - x) / 110;
 
 for (var i = 0; i < max_amount; i++) {

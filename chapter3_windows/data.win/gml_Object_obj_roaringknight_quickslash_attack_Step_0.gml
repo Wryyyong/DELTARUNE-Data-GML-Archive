@@ -4,7 +4,7 @@ if (!auto)
 	exit;
 
 if (knight == -4)
-	knight = 344;
+	knight = 345;
 
 if (local_turntimer <= 50) {
 	if (local_turntimer <= 10 && sprite_index != spr_roaringknight_idle) {
@@ -49,22 +49,22 @@ if ((local_turntimer < 120 || (local_turntimer < 150 && next_up == 4)) && slash_
 
 		switch (next_up) {
 			case 5:
-				new_knight = 1174;
+				new_knight = 1175;
 				slash_count = 993;
 				break;
 
 			case 4:
-				new_knight = 631;
+				new_knight = 633;
 				slash_count = 993;
 				break;
 
 			case 3:
-				new_knight = 803;
+				new_knight = 806;
 				slash_count = 999;
 				break;
 
 			case 2:
-				new_knight = 670;
+				new_knight = 672;
 				slash_count = 999;
 				break;
 		}
@@ -76,9 +76,9 @@ if ((local_turntimer < 120 || (local_turntimer < 150 && next_up == 4)) && slash_
 		knight_stream.creator = creator;
 
 		with (knight_stream) {
-			if (new_knight == 631)
+			if (new_knight == 633)
 				x -= 50;
-			else if (new_knight == 803)
+			else if (new_knight == 806)
 				x += 25;
 			else
 				x += 50;
@@ -86,7 +86,7 @@ if ((local_turntimer < 120 || (local_turntimer < 150 && next_up == 4)) && slash_
 			y -= 44;
 			turn_type = "end";
 
-			if (new_knight != 1174) {
+			if (new_knight != 1175) {
 				with (instance_create_depth(x, y, depth, obj_knight_warp)) {
 					master = other.id;
 					event_user(0);
@@ -111,10 +111,10 @@ if ((local_turntimer < 120 || (local_turntimer < 150 && next_up == 4)) && slash_
 			anchor_y = other.anchor_y;
 			event_user(0);
 
-			if (new_knight == 670)
+			if (new_knight == 672)
 				knight_stream.timer = 4;
 
-			if (new_knight == 1174) {
+			if (new_knight == 1175) {
 				new_knight.alarm[0] = 1;
 				new_knight.init_start = 3;
 				new_knight.init = 4;

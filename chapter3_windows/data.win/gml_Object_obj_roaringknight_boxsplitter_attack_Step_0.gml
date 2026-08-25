@@ -18,7 +18,7 @@ if (!auto)
 	exit;
 
 if (knight == -4)
-	knight = 344;
+	knight = 345;
 
 if (local_turntimer <= 30) {
 	if (local_turntimer <= 10 && sprite_index != spr_roaringknight_idle) {

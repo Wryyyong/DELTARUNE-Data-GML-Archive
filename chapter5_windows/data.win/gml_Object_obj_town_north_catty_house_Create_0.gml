@@ -23,6 +23,9 @@ var stage_cover = scr_marker(stage_marker.x, stage_marker.y, spr_festival_crownv
 with (stage_cover)
 	depth = 6000;
 
+catty_dad_npc = -4;
+jockington_npc = -4;
+
 if (scr_flag_get(1324) == 1) {
 	var booth_readables = [[new Vector2(523, 80), new Vector2(1.9, 1)]];
 
@@ -42,8 +45,8 @@ if (scr_flag_get(1324) == 1) {
 	berdly_marker = -4;
 	berdly_sprite_up = (scr_flag_get(457) == 1) ? 398 : 777;
 	berdly_sprite_left = (scr_flag_get(457) == 1) ? 396 : 60;
-	berdly_sprite_right = (scr_flag_get(457) == 1) ? 397 : 2129;
-	berdly_sprite_down = (scr_flag_get(457) == 1) ? 390 : 5086;
+	berdly_sprite_right = (scr_flag_get(457) == 1) ? 397 : 2131;
+	berdly_sprite_down = (scr_flag_get(457) == 1) ? 390 : 5098;
 	jockington_npc = -4;
 	catty_dad_npc = instance_create(574, 64, obj_npc_room);
 

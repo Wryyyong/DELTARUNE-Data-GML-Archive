@@ -24,14 +24,14 @@ autocloses = false;
 flash = 0;
 orb_x = x;
 orb_y = y;
-petal_sprite = 2675;
+petal_sprite = 2677;
 angle = image_angle;
 image_angle = 0;
 
 if (image_index == 1) {
 	directional = true;
 	sprite_index = spr_plat_slashpusher_circle;
-	petal_sprite = 8463;
+	petal_sprite = 8478;
 } else {
 	image_index = (angle + 12.25 + 360) / 22.5;
 }

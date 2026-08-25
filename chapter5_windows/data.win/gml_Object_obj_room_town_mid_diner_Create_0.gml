@@ -8,6 +8,10 @@ var qc_readable = instance_create(545, 123, obj_readable_room1);
 with (qc_readable)
 	extflag = "diner_qc";
 
+qc_npc = -4;
+inn_npc = -4;
+vulkin_npc = -4;
+
 if (scr_sideb_active()) {
 	qc_readable.image_xscale = 7;
 } else {

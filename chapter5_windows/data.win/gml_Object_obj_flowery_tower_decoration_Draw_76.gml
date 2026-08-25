@@ -1,7 +1,7 @@
 if (!i_ex(obj_flowery_towery))
 	exit;
 
-var _towery = 919;
+var _towery = 921;
 
 if (!init) {
 	with (obj_flowery_towery)

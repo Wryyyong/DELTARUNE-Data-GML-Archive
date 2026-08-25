@@ -2,7 +2,7 @@ function scr_floweryvoiceclip(arg0) {
 	if (!variable_global_exists("flowery_txtsnd"))
 		scr_floweryvoiceclip_init();
 
-	var flowerysnd = 534;
+	var flowerysnd = 535;
 	var text_char = arg0;
 
 	for (var i = 0; i < array_length(global.flowery_txtsnd); i++) {
@@ -11,7 +11,7 @@ function scr_floweryvoiceclip(arg0) {
 
 		if (text_char == "h") {
 			var chance = random(1);
-			flowerysnd = (chance >= 0.5) ? 208 : 665;
+			flowerysnd = (chance >= 0.5) ? 208 : 666;
 
 			if (global.lang == "ja")
 				flowerysnd = 193;
@@ -22,19 +22,19 @@ function scr_floweryvoiceclip(arg0) {
 
 			if (global.lang == "ja") {
 				if (room == room_dw_fcastle_cafe) {
-					if (flowerysnd == 238)
-						flowerysnd = 373;
+					if (flowerysnd == 239)
+						flowerysnd = 374;
 				} else if (room == room_dw_garden_enemyrush) {
 					if (i_ex(obj_dw_garden_enemyrush) && obj_dw_garden_enemyrush.cutscene == 8 && i_ex(obj_cutscene_master)) {
-						if (flowerysnd == 642)
+						if (flowerysnd == 643)
 							flowerysnd = 190;
 					}
 				} else if (room == room_dw_fcastle_top_intro) {
 					if (i_ex(obj_ch5_DW22) && i_ex(obj_cutscene_master)) {
-						if (flowerysnd == 611)
-							flowerysnd = 242;
-						else if (flowerysnd == 698)
-							flowerysnd = 670;
+						if (flowerysnd == 612)
+							flowerysnd = 243;
+						else if (flowerysnd == 699)
+							flowerysnd = 671;
 					}
 				}
 			}
@@ -50,7 +50,7 @@ function scr_floweryvoiceclip_init() {
 	if (!variable_global_exists("flowery_txtsnd"))
 		global.flowery_txtsnd = [];
 
-	var _assets = [131, 111, 106, 110, 5, 244, 228, 187, 117, 757, 226, 717, 633, 205, 154, 44, 72, 750, 210, 54, 15, 250, 673, 77, 95, 49, 616, 183, 144, 197, 74, 678, 436, 702, 574, 53, 89, 204, 216, 704, 125, 151, 212, 208, 140, 627, 3, 622, 741, 739, 147, 142, 79, 743, 14, 696, 185, 653, 159, 628, 29];
+	var _assets = [131, 111, 106, 110, 5, 245, 229, 187, 117, 758, 227, 718, 634, 205, 154, 44, 72, 751, 210, 54, 15, 251, 674, 77, 95, 49, 617, 183, 144, 197, 74, 679, 437, 703, 575, 53, 89, 204, 216, 705, 125, 151, 212, 208, 140, 628, 3, 623, 742, 740, 147, 142, 79, 744, 14, 697, 185, 654, 159, 629, 29];
 	var alphabet_upper = ["A", "B", "C", "D", "E", "F", "G", "H", "I", "J", "K", "L", "M", "N", "O", "P", "Q", "R", "S", "T", "U", "V", "W", "X", "Y", "Z"];
 	var alphabet_lower = [];
 

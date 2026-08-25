@@ -4,9 +4,9 @@ daddy = -4;
 simple = false;
 
 if (instance_exists(obj_parallax_cliffs)) {
-	daddy = 679;
+	daddy = 681;
 } else if (instance_exists(obj_parallax_cliffs_simple)) {
-	daddy = 598;
+	daddy = 599;
 	simple = true;
 }
 

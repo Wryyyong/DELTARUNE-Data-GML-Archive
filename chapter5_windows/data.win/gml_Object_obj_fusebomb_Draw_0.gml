@@ -1,3 +1,27 @@
+if (global.flag[1914] == 1) {
+	if (fuse_time < warn_time) {
+		if (fuse_time >= (warn_time - 7) && fuse_time < (warn_time - 5))
+			draw_set_color(c_yellow);
+		else
+			draw_set_color(c_red);
+
+		draw_set_alpha(0.3 + ((1 - (fuse_time / warn_time)) * 0.125));
+
+		if (fuse_time >= (warn_time - 4)) {
+			var _warn = (warn_time - fuse_time) * 128;
+			var _thick = 14 - ((fuse_time % 2) * 2);
+			d_ellipse(x - _warn, y - _thick, x + _warn, y + _thick, 0);
+			d_ellipse(x - _thick, y - _warn, x + _thick, y + _warn, 0);
+		} else {
+			var _thick = 10 - ((fuse_time % 2) * 2);
+			d_rectangle(camera_get_view_x(view_camera[0]), y - _thick, camera_get_view_x(view_camera[0]) + 640, y + _thick, 0);
+			d_rectangle(x - _thick, camera_get_view_y(view_camera[0]), x + _thick, camera_get_view_y(view_camera[0]) + 480, 0);
+		}
+
+		draw_set_alpha(1);
+	}
+}
+
 var _fusecolor;
 
 if (mode == 0)
@@ -98,5 +122,14 @@ var _fuselength_scale = 1;
 if (mode == 1)
 	_fuselength_scale = 2;
 
-if (fuse_time > 4)
-	draw_sprite_ext(spr_fusebomb_burning, floor(fuse_frame), _bx + ((-3 - ((fuse_time * _fuselength_scale) / 9)) * image_xscale * grow), _by + ((-3 - ((fuse_time * _fuselength_scale) / 9)) * image_yscale * grow), image_xscale * grow, image_yscale * grow, image_angle, _fusecolor, image_alpha);
+if (fuse_time > 4) {
+	var _burnsprite;
+
+	if (global.flag[1914] == 2)
+		_burnsprite = 7112;
+	else
+		_burnsprite = 5129;
+
+	var _fuselength = fuse_time + max(0, quickburn_time);
+	draw_sprite_ext(_burnsprite, floor(fuse_frame), _bx + ((-3 - ((_fuselength * _fuselength_scale) / 9)) * image_xscale * grow), _by + ((-3 - ((_fuselength * _fuselength_scale) / 9)) * image_yscale * grow), image_xscale * grow, image_yscale * grow, image_angle, _fusecolor, image_alpha);
+}

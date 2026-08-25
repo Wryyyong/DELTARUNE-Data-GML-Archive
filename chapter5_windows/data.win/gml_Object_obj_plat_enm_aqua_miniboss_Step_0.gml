@@ -108,7 +108,7 @@ if (attacking) {
 	attacking = false;
 	attacktimer = 0;
 	nextknife = 0;
-	var _p = 910;
+	var _p = 912;
 	aim = 0;
 
 	if (instance_exists(_p)) {
@@ -132,7 +132,7 @@ if (attacktimer >= 0) {
 
 		with (_b) {
 			do_contact_kill = function() {
-				with (scr_plat_vfx(3608)) {
+				with (scr_plat_vfx(3614)) {
 					die_animend = 1;
 					depth -= 1;
 				}

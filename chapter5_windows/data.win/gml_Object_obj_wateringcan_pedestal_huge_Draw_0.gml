@@ -7,19 +7,19 @@ if (holding_huge_watering_can) {
 
 	var targx = watering_can_x;
 	var targy = watering_can_y;
-	var sprkr = 7279;
-	var sprsu = 809;
-	var sprra = 2805;
+	var sprkr = 7293;
+	var sprsu = 810;
+	var sprra = 2807;
 
 	if (is_pouring) {
 		if (can_xscale == 1) {
-			sprkr = 3082;
-			sprsu = 8340;
-			sprra = 8274;
+			sprkr = 3087;
+			sprsu = 8355;
+			sprra = 8289;
 		} else {
-			sprkr = 7279;
-			sprsu = 5202;
-			sprra = 864;
+			sprkr = 7293;
+			sprsu = 5214;
+			sprra = 865;
 		}
 
 		yoff = 14;
@@ -30,17 +30,17 @@ if (holding_huge_watering_can) {
 		is_pouring = false;
 
 		if (global.facing == 0) {
-			sprkr = 1252;
-			sprsu = 7325;
-			sprra = 6855;
+			sprkr = 1253;
+			sprsu = 7339;
+			sprra = 6867;
 		} else if (global.facing == 1) {
-			sprkr = 3082;
-			sprsu = 7946;
-			sprra = 1813;
+			sprkr = 3087;
+			sprsu = 7961;
+			sprra = 1815;
 		} else if (global.facing == 2) {
-			sprkr = 1070;
-			sprsu = 7658;
-			sprra = 1336;
+			sprkr = 1071;
+			sprsu = 7672;
+			sprra = 1337;
 		}
 
 		draw_sprite_ext(sprkr, obj_mainchara.image_index, targx - 18, targy, 2, 2, 0, c_white, 1);

@@ -75,7 +75,7 @@ if (con == 2) {
 	c_var_lerp_to_instance(flowery_actor, "image_index", 6, 21);
 	c_wait(38);
 	c_sel_sprite(su, 584);
-	c_sel_sprite(ra, 2652);
+	c_sel_sprite(ra, 2654);
 	c_addxy(-2, 0);
 	c_sel(fl);
 	c_speaker("flowery");
@@ -84,7 +84,7 @@ if (con == 2) {
 	c_msgnextloc("\\Em* Flowery!/%", "obj_ch5_DW19_slash_Step_0_gml_108_0");
 	c_msgcmd("addxy", -_adjx, -_adjy);
 	c_msgcmd("addxy", -_adjx, -_adjy);
-	c_msgcmd("sprite", 6127);
+	c_msgcmd("sprite", 6139);
 	c_msgcmd("autowalk", true);
 	c_msgcmd("autofacing", false);
 	c_msgcmd("walk", "d", 3, 15);
@@ -97,7 +97,7 @@ if (con == 2) {
 	c_msgsetloc(0, "\\E2* You really want to save your father^1, don't you^1, Kris...?/", "obj_ch5_DW19_slash_Step_0_gml_124_0");
 	c_msgnextloc("\\E7* ..^1. is what I'd like to say^1! But.../", "obj_ch5_DW19_slash_Step_0_gml_125_0");
 	c_msgnextloc("\\E4* I don't believe you./", "obj_ch5_DW19_slash_Step_0_gml_126_0");
-	c_msgcmd("sprite", 4954);
+	c_msgcmd("sprite", 4965);
 	c_msgcmd("autofacing", false);
 	c_msgnextloc("\\ED* Ever since that fated day^1,/%", "obj_ch5_DW19_slash_Step_0_gml_128_0");
 	c_msgcmd("walk", "d", 2, 15);
@@ -107,14 +107,14 @@ if (con == 2) {
 	c_autowalk(false);
 	c_speaker("flowery");
 	c_msgsetloc(0, "\\EA* The \"family\" Asgore \"loves\" has caused him nothing but misery./", "obj_ch5_DW19_slash_Step_0_gml_137_0");
-	c_msgsprite(fl, 6942, 0);
+	c_msgsprite(fl, 6954, 0);
 	c_facenext("flowery_noface", 0);
 	c_msgnextloc("\\E5* His love for Toriel..^1. his love for Asriel..^1. his love.../", "obj_ch5_DW19_slash_Step_0_gml_139_0");
 	c_msgsprite(fl, 781, 0);
 	c_msgnextloc("\\ED* ..^1. for you./", "obj_ch5_DW19_slash_Step_0_gml_141_0");
 	c_msgsprite(fl, 781, 1);
 	c_msgnextloc("\\ED* In the end^1, it's brought him nothing but despair./", "obj_ch5_DW19_slash_Step_0_gml_143_0");
-	c_msgsprite(fl, 7899, 0);
+	c_msgsprite(fl, 7914, 0);
 	c_msgnextloc("\\ED* Despair^1, to his kind and pure heart.../", "obj_ch5_DW19_slash_Step_0_gml_145_0");
 	c_msgsprite(fl, 781, 1);
 	c_msgnextloc("\\E4* But we're going to fix all that./", "obj_ch5_DW19_slash_Step_0_gml_147_0");
@@ -156,7 +156,7 @@ if (con == 2) {
 	c_speaker("flowery_noface");
 	c_msgsetloc(0, "\\E0* Why don't you ask him..^1. yourself?/", "obj_ch5_DW19_slash_Step_0_gml_193_0");
 	c_msgnextloc("\\EC* Hey^1, Asgore!!/%", "obj_ch5_DW19_slash_Step_0_gml_194_0");
-	c_msgsprite(fl, 8513, 0);
+	c_msgsprite(fl, 8528, 0);
 	c_talk_wait();
 	c_sel(asg);
 	c_autofacing(false);
@@ -200,7 +200,7 @@ if (con == 2) {
 	c_speaker("asgore");
 	c_msgsetloc(0, "\\Eg* Why are you still here!?/%", "obj_ch5_DW19_slash_Step_0_gml_254_0");
 	c_talk_wait();
-	c_sel_sprite(asg, 1177);
+	c_sel_sprite(asg, 1178);
 	c_sel_walkdirect(asg, aspos2.x + 30, aspos2.y, 10);
 	c_wait(5);
 	c_sel(ra);
@@ -210,7 +210,7 @@ if (con == 2) {
 	c_autowalk(false);
 	c_imageindex(1);
 	c_wait(10);
-	c_sel_sprite(asg, 2594);
+	c_sel_sprite(asg, 2596);
 	c_shakeobj();
 	c_speaker("asgore");
 	c_msgsetloc(0, "\\ES* Leave!!!/%", "obj_ch5_DW19_slash_Step_0_gml_281_0");
@@ -266,7 +266,7 @@ if (con == 2) {
 		}
 	});
 	c_wait(12);
-	c_sel_spriteimage(asg, 7772, 0, 0.3);
+	c_sel_spriteimage(asg, 7786, 0, 0.3);
 	c_autowalk(false);
 	c_autofacing(false);
 	c_image_speed(0.3);

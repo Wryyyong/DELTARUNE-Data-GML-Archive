@@ -13,8 +13,8 @@ create_enemy = function(arg0, arg1, arg2, arg3, arg4) {
 
 start = function(arg0) {
 	_parent = arg0;
-	var sprite_list = [8443, 8040, 1830, 4676, 3436, 5660, 8325, 3190];
-	var bullet_list = [4966, 5242, 6419, 5242, 7308, 2250, 95, 7741];
+	var sprite_list = [8458, 8055, 1832, 4686, 3442, 5672, 8340, 3195];
+	var bullet_list = [4977, 5254, 6431, 5254, 7322, 2252, 95, 7755];
 	var a = 2 * pi;
 
 	while (a >= 0) {

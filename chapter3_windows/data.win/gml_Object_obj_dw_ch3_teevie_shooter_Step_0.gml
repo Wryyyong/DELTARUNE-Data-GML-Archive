@@ -3,7 +3,7 @@ if (shoot_sequence) {
 	screen_index += image_speed;
 
 	if (shoot_sequence_timer == 1) {
-		current_screen_sprite = 3996;
+		current_screen_sprite = 3997;
 		image_speed = 0.2;
 	}
 
@@ -34,7 +34,7 @@ if (shoot_sequence) {
 	}
 
 	if (shoot_sequence_timer == 32) {
-		current_screen_sprite = 3996;
+		current_screen_sprite = 3997;
 		image_speed = 0.2;
 	}
 

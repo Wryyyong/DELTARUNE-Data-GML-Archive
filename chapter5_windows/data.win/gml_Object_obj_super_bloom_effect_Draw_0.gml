@@ -35,7 +35,7 @@ with (target) {
 _image = clamp(timer / 2, 0, 12);
 
 if (_image < 7)
-	draw_self_ext(4125, _image, x, y + 30);
+	draw_self_ext(4135, _image, x, y + 30);
 
 timer++;
 

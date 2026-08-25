@@ -104,7 +104,7 @@ if (con == 30 && !d_ex() && global.interact == 0) {
 	c_sprite(spr_susie_face_up_annoyed);
 	c_customfunc(function() {
 		with (_wardrobe_vfx)
-			set_queen_sprite(5610, 0.2);
+			set_queen_sprite(5622, 0.2);
 	});
 	c_snd_play(snd_queen_laugh_0);
 	c_wait_talk();

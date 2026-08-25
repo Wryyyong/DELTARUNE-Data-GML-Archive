@@ -12,7 +12,7 @@ if (!nubert_done && !nubert_reverse) {
 
 	with (nubert_hurt[nr]) {
 		scr_bullet_init();
-		scr_bullet_inherit_from(id, 960);
+		scr_bullet_inherit_from(id, 962);
 		destroyonhit = false;
 		mask_index = spr_nubert_segment_m;
 		image_yscale = 1.25;
@@ -62,7 +62,7 @@ if (!nubert_done && !nubert_reverse) {
 
 				for (var a = 0; a < 5; a++) {
 					with (instance_create(x, y, obj_regularbullet)) {
-						scr_bullet_inherit_from(id, 960);
+						scr_bullet_inherit_from(id, 962);
 						speed = 0.25;
 						direction = (a * 72) + _rng;
 						image_angle = direction;

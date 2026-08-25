@@ -264,23 +264,23 @@ if (endcustom == true) {
 	c_waitcustom_end();
 }
 
-if (scr_trigcheck_ext("ledge_depth_high", 1198) || scr_trigcheck_ext("ledge_depth_high", 1164))
+if (scr_trigcheck_ext("ledge_depth_high", 1200) || scr_trigcheck_ext("ledge_depth_high", 1166))
 	layer_depth(ledge_layer, 900000);
 
-if (scr_trigcheck_ext("ledge_depth_low", 1198) || scr_trigcheck_ext("ledge_depth_low", 1164))
+if (scr_trigcheck_ext("ledge_depth_low", 1200) || scr_trigcheck_ext("ledge_depth_low", 1166))
 	layer_depth(ledge_layer, 50100);
 
 if (generate_scissors == -1 && i_ex(obj_climb_kris)) {
 	if (obj_climb_kris.fallingcon == 0) {
-		if (scr_trigcheck_ext("start_spawning_scissors", 1164)) {
+		if (scr_trigcheck_ext("start_spawning_scissors", 1166)) {
 			generate_scissors = 0;
 			scissor_speed = 4.75;
 			scissor_mode = 0;
-		} else if (scr_trigcheck_ext("start_spawning_scissors_slow", 1164)) {
+		} else if (scr_trigcheck_ext("start_spawning_scissors_slow", 1166)) {
 			generate_scissors = 0;
 			scissor_speed = 4.5;
 			scissor_mode = 0;
-		} else if (scr_trigcheck_ext("easy_spawning_scissors", 1164)) {
+		} else if (scr_trigcheck_ext("easy_spawning_scissors", 1166)) {
 			generate_scissors = 0;
 			scissor_speed = 4;
 			scissor_mode = 1;
@@ -334,7 +334,7 @@ if (generate_scissors == -1 && i_ex(obj_climb_kris)) {
 
 	generate_scissors++;
 
-	if (scr_trigcheck_ext("stop_spawning_scissors", 1164)) {
+	if (scr_trigcheck_ext("stop_spawning_scissors", 1166)) {
 		generate_scissors = -1;
 
 		with (obj_climb_scissors) {

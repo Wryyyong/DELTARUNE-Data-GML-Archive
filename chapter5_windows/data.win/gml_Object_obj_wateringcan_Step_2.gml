@@ -66,7 +66,7 @@ if (true_engaged && (facing % 2) != 1) {
 
 if (mode == 1) {
 	with (obj_mainchara) {
-		var spr = (other.facing == 1) ? 4917 : 6277;
+		var spr = (other.facing == 1) ? 4928 : 6289;
 		dsprite = spr;
 		rsprite = spr;
 		lsprite = spr;
@@ -184,7 +184,7 @@ for (var j = 0; j < (areasize * areasize); j++) {
 				is_watering_ralsei = true;
 		}
 
-		var amount1 = instance_place_list(x, y, 265, list2, false);
+		var amount1 = instance_place_list(x, y, 266, list2, false);
 
 		for (var i = 0; i < amount1; i++) {
 			var elem = ds_list_find_value(list2, i);

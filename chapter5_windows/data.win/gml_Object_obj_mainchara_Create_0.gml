@@ -74,7 +74,7 @@ dsprite = spr_krisd;
 rsprite = spr_krisr;
 usprite = spr_krisu;
 lsprite = spr_krisl;
-climbsprite = 6032;
+climbsprite = 6044;
 
 if (global.darkzone == 1) {
 	dsprite = spr_krisd_dark;

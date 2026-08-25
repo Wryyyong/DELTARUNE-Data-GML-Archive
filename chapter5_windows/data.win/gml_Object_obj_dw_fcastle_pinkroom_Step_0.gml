@@ -15,19 +15,22 @@ if (!init) {
 	}
 
 	with (obj_castlereflect_manager) {
-		add_sprite_offset(6056, 5, 0);
-		add_sprite_offset(3604, 8, 0);
+		add_sprite_offset(6068, 5, 0);
+		add_sprite_offset(3610, 8, 0);
 		add_sprite_offset(3, 0, -8);
-		substitute_sprite(3, 7037);
+		substitute_sprite(3, 7049);
 
 		with (obj_dw_fcastle_pinkroom_ferrol) {
 			if (instance_exists(ferrol)) {
 				other.add_reflection(ferrol.marker);
-				other.add_sprite_offset(3235, 3, 0);
+				other.add_sprite_offset(3241, 3, 0);
 				other.add_sprite_offset(543, -3, 0);
-				other.add_sprite_offset(6018, 5, 0);
+				other.add_sprite_offset(6030, 5, 0);
 			}
 		}
+
+		with (other.pinkbomb)
+			other.add_reflection(marker);
 	}
 
 	scr_miniface_init_flowers();
@@ -125,7 +128,7 @@ if (cutscenecon == 0.1) {
 	c_facenext("susie", "6");
 	c_msgnextloc("\\E6* Shhh^1, I hear someone!/%", "obj_dw_fcastle_pinkroom_slash_Step_0_gml_112_0");
 	c_sel(su);
-	c_spritenext(3205);
+	c_spritenext(3211);
 	c_msgfunc(function() {
 		snd_play(snd_wing);
 	});
@@ -197,10 +200,10 @@ if (cutscenecon == 0.1) {
 		orange_jump = 0;
 	});
 	c_sel(ora);
-	c_spritenext(3604, 0, 0.25);
+	c_spritenext(3610, 0, 0.25);
 	c_facenext("orange", 0);
 	c_msgnextsubloc("~1* Or I^1, I^1, I^1, I.../%", (global.lang == "ja") ? "\\m2\t\t\t" : "\\m2\t\t", (global.lang == "ja") ? "&\t\t\t\t" : "&\t\t", "obj_dw_fcastle_pinkroom_slash_Step_0_gml_209_0");
-	c_spritenext(1617, 0, 0.25);
+	c_spritenext(1619, 0, 0.25);
 	c_msgfunc(function() {
 		orange_shake = true;
 	});

@@ -72,7 +72,7 @@ function scr_maincharacters_actors_plat() {
 	scr_actor_setup(kr, kr_actor, "kris");
 
 	with (kr_actor)
-		scr_match_plat_objects(910);
+		scr_match_plat_objects(912);
 
 	with (obj_plat_player)
 		visible = 0;

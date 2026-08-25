@@ -234,7 +234,7 @@ if (con == 10 && !d_ex()) {
 	c_customfunc(function() {
 		obj_fishingboat.con = 2;
 	});
-	c_wait_if(619, "con", "=", 2.3);
+	c_wait_if(620, "con", "=", 2.3);
 	c_wait(15);
 	c_speaker("flowery");
 	c_msgsetloc(0, "\\E0\\VI* Wow^1. If it isn't a whopping handmade pie^1. Your favorite./", "obj_dw_garden_fishingspot_slash_Step_0_gml_279_0");

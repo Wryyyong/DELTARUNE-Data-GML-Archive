@@ -5,18 +5,18 @@ if (init == 0) {
 	image_speed = 0;
 
 	if (extflag == "shadowman")
-		throwindex = 4210;
+		throwindex = 4211;
 
 	if (extflag == "elnina") {
 		sprite_index = spr_board_elnina_cute;
-		grabindex = 3888;
+		grabindex = 3889;
 		throwindex = grabindex;
 		image_speed = 0.125;
 	}
 
 	if (extflag == "lanino") {
 		sprite_index = spr_board_lanino_pose;
-		grabindex = 4499;
+		grabindex = 4500;
 		throwindex = grabindex;
 		image_speed = 0.125;
 	}

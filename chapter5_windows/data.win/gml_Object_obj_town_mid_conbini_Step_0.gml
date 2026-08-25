@@ -56,7 +56,7 @@ if (con == 20 && !d_ex() && global.interact == 0) {
 if (con == 30 && !d_ex() && global.interact == 0) {
 	con = 100;
 	global.interact = 1;
-	var nope_sprite = (global.lang == "ja") ? 3576 : 753;
+	var nope_sprite = (global.lang == "ja") ? 3582 : 753;
 	var nope_marker = scr_marker(-100, -100, nope_sprite);
 	nope_marker.visible = 0;
 	nope_marker.depth = _sign.depth - 10;

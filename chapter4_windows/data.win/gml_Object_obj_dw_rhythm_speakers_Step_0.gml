@@ -56,5 +56,15 @@ var center_point = (x - 20) + 90;
 var player_pos = abs((obj_mainchara.x + 14) - center_point);
 var _max_vol = remap(100, 0, 0, 1, player_pos);
 _max_vol = clamp01(_max_vol);
+
+if (i_ex(obj_darkphone_event) && (obj_darkphone_event.con >= 2 && obj_darkphone_event.con < 5)) {
+	if (!paused)
+		paused = true;
+
+	_max_vol = 0;
+} else if (paused) {
+	paused = false;
+}
+
 snd_volume(audio_file, _max_vol, 0);
 spawn = false;

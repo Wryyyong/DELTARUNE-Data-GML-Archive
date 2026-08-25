@@ -7,14 +7,14 @@ if (hit_cooldown > 0)
 scr_delay_var("hit_cooldown", 0, 4);
 hit_cooldown = 1;
 
-if (attached_object_index == 293) {
+if (attached_object_index == 294) {
 	snd_play(snd_punchmed, 1, 0.9);
 
 	if (instance_exists(obj_dw_fcastle_orange_gauntlet)) {
 		with (obj_dw_fcastle_orange_gauntlet)
 			timer = max(timer, 94);
 	}
-} else if (attached_object_index == 1238) {
+} else if (attached_object_index == 1240) {
 	snd_play(snd_punchmed);
 }
 

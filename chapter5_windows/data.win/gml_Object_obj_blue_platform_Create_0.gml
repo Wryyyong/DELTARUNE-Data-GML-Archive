@@ -64,7 +64,7 @@ stop_sound = function() {
 get_shot = function() {
 	explodetimer = 30;
 	is_being_shot = true;
-	chargesound = snd_loop(390, 0.1, 0.5);
+	chargesound = snd_loop(391, 0.1, 0.5);
 };
 
 restore_cloud = function() {

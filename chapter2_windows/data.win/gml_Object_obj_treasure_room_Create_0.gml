@@ -120,6 +120,9 @@ if (room == room_dw_castle_west_cliff || room == room_dw_mansion_b_east_transfor
 	else
 		itemtype = "armor";
 
+	if (scr_armorcheck_equipped_party(21) > 0 || scr_armorcheck_inventory(21) > 0 || scr_weaponcheck_inventory(21) > 0 || scr_weaponcheck_equipped_party(21) > 0)
+		qualify = 0;
+
 	if (qualify == 0) {
 		instance_destroy();
 		visible = 0;

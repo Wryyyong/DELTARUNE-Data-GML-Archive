@@ -48,9 +48,9 @@ if (mode == 0) {
 			if (just_kidding)
 				ronas = [[40, round(18)]];
 			else if (appearance == 1)
-				ronas = [[703, round(18)], [260, round(19.2)]];
+				ronas = [[704, round(18)], [261, round(19.2)]];
 			else
-				ronas = [[150, round(9)], [752, round(9.6)], [68, round(9.9)], [12, round(10.5)]];
+				ronas = [[150, round(9)], [753, round(9.6)], [68, round(9.9)], [12, round(10.5)]];
 
 			var thisrona = irandom(array_length(ronas) - 1);
 
@@ -248,7 +248,7 @@ if (mode == 0) {
 				}
 			} else {
 				sprite_index = spr_orange_mad;
-				scr_var_delayed("sprite_index", 1704, 12);
+				scr_var_delayed("sprite_index", 1706, 12);
 			}
 
 			with (obj_orangeheart) {
@@ -528,7 +528,7 @@ if (!obj_debug_orangeheartcontroller.hitstop) {
 			damage_flash = 12;
 			sprite_index = spr_flowery_deflected;
 			speed = 13;
-			var _ow = snd_play_flowery(244, 0.5);
+			var _ow = snd_play_flowery(245, 0.5);
 			audio_sound_set_track_position(_ow, 0.18);
 			scr_shakescreen(8);
 			snd_play(snd_rudebuster_hit);
@@ -813,10 +813,10 @@ if (mode == 4) {
 		}
 
 		if (intro_timer == 25) {
-			snd_play_flowery(691);
-			scr_script_delayed(snd_play_flowery, 10, 691, 0.5);
-			scr_script_delayed(snd_play_flowery, 20, 691, 0.25);
-			scr_script_delayed(snd_play_flowery, 30, 691, 0.125);
+			snd_play_flowery(692);
+			scr_script_delayed(snd_play_flowery, 10, 692, 0.5);
+			scr_script_delayed(snd_play_flowery, 20, 692, 0.25);
+			scr_script_delayed(snd_play_flowery, 30, 692, 0.125);
 			visible = false;
 			decoy_1 = scr_dark_marker_fancy(x, y, spr_flowery_idle3);
 			decoy_2 = scr_dark_marker_fancy(x, y, spr_flowery_idle3);
@@ -905,7 +905,7 @@ if (mode == 4) {
 				with (current_decoy)
 					sprite_index = other.sprite_index;
 
-				var ronas = [[150, round(9)], [752, round(9.6)], [68, round(9.9)], [12, round(10.5)]];
+				var ronas = [[150, round(9)], [753, round(9.6)], [68, round(9.9)], [12, round(10.5)]];
 				var thisrona = irandom(array_length(ronas) - 1);
 				snd_play_flowery(ronas[thisrona][0], 0.65, 1);
 				ronawait = ronas[thisrona][1];

@@ -13,7 +13,7 @@ with (dinermenu) {
 	alpha = 0;
 	siner = 0;
 	checked = false;
-	shine = scr_marker_fancy(x - 4, y - 4, 4625);
+	shine = scr_marker_fancy(x - 4, y - 4, 4635);
 
 	with (shine) {
 		image_alpha = 0;

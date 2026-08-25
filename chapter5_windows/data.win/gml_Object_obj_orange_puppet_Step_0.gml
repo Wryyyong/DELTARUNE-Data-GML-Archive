@@ -619,10 +619,10 @@ for (var i = 0; i < 4; i++) {
 if (global.pause_plat)
 	exit;
 
-var target = 910;
+var target = 912;
 
 if (!instance_exists(obj_plat_player))
-	target = 1198;
+	target = 1200;
 
 if (!instance_exists(target))
 	exit;
@@ -660,7 +660,7 @@ if (follow_mode == 1) {
 	var _check = false;
 
 	if (instance_exists(obj_plat_player))
-		_check = scr_trigcheck_ext(extflag, 910);
+		_check = scr_trigcheck_ext(extflag, 912);
 
 	if (!_check)
 		_check = scr_trigcheck(extflag);

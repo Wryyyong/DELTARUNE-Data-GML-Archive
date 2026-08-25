@@ -42,3 +42,4 @@ procced = false;
 speaker_con = 0;
 bpm = 140;
 beat_start = 0;
+paused = false;

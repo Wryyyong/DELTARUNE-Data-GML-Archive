@@ -147,7 +147,7 @@ if (bridgeinit == 0) {
 	bridgeinit = 1;
 }
 
-if (scr_trigcheck_ext("regrow_offscreen_grass", 1660)) {
+if (scr_trigcheck_ext("regrow_offscreen_grass", 1662)) {
 	var grasslist = ds_list_create();
 	var cx = camerax();
 	var cy = cameray();

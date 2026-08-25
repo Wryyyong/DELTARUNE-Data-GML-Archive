@@ -133,7 +133,7 @@ if (cutscene == 1) {
 			delay_function(flcrackorange, 38);
 		}
 	});
-	c_wait_if(1661, "flowerylanded", "=", true);
+	c_wait_if(1663, "flowerylanded", "=", true);
 	c_speaker("flowery");
 	c_msgsetloc(0, "\\E2\\Vy* Freshly hatched./%", "obj_dw_garden_diner_slash_Step_0_gml_200_0");
 	c_talk_wait();
@@ -324,7 +324,7 @@ if (cutscene == 3) {
 			image_speed = 0.2;
 			scr_delay_var("image_speed", 0, dist + 1);
 			scr_delay_var("image_index", 0, dist + 1);
-			scr_delay_var("sprite_index", 7455, dist + 1);
+			scr_delay_var("sprite_index", 7469, dist + 1);
 		}
 	});
 	c_customfunc(function() {

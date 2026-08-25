@@ -90,7 +90,7 @@ with (obj_actor) {
 
 		if (__mysandid < array_length(other.b_step)) {
 			if (_step != other.b_step[__mysandid] && (_step % 2) == 1) {
-				var footspr = 7981;
+				var footspr = 7996;
 				var loc = {
 					x: x,
 					y: y

@@ -17,6 +17,6 @@ _flowery_y_target = -100;
 fl_actor = -4;
 
 susie_yell = function() {
-	anim_player.init(su_actor, 2885, anim_timestamps);
+	anim_player.init(su_actor, 2887, anim_timestamps);
 	anim_player.start();
 };

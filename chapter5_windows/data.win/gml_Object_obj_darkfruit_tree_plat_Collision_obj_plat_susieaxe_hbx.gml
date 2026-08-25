@@ -1,5 +1,5 @@
 with (other)
-	scr_plat_vfx(3353);
+	scr_plat_vfx(3359);
 
 with (targeted_fruit) {
 	var splashmarker = instance_create_depth(x + (0.5 * sprite_width), y + (0.5 * sprite_height), depth - 2, obj_animation);
@@ -14,9 +14,16 @@ with (targeted_fruit) {
 
 	with (obj_plat_follower) {
 		if (name == "susie") {
+			with (obj_plat_cooldown_bar) {
+				if (instance_exists(target) && target.name == other.name) {
+					instance_destroy();
+					break;
+				}
+			}
+
 			var _cooldown_text = stringsetloc("EATING", "obj_darkfruit_tree_plat_slash_Collision_obj_plat_susieaxe_hbx_gml_15_0");
 			scr_plat_set_cooldown(_cooldown_text, 60);
-			force_animation(7061);
+			force_animation(7073);
 			custom_behaviour(undefined, 60);
 			image_speed = 0;
 			su = self;
@@ -60,7 +67,7 @@ fruits_hit++;
 
 with (obj_plat_follower) {
 	if (name == "ralsei") {
-		if (is_platform_mode)
+		if (is_platform_mode && x > 2280)
 			ralsei_fall_down(90);
 	}
 }

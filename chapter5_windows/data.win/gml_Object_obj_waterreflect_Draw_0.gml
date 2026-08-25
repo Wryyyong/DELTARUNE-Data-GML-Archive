@@ -6,12 +6,12 @@ if (!surface_exists(surf))
 generate_tiles();
 surface_set_target(surf);
 draw_clear_alpha(c_white, 0);
-draw_reflection(1008);
-draw_reflection(1198);
-draw_reflection(1660);
-draw_reflection(1389);
-draw_reflection(775);
-draw_reflection(1559);
+draw_reflection(1010);
+draw_reflection(1200);
+draw_reflection(1662);
+draw_reflection(1391);
+draw_reflection(777);
+draw_reflection(1561);
 
 for (var i = 0; i < ds_list_size(this_frame_objects); i++) {
 	with (ds_list_find_value(this_frame_objects, i)) {

@@ -89,7 +89,7 @@ if (phase == 6) {
 }
 
 with (npc_punishmentgun_wreck) {
-	force_animation(7623);
+	force_animation(7637);
 	sprite_image_index = 1;
 	image_speed = 0;
 	physics = false;
@@ -334,8 +334,10 @@ npcscene1 = function() {
 			siner = 0;
 
 			step_func = function() {
-				with (owner)
-					other.depth = depth - 1;
+				with (owner) {
+					if (instance_exists(marker))
+						other.depth = marker.depth - 1;
+				}
 
 				siner++;
 				image_index += 0.16666666666666666;
@@ -378,8 +380,10 @@ npcscene2 = function() {
 			siner = 0;
 
 			step_func = function() {
-				with (owner)
-					other.depth = depth - 1;
+				with (owner) {
+					if (instance_exists(marker))
+						other.depth = marker.depth - 1;
+				}
 
 				siner++;
 				image_index += 0.16666666666666666;

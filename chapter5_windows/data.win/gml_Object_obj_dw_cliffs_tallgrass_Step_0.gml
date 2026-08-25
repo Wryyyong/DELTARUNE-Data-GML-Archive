@@ -1,5 +1,5 @@
 if (boss && !scr_battlebg_fullalpha()) {
-	var list = [1198, 1389, 424];
+	var list = [1200, 1391, 425];
 
 	with (obj_trigger_interact) {
 		if (variable_instance_exists(id, "press_grass") && press_grass)

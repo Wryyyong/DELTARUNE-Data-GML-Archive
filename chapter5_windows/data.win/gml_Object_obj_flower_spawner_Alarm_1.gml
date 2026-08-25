@@ -1,5 +1,5 @@
 if (!silent) {
-	with (scr_vfx_above(1236)) {
+	with (scr_vfx_above(1237)) {
 		image_speed = 2;
 		die_animend = 1;
 	}

@@ -3,7 +3,7 @@ with (kk.marker) {
 		timer = 0;
 		con = 1;
 
-		with (scr_marker_fancy(x + 68 + (irandom_range(-6, 6) * 2), y + 10 + (irandom_range(-6, 6) * 2), 3158)) {
+		with (scr_marker_fancy(x + 68 + (irandom_range(-6, 6) * 2), y + 10 + (irandom_range(-6, 6) * 2), 3163)) {
 			image_alpha = 3;
 			var xpos = right_h() - left_h();
 			var ypos = down_h() - up_h();
@@ -26,7 +26,7 @@ with (sweet.marker) {
 		timer = 0;
 		con = 1;
 
-		with (scr_marker_fancy(x + 2 + (irandom_range(-6, 6) * 2), y + 12 + (irandom_range(-6, 6) * 2), 3158)) {
+		with (scr_marker_fancy(x + 2 + (irandom_range(-6, 6) * 2), y + 12 + (irandom_range(-6, 6) * 2), 3163)) {
 			image_alpha = 3;
 			var xpos = right_h() - left_h();
 			var ypos = down_h() - up_h();

@@ -1,8 +1,8 @@
 function scr_marker_frominstance(arg0 = id, arg1 = false) {
-	var obj = 1238;
+	var obj = 1240;
 
 	if (arg1)
-		obj = 1496;
+		obj = 1498;
 
 	var _marker = instance_create(arg0.x, arg0.y, obj);
 	_marker.sprite_index = arg0.sprite_index;

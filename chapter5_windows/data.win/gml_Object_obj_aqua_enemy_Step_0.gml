@@ -671,7 +671,7 @@ if (global.myfight == 3) {
 					}
 
 					with (obj_aqua_enemy)
-						aqua_sprite(5692, 0, 0.25);
+						aqua_sprite(5704, 0, 0.25);
 				}
 
 				if (seth_counter == 0) {
@@ -687,17 +687,17 @@ if (global.myfight == 3) {
 
 					if (acting == 2) {
 						with (obj_purple_enemy)
-							seth_sprite(8195, 0, 0.5);
+							seth_sprite(8210, 0, 0.5);
 					}
 
 					if (acting == 3) {
 						with (obj_purple_enemy)
-							seth_sprite(1638, 0, 0);
+							seth_sprite(1640, 0, 0);
 					}
 
 					if (acting == 4) {
 						with (obj_purple_enemy)
-							seth_sprite(6837, 0, 0.5);
+							seth_sprite(6849, 0, 0.5);
 					}
 
 					with (obj_purple_enemy) {
@@ -731,7 +731,7 @@ if (global.myfight == 3) {
 				if (!i_ex(obj_writer)) {
 					if (seth_counter == 0) {
 						msgset_add(stringsetloc("No, no, no!!!&Don't be impressed!!/%", "obj_aqua_enemy_slash_Step_0_gml_796_0"), obj_purple_enemy.x - 20, obj_purple_enemy.y + 25, 10, 50, function() {
-							obj_purple_enemy.seth_sprite(6737, 0, 0.16666666666666666);
+							obj_purple_enemy.seth_sprite(6749, 0, 0.16666666666666666);
 						});
 						msgset_add(stringsetloc("L..^1. look!!/%", "obj_aqua_enemy_slash_Step_0_gml_799_0"), obj_purple_enemy.x - 20, obj_purple_enemy.y + 25, 10, 50, function() {
 							with (obj_purple_enemy)
@@ -750,17 +750,17 @@ if (global.myfight == 3) {
 
 							if (acting == 1.2) {
 								with (obj_purple_enemy)
-									seth_sprite(8195, 0, 0.5);
+									seth_sprite(8210, 0, 0.5);
 							}
 
 							if (acting == 2.2) {
 								with (obj_purple_enemy)
-									seth_sprite(1638, 0, 0);
+									seth_sprite(1640, 0, 0);
 							}
 
 							if (acting == 3.2) {
 								with (obj_purple_enemy)
-									seth_sprite(6837, 0, 0.5);
+									seth_sprite(6849, 0, 0.5);
 							}
 
 							with (obj_purple_enemy) {
@@ -818,7 +818,7 @@ if (global.myfight == 3) {
 
 							with (obj_purple_enemy) {
 								snd_play(snd_bump);
-								seth_sprite(8142, 0, 0.08333333333333333);
+								seth_sprite(8157, 0, 0.08333333333333333);
 								scr_minishakeobj();
 							}
 						}, (seth_counter == 0) ? 45 : 15);
@@ -845,7 +845,7 @@ if (global.myfight == 3) {
 						image_speed = 0.125;
 					}
 
-					obj_purple_enemy.seth_sprite(2001, 0, 0.16666666666666666);
+					obj_purple_enemy.seth_sprite(2003, 0, 0.16666666666666666);
 					seth_counter++;
 					actcon = 1;
 				}

@@ -233,7 +233,7 @@ if (con == 10 && !d_ex() && customcon == 1) {
 	c_var_instance(screen, "tut_target_xscale", 2);
 	c_var_instance(screen, "tut_target_yscale", 2);
 	c_wait_box(2);
-	c_var_instance(screen, "tut_sprite", 3988);
+	c_var_instance(screen, "tut_sprite", 3989);
 	c_var_instance(screen, "tut_pos_y_offset", 0);
 	c_wait_box(3);
 	c_tenna_preset(34);

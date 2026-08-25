@@ -4,7 +4,7 @@ if (big_grass) {
 	sprite_index = spr_animated_grass;
 	image_speed = 0.25;
 } else {
-	var sprites = [2322, 5248, 1860];
+	var sprites = [2324, 5260, 1862];
 	image_xscale = 2;
 	image_yscale = 2;
 

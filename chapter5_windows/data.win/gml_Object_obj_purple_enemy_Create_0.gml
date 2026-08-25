@@ -50,7 +50,7 @@ callback_on_damage = function(arg0 = -1) {
 		debug_message("HP clamped.");
 		global.monsterhp[global.chartarget[arg0.myself]] = _maxhp * 0.1;
 		violence_end = true;
-		seth_sprite(2638, 0, 0);
+		seth_sprite(2640, 0, 0);
 	}
 };
 
@@ -60,7 +60,7 @@ mercy_annoyed_1 = stringsetloc("STOP!!/%", "obj_purple_enemy_slash_Create_0_gml_
 mercy_annoyed_2 = stringsetloc("GET OUT!/%", "obj_purple_enemy_slash_Create_0_gml_89_0");
 mercy_dodge = stringsetloc("* But Seth dodged the compliment!/%", "obj_purple_enemy_slash_Create_0_gml_90_0");
 
-seth_sprite = function(arg0 = 2001, arg1 = siner, arg2 = image_speed) {
+seth_sprite = function(arg0 = 2003, arg1 = siner, arg2 = image_speed) {
 	idlesprite = arg0;
 	sparesprite = arg0;
 	siner = arg1;

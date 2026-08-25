@@ -12,7 +12,7 @@ if (!init) {
 	}
 }
 
-if (scr_trigcheck_ext("plot_update", 910))
+if (scr_trigcheck_ext("plot_update", 912))
 	global.plot = max(328, global.plot);
 
 if (global.plot < 328) {
@@ -24,7 +24,7 @@ if (global.plot < 328) {
 
 if (global.plot >= 328) {
 	if (vinestate == 0) {
-		if (scr_trigcheck_ext("vinebottom", 910)) {
+		if (scr_trigcheck_ext("vinebottom", 912)) {
 			with (obj_plat_vinehook) {
 				if (vine_loops == 5) {
 					y_offset_target = 1;
@@ -54,7 +54,7 @@ if (global.plot >= 328) {
 			}
 		}
 
-		if (scr_trigcheck_ext("vinetop", 910) || !instance_exists(obj_plat_player)) {
+		if (scr_trigcheck_ext("vinetop", 912) || !instance_exists(obj_plat_player)) {
 			with (obj_plat_vinehook) {
 				if (vine_loops == 5) {
 					y_offset_target = 0;

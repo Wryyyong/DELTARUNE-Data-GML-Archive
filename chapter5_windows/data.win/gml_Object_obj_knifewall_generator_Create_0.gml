@@ -9,12 +9,12 @@ sethangle = 0;
 aquax = 0;
 aquay = -90;
 aquasiner = 0;
-aquasprite = 3542;
+aquasprite = 3548;
 aquadir = 1;
 sethx = 130;
 sethy = -56;
 sethsiner = 30;
-sethsprite = 2001;
+sethsprite = 2003;
 sethdir = 1;
 textcon = 0;
 aqua_image_speed = 0;
@@ -115,7 +115,7 @@ shoot_knife = function(arg0 = -1, arg1, arg2) {
 
 create_knife_arc = function(arg0) {
 	timer = -25;
-	aquasprite = 3477;
+	aquasprite = 3483;
 	aqua_image_speed = 0.5;
 	var angle = 45;
 	var angle_inc = 90 / (arg0 - 1);

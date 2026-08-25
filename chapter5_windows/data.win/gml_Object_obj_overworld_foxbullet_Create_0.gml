@@ -1,7 +1,7 @@
 event_inherited();
 destroyoffscreen = false;
 tolerance = 0;
-__silhouette = 5451;
+__silhouette = 5463;
 active = 1;
 image_alpha = 0;
 timer = 0;

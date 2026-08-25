@@ -1,4 +1,4 @@
-if (con == -1 && scr_trigcheck_ext("leafling", 1164))
+if (con == -1 && scr_trigcheck_ext("leafling", 1166))
 	con = 0;
 
 if (con == 0) {

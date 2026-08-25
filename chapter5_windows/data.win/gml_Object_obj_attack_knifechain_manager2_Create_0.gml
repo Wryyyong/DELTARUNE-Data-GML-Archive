@@ -44,7 +44,7 @@ knife_setup = function(arg0, arg1, arg2, arg3, arg4, arg5, arg6, arg7) {
 		with (instance_create(arg0, arg1, obj_bullet_knife)) {
 			depth = obj_growtangle.depth - 1;
 			on_a_chain = true;
-			scr_bullet_inherit_from(id, 820, -1, 3);
+			scr_bullet_inherit_from(id, 822, -1, 3);
 			damage = 109;
 
 			if (global.encounterno == 220) {

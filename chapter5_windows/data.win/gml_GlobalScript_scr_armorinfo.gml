@@ -822,7 +822,7 @@ function scr_armorinfo(arg0) {
 			armorabilitytemp = stringsetloc("InvTime+", "scr_armorinfo_slash_scr_armorinfo_gml_848_0");
 			armorabilityicontemp = 5;
 			armoricontemp = 22;
-			value = 2;
+			value = 0;
 			break;
 
 		case 36:
@@ -844,7 +844,7 @@ function scr_armorinfo(arg0) {
 			armorabilitytemp = stringsetloc("Skill20%", "scr_armorinfo_slash_scr_armorinfo_gml_871_0");
 			armorabilityicontemp = 7;
 			armoricontemp = 25;
-			value = 2;
+			value = 0;
 			break;
 
 		case 37:
@@ -866,7 +866,7 @@ function scr_armorinfo(arg0) {
 			armorabilitytemp = stringsetloc("ScytheTP-", "scr_armorinfo_slash_scr_armorinfo_gml_892_0");
 			armorabilityicontemp = 6;
 			armoricontemp = 23;
-			value = 2;
+			value = 0;
 			break;
 
 		case 38:
@@ -888,7 +888,7 @@ function scr_armorinfo(arg0) {
 			armorabilitytemp = stringsetloc("DefendHeal", "scr_armorinfo_slash_scr_armorinfo_gml_914_0");
 			armorabilityicontemp = 5;
 			armoricontemp = 26;
-			value = 2;
+			value = 0;
 			break;
 
 		case 50:

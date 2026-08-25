@@ -128,7 +128,7 @@ bounce_impact = function(arg0, arg1) {
 
 	with (obj_dw_fcastle_orange_gauntlet) {
 		with (npc_orange)
-			force_animation(1617);
+			force_animation(1619);
 	}
 
 	cancel_stun();

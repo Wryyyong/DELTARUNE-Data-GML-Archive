@@ -7,18 +7,18 @@ if (hp > 0) {
 	if (auraalph > 0)
 		draw_self_ext(undefined, undefined, undefined, undefined, undefined, undefined, undefined, 255, auraalph * 0.2);
 
-	draw_self_ext(4093, undefined, undefined, undefined, undefined, undefined, undefined, 255, glow_alpha);
+	draw_self_ext(4103, undefined, undefined, undefined, undefined, undefined, undefined, 255, glow_alpha);
 	draw_set_blend_mode(bm_normal);
 }
 
 if (laser_width > 0 && !killed) {
 	var ang = 0;
-	var spr = 7596;
+	var spr = 7610;
 	var col = 16777215;
 
 	if (con == 1) {
 		col = 65535;
-		spr = 3638;
+		spr = 3644;
 		ang = image_angle + 180;
 	}
 

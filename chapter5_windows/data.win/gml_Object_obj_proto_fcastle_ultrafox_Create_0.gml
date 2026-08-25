@@ -105,7 +105,7 @@ pick_up_big_shroom = function(arg0) {
 	}
 
 	targ.sizemax = 4;
-	array_push(targ.stack, 955);
+	array_push(targ.stack, 956);
 	array_push(targ.xdist, 0);
 	array_push(targ.ydist, 0);
 	array_push(targ.size, 0.1);

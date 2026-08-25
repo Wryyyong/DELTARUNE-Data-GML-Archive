@@ -14,7 +14,7 @@ if (!init) {
 
 	if (sethaqua_state == 0) {
 		with (npc_seth_beginning) {
-			force_animation(8202);
+			force_animation(8217);
 			scr_delay_var("image_speed", 0, 2);
 			sprite_image_index = 0;
 			scr_delay_var("sprite_image_index", 1, 60);
@@ -82,7 +82,7 @@ if (!init) {
 						wallcollision = true;
 						gravity = 0.5;
 						entity_gravity = 0.5;
-						force_animation(4412);
+						force_animation(4422);
 						sprite_image_index = 0;
 						image_speed = 0;
 					}
@@ -92,7 +92,7 @@ if (!init) {
 
 					if (animstatetimer > 90 && grounded) {
 						if (image_speed == 0) {
-							force_animation(4544);
+							force_animation(4554);
 							image_speed = 0.5;
 						}
 
@@ -140,7 +140,7 @@ if (!init) {
 					animstatetimer++;
 
 					if (animstatetimer == 30) {
-						force_animation(3477);
+						force_animation(3483);
 						scr_doom(self, 80);
 						animstate = 2;
 						animstatetimer = 0;
@@ -179,7 +179,7 @@ if (!init) {
 		hspeed = 0;
 		gravity = 0;
 		image_speed = 0.25;
-		force_animation(3477);
+		force_animation(3483);
 		animstate = 0;
 		animstatetimer = 0;
 		y_anchor = y;
@@ -260,7 +260,7 @@ if (!init) {
 		animstatetimer = 0;
 		scr_delay_var("image_speed", 0, 1);
 		sprite_image_index = 0;
-		force_animation(8257);
+		force_animation(8272);
 		head_marker = -4;
 		arms_marker = scr_marker(x, y, spr_seth_hiding_arms);
 		collar_marker = scr_marker(x, y, spr_seth_hiding_collar);
@@ -352,7 +352,7 @@ if (!init) {
 							instance_destroy();
 
 						timer = 0;
-						force_animation(4544);
+						force_animation(4554);
 					}
 				} else if (animstate == 3) {
 					hspeed = -10 - (0.05 * timer);
@@ -390,7 +390,7 @@ if (!init) {
 		entity_gravity = 0;
 		timer = 0;
 		se = other.npc_seth;
-		force_animation(3477);
+		force_animation(3483);
 
 		if (other.sethaqua_state <= 3) {
 			knives = [];
@@ -465,7 +465,7 @@ if (!init) {
 
 						if (pirouette_timer == 720) {
 							pirouette_timer = -1;
-							force_animation(3477);
+							force_animation(3483);
 							scr_lerpvar("hspeed", 0, 16, 90, 1, "in");
 							scr_lerpvar("ystart", ystart, ystart - 480, 90, -1, "in");
 							scr_script_delayed(function() {
@@ -500,7 +500,7 @@ if (!init) {
 							scr_plat_makecoins(x, y, 5, 90, 45, 8, 4);
 							pirouette_timer = 1;
 							scr_lerpvar("pirouette_timer", 1, 720, 75, 3, "out");
-							force_animation(4552);
+							force_animation(4562);
 							global.flag[1455] = 3;
 
 							with (obj_plat_sinerbullet) {
@@ -534,7 +534,7 @@ if (instance_exists(left_seth_bubble)) {
 }
 
 if (!instance_exists(left_aqua_bubble)) {
-	if (aqua_con == 0 && scr_trigcheck_ext("show_aqua_message", 910)) {
+	if (aqua_con == 0 && scr_trigcheck_ext("show_aqua_message", 912)) {
 		if (instance_exists(npc_aqua_leftside)) {
 			left_aqua_bubble = scr_messagebubble(stringsetloc("Uuu, you think#Asgore will like#my knives!?", "obj_dw_fcastle_fusumadodge_slash_Step_0_gml_540_0"), npc_aqua_leftside.x + 160, npc_aqua_leftside.y - 100, npc_aqua_leftside, -2);
 			left_aqua_bubble.dropColor = merge_color(c_aqua, c_black, 0.25);
@@ -545,7 +545,7 @@ if (!instance_exists(left_aqua_bubble)) {
 	left_aqua_bubble.tx = left_aqua_bubble.tail_target.x + 40;
 	left_aqua_bubble.ty = left_aqua_bubble.tail_target.y;
 
-	if (scr_trigcheck_ext("hide_aqua_message", 910)) {
+	if (scr_trigcheck_ext("hide_aqua_message", 912)) {
 		with (left_aqua_bubble)
 			instance_destroy();
 	}
@@ -557,7 +557,7 @@ if (instance_exists(statue_aqua_bubble)) {
 }
 
 if (!instance_exists(right_aqua_bubble)) {
-	if (aqua_con == 1 && scr_trigcheck_ext("show_aqua_message2", 910)) {
+	if (aqua_con == 1 && scr_trigcheck_ext("show_aqua_message2", 912)) {
 		right_message_timer = 0;
 
 		if (instance_exists(npc_seth) && instance_exists(npc_aqua_rightside)) {
@@ -584,7 +584,7 @@ if (!instance_exists(right_aqua_bubble)) {
 		right_seth_bubble.ty = right_seth_bubble.tail_target.y;
 	}
 
-	if (scr_trigcheck_ext("hide_aqua_message", 910)) {
+	if (scr_trigcheck_ext("hide_aqua_message", 912)) {
 		with (right_aqua_bubble)
 			instance_destroy();
 
@@ -634,13 +634,13 @@ if (sethaqua_state == 0 && scr_trigcheck("show_beginning_message")) {
 	}
 
 	with (npc_seth_beginning) {
-		force_animation(6508);
+		force_animation(6520);
 		animstate = 1;
 		animstatetimer = 0;
 	}
 
 	with (npc_aqua_beginning) {
-		force_animation(5692);
+		force_animation(5704);
 		animstate = 1;
 		animstatetimer = 0;
 	}

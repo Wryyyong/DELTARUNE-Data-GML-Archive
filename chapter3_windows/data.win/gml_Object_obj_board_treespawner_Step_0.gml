@@ -1,4 +1,4 @@
-tomake = 583;
+tomake = 585;
 
 if (room == room_board_1)
 	tomake = 72;

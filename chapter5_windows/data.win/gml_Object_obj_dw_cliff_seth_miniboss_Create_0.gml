@@ -25,7 +25,7 @@ npc_seth.target_y = false;
 npc_aqua.target_y = false;
 npc_seth.is_peeking = false;
 npc_aqua.is_peeking = false;
-npc_aqua.force_animation(7710);
+npc_aqua.force_animation(7724);
 npc_seth.image_xscale = -2;
 layer_set_visible("NPCs", 0);
 
@@ -64,7 +64,7 @@ seth_peek_delay = function() {
 		peek_out(npc_seth, 130);
 
 		with (npc_seth)
-			force_animation(6508, 130);
+			force_animation(6520, 130);
 	}
 };
 
@@ -132,7 +132,7 @@ for (var i = 0; i <= 2; i++) {
 					var _spr_trueheight = sprite_get_height(sprite_index);
 					var _shakeamt = (height_percent < 1.5) ? irandom_range(-4, 4) : 0;
 					draw_sprite_part_ext(sprite_index, image_index, 0, 0, sprite_width / image_xscale, _final_percent * _spr_trueheight, x + _shakeamt, y + ((1 - _final_percent) * sprite_height), image_xscale, image_yscale, image_blend, image_alpha);
-					var suns = 707;
+					var suns = 709;
 
 					if (suns != -4) {
 						shader_replace_simple_set_hook(25);
@@ -143,7 +143,7 @@ for (var i = 0; i <= 2; i++) {
 				}
 
 				if (height_percent < 1)
-					scr_vfxsprite(choose(4019, 4017), random_range(bbox_left, bbox_right), bbox_bottom, depth - 5, 0.5, random(1), -1, 0.02);
+					scr_vfxsprite(choose(4029, 4027), random_range(bbox_left, bbox_right), bbox_bottom, depth - 5, 0.5, random(1), -1, 0.02);
 			};
 		}
 	}

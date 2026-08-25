@@ -7,7 +7,7 @@ with (stall_marker) {
 	scr_depth();
 }
 
-sans_npc = scr_marker_fancy(stall_marker.x + 55, stall_marker.y + 26, 1244);
+sans_npc = scr_marker_fancy(stall_marker.x + 55, stall_marker.y + 26, 1245);
 
 with (sans_npc) {
 	scr_depth();

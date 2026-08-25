@@ -31,7 +31,7 @@ dark_zone = scr_marker_ext(-100, 0, spr_pxwhite, 4000, 1280, 0, 0, dark_marker_c
 scr_flag_set(1311, 1);
 
 sunset = function() {
-	scr_lerp_var_instance(679, "suny", 0.5, 0, 120);
+	scr_lerp_var_instance(681, "suny", 0.5, 0, 120);
 	scr_lerp_var_instance(dark_grass, "image_alpha", 0, 1, 200);
 	scr_lerp_var_instance(dark_zone, "image_alpha", 0, 1, 200);
 };

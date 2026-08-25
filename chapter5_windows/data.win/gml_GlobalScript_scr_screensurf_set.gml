@@ -4,7 +4,7 @@ function scr_screensurf_set(arg0 = false) {
 	if (!i_ex(obj_screen_surface))
 		__surf_obj = instance_create(0, 0, obj_screen_surface);
 	else
-		__surf_obj = 436;
+		__surf_obj = 437;
 
 	surface_set_target(__surf_obj.surf);
 

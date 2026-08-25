@@ -430,7 +430,7 @@ if (global.mercymod[myself] >= 40 && global.mercymod[myself] < 50 && phase == 4)
 		scr_delay_var("visible", false, 13);
 
 	with (orange_marker)
-		scr_delay_var("sprite_index", 5451, 13);
+		scr_delay_var("sprite_index", 5463, 13);
 
 	orange_fixibility_fix = 13;
 	NOOO_MERCY = true;
@@ -1404,10 +1404,10 @@ if (global.myfight == 3) {
 			create_afterimage_timer++;
 
 			if ((create_afterimage_timer % 6) == 0) {
-				var _heroobj = 1430;
+				var _heroobj = 1432;
 
 				if (pose_alone == true)
-					_heroobj = 1432;
+					_heroobj = 1434;
 
 				with (_heroobj) {
 					afterimage = instance_create(x, y, obj_afterimage_fog);
@@ -2120,7 +2120,7 @@ if (global.myfight == 3) {
 					with (obj_heroralsei) {
 						scr_script_delayed(snd_play, 9, snd_grab);
 						scr_script_delayed(scr_lerpvar, 9, "x", x, x - 180, 12);
-						scr_script_delayed(scr_battle_sprite_set, 9, "ralsei", 1447, 0.16666666666666666, true);
+						scr_script_delayed(scr_battle_sprite_set, 9, "ralsei", 1449, 0.16666666666666666, true);
 					}
 
 					talked = -1;
@@ -2739,6 +2739,9 @@ if (global.myfight == 3) {
 			}
 
 			mercyaddcon = 1;
+
+			if (global.mercymod[myself] >= 20 && phase == 2)
+				flowery_blowkiss_scene_con = 1;
 		} else {
 			msgsetloc(0, "* Susie gives her all^1! TP increased!", "obj_flowery_enemy_slash_Step_0_gml_1854_0");
 			scr_simultext("susie");
@@ -2869,6 +2872,9 @@ if (global.myfight == 3) {
 			}
 
 			mercyaddcon = 1;
+
+			if (global.mercymod[myself] >= 20 && phase == 2)
+				flowery_blowkiss_scene_con = 1;
 		} else {
 			msgsetloc(0, "* Ralsei gives his all^1! TP increased!", "obj_flowery_enemy_slash_Step_0_gml_1885_0");
 			scr_simultext("ralsei");
@@ -3343,12 +3349,19 @@ if (flowery_blowkiss_scene_con == 3) {
 if (flowery_blowkiss_scene_con == 4) {
 	flowery_blowkiss_scene_timer++;
 
+	if (flowery_blowkiss_scene_timer < 100) {
+		sprite_index = spr_flowery_kiss;
+		acting = 0;
+		state = 10;
+		mercyaddcon = 0;
+	}
+
 	if (flowery_blowkiss_scene_timer == 1) {
 		state = 10;
 		sprite_index = spr_flowery_kiss;
 		image_speed = 0.16666666666666666;
 		image_index = 0;
-		snd_play_flowery(740);
+		snd_play_flowery(741);
 		speed = 4;
 		direction = 0;
 		friction = 0.5;
@@ -3622,7 +3635,7 @@ if (aqua_and_purple_enter == 1) {
 		scr_lerpvar("x", x, camerax() + 543, 15, 2, "out");
 
 	with (aqua_marker)
-		scr_delay_var("sprite_index", 6097, 22);
+		scr_delay_var("sprite_index", 6109, 22);
 
 	with (aqua_marker)
 		scr_delay_var("image_speed", 0.16666666666666666, 22);

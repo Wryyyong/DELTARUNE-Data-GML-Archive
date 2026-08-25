@@ -1,4 +1,4 @@
 wall_layers = ["TILES_Bricks", "TILES_Bricks_Deco"];
-front_sprite = [7489];
-sprite = [5307];
+front_sprite = [7503];
+sprite = [5319];
 back_sprite = [];

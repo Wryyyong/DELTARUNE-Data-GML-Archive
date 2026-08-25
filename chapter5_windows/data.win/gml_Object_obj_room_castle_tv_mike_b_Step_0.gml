@@ -103,7 +103,7 @@ if (con == 2 && !d_ex()) {
 			gravity = 2;
 			scr_delay_var("gravity", 0, 18);
 			scr_delay_var("friction", 0.5, 18);
-			scr_delay_var("sprite_index", 4370, 18);
+			scr_delay_var("sprite_index", 4380, 18);
 			scr_delay_var("vspeed", 0, 20);
 			scr_delay_var("depth", 100100, 20);
 		}
@@ -117,7 +117,7 @@ if (con == 2 && !d_ex()) {
 			gravity = 2;
 			scr_delay_var("gravity", 0, 18);
 			scr_delay_var("friction", 0.5, 18);
-			scr_delay_var("sprite_index", 6729, 18);
+			scr_delay_var("sprite_index", 6741, 18);
 			scr_delay_var("vspeed", 0, 20);
 			scr_delay_var("depth", 100000, 20);
 		}

@@ -6,7 +6,7 @@ if (con < 999) {
 }
 
 if (onrotatingtower) {
-	var tower = 744;
+	var tower = 746;
 	var adjustment = -304;
 
 	if (tower.appearance == 1)

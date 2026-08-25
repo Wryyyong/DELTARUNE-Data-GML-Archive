@@ -31,3 +31,5 @@ with (obj_mainchara)
 
 if (global.lang == "ja")
 	sprite_index = spr_gardenmuslogo_ja;
+
+depth = 5000;

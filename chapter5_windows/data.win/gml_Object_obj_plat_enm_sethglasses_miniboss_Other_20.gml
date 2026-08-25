@@ -10,7 +10,7 @@ switch (talkcon) {
 			peek_out(npc_seth, 140);
 
 		with (npc_seth)
-			force_animation(6544, 140);
+			force_animation(6556, 140);
 
 		scr_speaker("seth");
 		msgsetsubloc(0, "~1* Haha^1! These unread fools can't~2even reach my glasses!", (global.lang == "ja") ? "\\m1\t\t\t" : "\\m1\t\t", (global.lang == "ja") ? "&\t\t\t\t" : "&\t\t", "obj_plat_enm_sethglasses_miniboss_slash_Other_20_gml_24_0");
@@ -64,7 +64,7 @@ switch (talkcon) {
 			peek_out(npc_seth, 140);
 
 		with (npc_seth)
-			force_animation(6544, 140);
+			force_animation(6556, 140);
 
 		scr_speaker("seth");
 		msgsetsubloc(0, "~1* Ha^1! You think one hit is enough!?", (global.lang == "ja") ? "\\m1\t\t\t" : "\\m1\t\t", (global.lang == "ja") ? "&\t\t\t\t" : "&\t\t", "obj_plat_enm_sethglasses_miniboss_slash_Other_20_gml_82_0");
@@ -95,7 +95,7 @@ switch (talkcon) {
 			peek_out(npc_aqua, 130);
 
 			with (npc_aqua)
-				force_animation(3338, 130);
+				force_animation(3344, 130);
 
 			scr_script_delayed(seth_peek_delay, 130);
 		}
@@ -130,13 +130,13 @@ switch (talkcon) {
 		}
 
 		with (npc_seth) {
-			force_animation(6620, 120);
+			force_animation(6632, 120);
 			scr_var_delayed("x", x, 120);
 			x -= (6 * image_xscale);
 		}
 
 		with (npc_aqua)
-			force_animation(3338);
+			force_animation(3344);
 
 		scr_speaker("seth");
 		msgsetsubloc(0, "\\cs~1* Aqua^1, double swipe^1! \\ca* Uuu^1, okay!", (global.lang == "ja") ? "\\m1\t\t\t" : "\\m1\t\t", (global.lang == "ja") ? "\\m0\t\t\t" : "\\m0\t\t", "obj_plat_enm_sethglasses_miniboss_slash_Other_20_gml_150_0");

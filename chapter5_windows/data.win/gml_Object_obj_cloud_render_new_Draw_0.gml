@@ -18,10 +18,10 @@ var _dist_max = 300;
 var _dist = front ? _dist_min : _dist_max;
 var _sign = front ? 1 : -1;
 var _cnum = array_length(obj_cloud_controller_new.clouds);
-var _hero_obj = 1198;
+var _hero_obj = 1200;
 
 if (i_ex(obj_climb_kris))
-	_hero_obj = 1164;
+	_hero_obj = 1166;
 
 surface_set_target(surface);
 draw_clear_alpha(c_black, 0);

@@ -73,7 +73,7 @@ if (con == 2) {
 	c_wait(10);
 	c_pan(460, 0, 90);
 	c_wait(75);
-	c_sel_sprite(ra, 2453);
+	c_sel_sprite(ra, 2455);
 	c_imageindex(0);
 	c_wait_if(ra_actor, "image_index", ">=", 6);
 	c_customfunc(function() {
@@ -97,7 +97,7 @@ if (con == 2) {
 	c_msgsetloc(0, "\\Eg* Flowery..^1. Flowery^1, say something!/", "obj_dw_flowery_tree_slash_Step_0_gml_138_0");
 	c_facenext("flowery_s", "Y");
 	c_msgnextloc("\\EY* ..^1. Raly./", "obj_dw_flowery_tree_slash_Step_0_gml_140_0");
-	c_msgcmd("var", marker_flowery, "sprite_index", 5363);
+	c_msgcmd("var", marker_flowery, "sprite_index", 5375);
 	c_msgcmd("var", marker_flowery, "image_index", 1);
 	c_msgnextloc("\\EU* You know..^1. your magic can't heal this..^1. so..^1. why.../%", "obj_dw_flowery_tree_slash_Step_0_gml_143_0");
 	c_talk();
@@ -110,7 +110,7 @@ if (con == 2) {
 	});
 	c_sprite(spr_ralsei_spellready);
 	c_waittalk();
-	c_sel_sprite(ra, 2453);
+	c_sel_sprite(ra, 2455);
 	c_imageindex(0);
 	c_wait_if(ra_actor, "image_index", ">=", 6);
 	c_customfunc(function() {
@@ -134,7 +134,7 @@ if (con == 2) {
 	c_msgnextloc("\\Ei* I have to try^1, you know!?/%", "obj_dw_flowery_tree_slash_Step_0_gml_184_0");
 	c_talk_wait();
 	c_var_instance(marker_flowery, "image_index", 0);
-	c_sel_sprite(su, 3926);
+	c_sel_sprite(su, 3935);
 	c_visible(true);
 	c_autowalk(false);
 	c_var_lerp_instance(su_actor, "image_index", 0, 9, 30);
@@ -144,7 +144,7 @@ if (con == 2) {
 	c_visible(true);
 	c_walkdirect(obj_krmarker.x, obj_krmarker.y, 60);
 	c_wait(22);
-	c_sel_sprite(su, 5302);
+	c_sel_sprite(su, 5314);
 	c_autowalk(false);
 	c_addxy(0, -14);
 	c_autowalk(false);
@@ -168,7 +168,7 @@ if (con == 2) {
 	c_msgnextloc("\\EU* Haha^1, Susie..^1. how sweet you are./", "obj_dw_flowery_tree_slash_Step_0_gml_221_0");
 	c_msgcmd("var", marker_flowery, "image_index", 2);
 	c_msgnextloc("\\EX* Everyone^1, listen carefully to me./", "obj_dw_flowery_tree_slash_Step_0_gml_223_0");
-	c_sel_spritenext(su, 7209);
+	c_sel_spritenext(su, 7223);
 	c_msgcmd("var", marker_flowery, "image_index", 0);
 	c_msgnextloc("\\EX* Us plants^1, are neither Darkners nor Lightners./", "obj_dw_flowery_tree_slash_Step_0_gml_226_0");
 	c_msgnextloc("\\EX* We are living beings.../", "obj_dw_flowery_tree_slash_Step_0_gml_227_0");
@@ -224,7 +224,7 @@ if (con == 2) {
 	});
 	c_var_instance(marker_flowery, "fog_amt", 0);
 	c_wait(10);
-	c_sel_sprite(su, 7714);
+	c_sel_sprite(su, 7728);
 	c_wait(120);
 	c_sel_sprite(ra, 581);
 	c_walkdirect(obj_ramarker.x - 28, obj_ramarker.y, 20);
@@ -239,11 +239,11 @@ if (con == 2) {
 	c_spritenext(591, 0);
 	c_msgnextloc("\\E8* I'll..^1. stay here./", "obj_dw_flowery_tree_slash_Step_0_gml_314_0");
 	c_sel(ra);
-	c_spritenext(7893, 1);
+	c_spritenext(7908, 1);
 	c_facenext("susie", "R");
 	c_msgnextloc("\\ER* .../", "obj_dw_flowery_tree_slash_Step_0_gml_318_0");
 	c_sel(su);
-	c_spritenext(3561, 0);
+	c_spritenext(3567, 0);
 	c_msgnextloc("\\EV* ..^1. alright./%", "obj_dw_flowery_tree_slash_Step_0_gml_322_0");
 	c_spritenext(591, 0);
 	c_talk_wait();

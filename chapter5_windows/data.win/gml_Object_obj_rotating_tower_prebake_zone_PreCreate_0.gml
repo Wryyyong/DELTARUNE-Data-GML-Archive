@@ -1,3 +1,3 @@
 event_inherited();
-prebake_sprite = 5451;
+prebake_sprite = 5463;
 extflag = "";

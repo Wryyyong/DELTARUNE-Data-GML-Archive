@@ -31,7 +31,7 @@ on_stun_recover = function() {
 	with (obj_dw_fcastle_orange_gauntlet) {
 		with (npc_seth) {
 			x -= 20;
-			force_animation(2001);
+			force_animation(2003);
 		}
 	}
 };

@@ -1,4 +1,4 @@
-with (scr_plat_vfx(5555)) {
+with (scr_plat_vfx(5567)) {
 	die_animend = 1;
 	depth -= 1;
 }

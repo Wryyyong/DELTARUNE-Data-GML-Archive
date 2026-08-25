@@ -11,7 +11,7 @@ if (fightcon == 0 && i_ex(obj_encounterbasic)) {
 		if (hero == 0) {
 			sprite_index = spr_krisb_intro;
 			image_speed = 0.5;
-			scr_var_delayed("sprite_index", 2188, 35);
+			scr_var_delayed("sprite_index", 2190, 35);
 		}
 
 		if (hero == 1) {
@@ -25,7 +25,7 @@ if (fightcon == 0 && i_ex(obj_encounterbasic)) {
 			yoff = yoffset[hero];
 			sprite_index = spr_ralsei_begin_battle_serious;
 			image_speed = 0.5;
-			scr_var_delayed("sprite_index", 2448, 32);
+			scr_var_delayed("sprite_index", 2450, 32);
 		}
 	}
 
@@ -40,7 +40,7 @@ if (con >= 0) {
 		active = true;
 	}
 
-	var _tower = 919;
+	var _tower = 921;
 	var _towerscroll = 3600;
 
 	if (!i_ex(obj_towery_orbiter)) {
@@ -127,15 +127,15 @@ if (con >= 0) {
 
 			if (hero == 0) {
 				sprite_index = spr_kris_idleu_windr;
-				scr_var_delayed("sprite_index", 2156, _hold);
+				scr_var_delayed("sprite_index", 2158, _hold);
 			} else if (hero == 1) {
 				sprite_index = spr_susie_idleu_windr;
-				scr_var_delayed("sprite_index", 2258, _hold);
+				scr_var_delayed("sprite_index", 2260, _hold);
 			} else if (hero == 2) {
 				sprite_index = spr_ralsei_idleu_windr;
 				scr_var_delayed("xoff", 0, _hold);
 				scr_var_delayed("yoff", -6, _hold);
-				scr_var_delayed("sprite_index", 6491, _hold);
+				scr_var_delayed("sprite_index", 6503, _hold);
 			}
 
 			if (other.quick) {

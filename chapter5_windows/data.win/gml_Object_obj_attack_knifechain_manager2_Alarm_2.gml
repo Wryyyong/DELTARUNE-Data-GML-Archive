@@ -7,4 +7,4 @@ with (obj_purple_enemy) {
 }
 
 with (obj_purple_enemy)
-	seth_sprite(4412, 0, 0);
+	seth_sprite(4422, 0, 0);

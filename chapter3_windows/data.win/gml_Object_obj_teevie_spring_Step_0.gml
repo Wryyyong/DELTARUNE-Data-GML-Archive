@@ -197,7 +197,7 @@ if (con == 3) {
 		with (obj_mainchara) {
 			y -= 22;
 			scr_lerpvar("y", y, cameray() - 120, 10, 2, "out");
-			scr_delay_var("sprite_index", 4705, 2);
+			scr_delay_var("sprite_index", 4706, 2);
 			scr_delay_var("image_speed", 0.25, 2);
 		}
 
@@ -206,7 +206,7 @@ if (con == 3) {
 			scr_lerpvar("y", y, cameray() - 120, 10, 2, "out");
 
 			if (name == "ralsei")
-				scr_delay_var("sprite_index", 3949, 2);
+				scr_delay_var("sprite_index", 3950, 2);
 
 			if (name == "susie")
 				scr_delay_var("sprite_index", 449, 2);

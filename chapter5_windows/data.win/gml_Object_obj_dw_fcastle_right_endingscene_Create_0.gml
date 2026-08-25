@@ -49,7 +49,7 @@ draw_reflection = function() {
 	}
 };
 
-reflectobjs = [1198, 1389];
+reflectobjs = [1200, 1391];
 
 for (var i = 0; i < array_length(reflectobjs); i++) {
 	with (reflectobjs[i]) {

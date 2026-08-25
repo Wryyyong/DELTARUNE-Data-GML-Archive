@@ -18,7 +18,7 @@ if (state == 3 && hurttimer >= 0) {
 	if (global.mercymod[myself] >= global.mercymax[myself])
 		draw_monster_body_part(spr_tree_fox_eye_tail, siner2 / 3, x + 40 + shakex + hurtspriteoffx, y + 20 + hurtspriteoffy);
 	else
-		draw_monster_body_part_netskietail(7441, siner2 / 3, x + 40 + shakex + hurtspriteoffx, y + 20 + hurtspriteoffy, tailalpha);
+		draw_monster_body_part_netskietail(7455, siner2 / 3, x + 40 + shakex + hurtspriteoffx, y + 20 + hurtspriteoffy, tailalpha);
 
 	draw_sprite_ext(hurtsprite, 0, x + shakex + hurtspriteoffx, y + hurtspriteoffy, 2, 2, 0, image_blend, 1);
 }
@@ -27,7 +27,7 @@ if (state == 1 && draw_type == 0) {
 	if (global.mercymod[myself] >= global.mercymax[myself])
 		draw_monster_body_part(spr_tree_fox_eye_tail, siner2 / 3, x + 40, y + 20);
 	else
-		draw_monster_body_part_netskietail(7441, siner2 / 3, x + 40, y + 20, tailalpha);
+		draw_monster_body_part_netskietail(7455, siner2 / 3, x + 40, y + 20, tailalpha);
 
 	fsiner++;
 	siner++;
@@ -38,7 +38,7 @@ if (state == 0 && draw_type == 0) {
 	if (global.mercymod[myself] >= global.mercymax[myself])
 		draw_monster_body_part(spr_tree_fox_eye_tail, siner2 / 3, x + 40, y + 20);
 	else
-		draw_monster_body_part_netskietail(7441, siner2 / 3, x + 40, y + 20, tailalpha);
+		draw_monster_body_part_netskietail(7455, siner2 / 3, x + 40, y + 20, tailalpha);
 
 	fsiner++;
 	siner++;

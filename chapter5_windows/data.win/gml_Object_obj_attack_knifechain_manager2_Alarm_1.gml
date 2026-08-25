@@ -3,7 +3,7 @@ if (global.turntimer <= 5)
 
 with (obj_purple_enemy) {
 	snd_play_pitch(snd_jump, 1.5);
-	seth_sprite(4412, 1, 0);
+	seth_sprite(4422, 1, 0);
 	var _randheight = 40 + irandom(25);
 	scr_lerpvar("y", y, y - _randheight, 10, 2, "out");
 	scr_var_delayed("siner", 0, 10);
@@ -25,13 +25,13 @@ with (obj_purple_enemy) {
 	}
 
 	if (rope_counter > 3) {
-		scr_var_delayed("idlesprite", 8142, 20);
-		scr_var_delayed("sparesprite", 8142, 20);
+		scr_var_delayed("idlesprite", 8157, 20);
+		scr_var_delayed("sparesprite", 8157, 20);
 		scr_var_delayed("image_speed", 0.16666666666666666, 20);
 		scr_script_delayed(scr_minishakeobj, 20);
 	} else {
-		scr_var_delayed("idlesprite", 4409, 20);
-		scr_var_delayed("sparesprite", 4409, 20);
+		scr_var_delayed("idlesprite", 4419, 20);
+		scr_var_delayed("sparesprite", 4419, 20);
 	}
 
 	var seth_panic;

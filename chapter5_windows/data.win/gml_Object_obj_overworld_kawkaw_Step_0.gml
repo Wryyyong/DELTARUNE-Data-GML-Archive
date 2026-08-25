@@ -10,7 +10,7 @@ if (!variable_instance_exists(id, "boundinit")) {
 	if (encounterflag == 1476) {
 		leftbound = room_width;
 		rightbound = 0;
-		var bounds = findspriteinfo_all(7107, "DEBUG_kawkaw");
+		var bounds = findspriteinfo_all(7121, "DEBUG_kawkaw");
 
 		for (var i = 0; i < array_length(bounds); i++) {
 			leftbound = min(leftbound, bounds[i].x);

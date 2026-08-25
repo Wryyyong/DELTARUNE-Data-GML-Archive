@@ -1,5 +1,5 @@
 if (mytarget == "kris") {
-	var target = 1198;
+	var target = 1200;
 
 	with (obj_actor) {
 		if (name == "kris")

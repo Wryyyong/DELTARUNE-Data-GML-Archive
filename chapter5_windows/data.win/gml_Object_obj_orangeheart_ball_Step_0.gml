@@ -1,4 +1,4 @@
 event_inherited();
 var cx = camerax();
-var controller = 743;
+var controller = 745;
 speed = 0;

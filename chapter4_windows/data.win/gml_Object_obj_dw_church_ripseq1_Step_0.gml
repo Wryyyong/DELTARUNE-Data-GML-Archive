@@ -87,7 +87,7 @@ if (con == 2) {
 	}
 }
 
-if (con == 3) {
+if (con < 4) {
 	if (scr_trigcheck("seqEnd")) {
 		audio_sound_gain(global.currentsong[1], 0, 120000 / fps);
 		con = 4;

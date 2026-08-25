@@ -22,13 +22,13 @@ if (growsound != -4) {
 		image_xscale = scr_approach(image_xscale, xscale_start, 0.01);
 		image_yscale = scr_approach(image_yscale, yscale_start, 0.01);
 		snd_pitch(growsound, image_xscale / 2);
-		var target = 1198;
+		var target = 1200;
 
 		if (!i_ex(target))
-			target = 910;
+			target = 912;
 
 		if (!i_ex(target))
-			target = 1660;
+			target = 1662;
 
 		if (i_ex(target))
 			snd_volume(growsound, 1 - inverselerp(0, 1000, point_distance(x, y, target.x, target.y)), 1);

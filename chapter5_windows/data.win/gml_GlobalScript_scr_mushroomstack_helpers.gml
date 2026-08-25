@@ -7,13 +7,13 @@ function scr_mushroomstack_biteprompt(arg0) {
 		msgsetloc(0, "* (There's too many mushroom for there to be much room.)/%", "scr_mushroomstack_helpers_slash_scr_mushroomstack_helpers_gml_7_0");
 	} else {
 		var shroomstacksize = 0;
-		var manager = 869;
+		var manager = 871;
 
 		if (!i_ex(manager))
-			manager = 342;
+			manager = 343;
 
 		if (!i_ex(manager))
-			manager = 220;
+			manager = 221;
 
 		with (obj_dw_garden_shroomstack) {
 			if (mytarget == "kris")
@@ -22,7 +22,7 @@ function scr_mushroomstack_biteprompt(arg0) {
 
 		if (shroomstacksize < manager.stackmaxsize) {
 			var many_mode = !i_ex(obj_dw_garden_mushrooms) || global.flag[1364] >= 3;
-			var ultra_mode = manager == 220;
+			var ultra_mode = manager == 221;
 			var sun_mode = room == room_dw_fcastle_heldmushrooms;
 			scr_speaker("no_name");
 
@@ -70,16 +70,16 @@ function scr_mushroomstack_biteprompt(arg0) {
 }
 
 function scr_mushroomstack_biteresolution() {
-	var manager = 869;
+	var manager = 871;
 
 	if (!i_ex(manager))
-		manager = 342;
+		manager = 343;
 
 	if (!i_ex(manager))
-		manager = 220;
+		manager = 221;
 
 	var many_mode = !i_ex(obj_dw_garden_mushrooms) || global.flag[1364] >= 3;
-	var ultra_mode = manager == 220;
+	var ultra_mode = manager == 221;
 	var sun_mode = room == room_dw_fcastle_heldmushrooms;
 
 	if (global.choice == 0) {
@@ -148,7 +148,7 @@ function scr_shroomstack_addshroom(arg0) {
 	if (array_length(targ.stack) >= stackmaxsize)
 		exit;
 
-	array_push(targ.stack, 955);
+	array_push(targ.stack, 956);
 	array_push(targ.xdist, 0);
 	array_push(targ.ydist, 0);
 	array_push(targ.size, 0.1);

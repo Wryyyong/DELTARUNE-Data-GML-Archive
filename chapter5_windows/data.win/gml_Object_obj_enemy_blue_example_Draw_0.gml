@@ -4,12 +4,12 @@ footoffsety = 126;
 
 if (keyboard_check_pressed(ord("B"))) {
 	instance_create(obj_growtangle.x - 50, obj_growtangle.y - 50, obj_enemy_blue_attack);
-	scr_script_delayed(instance_create, 5, obj_growtangle.x - 50, obj_growtangle.y + 50, 695);
-	scr_script_delayed(instance_create, 10, obj_growtangle.x + 50, obj_growtangle.y - 50, 695);
-	scr_script_delayed(instance_create, 15, obj_growtangle.x + 50, obj_growtangle.y + 50, 695);
+	scr_script_delayed(instance_create, 5, obj_growtangle.x - 50, obj_growtangle.y + 50, 697);
+	scr_script_delayed(instance_create, 10, obj_growtangle.x + 50, obj_growtangle.y - 50, 697);
+	scr_script_delayed(instance_create, 15, obj_growtangle.x + 50, obj_growtangle.y + 50, 697);
 
 	if (i_ex(obj_enemy_yellow_example))
-		scr_script_delayed(instance_create, 40, obj_enemy_yellow_example.x + 2, obj_enemy_yellow_example.y + 50, 261);
+		scr_script_delayed(instance_create, 40, obj_enemy_yellow_example.x + 2, obj_enemy_yellow_example.y + 50, 262);
 }
 
 if (keyboard_check_pressed(ord("1"))) {

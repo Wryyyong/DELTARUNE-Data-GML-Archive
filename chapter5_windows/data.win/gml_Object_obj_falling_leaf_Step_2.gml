@@ -2,10 +2,10 @@ event_inherited();
 
 if (con == 0) {
 	con = 1;
-	var target = 1198;
+	var target = 1200;
 
 	if (!i_ex(obj_mainchara))
-		target = 910;
+		target = 912;
 
 	scr_lerpvar("x", target.x + 400, target.x - 200, 65, 1, "in");
 	scr_lerpvar("y", target.y - 260, target.y + 360, 65, 1, "in");

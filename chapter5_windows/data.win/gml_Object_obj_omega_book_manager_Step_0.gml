@@ -1,7 +1,7 @@
 if (variable_instance_exists(id, "omega_ex_mode")) {
 	if (global.turntimer < 120 && !seth_counter) {
 		with (obj_purple_enemy)
-			seth_sprite(2001, 0, 0);
+			seth_sprite(2003, 0, 0);
 
 		seth_counter++;
 	}
@@ -10,7 +10,7 @@ if (variable_instance_exists(id, "omega_ex_mode")) {
 		with (obj_purple_enemy) {
 			var dizzytext = stringsetloc("ST-^1STOP!^2&I'm dizzy!!", "obj_omega_book_manager_slash_Step_0_gml_16_0");
 			msgset_add(dizzytext, (x - 20) + 45, (y + 25) - 35, 13, 50, function() {
-				seth_sprite(8060, 0, 0.16666666666666666);
+				seth_sprite(8075, 0, 0.16666666666666666);
 				myblcon.depth = obj_omega_book_manager.depth - 1;
 				myblcon.mywriter.depth = obj_omega_book_manager.depth - 2;
 				scr_script_delayed(function() {

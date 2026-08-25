@@ -25,7 +25,7 @@ if (!init) {
 		wallcollision = 0;
 		gravity = 0;
 		x += 40;
-		force_animation(6658);
+		force_animation(6670);
 		image_speed = 0;
 		animstate = 0;
 		animstatetimer = 0;
@@ -64,7 +64,7 @@ if (!init) {
 						vspeed = 0;
 					}
 				} else if (animstate == 2) {
-					if (scr_trigcheck_ext("blue_continue", 910)) {
+					if (scr_trigcheck_ext("blue_continue", 912)) {
 						animstate = 3;
 						timer = 0;
 					}
@@ -82,7 +82,7 @@ if (!init) {
 						vspeed = 0;
 					}
 				} else if (animstate == 4) {
-					if (scr_trigcheck_ext("blue_continue_2", 910)) {
+					if (scr_trigcheck_ext("blue_continue_2", 912)) {
 						animstate = 5;
 						timer = 0;
 					}
@@ -103,7 +103,7 @@ if (!init) {
 		with (npc_blue_atstart) {
 			animstate = 1;
 			timer = 59;
-			force_animation(2335);
+			force_animation(2337);
 		}
 	}
 
@@ -135,14 +135,14 @@ if (con == 0) {
 if (cleared_room)
 	exit;
 
-if (scr_trigcheck_ext("resetmover", 910)) {
+if (scr_trigcheck_ext("resetmover", 912)) {
 	with (obj_trigger) {
 		if (extflag == "start_reset" && x > 1500)
 			y = ystart + 400;
 	}
 }
 
-if (!cleared_room && obj_yellow_background_controller.parallax_depth < 0.6 && scr_trigcheck_ext("start_reset", 910)) {
+if (!cleared_room && obj_yellow_background_controller.parallax_depth < 0.6 && scr_trigcheck_ext("start_reset", 912)) {
 	with (obj_yellow_background_controller) {
 		movecon = 0;
 		parallax_depth = 0.6;
@@ -155,7 +155,7 @@ if (con == 1) {
 	with (yellow_bubble)
 		instance_destroy();
 
-	if (!cleared_room && scr_trigcheck_ext("finale", 910)) {
+	if (!cleared_room && scr_trigcheck_ext("finale", 912)) {
 		con = 2;
 		timer = 0;
 		global.plot = max(global.plot, TARGET_PLOT);
@@ -186,7 +186,7 @@ if (con == 2) {
 }
 
 if (flower_comment_con == 0) {
-	if (scr_trigcheck_ext("comment_flower", 910))
+	if (scr_trigcheck_ext("comment_flower", 912))
 		flower_comment_con = 1;
 }
 
@@ -196,7 +196,7 @@ if (flower_comment_con > 0) {
 	if (flower_comment_con == 180) {
 		flower_comment_con = -1;
 		var textmarker = scr_genmarker("textmarker");
-		make_yellow_bubble(730, textmarker.x, textmarker.y, 0, -90, stringsetloc("That's right,#you just leave#Blue's flower alone!", "obj_dw_fcastle_yellowblue_slash_Step_0_gml_226_0"));
+		make_yellow_bubble(732, textmarker.x, textmarker.y, 0, -90, stringsetloc("That's right,#you just leave#Blue's flower alone!", "obj_dw_fcastle_yellowblue_slash_Step_0_gml_226_0"));
 	}
 }
 
@@ -224,7 +224,7 @@ if (gm != -4) {
 	}
 }
 
-if (guncon == 0 && scr_trigcheck_ext("guntrigger", 910)) {
+if (guncon == 0 && scr_trigcheck_ext("guntrigger", 912)) {
 	guncon = 1;
 	guntimer = 0;
 	scr_speaker("yellow");
@@ -235,7 +235,7 @@ if (guncon == 0 && scr_trigcheck_ext("guntrigger", 910)) {
 		sprite_index = spr_yellow_cool_stance;
 }
 
-if (scr_trigcheck_ext("guntrigger", 910)) {
+if (scr_trigcheck_ext("guntrigger", 912)) {
 	with (obj_blue_platform) {
 		if (!visible)
 			wants_respawn = true;
@@ -275,7 +275,7 @@ if (guncon == 1) {
 	}
 }
 
-if (guncon < 5 && scr_trigcheck_ext("last_gun_" + string(guncon), 910)) {
+if (guncon < 5 && scr_trigcheck_ext("last_gun_" + string(guncon), 912)) {
 	guncon++;
 	var gunside = next_gun_side;
 	var xx = camerax() + 320 + (480 * gunside);
@@ -322,7 +322,7 @@ with (obj_plat_player) {
 		other.fallstate = 0;
 }
 
-if (cutscenecon == 0 && scr_trigcheck_ext("blue_scene", 910)) {
+if (cutscenecon == 0 && scr_trigcheck_ext("blue_scene", 912)) {
 	cutscenecon = 1;
 	cutscene_master = scr_cutscene_make();
 	scr_maincharacters_actors();
@@ -390,7 +390,7 @@ if (cutscenecon == 0 && scr_trigcheck_ext("blue_scene", 910)) {
 	c_speaker("yellow");
 	c_msgsetsubloc(0, "~1* But^1, if you touch Blue's flowers^1,~2justice will have its way.../%", (global.lang == "ja") ? "\\m4\t\t\t" : "\\m4\t\t", (global.lang == "ja") ? "&\t\t\t\t" : "&\t\t", "obj_dw_fcastle_yellowblue_slash_Step_0_gml_383_0");
 	c_talk_wait();
-	c_var_instance(730, "movecon", 0);
+	c_var_instance(732, "movecon", 0);
 	c_panobj(kr_actor, 25);
 	c_customfunc(function() {
 		with (obj_panner) {

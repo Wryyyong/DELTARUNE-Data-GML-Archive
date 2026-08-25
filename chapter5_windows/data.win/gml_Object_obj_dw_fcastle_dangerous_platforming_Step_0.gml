@@ -3,13 +3,13 @@ if (!init) {
 	scr_miniface_init_flowers();
 
 	with (npc_blue_punish) {
-		force_animation(6415);
+		force_animation(6427);
 		image_speed = 0;
 		image_xscale = -2;
 	}
 
 	with (npc_blue_rails) {
-		force_animation(1366);
+		force_animation(1367);
 		image_speed = 0;
 		turn(false);
 		scr_plat_wallcast();
@@ -120,13 +120,13 @@ if (!init) {
 		if (instance_exists(other.npc_seth_atgun))
 			add_reflection(other.npc_seth_atgun);
 
-		add_sprite_offset(3179, -20, 0);
-		add_sprite_offset(4169, -34, 0);
-		add_sprite_offset(7502, -4, 0);
+		add_sprite_offset(3184, -20, 0);
+		add_sprite_offset(4179, -34, 0);
+		add_sprite_offset(7516, -4, 0);
 	}
 }
 
-if (!got_payoff && wall_jumps > 1 && global.flag[1454] >= 40 && scr_trigcheck_ext("went_over_wall", 910)) {
+if (!got_payoff && wall_jumps > 1 && global.flag[1454] >= 40 && scr_trigcheck_ext("went_over_wall", 912)) {
 	got_payoff = true;
 	scr_flag_set_ext(_ROOM_STATE_FLAG, _PAYOFF_BIT, 1);
 	scr_speaker("susie");
@@ -306,7 +306,7 @@ if (instance_exists(yellow_bubble)) {
 }
 
 if (having_fun == 0) {
-	if (scr_trigcheck_ext("toomuchfun", 910)) {
+	if (scr_trigcheck_ext("toomuchfun", 912)) {
 		having_fun = 1;
 		funtexttimer = 0;
 		var gm = scr_genmarker("toomuchfun");
@@ -324,7 +324,7 @@ if (having_fun == 0) {
 		make_bubble(npc_yellow, gm.x, gm.y, 0, -90, stringsetloc("... it's also#too laggy#to punish anything.", "obj_dw_fcastle_dangerous_platforming_slash_Step_0_gml_321_0"), 65535);
 	}
 
-	if (scr_trigcheck_ext("toomuchfun_stop", 910)) {
+	if (scr_trigcheck_ext("toomuchfun_stop", 912)) {
 		having_fun = 2;
 
 		with (yellow_bubble)
@@ -333,7 +333,7 @@ if (having_fun == 0) {
 }
 
 if (having_fun == 2) {
-	if (scr_trigcheck_ext("yellow_rail_scene", 910)) {
+	if (scr_trigcheck_ext("yellow_rail_scene", 912)) {
 		having_fun = 3;
 		funtexttimer = 0;
 		var gm = scr_genmarker("railscene");
@@ -361,7 +361,7 @@ if (having_fun == 2) {
 		make_bubble(npc_yellow_rails, gm.x, gm.y, 25, -6, stringsetloc("... 'sides, I ain't know#what happens next.", "obj_dw_fcastle_dangerous_platforming_slash_Step_0_gml_350_0"), 65535);
 	}
 
-	if (scr_trigcheck_ext("yellow_rail_scene_stop", 910)) {
+	if (scr_trigcheck_ext("yellow_rail_scene_stop", 912)) {
 		having_fun = 4;
 
 		with (yellow_bubble)
@@ -429,7 +429,7 @@ debug_print_persistent("bsc", string(blue_sequence_con));
 var this_sequence = __BLUE_SEQ_GUN;
 var next_sequence = __BLUE_SEQ_RAILS;
 
-if (blue_sequence_con == 0 && scr_trigcheck_ext("blue_punish", 910)) {
+if (blue_sequence_con == 0 && scr_trigcheck_ext("blue_punish", 912)) {
 	global.interact = 1;
 	blue_sequence_con = this_sequence + 1;
 }
@@ -473,19 +473,19 @@ if (blue_sequence_con == (this_sequence + 1)) {
 	c_facenext("susie", "G");
 	c_msgnextsubloc("\\EG* Weird^1. Maybe someone was trying to^1, uh^1, help him?/", (global.lang == "ja") ? stringset("&\t\t\t") : stringset("&"), "obj_dw_fcastle_dangerous_platforming_slash_Step_0_gml_488_0");
 	c_sel(su);
-	c_spritenext(2573);
+	c_spritenext(2575);
 	c_msgfunc(function() {
 		su_actor.image_xscale *= -1;
 	});
 	c_facenext("bluef", "2");
 	c_msgnextsubloc("\\E2* .../", (global.lang == "ja") ? stringset("&\t\t\t") : stringset("&"), "obj_dw_fcastle_dangerous_platforming_slash_Step_0_gml_495_0");
 	c_sel(bl);
-	c_spritenext(2023);
+	c_spritenext(2025);
 	c_msgfunc(npc_blue_punish.turn, false);
 	c_facenext("susie", "K");
 	c_msgnextsubloc("\\EK* What do we feel on that^1. Vibe^1? Kris?/", (global.lang == "ja") ? stringset("&\t\t\t") : stringset("&"), "obj_dw_fcastle_dangerous_platforming_slash_Step_0_gml_500_0");
 	c_sel(su);
-	c_spritenext(1876, 0, 0);
+	c_spritenext(1878, 0, 0);
 	c_msgfunc(function() {
 		su_actor.image_xscale *= -1;
 	});
@@ -572,7 +572,7 @@ if (blue_sequence_con == (this_sequence + 2) && !i_ex(obj_cutscene_master)) {
 this_sequence = next_sequence;
 next_sequence = __BLUE_SEQ_SOCKS;
 
-if (blue_sequence_con == this_sequence && scr_trigcheck_ext("blue_rails", 910)) {
+if (blue_sequence_con == this_sequence && scr_trigcheck_ext("blue_rails", 912)) {
 	make_bubble(npc_blue_rails, npc_blue_rails.x - 20, npc_blue_rails.y - 120, -10, -50, stringsetloc("Yellow's corn-scented rope...#left on the tracks?", "obj_dw_fcastle_dangerous_platforming_slash_Step_0_gml_592_0"), 16711680);
 	blue_sequence_con = next_sequence;
 	global.flag[1454] = 43;
@@ -581,7 +581,7 @@ if (blue_sequence_con == this_sequence && scr_trigcheck_ext("blue_rails", 910)) 
 this_sequence = next_sequence;
 next_sequence = __BLUE_SEQ_RIBBON;
 
-if (blue_sequence_con == this_sequence && scr_trigcheck_ext("blue_socks", 910)) {
+if (blue_sequence_con == this_sequence && scr_trigcheck_ext("blue_socks", 912)) {
 	make_bubble(npc_blue_socks, npc_blue_socks.x - 20, npc_blue_socks.y - 160, -10, -80, stringsetloc("... hat expansion.#That can't be good.", "obj_dw_fcastle_dangerous_platforming_slash_Step_0_gml_607_0"), 16711680);
 	blue_sequence_con = next_sequence;
 	global.flag[1454] = 44;
@@ -603,7 +603,7 @@ if (blue_sequence_con == this_sequence && scr_trigcheck("blue_ribbon")) {
 with (npc_blue_ribbons)
 	visible = array_get(scr_platswap_yscale(), 0) < 0.5;
 
-var yscale = array_get(scr_platswap_yscale(), 0) >= 0.5;
+var yscale = array_get(scr_platswap_yscale(), 0) > 0;
 
 if (yscale != last_yscale) {
 	for (var i = 0; i < array_length(sceneitems); i++) {
@@ -653,19 +653,19 @@ if (yscale != last_yscale) {
 last_yscale = yscale >= 0.5;
 
 if (phase == 6) {
-	if (phase6_bubble_con != _P6_BUBL_SETH && scr_trigcheck_ext("p6_seth", 910)) {
+	if (phase6_bubble_con != _P6_BUBL_SETH && scr_trigcheck_ext("p6_seth", 912)) {
 		phase6_bubble_con = _P6_BUBL_SETH;
 		var gm = scr_genmarker("p6_seth");
 		make_bubble(npc_seth_atgun, gm.x, gm.y, 10, -10, stringsetloc("Aqua dropped all of#Asgore's golf balls#down the chute...", "obj_dw_fcastle_dangerous_platforming_slash_Step_0_gml_711_0"), 16711935);
 	}
 
-	if (phase6_bubble_con != _P6_BUBL_SHI && scr_trigcheck_ext("p6_shi", 910)) {
+	if (phase6_bubble_con != _P6_BUBL_SHI && scr_trigcheck_ext("p6_shi", 912)) {
 		phase6_bubble_con = _P6_BUBL_SHI;
 		var gm = scr_genmarker("p6_shi");
 		make_bubble(npc_shi, gm.x, gm.y, 30, 40, stringsetloc("Ahh! I can't move!", "obj_dw_fcastle_dangerous_platforming_slash_Step_0_gml_718_0"), 16777215);
 	}
 
-	if (phase6_bubble_con != _P6_BUBL_SETH && scr_trigcheck_ext("p6_flora", 910)) {
+	if (phase6_bubble_con != _P6_BUBL_SETH && scr_trigcheck_ext("p6_flora", 912)) {
 		phase6_bubble_con = _P6_BUBL_SETH;
 		var gm = scr_genmarker("p6_flora");
 		make_bubble(npc_flora, gm.x, gm.y, 90, -40, stringsetloc("Finally. One#that fits me.", "obj_dw_fcastle_dangerous_platforming_slash_Step_0_gml_725_0"), 65280);

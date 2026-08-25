@@ -45,7 +45,7 @@ function scr_ground_entity_checks(arg0, arg1) {
 		__platchecks_list = scr_ds_list_create_managed();
 
 	ds_list_clear(__platchecks_list);
-	var _num = instance_place_list(arg0, arg1, 691, __platchecks_list, false);
+	var _num = instance_place_list(arg0, arg1, 693, __platchecks_list, false);
 	var _above = false;
 	var _floor_too_small = false;
 

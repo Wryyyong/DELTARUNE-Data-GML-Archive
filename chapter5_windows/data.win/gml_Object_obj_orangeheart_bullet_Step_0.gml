@@ -64,7 +64,7 @@ if (!obj_debug_orangeheartcontroller.hitstop) {
 					speed = 40;
 					image_angle = direction;
 					snd_play(snd_swing);
-					scr_script_delayed(snd_play, 6, 370, undefined, 1.2);
+					scr_script_delayed(snd_play, 6, 371, undefined, 1.2);
 					do_hit_event();
 					do_hitstop(6);
 				} else {

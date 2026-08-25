@@ -1,8 +1,8 @@
-var dialoguerObj = 396;
+var dialoguerObj = 398;
 
 if (global.chapter == 3) {
 	if (i_ex(obj_board_writer))
-		dialoguerObj = 184;
+		dialoguerObj = 185;
 }
 
 with (dialoguerObj) {

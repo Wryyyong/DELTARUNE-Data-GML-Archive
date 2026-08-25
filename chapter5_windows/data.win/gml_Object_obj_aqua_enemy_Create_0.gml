@@ -83,7 +83,7 @@ callback_on_damage = function(arg0 = -1) {
 		violence_end = true;
 
 		if (fight_type == "seth")
-			aqua_sprite(4552, 0, 0);
+			aqua_sprite(4562, 0, 0);
 	}
 };
 
@@ -108,7 +108,7 @@ aqua_balloon_control = function() {
 	}
 };
 
-aqua_sprite = function(arg0 = 2001, arg1 = siner, arg2 = image_speed) {
+aqua_sprite = function(arg0 = 2003, arg1 = siner, arg2 = image_speed) {
 	idlesprite = arg0;
 	sparesprite = arg0;
 	siner = arg1;

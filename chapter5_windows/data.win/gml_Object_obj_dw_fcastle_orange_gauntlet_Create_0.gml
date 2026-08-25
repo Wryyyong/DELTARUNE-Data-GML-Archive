@@ -93,7 +93,7 @@ blast_seth_aqua_offscreen = function() {
 		entity_gravity = 1;
 		wallcollision = 0;
 		physics = 0;
-		force_animation(3881);
+		force_animation(3890);
 	}
 
 	with (npc_aqua) {
@@ -105,7 +105,7 @@ blast_seth_aqua_offscreen = function() {
 		entity_gravity = 1;
 		wallcollision = 0;
 		physics = 0;
-		force_animation(4552);
+		force_animation(4562);
 	}
 };
 
@@ -118,7 +118,7 @@ blast_blue_yellow_offscreen = function() {
 		entity_gravity = 1;
 		wallcollision = 0;
 		physics = 0;
-		force_animation(968);
+		force_animation(969);
 	}
 
 	with (npc_blue) {
@@ -131,7 +131,7 @@ blast_blue_yellow_offscreen = function() {
 		gravity = 1;
 		wallcollision = 0;
 		physics = 0;
-		force_animation(6415);
+		force_animation(6427);
 	}
 };
 
@@ -144,7 +144,7 @@ spawn_wardrobe = function() {
 		ropecolor: 16776960,
 		nodecount: 15,
 		nodelength: 15,
-		attached_object_index: 293,
+		attached_object_index: 294,
 		weight: 3,
 		attached_object_struct: {
 			image_xscale: 2,

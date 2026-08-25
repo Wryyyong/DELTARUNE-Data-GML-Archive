@@ -6,7 +6,7 @@ c = 0;
 dir = 90;
 spd = 20;
 frc = -0.04;
-var target_obj = 1185;
+var target_obj = 1186;
 
 if (i_ex(obj_heart))
 	target_obj = 1463;

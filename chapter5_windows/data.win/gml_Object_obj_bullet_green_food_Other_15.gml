@@ -1,4 +1,4 @@
-sound_play_pitch(451, pitch);
+sound_play_pitch(452, pitch);
 
 with (object_index)
 	pitch += 0.1;

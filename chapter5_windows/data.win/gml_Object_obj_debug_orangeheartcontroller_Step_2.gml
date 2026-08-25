@@ -2,9 +2,9 @@ if (hitstop <= 0) {
 	fakecamxspeed = fakecamxspeedbase + fakecamxspeedadditional;
 	fakecamx += fakecamxspeed;
 	var tocheck = [];
-	array_push(tocheck, 477, 970, 1174, 216);
-	array_push(tocheck, 1238, 1569, 363, 1013);
-	array_push(tocheck, 600, 264, 709);
+	array_push(tocheck, 478, 972, 1176, 217);
+	array_push(tocheck, 1240, 1571, 364, 1015);
+	array_push(tocheck, 601, 265, 711);
 	var par = id;
 
 	for (var i = 0; i < array_length(tocheck); i++) {

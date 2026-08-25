@@ -3,7 +3,7 @@ can_interact = false;
 con = 0;
 timer = 0;
 bromide_muted = false;
-__silhouette = 5451;
+__silhouette = 5463;
 anchor_x = xstart;
 anchor_y = ystart;
 offsetx = 0;
@@ -94,10 +94,10 @@ appear = function(arg0) {
 
 	var nearest_shroom = -4;
 	var nearest_dist = mushroom_detection_range;
-	var target = 711;
+	var target = 713;
 
 	if (watering_cans)
-		target = 357;
+		target = 358;
 
 	if (x < -200)
 		x += 10000;
@@ -150,10 +150,10 @@ appear = function(arg0) {
 find_new_shroom = function() {
 	var nearest_shroom = -4;
 	var nearest_dist = mushroom_detection_range;
-	var target = 711;
+	var target = 713;
 
 	if (watering_cans)
-		target = 1008;
+		target = 1010;
 
 	with (target) {
 		if (!targeted) {

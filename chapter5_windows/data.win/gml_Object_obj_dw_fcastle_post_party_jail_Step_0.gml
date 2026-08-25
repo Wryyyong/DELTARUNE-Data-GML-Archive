@@ -150,7 +150,7 @@ if (con == 2) {
 	c_wait(1);
 	c_sprite(spr_ralsei_walk_up);
 	c_wait(1);
-	outfit_marker = scr_marker_centered(640, ra_pos3.y + 20, 5865, 2, 2, undefined, undefined, undefined, ra_actor.depth + 2000);
+	outfit_marker = scr_marker_centered(640, ra_pos3.y + 20, 5877, 2, 2, undefined, undefined, undefined, ra_actor.depth + 2000);
 	outfit_marker.visible = false;
 
 	flip_func = function() {
@@ -178,18 +178,18 @@ if (con == 2) {
 		}
 	});
 	c_wait(60);
-	c_sel_sprite(ra, 6567);
+	c_sel_sprite(ra, 6579);
 	c_sel_walkdirect(ra, ra_pos2.x, ra_pos2.y, 30);
 	c_autofacing(false);
 	c_wait(31);
-	c_sel_sprite(ra, 7331);
-	c_sel_sprite(su, 7433);
+	c_sel_sprite(ra, 7345);
+	c_sel_sprite(su, 7447);
 	c_speaker("susie");
 	c_msgsetloc(0, "\\EK* Okay^1, yeah^1. We don't have to talk about that./%", "obj_dw_fcastle_post_party_jail_slash_Step_0_gml_189_0");
 	c_talk_wait();
 	c_actortokris();
 	c_actortocaterpillar();
-	c_panobj(1198, 30);
+	c_panobj(1200, 30);
 	c_wait(31);
 	c_pannable(false);
 	c_terminatekillactors();

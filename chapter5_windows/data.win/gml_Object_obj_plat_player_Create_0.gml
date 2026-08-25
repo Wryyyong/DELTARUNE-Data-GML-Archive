@@ -142,7 +142,7 @@ if (instance_exists(obj_backgrounderparent))
 	bg = 1;
 
 if (instance_exists(obj_plat_playerheart))
-	heart = 698;
+	heart = 700;
 else
 	heart = instance_create(x, y, obj_plat_playerheart);
 
@@ -194,7 +194,7 @@ generate_hitbox = function(arg0) {
 				break;
 
 			case 2:
-				impact_sfx = 371;
+				impact_sfx = 372;
 				hitstop = 8;
 				break;
 		}
@@ -232,7 +232,7 @@ turn = function(arg0) {
 };
 
 vfx_dust = function(arg0) {
-	vfx = scr_vfx_above(5967);
+	vfx = scr_vfx_above(5979);
 	vfx.y = bbox_bottom;
 	vfx.image_xscale *= -1 * arg0;
 	vfx.x += 20 * arg0;

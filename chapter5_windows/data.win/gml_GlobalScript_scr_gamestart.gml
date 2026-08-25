@@ -437,5 +437,5 @@ function scr_gamestart() {
 		global.flag[1391] = 2;
 
 	global.voiceclipmode = 0;
-	global.voiceclip = 534;
+	global.voiceclip = 535;
 }

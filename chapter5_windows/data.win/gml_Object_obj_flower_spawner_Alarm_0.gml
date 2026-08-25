@@ -1,4 +1,4 @@
-if (obj_index == 605) {
+if (obj_index == 606) {
 	silent = true;
 	alarm[1] = 1;
 	exit;

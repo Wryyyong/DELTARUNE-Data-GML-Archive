@@ -6,7 +6,7 @@ draw_reflection = function(arg0) {
 	ds_list_clear(cachelist);
 	var yy = 0;
 
-	if (arg0 == 1008)
+	if (arg0 == 1010)
 		yy = -80;
 
 	var _num = instance_place_list(x, y + yy, arg0, cachelist, false);

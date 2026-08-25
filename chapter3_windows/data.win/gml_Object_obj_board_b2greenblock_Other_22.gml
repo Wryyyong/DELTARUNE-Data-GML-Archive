@@ -1,6 +1,6 @@
 if (boss == 1 && obj_b2greenx.solved == 0) {
 	success = 0;
-	var obj = 414;
+	var obj = 416;
 	var check = 0;
 	var block1 = instance_place(x + 32, y, obj);
 

@@ -5,7 +5,7 @@ with (obj_plat_npc) {
 				con = 1;
 		}
 
-		set_sprite(4766);
+		set_sprite(4776);
 
 		if (waiting_initialization == 1) {
 			image_xscale = 1;
@@ -50,14 +50,14 @@ with (obj_plat_npc) {
 						movedir = 1;
 
 						with (obj_dw_fcastle_trainroom.npc_floradinn)
-							force_animation(6740);
+							force_animation(6752);
 					}
 
 					if (x > (xstart + 220)) {
 						movedir = -1;
 
 						with (obj_dw_fcastle_trainroom.npc_floradinn)
-							force_animation(8520);
+							force_animation(8535);
 					}
 
 					if (obj_dw_fcastle_trainroom.con < 3) {

@@ -124,7 +124,7 @@ if (i_ex(_FollowObject)) {
 			if (_goto_last_ground) {
 				_followX = grounded_lastX;
 
-				if (_FollowObject == 910) {
+				if (_FollowObject == 912) {
 					with (obj_plat_player) {
 						if (grounded)
 							_followX = x;

@@ -178,7 +178,7 @@ if (con == 6 && !d_ex() && customcon == 1) {
 	}
 
 	c_imagespeed(0);
-	c_instance(kr_actor.x + 7, kr_actor.y + 21, 1425);
+	c_instance(kr_actor.x + 7, kr_actor.y + 21, 1427);
 	c_soundplay(snd_break1);
 	c_soundplay(snd_grab);
 	c_imageindex(37);
@@ -213,7 +213,7 @@ if (con == 9 && customcon == 1 && !d_ex()) {
 	c_sprite(spr_kris_soul_garbage_together);
 	c_setxy(1169, 92);
 	c_customfunc(function() {
-		anim_player.init(kr_actor, 6276, trash_put_frames);
+		anim_player.init(kr_actor, 6288, trash_put_frames);
 		anim_player.start();
 	});
 	c_wait_if(kr_actor, "image_index", ">=", 9);
@@ -471,7 +471,7 @@ if (con == 9 && customcon == 1 && !d_ex()) {
 	c_wait(90);
 	c_customfunc(function() {
 		anim_player.reset();
-		anim_player.init(kr_actor, 6101, trash_go_in_frames);
+		anim_player.init(kr_actor, 6113, trash_go_in_frames);
 		anim_player.start();
 	});
 	c_wait_if(kr_actor, "image_index", "=", 4);
@@ -483,7 +483,7 @@ if (con == 9 && customcon == 1 && !d_ex()) {
 	c_wait(30);
 	c_customfunc(function() {
 		anim_player.reset();
-		anim_player.init(kr_actor, 5484, trash_take_frames);
+		anim_player.init(kr_actor, 5496, trash_take_frames);
 		anim_player.start();
 	});
 	c_wait_if(kr_actor, "image_index", "=", 7);
@@ -510,7 +510,7 @@ if (con == 9 && customcon == 1 && !d_ex()) {
 			fade_out();
 
 		anim_player.reset();
-		anim_player.init(kr_actor, 3664, fall_back_anim_frames);
+		anim_player.init(kr_actor, 3670, fall_back_anim_frames);
 		anim_player.start();
 	});
 	c_wait_if(kr_actor, "image_index", "=", 3);

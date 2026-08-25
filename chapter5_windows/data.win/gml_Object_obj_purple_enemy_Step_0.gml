@@ -57,7 +57,7 @@ if (global.monster[myself] == 1) {
 					var talk_miss1_4 = stringsetloc("... No?!^2&Agggh! Just use&something else!/%", "obj_purple_enemy_slash_Step_0_gml_37_0");
 					global.typer = 50;
 					msgset_add(talk_miss1_1, x - 20, y + 25, 10, 50, function() {
-						seth_sprite(4409);
+						seth_sprite(4419);
 					});
 					msgset_add(talk_miss1_2, x - 20, y + 25, 10, 50, function() {
 						state_string = "";
@@ -104,12 +104,12 @@ if (global.monster[myself] == 1) {
 					var talk_miss2_5 = stringsetloc("Use \\cRTHAT\\c0 ATTACK!!!/%", "obj_purple_enemy_slash_Step_0_gml_74_0");
 					global.typer = 50;
 					msgset_add(talk_miss2_1, x - 20, y + 25, 10, 50, function() {
-						seth_sprite(4409);
+						seth_sprite(4419);
 					});
 					msgset_add(talk_miss2_2, obj_aqua_enemy.x - 20, obj_aqua_enemy.y + 25, 10, 50);
 					msgset_add(talk_miss2_3, x - 20, y + 25, 10, 50);
 					msgset_add(talk_miss2_4, x - 20, y + 25, 10, 50, function() {
-						seth_sprite(2001, 0, 0.16666666666666666);
+						seth_sprite(2003, 0, 0.16666666666666666);
 					});
 					msgset_add(talk_miss2_5, x - 20, y + 25, 10, 50);
 				}
@@ -131,7 +131,7 @@ if (global.monster[myself] == 1) {
 				}
 
 				msgset_add(talk_duckhit1, x - 20, y + 25, 10, 50, function() {
-					seth_sprite(4409);
+					seth_sprite(4419);
 				});
 
 				if (_yep) {
@@ -152,8 +152,8 @@ if (global.monster[myself] == 1) {
 					msgset_add(talk_duckhit3, x - 20, y + 70, 10, 50);
 					msgset_add(talk_duckhit4, x - 20, y + 50, 10, 50);
 					msgset_add_func(function() {
-						seth_sprite(2001, 0, 0.16666666666666666);
-						obj_aqua_enemy.aqua_sprite(6097, 0, 0.16666666666666666);
+						seth_sprite(2003, 0, 0.16666666666666666);
+						obj_aqua_enemy.aqua_sprite(6109, 0, 0.16666666666666666);
 
 						with (obj_marker) {
 							if (sprite_index == spr_seth_aqua_dancing)
@@ -203,7 +203,7 @@ if (global.monster[myself] == 1) {
 						var talk_duckhit5 = stringsetloc("Hee hee,&dummy, dummy!/%", "obj_purple_enemy_slash_Step_0_gml_162_0");
 						global.typer = 50;
 						msgset_add(talk_duckhit1, x - 20, y + 25, 10, 50, function() {
-							seth_sprite(6544);
+							seth_sprite(6556);
 						});
 						msgset_add(talk_duckhit2, x - 20, y + 25, 10, 50);
 						msgset_add(talk_duckhit3, obj_aqua_enemy.x - 20, obj_aqua_enemy.y + 25, 10, 50);
@@ -213,7 +213,7 @@ if (global.monster[myself] == 1) {
 						});
 						msgset_add_func(function() {
 							obj_aqua_enemy.image_speed = 0.16666666666666666;
-							seth_sprite(2001);
+							seth_sprite(2003);
 						});
 					} else {
 						with (obj_aqua_enemy) {
@@ -260,7 +260,7 @@ if (global.monster[myself] == 1) {
 					var talk_seth_frustrated2 = stringsetloc("We just have to&keep using it&over and over!/%", "obj_purple_enemy_slash_Step_0_gml_202_0");
 					var talk_seth_frustrated3 = stringsetloc(".../%", "obj_purple_enemy_slash_Step_0_gml_203_0");
 					msgset_add(talk_seth_frustrated1, x - 20, y + 25, 10, 50, function() {
-						seth_sprite(7687);
+						seth_sprite(7701);
 					});
 					msgset_add(talk_seth_frustrated2, x - 20, y + 25, 10, 50);
 					msgset_add(talk_seth_frustrated3, obj_aqua_enemy.x - 20, obj_aqua_enemy.y + 25, 10, 50, function() {
@@ -271,7 +271,7 @@ if (global.monster[myself] == 1) {
 						}
 					});
 					msgset_add_func(function() {
-						seth_sprite(2001, 0, 0.16666666666666666);
+						seth_sprite(2003, 0, 0.16666666666666666);
 					});
 				}
 
@@ -346,7 +346,7 @@ if (global.monster[myself] == 1) {
 					scr_var_delayed("talked", 1, 40);
 				});
 				msgset_add(talk_aquagone3, x + 50, y + 45, 10, 50, function() {
-					seth_sprite(2801, 0, 0.25);
+					seth_sprite(2803, 0, 0.25);
 					image_xscale = 2;
 					x -= 66;
 					scr_shakeobj();
@@ -418,7 +418,7 @@ if (global.monster[myself] == 1) {
 					scr_var_delayed("cantalk", true, 20);
 				});
 				msgset_add(sethdone2, x - 20, y + 25, 10, 50, function() {
-					seth_sprite(8129, 0, 0.16666666666666666);
+					seth_sprite(8144, 0, 0.16666666666666666);
 					scr_shakeobj();
 				});
 				msgset_add_func(function() {
@@ -472,7 +472,7 @@ if (global.monster[myself] == 1) {
 					scr_var_delayed("talked", 1, 1);
 				});
 				msgset_add_func(function() {
-					seth_sprite(6737);
+					seth_sprite(6749);
 					image_xscale = -2;
 					x += 66;
 					scr_script_delayed(scr_lerpvar, 15, "x", x, x - 40, 10, 2, "out");
@@ -485,7 +485,7 @@ if (global.monster[myself] == 1) {
 				});
 				msgset_add(sethdone4, ((init_x + 40) - 20) + 35, (init_y + 37) - 40, 13, 50);
 				msgset_add(sethdone5, x - 60, y + 25, 10, 50, function() {
-					seth_sprite(2175, 0, 0.16666666666666666);
+					seth_sprite(2177, 0, 0.16666666666666666);
 				});
 				msgset_add(sethdone6, ((init_x + 40) - 20) + 35, (init_y + 37) - 40, 13, 50, function() {
 					with (aquamarker) {
@@ -508,7 +508,7 @@ if (global.monster[myself] == 1) {
 
 					x += 64;
 					y -= 60;
-					seth_sprite(5893);
+					seth_sprite(5905);
 					talked = -1;
 					scr_var_delayed("talked", 1, 25);
 				});
@@ -654,12 +654,12 @@ if (global.monster[myself] == 1) {
 					image_speed = 0;
 					siner %= 8;
 				} else {
-					seth_sprite(1638, 0, 0);
+					seth_sprite(1640, 0, 0);
 				}
 			});
 			msgset_add(story2, x - 20, y + 25, 10, 50);
 			msgset_add(story3, x - 20, y + 25, 10, 50, function() {
-				seth_sprite(7542, 2, 0);
+				seth_sprite(7556, 2, 0);
 			});
 
 			if (global.flag[1313] == 0) {
@@ -671,7 +671,7 @@ if (global.monster[myself] == 1) {
 				});
 				msgset_add(story4, x - 20, y + 25, 10, 50, function() {
 					scr_shakeobj();
-					seth_sprite(6737, 0, 0);
+					seth_sprite(6749, 0, 0);
 				});
 			}
 
@@ -682,7 +682,7 @@ if (global.monster[myself] == 1) {
 					talked = 0;
 
 				introtalk = true;
-				seth_sprite(2001, 0, 0.16666666666666666);
+				seth_sprite(2003, 0, 0.16666666666666666);
 			});
 		} else if (turns < 4) {
 			if (!violence_end && !aqua_end) {
@@ -739,12 +739,12 @@ if (global.monster[myself] == 1) {
 			});
 			msgset_add(ropeturn_1, (x + 90) - 175, y + 25 + 20, 10, 50, function() {
 				myblcon.side = -1;
-				seth_sprite(7305, 3, 0);
+				seth_sprite(7319, 3, 0);
 			});
 			msgset_add(ropeturn_3, (x + 90) - 175, y + 25 + 20, 10, 50, function() {
 				myblcon.side = -1;
 				scr_minishakeobj();
-				seth_sprite(7542, 2, 0);
+				seth_sprite(7556, 2, 0);
 			});
 			msgset_add(ropeturn_4, (x + 90) - 175, y + 25 + 20, 10, 50, function() {
 				myblcon.side = -1;
@@ -760,21 +760,21 @@ if (global.monster[myself] == 1) {
 				myblcon.side = -1;
 				image_xscale = -2;
 				x += 66;
-				seth_sprite(2001, 0, 0.16666666666666666);
+				seth_sprite(2003, 0, 0.16666666666666666);
 			});
 			msgset_add(ropeturn_7, obj_aqua_enemy.x + 15, obj_aqua_enemy.y - 15, 13, 50, function() {
-				obj_aqua_enemy.aqua_sprite(4057, 0, 0);
+				obj_aqua_enemy.aqua_sprite(4067, 0, 0);
 			});
 			msgset_add(ropeturn_8, obj_aqua_enemy.x + 15, obj_aqua_enemy.y - 15, 13, 50);
 			msgset_add(ropeturn_9, obj_aqua_enemy.x + 15, obj_aqua_enemy.y - 15, 13, 50, function() {
-				obj_aqua_enemy.aqua_sprite(5486);
+				obj_aqua_enemy.aqua_sprite(5498);
 			});
 			msgset_add(ropeturn_10, (x + 90) - 175, y + 25 + 20, 10, 50, function() {
 				myblcon.side = -1;
-				seth_sprite(4544, 0, 0.16666666666666666);
+				seth_sprite(4554, 0, 0.16666666666666666);
 				scr_lerpvar("x", x, x - 15, 10);
-				scr_var_delayed("idlesprite", 2001, 10);
-				scr_var_delayed("sparesprite", 2001, 10);
+				scr_var_delayed("idlesprite", 2003, 10);
+				scr_var_delayed("sparesprite", 2003, 10);
 
 				with (obj_battleblcon) {
 					if (i_ex(mywriter)) {
@@ -816,7 +816,7 @@ if (global.monster[myself] == 1) {
 				scr_minishakeobj();
 			});
 			msgset_add(seth_solo2, x - 20, y + 25, 10, 50, function() {
-				seth_sprite(3137, 0, 0.16666666666666666);
+				seth_sprite(3142, 0, 0.16666666666666666);
 				scr_shakeobj();
 			});
 			msgset_add(seth_solo3, x - 20, y + 25, 10, 50, function() {
@@ -824,7 +824,7 @@ if (global.monster[myself] == 1) {
 			});
 			msgset_add(seth_solo4, x - 20, y + 25, 10, 50);
 			msgset_add_func(function() {
-				seth_sprite(7687, 0, 0.16666666666666666);
+				seth_sprite(7701, 0, 0.16666666666666666);
 			});
 		}
 
@@ -842,12 +842,12 @@ if (global.monster[myself] == 1) {
 			var seth_hurt5 = stringsetloc("Uuu, it's boring if&you don't say&anything back!/%", "obj_purple_enemy_slash_Step_0_gml_883_0");
 			var seth_hurt6 = stringsetloc("Seth, Seth needs&to wake up!^2&Lazy Seth, lazy!/%", "obj_purple_enemy_slash_Step_0_gml_884_0");
 			msgset_add(seth_hurt1, x - 20, y + 25, 10, 50, function() {
-				seth_sprite(2638, 0, 0);
+				seth_sprite(2640, 0, 0);
 			});
 			msgset_add_func(function() {
 				scr_minishakeobj();
 				snd_play(snd_bump);
-				seth_sprite(5395);
+				seth_sprite(5407);
 				talked = -1;
 				scr_var_delayed("talked", 1, 60);
 			});
@@ -908,7 +908,7 @@ if (global.monster[myself] == 1) {
 			}
 
 			msgset_add(seth_hurt2, obj_aqua_enemy.x - 20, obj_aqua_enemy.y + 25, 10, 50, function() {
-				obj_aqua_enemy.aqua_sprite(7710, 0, 0);
+				obj_aqua_enemy.aqua_sprite(7724, 0, 0);
 			});
 			msgset_add(seth_hurt3, obj_aqua_enemy.x - 20, obj_aqua_enemy.y + 25, 10, 50);
 			msgset_add_func(function() {
@@ -918,7 +918,7 @@ if (global.monster[myself] == 1) {
 			msgset_add_func(function() {
 				with (obj_aqua_enemy) {
 					scr_minishakeobj();
-					aqua_sprite(6225, 0, 0);
+					aqua_sprite(6237, 0, 0);
 				}
 
 				snd_play(snd_bump);
@@ -935,12 +935,12 @@ if (global.monster[myself] == 1) {
 				scr_var_delayed("talked", 1, 10);
 			});
 			msgset_add(seth_hurt5, obj_aqua_enemy.x - 20, obj_aqua_enemy.y + 25, 10, 50, function() {
-				obj_aqua_enemy.aqua_sprite(4057, 0, 0);
+				obj_aqua_enemy.aqua_sprite(4067, 0, 0);
 			});
 			msgset_add(seth_hurt6, obj_aqua_enemy.x - 20, obj_aqua_enemy.y + 25, 10, 50);
 			msgset_add_func(function() {
 				with (obj_aqua_enemy) {
-					aqua_sprite(7753, 0, 0.16666666666666666);
+					aqua_sprite(7767, 0, 0.16666666666666666);
 					scr_lerpvar("y", y, obj_purple_enemy.y, 30);
 					scr_var_delayed("depth", obj_purple_enemy.depth + 1, 25);
 				}
@@ -950,7 +950,7 @@ if (global.monster[myself] == 1) {
 			});
 			msgset_add_func(function() {
 				with (obj_aqua_enemy) {
-					aqua_sprite(3450, 0, 0.16666666666666666);
+					aqua_sprite(3456, 0, 0.16666666666666666);
 					scr_lerpvar("x", x, x + 160, 60);
 				}
 
@@ -990,7 +990,7 @@ if (global.monster[myself] == 1) {
 			msgset_add_func(function() {
 				with (obj_aqua_enemy) {
 					snd_play(snd_bump);
-					aqua_sprite(6225, 0, 0);
+					aqua_sprite(6237, 0, 0);
 					scr_minishakeobj();
 				}
 
@@ -998,11 +998,11 @@ if (global.monster[myself] == 1) {
 				scr_var_delayed("talked", 1, 20);
 			});
 			msgset_add(aqua_hurt2, x - 20, y + 25, 10, 50, function() {
-				seth_sprite(6508, 0, 0);
+				seth_sprite(6520, 0, 0);
 				scr_minishakeobj();
 			});
 			msgset_add(aqua_hurt3, x - 20, y + 25, 10, 50, function() {
-				seth_sprite(6620, 0, 0);
+				seth_sprite(6632, 0, 0);
 			});
 			msgset_add(aqua_hurt4, x - 20, y + 25, 10, 50, function() {
 				talked = -1;
@@ -1013,11 +1013,11 @@ if (global.monster[myself] == 1) {
 				scr_var_delayed("talked", 1, 15);
 			});
 			msgset_add(aqua_hurt5, x - 20, y + 25, 10, 50, function() {
-				seth_sprite(7687, 0, 0);
+				seth_sprite(7701, 0, 0);
 			});
 			msgset_add(aqua_hurt6, x - 20, y + 25, 10, 50);
 			msgset_add_func(function() {
-				seth_sprite(6336, 0, 1/3);
+				seth_sprite(6348, 0, 1/3);
 				scr_lerpvar("x", x, obj_aqua_enemy.x + 30, 15);
 				scr_lerpvar("y", y, obj_aqua_enemy.y - 20, 15);
 				talked = -1;
@@ -1025,7 +1025,7 @@ if (global.monster[myself] == 1) {
 			});
 			msgset_add_func(function() {
 				snd_play(snd_grab);
-				seth_sprite(4190, 0, 1/3);
+				seth_sprite(4200, 0, 1/3);
 				scr_lerpvar("x", x, x + 200, 30);
 
 				with (obj_aqua_enemy)
@@ -1102,15 +1102,15 @@ if (global.myfight == 3) {
 			global.writerimg[1] = spr_purple_check2;
 			msgsetloc(0, "* SETH - AT \\I0 DF \\I1&A know-it-all that generally&only perseveres at studying./%", "obj_purple_enemy_slash_Step_0_gml_1191_0");
 			scr_battletext_default();
-			seth_sprite(1638, 0, 0.16666666666666666);
+			seth_sprite(1640, 0, 0.16666666666666666);
 		}
 
 		if (acting == 1.1 && actcon == 0 && !i_ex(obj_writer)) {
 			msgset_add_func(function() {
 				if (turns >= 5)
-					seth_sprite(7305, 3, 0);
+					seth_sprite(7319, 3, 0);
 				else if (turns > 0)
-					seth_sprite(2001, 0, 0.16666666666666666);
+					seth_sprite(2003, 0, 0.16666666666666666);
 
 				actcon = 1;
 				talked = 0;
@@ -1147,7 +1147,7 @@ if (global.myfight == 3) {
 					killamount = 0;
 				}
 			} else {
-				seth_sprite(5189, 0, 0);
+				seth_sprite(5201, 0, 0);
 				scr_script_repeat(function() {
 					with (instance_create((x + random(sprite_width)) - 60, y + random(sprite_height), obj_marker)) {
 						image_angle = irandom(360);
@@ -1176,10 +1176,10 @@ if (global.myfight == 3) {
 				var flattered_1 = stringsetloc("Ah, really?^2 I'm&hoping to be just&like my avian hero.../%", "obj_purple_enemy_slash_Step_0_gml_1278_0");
 				var flattered_2 = stringsetloc("W-^1Wait, wait! I know&this tactic!^2 You're&trying to make us&drop our guard!!/%", "obj_purple_enemy_slash_Step_0_gml_1279_0");
 				msgset_add(flattered_1, x - 20, y + 25, 10, 50, function() {
-					seth_sprite(8351, 0, 0.16666666666666666);
+					seth_sprite(8366, 0, 0.16666666666666666);
 				});
 				msgset_add(flattered_2, x - 20, y + 25, 10, 50, function() {
-					seth_sprite(2175, 0, 0.16666666666666666);
+					seth_sprite(2177, 0, 0.16666666666666666);
 				});
 				msgset_add_func(function() {
 					with (obj_dmgwriter) {
@@ -1192,7 +1192,7 @@ if (global.myfight == 3) {
 						}
 					}
 
-					seth_sprite(3156, 2, 0);
+					seth_sprite(3161, 2, 0);
 					scr_var_delayed("siner", 3, 2);
 					scr_script_delayed(function() {
 						scr_lerpvar("siner", 3, 6, 6);
@@ -1208,7 +1208,7 @@ if (global.myfight == 3) {
 
 						scr_script_delayed(function() {
 							msgset_add(mercy_deny, x - 20, y + 25, 10, 50, function() {
-								seth_sprite(1638, 0, 0);
+								seth_sprite(1640, 0, 0);
 							});
 
 							if (!i_ex(obj_writer))
@@ -1218,9 +1218,9 @@ if (global.myfight == 3) {
 								talked = 0;
 
 								if (turns >= 5)
-									seth_sprite(7305, 3, 0);
+									seth_sprite(7319, 3, 0);
 								else if (turns > 0)
-									seth_sprite(2001, 0, 0.16666666666666666);
+									seth_sprite(2003, 0, 0.16666666666666666);
 
 								actcon = 1;
 							});
@@ -1243,10 +1243,10 @@ if (global.myfight == 3) {
 				var flattered_1 = stringsetloc("You...^2 you.../%", "obj_purple_enemy_slash_Step_0_gml_1331_0");
 				var flattered_2 = stringsetloc("You won't trick us!!/%", "obj_purple_enemy_slash_Step_0_gml_1332_0");
 				msgset_add(flattered_1, x - 20, y + 25, 10, 50, function() {
-					seth_sprite(8351, 0, 0.16666666666666666);
+					seth_sprite(8366, 0, 0.16666666666666666);
 				});
 				msgset_add(flattered_2, x - 20, y + 25, 10, 50, function() {
-					seth_sprite(2175, 0, 0.16666666666666666);
+					seth_sprite(2177, 0, 0.16666666666666666);
 				});
 				msgset_add_func(function() {
 					with (obj_dmgwriter) {
@@ -1257,7 +1257,7 @@ if (global.myfight == 3) {
 						}
 					}
 
-					seth_sprite(3156, 2, 0);
+					seth_sprite(3161, 2, 0);
 					scr_var_delayed("siner", 3, 2);
 					scr_script_delayed(function() {
 						scr_lerpvar("siner", 3, 6, 6);
@@ -1277,9 +1277,9 @@ if (global.myfight == 3) {
 								talked = 0;
 
 								if (turns >= 5)
-									seth_sprite(7305, 3, 0);
+									seth_sprite(7319, 3, 0);
 								else if (turns > 0)
-									seth_sprite(2001, 0, 0.16666666666666666);
+									seth_sprite(2003, 0, 0.16666666666666666);
 
 								actcon = 1;
 							});
@@ -1308,7 +1308,7 @@ if (global.myfight == 3) {
 						}
 					}
 
-					seth_sprite(3156, 2, 0);
+					seth_sprite(3161, 2, 0);
 					scr_var_delayed("siner", 3, 2);
 					scr_script_delayed(function() {
 						scr_lerpvar("siner", 3, 6, 6);
@@ -1328,9 +1328,9 @@ if (global.myfight == 3) {
 								talked = 0;
 
 								if (turns >= 5)
-									seth_sprite(7305, 3, 0);
+									seth_sprite(7319, 3, 0);
 								else if (turns > 0)
-									seth_sprite(2001, 0, 0.16666666666666666);
+									seth_sprite(2003, 0, 0.16666666666666666);
 
 								actcon = 1;
 							});
@@ -1351,7 +1351,7 @@ if (global.myfight == 3) {
 
 			if (on_guard == 3) {
 				msgset_add(mercy_annoyed_1, x - 5, y + 25, 10, 50, function() {
-					seth_sprite(7687, 0, 0.16666666666666666);
+					seth_sprite(7701, 0, 0.16666666666666666);
 
 					with (obj_writer) {
 						disablebutton1 = true;
@@ -1372,13 +1372,13 @@ if (global.myfight == 3) {
 						}
 					}
 
-					seth_sprite(3783, 0, 0);
+					seth_sprite(3792, 0, 0);
 					talked = -1;
 					scr_var_delay("talked", 0, 10);
 				});
 				msgset_add_func(function() {
 					snd_play(snd_jump);
-					seth_sprite(3783, 1, 0);
+					seth_sprite(3792, 1, 0);
 					scr_lerpvar("y", y, y - 64, 12, 2, "out");
 					talked = -1;
 					scr_var_delay("talked", 0, 12);
@@ -1389,7 +1389,7 @@ if (global.myfight == 3) {
 					scr_var_delay("talked", 0, 6);
 				});
 				msgset_add_func(function() {
-					seth_sprite(3783, 0, 0);
+					seth_sprite(3792, 0, 0);
 
 					with (obj_dmgwriter) {
 						depth = obj_purple_enemy.depth + 1;
@@ -1447,9 +1447,9 @@ if (global.myfight == 3) {
 				});
 				msgset_add_func(function() {
 					if (turns >= 5)
-						seth_sprite(7305, 3, 0);
+						seth_sprite(7319, 3, 0);
 					else
-						seth_sprite(2001, 0, 0.16666666666666666);
+						seth_sprite(2003, 0, 0.16666666666666666);
 
 					talked = -1;
 					scr_var_delay("talked", 0, 4);
@@ -1462,7 +1462,7 @@ if (global.myfight == 3) {
 
 			if (on_guard == 4) {
 				msgset_add(mercy_annoyed_2, x - 5, y + 25, 10, 50, function() {
-					seth_sprite(7687, 0, 0.16666666666666666);
+					seth_sprite(7701, 0, 0.16666666666666666);
 
 					with (obj_writer) {
 						disablebutton1 = true;
@@ -1503,9 +1503,9 @@ if (global.myfight == 3) {
 				});
 				msgset_add_func(function() {
 					if (turns >= 5)
-						seth_sprite(7305, 3, 0);
+						seth_sprite(7319, 3, 0);
 					else
-						seth_sprite(2001, 0, 0.16666666666666666);
+						seth_sprite(2003, 0, 0.16666666666666666);
 
 					talked = -1;
 					scr_var_delay("talked", 0, 4);
@@ -1518,9 +1518,9 @@ if (global.myfight == 3) {
 
 			if (on_guard == 5) {
 				if (turns >= 5)
-					seth_sprite(7305, 3, 0);
+					seth_sprite(7319, 3, 0);
 				else
-					seth_sprite(2001, 0, 0.16666666666666666);
+					seth_sprite(2003, 0, 0.16666666666666666);
 
 				msgset_add_func(function() {
 					actcon = 1;

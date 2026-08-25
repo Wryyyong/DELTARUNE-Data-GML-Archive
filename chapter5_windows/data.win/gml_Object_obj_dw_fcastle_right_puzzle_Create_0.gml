@@ -147,7 +147,7 @@ scr_setnpclogic(npc_sign_right, {}, function(arg0) {
 				}
 
 				snd_play(snd_item);
-				snd_play_flowery(678);
+				snd_play_flowery(679);
 			}
 
 			global.flag[1862] = 2;
@@ -178,7 +178,7 @@ scr_setnpclogic(npc_sign_right, {}, function(arg0) {
 				}
 
 				snd_play(snd_item);
-				snd_play_flowery(678);
+				snd_play_flowery(679);
 			}
 
 			global.flag[1862] = 1;

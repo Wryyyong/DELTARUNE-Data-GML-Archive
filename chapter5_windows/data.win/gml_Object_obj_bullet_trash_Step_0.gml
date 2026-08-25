@@ -33,7 +33,7 @@ if (x > (scr_get_box(4) - 90) && x < (scr_get_box(4) + 90) && y < (scr_get_box(5
 
 			with (instance_create(x + lengthdir_x(_dist, _angle), y + lengthdir_y(_dist, _angle), obj_bullet_trash_small)) {
 				depth = obj_growtangle.depth - 1;
-				scr_bullet_inherit_from(id, 960);
+				scr_bullet_inherit_from(id, 962);
 				active = false;
 				image_blend = c_gray;
 				sprite_index = spr_bullet_trash;

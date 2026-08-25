@@ -684,7 +684,7 @@ function scr_weaponinfo(arg0) {
 			weaponicontemp = 24;
 			weaponabilityicontemp = 20;
 			weaponabilitytemp = stringsetloc("Pacify0TP", "scr_weaponinfo_slash_scr_weaponinfo_gml_693_0");
-			value = 2;
+			value = 0;
 			break;
 
 		case 33:
@@ -707,7 +707,7 @@ function scr_weaponinfo(arg0) {
 			weaponicontemp = 27;
 			weaponabilityicontemp = 7;
 			weaponabilitytemp = stringsetloc("Critical", "scr_weaponinfo_slash_scr_weaponinfo_gml_716_0");
-			value = 2;
+			value = 0;
 			break;
 
 		case 34:
@@ -730,7 +730,7 @@ function scr_weaponinfo(arg0) {
 			weaponicontemp = 3;
 			weaponabilityicontemp = 21;
 			weaponabilitytemp = stringsetloc("TheBest", "scr_weaponinfo_slash_scr_weaponinfo_gml_739_0");
-			value = 2;
+			value = 0;
 			break;
 
 		case 35:
@@ -753,7 +753,7 @@ function scr_weaponinfo(arg0) {
 			weaponicontemp = 3;
 			weaponabilityicontemp = 0;
 			weaponabilitytemp = "";
-			value = 2;
+			value = 0;
 			break;
 
 		case 36:

@@ -11,7 +11,7 @@ if (!init) {
 
 var _xoff = (xoffset[hero] * image_xscale) / 2;
 var _yoff = (yoffset[hero] * image_yscale) / 2;
-var _tower = 919;
+var _tower = 921;
 var _xx = (sin(degtorad(rotation)) * distance) + _tower.x;
 var _yy = height + (sin(riser * 0.1) * 6) + cameray() + 240;
 var _zz = (cos(degtorad(rotation)) * 30) + 100;
@@ -59,13 +59,13 @@ if (con == 0) {
 		_burst.direction = 170;
 
 		if (hero == 0)
-			_burst.sprites = [7138, 5292, 276];
+			_burst.sprites = [7152, 5304, 276];
 
 		if (hero == 1)
-			_burst.sprites = [6602, 7777, 5155];
+			_burst.sprites = [6614, 7791, 5167];
 
 		if (hero == 2)
-			_burst.sprites = [2618, 4236, 4550];
+			_burst.sprites = [2620, 4246, 4560];
 
 		_burst.count = 10;
 		_burst.strength = 0.5;

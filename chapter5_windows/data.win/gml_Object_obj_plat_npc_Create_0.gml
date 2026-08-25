@@ -84,7 +84,7 @@ turn = function(arg0) {
 		image_xscale = -2;
 
 	if (flipped) {
-		if (sprite_draw == 8217 || sprite_draw == 2917 || sprite_draw == 7977)
+		if (sprite_draw == 8232 || sprite_draw == 2919 || sprite_draw == 7992)
 			x -= (10 * image_xscale);
 	}
 };
@@ -169,31 +169,31 @@ get_preset = function(arg0) {
 	switch (arg0) {
 		case 0:
 			name = "kris";
-			spr_idle = 8217;
-			spr_run = 6631;
-			spr_halt = 7228;
-			spr_turn = 2029;
-			spr_jump = 6237;
-			spr_fall = 5667;
+			spr_idle = 8232;
+			spr_run = 6643;
+			spr_halt = 7242;
+			spr_turn = 2031;
+			spr_jump = 6249;
+			spr_fall = 5679;
 			spr_land = 266;
-			set_sprite(8217);
+			set_sprite(8232);
 			jumpheight = 21;
 			break;
 
 		case 1:
 			name = "susie";
-			spr_idle = 8043;
-			spr_run = 1190;
-			spr_halt = 8243;
-			spr_turn = 1607;
-			spr_jump = 7014;
-			spr_fall = 6005;
-			spr_land = 1185;
+			spr_idle = 8058;
+			spr_run = 1191;
+			spr_halt = 8258;
+			spr_turn = 1609;
+			spr_jump = 7026;
+			spr_fall = 6017;
+			spr_land = 1186;
 
 			if (scr_use_unhappy_sprites()) {
-				spr_idle = 4947;
-				spr_run = 2119;
-				spr_halt = 7638;
+				spr_idle = 4958;
+				spr_run = 2121;
+				spr_halt = 7652;
 			}
 
 			set_sprite(spr_idle);
@@ -202,25 +202,25 @@ get_preset = function(arg0) {
 
 		case 2:
 			name = "ralsei";
-			spr_idle = 4372;
-			spr_run = 3896;
-			spr_halt = 4782;
-			spr_turn = 8355;
-			spr_jump = 7434;
-			spr_fall = 6461;
-			spr_land = 6347;
+			spr_idle = 4382;
+			spr_run = 3905;
+			spr_halt = 4792;
+			spr_turn = 8370;
+			spr_jump = 7448;
+			spr_fall = 6473;
+			spr_land = 6359;
 
 			if (scr_flag_get(1311) == 1) {
-				spr_run = 6955;
-				spr_halt = 5543;
-				spr_turn = 7550;
+				spr_run = 6967;
+				spr_halt = 5555;
+				spr_turn = 7564;
 				spr_jump = 316;
-				spr_fall = 5570;
-				spr_land = 1575;
+				spr_fall = 5582;
+				spr_land = 1577;
 			}
 
 			if (scr_use_unhappy_sprites())
-				spr_idle = 6145;
+				spr_idle = 6157;
 
 			set_sprite(spr_idle);
 			jumpheight = 20.5;

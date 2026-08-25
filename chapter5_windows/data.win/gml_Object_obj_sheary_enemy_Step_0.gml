@@ -22,6 +22,7 @@ if (global.monster[myself] == 1) {
 	if (scr_isphase("enemytalk") && talked == 0) {
 		scr_randomtarget();
 		setbattlemsg = false;
+		truancy = false;
 		myattackchoice = 0;
 		myattackpriority = 1;
 
@@ -354,7 +355,6 @@ if (global.myfight == 3) {
 			y = ystart;
 		}
 
-		truancy = false;
 		scr_nextact();
 	}
 }

@@ -288,7 +288,7 @@ var cancelcon = 0;
 
 if (global.interact == 0 || forceclimb) {
 	var _list = ds_list_create();
-	var _num = instance_place_list(x, y, 550, _list, false);
+	var _num = instance_place_list(x, y, 551, _list, false);
 
 	if (ds_list_size(_list) > 0) {
 		for (var i = 0; i < ds_list_size(_list); i++) {
@@ -397,7 +397,7 @@ if (cancelcon) {
 
 if (!jumping && fallingcon == 0) {
 	var list = ds_list_create();
-	instance_place_list(x, y, 586, list, false);
+	instance_place_list(x, y, 587, list, false);
 
 	for (var i = 0; i < ds_list_size(list); i++) {
 		(ds_list_find_value(list, i)).on_climbing();
@@ -1033,9 +1033,9 @@ if (slipcon > 0) {
 		snd_play(snd_bump);
 
 		if (xclimb > 0)
-			slipsprite = 1563;
+			slipsprite = 1565;
 		else if (xclimb < 0)
-			slipsprite = 1352;
+			slipsprite = 1353;
 
 		sprite_index = slipsprite;
 		image_index = 1;
@@ -1195,9 +1195,9 @@ if (climbcon > 0) {
 
 	if (climbcon == 2) {
 		if (xclimb > 0)
-			slipsprite = 1563;
+			slipsprite = 1565;
 		else if (xclimb < 0)
-			slipsprite = 1352;
+			slipsprite = 1353;
 
 		recently_bumped = -1;
 		previous_bump = -1;
@@ -1205,7 +1205,7 @@ if (climbcon > 0) {
 		if (climbtimer == 0) {
 			if (instance_exists(obj_dw_dogplatforming)) {
 				snd_stop(scr_84_get_sound("snd_flowery_voiceclip_yes"));
-				snd_play_flowery(228);
+				snd_play_flowery(229);
 			}
 
 			with (obj_climb_susie) {

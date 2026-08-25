@@ -1,4 +1,3 @@
-global.flag[1569] = 1;
 init = 0;
 battleversion = 1;
 scr_enemy_object_init();

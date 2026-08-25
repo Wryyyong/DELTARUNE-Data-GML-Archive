@@ -52,5 +52,5 @@ if (plot_check_on == false || global.plot < plot_post) {
 pos_moss = findspriteinfo(spr_whitepixel, "CUTSCENE_ASSETS", c_lime);
 moss_marker = scr_dark_marker(pos_moss.x, pos_moss.y, spr_moss);
 moss_marker.depth = 900000;
-moss_spawners = findspriteinfo_all(2792);
+moss_spawners = findspriteinfo_all(2794);
 moss_spawners = scr_array_shuffle(moss_spawners);

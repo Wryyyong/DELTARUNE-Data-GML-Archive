@@ -33,7 +33,7 @@ splitbox = -4;
 knight = -4;
 
 if (i_ex(obj_knight_enemy))
-	knight = 344;
+	knight = 345;
 
 anchor_x = x;
 anchor_y = y;

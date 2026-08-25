@@ -39,7 +39,7 @@ make_ring = function() {
 
 			if (num > 0) {
 				with (instance_create(x + lengthdir_x(16, petaldir), y + lengthdir_y(16, petaldir), obj_aquabullet)) {
-					scr_bullet_inherit_from(id, 820, -1, 2);
+					scr_bullet_inherit_from(id, 822, -1, 2);
 					very_flowery = true;
 					wall_destroy = true;
 					flip = other.flip;

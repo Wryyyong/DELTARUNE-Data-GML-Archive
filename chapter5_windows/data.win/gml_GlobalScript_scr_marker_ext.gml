@@ -1,8 +1,8 @@
 function scr_marker_ext(arg0, arg1, arg2, arg3 = 1, arg4 = 1, arg5 = 0, arg6 = 0, arg7 = 16777215, arg8 = depth, arg9 = false, arg10 = -1, arg11 = 1, arg12 = false) {
-	var objinst = 1238;
+	var objinst = 1240;
 
 	if (arg12)
-		objinst = 1496;
+		objinst = 1498;
 
 	var thismarker = instance_create(arg0, arg1, objinst);
 
@@ -42,10 +42,10 @@ function scr_marker_fromasset(arg0, arg1 = depth, arg2 = false, arg3 = false) {
 	var alpha = layer_sprite_get_alpha(arg0);
 	var xloc = layer_sprite_get_x(arg0);
 	var yloc = layer_sprite_get_y(arg0);
-	var markertype = 1238;
+	var markertype = 1240;
 
 	if (arg3)
-		markertype = 1496;
+		markertype = 1498;
 
 	var thismarker = instance_create_depth(xloc, yloc, arg1, markertype);
 

@@ -130,13 +130,13 @@ shoot_bullet = function() {
 			var obj = 38;
 
 			if (type == 2)
-				obj = 898;
+				obj = 900;
 
 			if (type == 3)
-				obj = 696;
+				obj = 698;
 
 			if (type == 4)
-				obj = 173;
+				obj = 174;
 
 			var bul = instance_create(_x, _y, obj);
 

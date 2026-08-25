@@ -3,19 +3,19 @@ if (next_up != -999) {
 
 	switch (next_up) {
 		case 1:
-			knight = 366;
+			knight = 367;
 			break;
 
 		case 3:
-			knight = 803;
+			knight = 806;
 			break;
 
 		case 4:
-			knight = 631;
+			knight = 633;
 			break;
 
 		case 5:
-			knight = 1174;
+			knight = 1175;
 			break;
 	}
 
@@ -38,7 +38,7 @@ if (next_up != -999) {
 			turn_segment = 2;
 		}
 
-		if (knight == 366)
+		if (knight == 367)
 			knight.timer = knight.spawn_speed;
 
 		anchor_x = other.anchor_x;

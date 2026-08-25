@@ -46,8 +46,17 @@ if (sprite_index == spr_pink_throw_bomb) {
 	if (ammo_b == 1) {
 		if (phase < 3) {
 			if (image_index >= 4 && image_index < 6) {
-				var _scale = clamp((image_index - 4) * 1.125, 0, 1) * 2;
-				draw_sprite_ext(spr_fusebomb_big, 0, (x - 4) + (-4 + random(8)), ((y - 88) + (-4 + random(8))) - (24 * _scale), _scale, _scale, 0, c_white, 1);
+				var _pushup, _scale;
+
+				if (ds_list_find_value(list_bomb, 0) == 3 && global.flag[1914] == 2) {
+					_scale = clamp((image_index - 4) * 1.125, 0, 1) * 2 * 1.75;
+					_pushup = -26 * _scale;
+				} else {
+					_scale = clamp((image_index - 4) * 1.125, 0, 1) * 2;
+					_pushup = -24 * _scale;
+				}
+
+				draw_sprite_ext(spr_fusebomb_big, 0, (x - 4) + (-4 + random(8)), (y - 88) + (-4 + random(8)) + _pushup, _scale, _scale, 0, c_white, 1);
 			}
 		}
 	}

@@ -10,9 +10,9 @@ if (!drown) {
 		block.y = -100000;
 
 	if (i_ex(obj_mainchara) && !check_drown && (current_time % 10) == 0) {
-		var _player = 1198;
+		var _player = 1200;
 
-		with (scr_vfx_above(7963)) {
+		with (scr_vfx_above(7978)) {
 			x = _player.x + (_player.sprite_width / 2);
 			y = _player.bbox_bottom - 32;
 			die_animend = 1;

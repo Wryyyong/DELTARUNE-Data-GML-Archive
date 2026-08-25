@@ -192,10 +192,10 @@ if (idling > 0) {
 				} else if (pickup_style == 3) {
 					image_speed = 1;
 				} else if (pickup_style == 5) {
-					scr_sprite_centered(6737);
+					scr_sprite_centered(6749);
 					pickup_cooldown = 9999;
 				} else if (pickup_style == 6) {
-					scr_sprite_centered(4552);
+					scr_sprite_centered(4562);
 					pickup_cooldown = 9999;
 				}
 			}
@@ -211,7 +211,7 @@ if (idling > 0) {
 		}
 
 		reflection_anchor = 999999;
-		__silhouette = 5451;
+		__silhouette = 5463;
 
 		if (instance_exists(obj_dw_fcastle_foxhunt) && timer == 30 && pickup_style < 2)
 			obj_dw_fcastle_foxhunt.falling_fox = self;

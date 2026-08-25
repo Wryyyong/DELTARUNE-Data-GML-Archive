@@ -3,6 +3,7 @@ customcon = 0;
 timer = 0;
 forceend2 = 0;
 shortened = false;
+caterpillarmove = false;
 
 if (scr_sideb_get_phase() >= 3) {
 	instance_destroy();
@@ -26,6 +27,8 @@ if (scr_sideb_get_phase() >= 3) {
 		x = 26;
 		y = 246;
 	}
+
+	caterpillarmove = true;
 
 	if (global.tempflag[31] == 1)
 		shortened = true;

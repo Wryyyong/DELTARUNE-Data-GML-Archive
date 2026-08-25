@@ -4,7 +4,7 @@ pe = part_emitter_create(ps);
 surf = -4;
 part_system_automatic_draw(ps, false);
 pt_petal = part_type_create();
-part_type_sprite(pt_petal, 6115, true, true, true);
+part_type_sprite(pt_petal, 6127, true, true, true);
 part_type_life(pt_petal, 140, 160);
 part_type_direction(pt_petal, 225, 225, 0, 0);
 part_type_speed(pt_petal, 5, 6, 0, 0.5);

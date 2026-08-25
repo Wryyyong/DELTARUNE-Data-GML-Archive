@@ -7,7 +7,7 @@ function c_actortoparty_function() {
 
 	for (var jjj = 0; jjj < actor_count; jjj++) {
 		if (actor_name[jjj] == "kris" && i_ex(actor_id[jjj])) {
-			setxy(actor_id[jjj].x, actor_id[jjj].y, 1198);
+			setxy(actor_id[jjj].x, actor_id[jjj].y, 1200);
 			obj_mainchara.depth = actor_id[jjj].depth;
 
 			switch (actor_id[jjj].facing) {

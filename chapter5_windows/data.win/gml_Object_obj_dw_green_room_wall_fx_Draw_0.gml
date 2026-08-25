@@ -46,7 +46,7 @@ if (!sprite_exists(starry_wall_sprite)) {
 
 	draw_set_alpha(1);
 	scr_draw_set_mask(true, true);
-	draw_sprite_ext(starry_wall_sprite, 0, x + bg_speed, y + bg_speed_y, 2, 2, 0, c_white, 1);
+	draw_sprite_ext(starry_wall_sprite, 0, x + bg_speed, y + bg_speed_y + pattern_offset, 2, 2, 0, c_white, 1);
 	scr_draw_in_mask_begin();
 	var _light = merge_color(#66839D, #8CB497, 0.4);
 	var _dark = merge_color(#66839D, #8CB497, 1);

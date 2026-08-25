@@ -18,7 +18,7 @@ enum e__VW {
 	SurfaceID
 }
 
-var target = 1164;
+var target = 1166;
 
 if (!i_ex(target))
 	exit;
@@ -26,7 +26,7 @@ if (!i_ex(target))
 targetx = target.x + (target.sprite_width / 2);
 targety = target.y + (target.sprite_height / 2);
 
-if (introcon == 0 && scr_trigcheck_ext("starwalker", 1164))
+if (introcon == 0 && scr_trigcheck_ext("starwalker", 1166))
 	introcon = 1;
 
 if (introcon == 1) {

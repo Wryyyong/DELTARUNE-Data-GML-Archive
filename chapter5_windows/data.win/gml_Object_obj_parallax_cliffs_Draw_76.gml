@@ -33,10 +33,10 @@ if (has_fountain) {
 }
 
 if (cx != last_camerax) {
-	var dashchar = 1660;
+	var dashchar = 1662;
 
 	if (!instance_exists(dashchar)) {
-		dashchar = 910;
+		dashchar = 912;
 
 		with (obj_plat_player) {
 			if (dashing)

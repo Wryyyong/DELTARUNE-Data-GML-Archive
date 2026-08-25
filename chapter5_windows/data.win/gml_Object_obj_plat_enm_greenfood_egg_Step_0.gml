@@ -1,7 +1,11 @@
 event_inherited();
 
-if (global.pause_plat)
+if (global.pause_plat) {
+	if (!paused)
+		on_pause();
+
 	exit;
+}
 
 if ((enemy_wave != "" || passive) && movecon < 8) {
 	movecon = 8;

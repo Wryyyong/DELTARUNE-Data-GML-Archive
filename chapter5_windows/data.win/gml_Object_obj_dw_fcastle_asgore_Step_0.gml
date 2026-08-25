@@ -1,7 +1,7 @@
 if (!init)
 	init = true;
 
-if (subcon == 0 && scr_trigcheck_ext("talk_" + string(con + 1), 1164)) {
+if (subcon == 0 && scr_trigcheck_ext("talk_" + string(con + 1), 1166)) {
 	if (con == 0) {
 		global.currentsong[0] = snd_init("asgore_serious.ogg");
 		global.currentsong[1] = snd_loop(global.currentsong[0]);
@@ -30,7 +30,7 @@ if (subcon == 0 && scr_trigcheck_ext("talk_" + string(con + 1), 1164)) {
 	}
 }
 
-if (subcon == 1 && scr_trigcheck_ext("fade_" + string(con + 1), 1164)) {
+if (subcon == 1 && scr_trigcheck_ext("fade_" + string(con + 1), 1166)) {
 	subcon = 2;
 	scr_delay_var("subcon", 3, 20);
 

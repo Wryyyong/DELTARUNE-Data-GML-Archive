@@ -35,20 +35,20 @@ if (con == 0) {
 
 if (con == 2 && !d_ex()) {
 	with (obj_castlereflect_manager) {
-		add_sprite_offset(6242, -2, 0);
-		add_sprite_offset(3992, 4, 0);
-		add_sprite_offset(2815, 4, 0);
-		add_sprite_offset(3102, 2, 0);
-		add_sprite_offset(2175, -1, 0);
-		add_sprite_offset(6544, 1, 0);
-		add_sprite_offset(1169, 2, 0);
-		add_sprite_offset(2798, 2, 0);
-		add_sprite_offset(2596, -2, 0);
-		add_sprite_offset(8356, -8, 0);
-		add_sprite_offset(4276, -9, 0);
-		add_sprite_offset(1288, -9, 0);
-		add_sprite_offset(3486, -9, 0);
-		add_sprite_offset(6991, -2, 0);
+		add_sprite_offset(6254, -2, 0);
+		add_sprite_offset(4001, 4, 0);
+		add_sprite_offset(2817, 4, 0);
+		add_sprite_offset(3107, 2, 0);
+		add_sprite_offset(2177, -1, 0);
+		add_sprite_offset(6556, 1, 0);
+		add_sprite_offset(1170, 2, 0);
+		add_sprite_offset(2800, 2, 0);
+		add_sprite_offset(2598, -2, 0);
+		add_sprite_offset(8371, -8, 0);
+		add_sprite_offset(4286, -9, 0);
+		add_sprite_offset(1289, -9, 0);
+		add_sprite_offset(3492, -9, 0);
+		add_sprite_offset(7003, -2, 0);
 	}
 
 	con = 10;
@@ -673,7 +673,7 @@ if (con == 2 && !d_ex()) {
 	});
 	c_wait(30);
 	c_customfunc(function() {
-		scr_script_repeat(snd_play, 24, 8, 383, undefined, 1.375);
+		scr_script_repeat(snd_play, 24, 8, 384, undefined, 1.375);
 	});
 	c_sel(gr);
 	c_autowalk(0);

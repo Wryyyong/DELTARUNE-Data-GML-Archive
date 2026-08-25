@@ -118,7 +118,7 @@ if (con == 3) {
 			if (despawn_when_stuck == 2) {
 				instance_destroy();
 			} else {
-				try_play_sound(300, 1, 1);
+				try_play_sound(301, 1, 1);
 				con = 3.5;
 				scr_jump_to_point(xstart, ystart, 12, 25, true);
 				scr_delay_var("con", 4, 40);
@@ -183,7 +183,7 @@ if (con == 11 && global.interact == 0) {
 }
 
 if (ceil((image_angle - 45) / 90) != last_imageangle) {
-	try_play_sound(300, 0.3, 1 + turnpitch);
+	try_play_sound(301, 0.3, 1 + turnpitch);
 	turnpitch *= 1.059;
 }
 

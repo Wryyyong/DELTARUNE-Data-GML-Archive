@@ -27,7 +27,7 @@ curtain.image_speed = 0;
 scr_depth(curtain, 1000);
 curtainbg = scr_marker_fromasset(findsprite(spr_dw_changing_room_curtain_back, "ASSETS"));
 curtainbg.sprite_index = spr_dw_castle_church_climb_curtainbg;
-var bgTopDecor = findsprite_all(6203, "ASSETS");
+var bgTopDecor = findsprite_all(6215, "ASSETS");
 
 for (var i = 0; i < array_length(bgTopDecor); i++)
 	scr_marker_fromasset(bgTopDecor[i], curtain.depth - 1);
@@ -44,9 +44,9 @@ climbflag = 1440;
 timber = 0;
 climbingcon = 0;
 stufftomove = [];
-array_push(stufftomove, 586);
-array_push(stufftomove, 1064);
-array_push(stufftomove, 1712);
+array_push(stufftomove, 587);
+array_push(stufftomove, 1066);
+array_push(stufftomove, 1714);
 var ws1 = findspriteinfo(spr_dw_church_climb_wallswitch, "ASSETS");
 wallswitch = scr_marker_ext(ws1.x, ws1.y, spr_dw_church_climb_wallswitch, 2, 2, 0, undefined, undefined, 99990);
 triginit = 0;

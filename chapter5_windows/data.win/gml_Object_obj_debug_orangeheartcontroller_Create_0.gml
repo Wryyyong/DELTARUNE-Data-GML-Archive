@@ -21,7 +21,7 @@ old_box = -4;
 new_box = -4;
 
 if (i_ex(obj_orangeheart))
-	heart = 1020;
+	heart = 1022;
 else
 	heart = instance_create((camerax() + (room_width / 2)) - 160, cameray() + (room_height / 2), obj_orangeheart);
 

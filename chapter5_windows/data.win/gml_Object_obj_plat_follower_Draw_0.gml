@@ -2,13 +2,13 @@ image_blend = merge_color(#8F8F8F, c_white, important_blend);
 
 if (is_platform_mode == 3) {
 	if (long > 0.05) {
-		var spr = 5676;
+		var spr = 5688;
 
 		if (image_index == 1)
 			spr = 345;
 
 		if (image_index == 2)
-			spr = 3123;
+			spr = 3128;
 
 		var xoffset = -10 + (-32 * long);
 		var yy = (((y - 16) + (2 * image_index)) - 4) + (2 * image_index);

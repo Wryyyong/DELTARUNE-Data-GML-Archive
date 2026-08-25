@@ -2,7 +2,7 @@ depth = 4000;
 ps = part_system_create();
 part_system_automatic_draw(ps, false);
 ptleaves = part_type_create();
-part_type_sprite(ptleaves, 1691, false, false, true);
+part_type_sprite(ptleaves, 1693, false, false, true);
 part_type_speed(ptleaves, 2, 4, 0, 0);
 part_type_direction(ptleaves, -40, -90, 0, 0);
 part_type_life(ptleaves, 900, 900);

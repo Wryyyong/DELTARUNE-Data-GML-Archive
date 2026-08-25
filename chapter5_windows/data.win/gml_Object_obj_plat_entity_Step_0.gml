@@ -78,7 +78,7 @@ if (physics && !paused && !custom_paused) {
 	if (vspeed > 0)
 		_ycheck = y + ceil(abs(vspeed) + 4);
 
-	var _ground = scr_ground_checks(x, _ycheck, 706);
+	var _ground = scr_ground_checks(x, _ycheck, 708);
 	var _slope = -4;
 
 	if (instance_exists(_ground)) {

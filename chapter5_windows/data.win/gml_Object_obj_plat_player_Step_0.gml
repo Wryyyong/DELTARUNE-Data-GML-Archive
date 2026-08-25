@@ -172,9 +172,9 @@ if (dash_transition_con > 0 && !targetmode) {
 				}, 19);
 
 				if (name == "susie")
-					force_animation(1185, 19, true);
+					force_animation(1186, 19, true);
 				else
-					force_animation(6347, 19, true);
+					force_animation(6359, 19, true);
 
 				image_speed = 0;
 			}
@@ -753,7 +753,7 @@ if (!hurt) {
 				image_alpha = 0.3;
 				fadeSpeed = 0.05;
 				image_blend = c_white;
-				image_xscale = 2;
+				image_xscale = other.image_xscale;
 				depth = other.depth + 1000;
 				hspeed = -other.static_dash_fake_speed * 0.5;
 				scr_lerpvar("hspeed", hspeed, -other.static_dash_fake_speed, 3);
@@ -861,7 +861,7 @@ if (dashing || jumping == 3 || fallen_in_pit) {
 	}
 
 	if (grounded && (t % 2) == 0) {
-		with (scr_vfx_above(5967)) {
+		with (scr_vfx_above(5979)) {
 			depth = other.depth + 2;
 			y = other.bbox_bottom;
 			image_xscale = other.image_xscale;

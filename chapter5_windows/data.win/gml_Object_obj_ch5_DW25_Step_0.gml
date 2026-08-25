@@ -36,9 +36,9 @@ if (con < 0)
 
 if (con == 0 && !d_ex()) {
 	with (obj_castlereflect_manager) {
-		add_sprite_offset(7624, 3, 0);
-		add_sprite_offset(8371, 11, 0);
-		add_sprite_offset(6266, -2, 0);
+		add_sprite_offset(7638, 3, 0);
+		add_sprite_offset(8386, 11, 0);
+		add_sprite_offset(6278, -2, 0);
 	}
 
 	con = 3;

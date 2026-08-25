@@ -17,22 +17,22 @@ init = 0;
 type = 0;
 roomCenterX = room_width * 0.5;
 roomCenterY = room_height * 0.5;
-logoDel = scr_marker_fancy(roomCenterX, roomCenterY, 7105);
+logoDel = scr_marker_fancy(roomCenterX, roomCenterY, 7119);
 logoDel.image_alpha = 0;
 logoDel.image_index = 0;
 logoDel.depth = 19900;
 logoDel.offset = 32;
-logoTa = scr_marker_fancy(roomCenterX, roomCenterY, 7105);
+logoTa = scr_marker_fancy(roomCenterX, roomCenterY, 7119);
 logoTa.image_alpha = 0;
 logoTa.image_index = 1;
 logoTa.depth = 19900;
 logoTa.offset = 169;
-logoRune = scr_marker_fancy(roomCenterX, roomCenterY, 7105);
+logoRune = scr_marker_fancy(roomCenterX, roomCenterY, 7119);
 logoRune.image_alpha = 0;
 logoRune.image_index = 2;
 logoRune.depth = 19900;
 logoRune.offset = 284;
-logoAll = scr_marker_fancy(roomCenterX, roomCenterY, 2769);
+logoAll = scr_marker_fancy(roomCenterX, roomCenterY, 2771);
 logoAll.image_alpha = 0;
 logoAll.image_index = 2;
 logoAll.depth = 20000;
@@ -70,7 +70,7 @@ bigSparkleStep = function() {
 	speed = main_alpha * 0.25;
 };
 
-bigSparkles = findspriteinfo_all(2350);
+bigSparkles = findspriteinfo_all(2352);
 
 for (var i = 0; i < array_length(bigSparkles); i++) {
 	bigSparkles[i] = scr_makemarker_fromstruct(bigSparkles[i], true);

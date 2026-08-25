@@ -4,7 +4,7 @@ if (con == 1) {
 	var _holedepth = depth;
 	con = 2;
 	obj_mainchara.cutscene = 1;
-	var kris = 1198;
+	var kris = 1200;
 	kris.freeze = true;
 	kris.fun = true;
 	global.flag[7] = 1;
@@ -110,7 +110,7 @@ if (con == 11) {
 	var _holedepth = depth;
 	var umbr = umbrella;
 	timer++;
-	var kris = 1198;
+	var kris = 1200;
 
 	if (timer == 1) {
 		k_d();

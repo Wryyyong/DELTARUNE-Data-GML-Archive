@@ -10,5 +10,5 @@ if (obj_mainchara.holding_item != -4)
 pickup_cooldown = 2;
 event_inherited();
 can_transform = 99;
-__silhouette = 1470;
+__silhouette = 1472;
 skipdepth = false;

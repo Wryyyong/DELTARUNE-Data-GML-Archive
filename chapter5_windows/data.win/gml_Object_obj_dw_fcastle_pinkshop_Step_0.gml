@@ -285,15 +285,15 @@ with (green) {
 			timer++;
 
 			if (timer == 1)
-				sprite_set(gr, 7238, 0, 0);
+				sprite_set(gr, 7252, 0, 0);
 
 			if (timer == 15) {
-				sprite_set(gr, 7238, 1, 0);
+				sprite_set(gr, 7252, 1, 0);
 				snd_play(snd_xylophone_blink);
 			}
 
 			if (timer == 30) {
-				sprite_set(gr, 7455, 0, 0);
+				sprite_set(gr, 7469, 0, 0);
 				timer = 0;
 				myinteract = 3.5;
 			}
@@ -493,7 +493,7 @@ if (con == 45) {
 			};
 		}
 
-		setxy(loc.x, loc.y, 1198);
+		setxy(loc.x, loc.y, 1200);
 
 		with (obj_caterpillarchara) {
 			var memfacing = facing[0];

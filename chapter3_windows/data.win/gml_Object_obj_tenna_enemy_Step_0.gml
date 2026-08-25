@@ -1174,7 +1174,7 @@ if (minigamefailcount > minigamefailcountprev && minigameinsanity) {
 		if (global.hp[global.char[ti]] > 0 && global.char[ti] != 0) {
 			scr_damage();
 
-			if (i_ex(dmgwriter)) {
+			if (dmgwriter != -4 && i_ex(dmgwriter)) {
 				if (ti == 0)
 					dmgwriter.x -= 70;
 
@@ -1190,7 +1190,7 @@ if (minigamefailcount > minigamefailcountprev && minigameinsanity) {
 			}
 		}
 
-		if (phaseturn == 18 && i_ex(dmgwriter)) {
+		if (phaseturn == 18 && dmgwriter != -4 && i_ex(dmgwriter)) {
 			if (ti == 1)
 				dmgwriter.x += 20;
 

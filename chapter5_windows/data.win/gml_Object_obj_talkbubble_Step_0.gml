@@ -17,29 +17,29 @@ if (init == 0) {
 
 		if (speaker == "ralsei" || speaker == "Ralsei" || speaker == "ra" || speaker == "r") {
 			dropColor = hexcolor(#6FD213);
-			talksnd = 274;
+			talksnd = 275;
 		}
 
 		if (speaker == "susie" || speaker == "Susie" || speaker == "su" || speaker == "s") {
 			dropColor = hexcolor(#740C83);
-			talksnd = 271;
+			talksnd = 272;
 		}
 
 		if (speaker == "tenna" || speaker == "Tenna" || speaker == "te" || speaker == "t") {
 			specialtalk = "tenna";
 			dropColor = 65535;
-			talksnd = 271;
+			talksnd = 272;
 		}
 
 		if (speaker == "lancer" || speaker == "Lancer" || speaker == "la" || speaker == "l") {
 			dropColor = 12420437;
-			talksnd = 277;
+			talksnd = 278;
 		}
 	} else {
 		speaker = "tenna";
 		specialtalk = "tenna";
 		dropColor = 65535;
-		talksnd = 271;
+		talksnd = 272;
 		talkrate = 3;
 		talkcount = 5;
 	}

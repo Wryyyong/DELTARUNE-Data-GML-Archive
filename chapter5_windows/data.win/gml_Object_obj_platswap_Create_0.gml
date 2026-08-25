@@ -18,7 +18,7 @@ if (!variable_global_exists("start_in_platmode"))
 starting_mode = global.start_in_platmode;
 plat_init = 0;
 spawn_delay = 0;
-floor_obj = 650;
+floor_obj = 652;
 
 with (floor_obj)
 	other.yscale_open = image_yscale;

@@ -308,7 +308,7 @@ if (cutscenecon == 1.2) {
 	}, hopschef);
 	c_talk_wait();
 	c_customfunc(make_bounceflower, true);
-	c_snd_play(684, 1, 0.5);
+	c_snd_play(685, 1, 0.5);
 	c_wait(30);
 	c_pan(cam.x, cam.y - 1100, 240);
 	c_wait(45);
@@ -361,7 +361,7 @@ if (cutscenecon == 4) {
 	instance_create(0, 0, obj_plat_bread_manager);
 }
 
-if (cutscenecon < 5 && !bounceflower_should_disable && scr_trigcheck_ext("start_minigame", 910)) {
+if (cutscenecon < 5 && !bounceflower_should_disable && scr_trigcheck_ext("start_minigame", 912)) {
 	cutscenecon = 5;
 	snd_free(global.currentsong[0]);
 	global.currentsong[0] = snd_init("mus_race.ogg");
@@ -541,11 +541,11 @@ if (cutscenecon == 6) {
 		c_facenext("susie", "6");
 		c_msgnextsubloc("\\E6* ..^1. wait^1, didn't we do something bad just now?/", (global.lang == "ja") ? stringset("&\t\t\t") : stringset("&"), "obj_dw_garden_hopschef_slash_Step_0_gml_680_0");
 		c_sel(su);
-		c_spritenext(6510);
+		c_spritenext(6522);
 		c_facenext("ralsei", "K");
 		c_msgnextsubloc("\\EK* Umm^1, it's fine^1. Look./%", (global.lang == "ja") ? stringset("&\t\t\t") : stringset("&"), "obj_dw_garden_hopschef_slash_Step_0_gml_684_0");
 		c_sel(ra);
-		c_spritenext(6756, 0, 0);
+		c_spritenext(6768, 0, 0);
 		c_talk_wait();
 		c_sprite(spr_plat_ralsei_spell);
 		c_addxy(-30, 0);

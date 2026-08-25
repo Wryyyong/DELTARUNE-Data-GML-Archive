@@ -352,8 +352,8 @@ if (con == 20) {
 	c_talk_wait();
 	c_wait(45);
 	c_sprite(spr_susieu_dark_faceleft);
-	c_var_instance(1368, "fun", 1);
-	c_var_instance(1368, "sprite_index", spr_susieu_dark_faceleft);
+	c_var_instance(1369, "fun", 1);
+	c_var_instance(1369, "sprite_index", spr_susieu_dark_faceleft);
 	c_var_instance(kris, "fun", 1);
 	c_var_instance(kris, "sprite_index", spr_krisu_dark_slightright);
 	c_wait(6);
@@ -455,8 +455,8 @@ if (con == 26.1 && !d_ex()) {
 	c_walkdirect_speed(400, 282, 4);
 	c_wait(30);
 	c_var_instance(id, "con", 120);
-	c_var_instance(1368, "fun", 1);
-	c_var_instance(1368, "sprite_index", spr_susie_right_dw);
+	c_var_instance(1369, "fun", 1);
+	c_var_instance(1369, "sprite_index", spr_susie_right_dw);
 	c_actortokris();
 	c_actortocaterpillar();
 	c_terminatekillactors();
@@ -937,7 +937,7 @@ if (creepcon == 4) {
 		}
 
 		if (!i_ex(susie))
-			susie = 1368;
+			susie = 1369;
 
 		susie.visible = false;
 		snd_play(snd_grab);
@@ -1037,7 +1037,7 @@ if (makelilkrisleave == true) {
 }
 
 if (creepcon == 6) {
-	susie = 1368;
+	susie = 1369;
 	kris.x = krisandsusie.x - 62;
 	kris.y = krisandsusie.y + 16;
 	susie.x = krisandsusie.x - 16;

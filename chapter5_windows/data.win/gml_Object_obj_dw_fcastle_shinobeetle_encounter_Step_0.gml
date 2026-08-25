@@ -16,7 +16,7 @@ if (!init) {
 			if (instance_exists(other.npc_shino_r))
 				add_reflection(other.npc_shino_r.marker);
 
-			add_sprite_offset(4503, 0, -6);
+			add_sprite_offset(4513, 0, -6);
 		}
 	}
 
@@ -27,8 +27,8 @@ if (!init) {
 
 	with (obj_castlereflect_manager) {
 		add_reflection(other.table_marker);
-		add_sprite_offset(2127, 2, 0);
-		substitute_sprite(2127, 7927);
+		add_sprite_offset(2129, 2, 0);
+		substitute_sprite(2129, 7942);
 	}
 
 	with (obj_custom_interactable_solid) {

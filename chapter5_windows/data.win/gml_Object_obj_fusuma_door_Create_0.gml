@@ -21,11 +21,11 @@ if (!instance_exists(obj_culling_manager))
 
 con = 0;
 far_background = false;
-__framesprite = 5933;
-__left_door_sprite = 2190;
-__left_mask_sprite = 1112;
-__right_door_sprite = 2988;
-__right_mask_sprite = 896;
+__framesprite = 5945;
+__left_door_sprite = 2192;
+__left_mask_sprite = 1113;
+__right_door_sprite = 2992;
+__right_mask_sprite = 897;
 elevatorlerp = 0;
 left_door_offset = 6;
 right_door_offset = 27;

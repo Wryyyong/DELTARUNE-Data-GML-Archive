@@ -2,13 +2,24 @@ var _bounced = false;
 var _bounced_forcedir = -1;
 var _lane_distance = 40;
 
+if (made == 0) {
+	if (mode == 0) {
+		if (global.flag[1914] == 1) {
+			fuse_time += 4;
+			warn_time += 4;
+		}
+	}
+
+	made = 1;
+}
+
 if (air_time <= 0) {
 	frames_since_airtime++;
 
 	if (mode == 1) {
 		with (obj_pink_battlemovement) {
 			other.x = x - 4;
-			other.y = y - 136;
+			other.y = y - 4 - (132 * ((1 + other.scale_multiplier) / 2));
 		}
 	}
 } else {
@@ -101,7 +112,32 @@ fuse_frame++;
 if (fuse_frame >= 4)
 	fuse_frame -= 4;
 
-image_xscale = 2 + (0.5 / max(1, fuse_time * (1/3)));
+if (flashbang > 0) {
+	flashbang = max(0, flashbang - 0.125);
+} else if (scale_multiplier > 1) {
+	flashbang -= 0.25;
+
+	if (flashbang <= -1)
+		flashbang = 0;
+}
+
+if (bling > 0) {
+	bling_frame++;
+
+	if ((bling >= 6 && bling_frame >= 1) || bling_frame >= 6) {
+		bling_frame = 0;
+		bling_dir += (0.25 + random(0.75));
+
+		if (bling_dir >= 1)
+			bling_dir -= 1;
+
+		bling_dist += 4;
+		instance_create_depth(x + lengthdir_x(bling_dist, 150 + (240 * bling_dir)), y + lengthdir_y(bling_dist, 150 + (240 * bling_dir)), depth - 1, obj_fx_pinkchargestar);
+		bling--;
+	}
+}
+
+image_xscale = (2 + (0.5 / max(1, fuse_time * (1/3)))) * scale_multiplier;
 image_yscale = image_xscale;
 fuse_time--;
 
@@ -130,7 +166,7 @@ if (_bounced) {
 }
 
 if (fuse_time <= 0) {
-	var _scaling = 8;
+	var _scaling = 8 * scale_multiplier;
 	snd_play(snd_explosion_mmx, 0.975, 1);
 	snd_play(snd_explosion_mmx, 0.9, 1/3);
 	scr_shakescreen(13);
@@ -149,12 +185,13 @@ if (fuse_time <= 0) {
 			_yy += lengthdir_y(48, _dir);
 
 			with (obj_dokiheart) {
-				if (x > (_xx - 48) && x < (_xx + 48) && y > (_yy - 48) && y < (_yy + 48) && speed == 0 && lifetime >= 30)
+				if (x > (_xx - 48) && x < (_xx + 48) && y > (_yy - 48) && y < (_yy + 48) && speed == 0 && lifetime >= 24)
 					instance_destroy();
 			}
 
 			_boom = instance_create_depth(_xx, _yy, -10, obj_pinkbombexplosion);
 			_boom.sprite_index = spr_fusebomb_explosion_2;
+			_boom.mask_index = spr_fusebomb_explosion_2_oldmask;
 			_boom.image_angle = _dir + 270;
 			_boom.image_xscale = _boom.image_xscale * _scaling;
 			_boom.image_yscale = _boom.image_yscale * _scaling;

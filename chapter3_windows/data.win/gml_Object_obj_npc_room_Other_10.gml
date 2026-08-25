@@ -1985,10 +1985,10 @@ if (room == room_dw_backstage) {
 }
 
 if (skip == 0) {
-	var objInd = 396;
+	var objInd = 398;
 
 	if (global.chapter == 3 && room == room_dw_ch3_man)
-		objInd = 184;
+		objInd = 185;
 
 	remanimspeed = image_speed;
 	myinteract = 3;

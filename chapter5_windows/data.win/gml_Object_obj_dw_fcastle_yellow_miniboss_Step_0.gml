@@ -174,14 +174,14 @@ if (con == 2 && !i_ex(obj_cutscene_master)) {
 	global.interact = 0;
 }
 
-if (scr_trigcheck_ext("leftbounce", 910)) {
+if (scr_trigcheck_ext("leftbounce", 912)) {
 	with (obj_slashpusher) {
 		if (index == 20)
 			angle = 150;
 	}
 }
 
-if (scr_trigcheck_ext("rightbounce", 910)) {
+if (scr_trigcheck_ext("rightbounce", 912)) {
 	with (obj_slashpusher) {
 		if (index == 20)
 			angle = 30;
@@ -212,20 +212,20 @@ if (con == 1) {
 		with (obj_plat_player)
 			x = arg0.x;
 	}, kr_actor);
-	c_plat_moveto(su_actor, 910, -80);
-	c_plat_moveto(ra_actor, 910, 80);
+	c_plat_moveto(su_actor, 912, -80);
+	c_plat_moveto(ra_actor, 912, 80);
 	c_wait(10);
 	c_plat_goal_reached(su_actor);
 	c_plat_goal_reached(ra_actor);
 	c_sndplay(snd_swing);
-	c_plat_animate(su_actor, 8085);
-	c_plat_animate(ra_actor, 2415);
-	c_plat_animate(kr_actor, 5476);
+	c_plat_animate(su_actor, 8100);
+	c_plat_animate(ra_actor, 2417);
+	c_plat_animate(kr_actor, 5488);
 	c_wait(15);
 	c_sndplay(snd_feather_get);
-	c_plat_animate(su_actor, 6036);
-	c_plat_animate(ra_actor, 7809);
-	c_plat_animate(kr_actor, 6177);
+	c_plat_animate(su_actor, 6048);
+	c_plat_animate(ra_actor, 7823);
+	c_plat_animate(kr_actor, 6189);
 	c_wait(45);
 	c_speaker("no_name");
 
@@ -349,7 +349,7 @@ if (kaw_con == 1) {
 				}
 
 				if (height_percent < 1)
-					scr_vfxsprite(choose(4019, 4017), random_range(bbox_left, bbox_right), bbox_bottom, depth - 5, 0.5, random(1), -1, 0.02);
+					scr_vfxsprite(choose(4029, 4027), random_range(bbox_left, bbox_right), bbox_bottom, depth - 5, 0.5, random(1), -1, 0.02);
 			};
 		}
 

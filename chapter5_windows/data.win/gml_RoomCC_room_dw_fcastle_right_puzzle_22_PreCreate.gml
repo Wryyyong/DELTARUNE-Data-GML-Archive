@@ -1,4 +1,4 @@
-attached_object_index = 1238;
+attached_object_index = 1240;
 attached_object_struct = {
 	image_xscale: 2,
 	image_yscale: 2,

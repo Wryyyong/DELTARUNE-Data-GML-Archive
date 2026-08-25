@@ -50,8 +50,8 @@ if (init == 0) {
 		blockerlist[i] = susie.blockerlist[i];
 
 		if (ignoreplayer == 1) {
-			if (blockerlist[i] == 544)
-				blockerlist[i] = 322;
+			if (blockerlist[i] == 546)
+				blockerlist[i] = 323;
 		}
 	}
 

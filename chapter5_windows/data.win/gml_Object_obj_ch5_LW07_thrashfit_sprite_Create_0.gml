@@ -1,9 +1,9 @@
 _surface = -4;
 _sprite = -4;
 _sprite_hat = -4;
-_hair_sprite = 4336;
-_shirt_sprite = 2109;
-_shoes_sprite = 6556;
+_hair_sprite = 4346;
+_shirt_sprite = 2111;
+_shoes_sprite = 6568;
 _enabled = false;
 _hat_enabled = true;
 _print_mode = false;
@@ -17,9 +17,9 @@ _flash_alpha = 0;
 
 init = function(arg0 = false, arg1 = true) {
 	if (arg0) {
-		_hair_sprite = arg1 ? 3293 : 6065;
-		_shirt_sprite = 2249;
-		_shoes_sprite = 4072;
+		_hair_sprite = arg1 ? 3299 : 6077;
+		_shirt_sprite = 2251;
+		_shoes_sprite = 4082;
 	}
 
 	_enabled = true;

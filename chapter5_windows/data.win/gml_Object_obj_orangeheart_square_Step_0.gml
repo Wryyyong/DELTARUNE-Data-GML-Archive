@@ -14,7 +14,7 @@ if (timer == 5) {
 
 if (booster) {
 	with (obj_orangeheart) {
-		var controller = 743;
+		var controller = 745;
 
 		if ((x + 10) > (other.x + other.bbox.x2)) {
 			other.booster = false;
@@ -45,7 +45,7 @@ if (booster) {
 
 if (stopper) {
 	with (obj_orangeheart) {
-		var controller = 743;
+		var controller = 745;
 
 		if ((x + 20) > (other.x + other.bbox.x1)) {
 			other.stopper = false;

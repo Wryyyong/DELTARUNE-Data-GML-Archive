@@ -1,4 +1,4 @@
-creator = 1500;
+creator = 1502;
 creator_x = creator.x + (creator.sprite_width / 2);
 creator_y = creator.y + (creator.sprite_height / 2);
 depth = creator.depth - 1;

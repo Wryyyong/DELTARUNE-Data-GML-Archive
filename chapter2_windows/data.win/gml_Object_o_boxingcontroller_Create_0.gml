@@ -12,6 +12,15 @@ wireframe_boxing = 0;
 if (room == room_dw_cyber_queen_boxing)
 	wireframe_boxing = 1;
 
+if (global.hp[1] < 1)
+	global.hp[1] = 1;
+
+if (global.hp[2] < 1)
+	global.hp[2] = 1;
+
+if (global.hp[3] < 1)
+	global.hp[3] = 1;
+
 if (wireframe_boxing == 0) {
 	health_count = global.hp[1];
 	health_count_max = global.maxhp[1];

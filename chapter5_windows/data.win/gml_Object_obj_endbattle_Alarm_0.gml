@@ -8,7 +8,7 @@ with (obj_mainchara) {
 		instance_create(x, y, obj_plat_player);
 		instance_destroy();
 		instance_create(camerax() + 320, cameray() + 240, obj_plat_camera);
-		obj_plat_camera.target = 910;
+		obj_plat_camera.target = 912;
 
 		with (obj_plat_player) {
 			act_enabled = false;

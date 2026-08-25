@@ -1,6 +1,6 @@
 screensurface = -4;
 depth = depthset;
-palette = 3534;
+palette = 3540;
 i_pal = shader_get_uniform(shd_palettemapper_simple, "iPalette");
 i_idx = shader_get_uniform(shd_palettemapper_simple, "paletteIdx");
 i_width = shader_get_uniform(shd_palettemapper_simple, "paletteWidth");

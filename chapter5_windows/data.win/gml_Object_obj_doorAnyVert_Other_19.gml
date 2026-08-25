@@ -2,13 +2,13 @@ if (global.interact == 3)
 	exit;
 
 event_inherited();
-var _player = 1198;
+var _player = 1200;
 
 if (!instance_exists(_player)) {
-	_player = 910;
+	_player = 912;
 
 	if (!instance_exists(_player))
-		_player = 954;
+		_player = 956;
 }
 
 var _w = abs(bbox_right - x);

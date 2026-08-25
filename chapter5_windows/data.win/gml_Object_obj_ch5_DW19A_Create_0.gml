@@ -12,7 +12,7 @@ flowerking_marker = scr_marker(1220, -38, bg_building_flowershop);
 flowerking_marker.depth = 970000;
 flowerking_shadow_marker = scr_marker(1220, -38, spr_lw_flowerking_shadow);
 flowerking_shadow_marker.depth = 969999;
-_door_marker = scr_marker_fancy(1232, 61, 7301);
+_door_marker = scr_marker_fancy(1232, 61, 7315);
 
 with (_door_marker) {
 	depth = 950000;

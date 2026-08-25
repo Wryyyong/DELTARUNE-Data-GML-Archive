@@ -66,7 +66,7 @@ if (con == 10.1) {
 	c_wait(15);
 	c_sel(ye);
 	c_autowalk(0);
-	c_sprite_set(ye, 1169, 0);
+	c_sprite_set(ye, 1170, 0);
 	c_customfunc(function() {
 		with (ye_actor)
 			anim = scr_lerpvar("image_index", 0, 2, 20);
@@ -82,9 +82,9 @@ if (con == 10.1) {
 			}
 		}
 	});
-	c_msgsprite(ye, 8430, 0, 0.16666666666666666);
+	c_msgsprite(ye, 8445, 0, 0.16666666666666666);
 	c_msgnextsubloc("~1* Have a great'un!/%", (global.lang == "ja") ? "\\m4\t\t\t" : "\\m4\t\t", (global.lang == "ja") ? "&\t\t\t\t" : "&\t\t", "obj_dw_fcastle_sandtrap_slash_Other_12_gml_76_0");
-	c_msgsprite(ye, 985, 0, 0.25);
+	c_msgsprite(ye, 986, 0, 0.25);
 	c_talk();
 	c_wait_talk();
 	c_sel(ye);
@@ -199,7 +199,7 @@ if (con == 15.1) {
 	var lay = "CUT2";
 	scr_cutscene_make();
 	scr_maincharacters_actors();
-	var kr1 = 1198;
+	var kr1 = 1200;
 	var su1 = su_actor;
 	var ra1 = ra_actor;
 	var kr2 = findspriteinfo(spr_krisr_dark, lay);
@@ -469,7 +469,7 @@ if (con == 20.1) {
 	c_sel(su);
 	c_autowalk(0);
 	c_sprite_set(ra, 625, undefined, 0.25);
-	c_sprite_set(su, 3175, undefined, 0.25);
+	c_sprite_set(su, 3180, undefined, 0.25);
 	c_var_instance(id, "sudig", true);
 	c_var_instance(id, "radig", true);
 	c_wait(45);
@@ -503,7 +503,7 @@ if (con == 20.1) {
 	c_wait(yewalk);
 	c_sel(ye);
 	c_autowalk(0);
-	c_sprite_set(ye, 3790, undefined, 0.25);
+	c_sprite_set(ye, 3799, undefined, 0.25);
 	c_var_instance(id, "yedig", true);
 	c_wait(90);
 	c_speaker("yellow");
@@ -522,20 +522,20 @@ if (con == 20.1) {
 	c_imagespeed(0);
 	c_sel(ye);
 	c_imagespeed(0);
-	c_sprite_set(su, 6540, 0, 0);
+	c_sprite_set(su, 6552, 0, 0);
 	c_wait_talk();
 	c_wait(4);
-	c_sprite_set(su, 7539, 0, 0);
+	c_sprite_set(su, 7553, 0, 0);
 	c_wait(15);
 	c_snd_play(snd_xylophone_blink);
-	c_sprite_set(su, 7539, 1, 0);
+	c_sprite_set(su, 7553, 1, 0);
 	c_wait(6);
-	c_sprite_set(su, 7539, 0, 0);
+	c_sprite_set(su, 7553, 0, 0);
 	c_wait(6);
 	c_snd_play(snd_xylophone_blink);
-	c_sprite_set(su, 7539, 1, 0);
+	c_sprite_set(su, 7553, 1, 0);
 	c_wait(6);
-	c_sprite_set(su, 7539, 0, 0);
+	c_sprite_set(su, 7553, 0, 0);
 	c_wait(30);
 	c_snd_play(snd_wing);
 	c_sel(su);
@@ -619,7 +619,7 @@ if (con == 20.1) {
 	});
 	c_wait(15);
 	c_wait(15);
-	c_sprite_set(ye, 5503, 0, 0);
+	c_sprite_set(ye, 5515, 0, 0);
 	c_speaker("yellow");
 	c_msgsetsubloc(0, "~1* Nice^1! Y'all dug a perfect~2hole jus' for lil' old me./%", (global.lang == "ja") ? "\\m4\t\t\t" : "\\m4\t\t", (global.lang == "ja") ? "&\t\t\t\t" : "&\t\t", "obj_dw_fcastle_sandtrap_slash_Other_12_gml_585_0");
 	c_talk_wait();
@@ -647,21 +647,21 @@ if (con == 20.1) {
 	c_msgsetloc(0, "\\EK* Uhh^1, actually^1. You don't need^1. This./", "obj_dw_fcastle_sandtrap_slash_Other_12_gml_601_0");
 	c_facenext("yellow", 0);
 	c_msgnextsubloc("~1* Huh^1? Whyzat?/", (global.lang == "ja") ? "\\m4\t\t\t" : "\\m4\t\t", (global.lang == "ja") ? "&\t\t\t\t" : "&\t\t", "obj_dw_fcastle_sandtrap_slash_Other_12_gml_603_0");
-	c_msgsprite(ye, 2798);
+	c_msgsprite(ye, 2800);
 	c_msgsprite(su, su_actor.usprite, 0, 0);
 	c_facenext("susie", "D");
 	c_msgnextloc("\\ED* ..^1. look./", "obj_dw_fcastle_sandtrap_slash_Other_12_gml_608_0");
 	c_msgsprite(ye, ye_actor.dsprite);
-	c_msgsprite(su, 8172);
+	c_msgsprite(su, 8187);
 	c_msgnextloc("\\ES* We just..^1. wanted the key^1, okay?/", "obj_dw_fcastle_sandtrap_slash_Other_12_gml_612_0");
-	c_msgsprite(su, 5671);
+	c_msgsprite(su, 5683);
 	c_msgnextloc("\\ET* You're a nice guy^1. We didn't want you to bury yourself./", "obj_dw_fcastle_sandtrap_slash_Other_12_gml_615_0");
 	c_msgsprite(su, su_actor.usprite);
 	c_facenext("yellow", 0);
 	c_msgnextsubloc("~1* Oh^1, my tin stars..^1. y'all are~2just too kind./", (global.lang == "ja") ? "\\m4\t\t\t" : "\\m4\t\t", (global.lang == "ja") ? "&\t\t\t\t" : "&\t\t", "obj_dw_fcastle_sandtrap_slash_Other_12_gml_619_0");
-	c_msgsprite(ye_actor, 5503, 0, 0);
+	c_msgsprite(ye_actor, 5515, 0, 0);
 	c_msgnextsubloc("~1* No buryin'. I'll take it to~2my little cowboy heart./", (global.lang == "ja") ? "\\m4\t\t\t" : "\\m4\t\t", (global.lang == "ja") ? "&\t\t\t\t" : "&\t\t", "obj_dw_fcastle_sandtrap_slash_Other_12_gml_621_0");
-	c_msgsprite(ye_actor, 5503, 1, 0);
+	c_msgsprite(ye_actor, 5515, 1, 0);
 	c_msgnextsubloc("~1* Now^1, I gotta go to the next~2room now./%", (global.lang == "ja") ? "\\m4\t\t\t" : "\\m4\t\t", (global.lang == "ja") ? "&\t\t\t\t" : "&\t\t", "obj_dw_fcastle_sandtrap_slash_Other_12_gml_623_0");
 	c_msgsprite(ye_actor, ye_actor.dsprite, 0, 0);
 	c_talk_wait();
@@ -691,7 +691,7 @@ if (con == 20.1) {
 	c_wait(15);
 	c_sel(ye);
 	c_autowalk(0);
-	c_sprite_set(ye, 985, 0, 0.25);
+	c_sprite_set(ye, 986, 0, 0.25);
 	c_msgside("bottom");
 	c_speaker("yellow");
 	c_msgsetsubloc(0, "~1* Y'all take it easy!/%", (global.lang == "ja") ? "\\m4\t\t\t" : "\\m4\t\t", (global.lang == "ja") ? "&\t\t\t\t" : "&\t\t", "obj_dw_fcastle_sandtrap_slash_Other_12_gml_654_0");
@@ -716,7 +716,7 @@ if (con == 20.1) {
 	c_wait(round(yewait / 2));
 	c_wait(8);
 	c_customfunc(function() {
-		tempface = scr_marker_fancy(0, 0, 8162);
+		tempface = scr_marker_fancy(0, 0, 8177);
 
 		with (tempface) {
 			cam = scr_getcam();
@@ -870,7 +870,7 @@ if (con == 50) {
 		blue = scr_marker_fromasset(findsprite(spr_blue_walk_l, "CUT_BLUE"));
 		blue.sprite_index = spr_blue_crouch;
 		bltrigs = [];
-		var trigs = findsprite_all(1970, "CUT_BLUE", 16743034);
+		var trigs = findsprite_all(1972, "CUT_BLUE", 16743034);
 
 		for (var i = 0; i < array_length(trigs); i++) {
 			array_push(bltrigs, scr_marker_fromasset(trigs[i]));
@@ -918,7 +918,7 @@ if (con == 51) {
 	var krwait1 = c_walkto_straight(kr1, kr2, 4, 1, "d");
 	c_sel(su);
 	var suwait1 = c_walkto_straight(su1, su2, 4, 1, "d");
-	c_delay_sprite(suwait1 + 1, su_actor, 1544);
+	c_delay_sprite(suwait1 + 1, su_actor, 1546);
 	c_sel(ra);
 	var rawait1 = c_walkto_straight(ra1, ra2, 4, 1, "d");
 	c_delay_sprite(rawait1 + 1, ra_actor, 496);
@@ -936,18 +936,18 @@ if (con == 51) {
 	c_msgsprite(su, 580, 0, 0);
 	c_facenext("bluef", "2");
 	c_msgnextloc("\\E2* \"This one.\"/", "obj_dw_fcastle_sandtrap_slash_Other_12_gml_904_0");
-	c_msgsprite(blue, 1366);
-	c_msgsprite(ra, 4897, 0, 0);
-	c_msgsprite(su, 7408, 0, 0);
+	c_msgsprite(blue, 1367);
+	c_msgsprite(ra, 4908, 0, 0);
+	c_msgsprite(su, 7422, 0, 0);
 	c_facenext("susie", "G");
 	c_msgnextloc("\\EG* Or othered^1. Ones./", "obj_dw_fcastle_sandtrap_slash_Other_12_gml_909_0");
 	c_facenext("bluef", "3");
 	c_msgnextloc("\\E3* .../%", "obj_dw_fcastle_sandtrap_slash_Other_12_gml_911_0");
-	c_msgsprite(blue, 7773);
+	c_msgsprite(blue, 7787);
 	c_talk_wait();
 	c_wait(15);
 	c_snd_play(snd_wing);
-	c_sprite_set(blue, 6576);
+	c_sprite_set(blue, 6588);
 	c_speaker("bluef");
 	c_msgsetloc(0, "\\E0* Listen^1, you three^1. Integrity..^1. is a virtue./", "obj_dw_fcastle_sandtrap_slash_Other_12_gml_920_0");
 	c_msgnextloc("\\Ey* Now^1, is there anything you would like to tell Mr. Butterfly?/%", "obj_dw_fcastle_sandtrap_slash_Other_12_gml_921_0");
@@ -955,7 +955,7 @@ if (con == 51) {
 		with (blue)
 			scr_depth(undefined, -500);
 	});
-	c_msgsprite(blue, 5141, 0, 0.25);
+	c_msgsprite(blue, 5153, 0, 0.25);
 	c_talk_wait();
 	c_wait(30);
 	c_customfunc(function() {
@@ -1015,7 +1015,7 @@ if (con == 51) {
 	c_msgstay(0);
 	c_speaker("bluef");
 	c_msgsetloc(0, "\\Ew* If you don't^1, Mr. Butterfly's going to be very angry.../", "obj_dw_fcastle_sandtrap_slash_Other_12_gml_979_0");
-	c_msgsprite(blue, 6081);
+	c_msgsprite(blue, 6093);
 	c_facenext("susie", "R");
 	c_msgnextloc("\\ER* ..^1. look^1. There was a misunderstanding^1, and.../%", "obj_dw_fcastle_sandtrap_slash_Other_12_gml_982_0");
 	c_msgsprite(su, 710, 0, 0);
@@ -1025,8 +1025,8 @@ if (con == 51) {
 		aqua = instance_create(aquajump.x, aquajump.y, obj_dw_fcastle_sandtrap_greenaqua);
 		aqua.version = 2;
 	});
-	c_delay_sprite(3, blue, 984, 0, 0);
-	c_delay_sprite(3, ra, 7197, 0, 0);
+	c_delay_sprite(3, blue, 985, 0, 0);
+	c_delay_sprite(3, ra, 7211, 0, 0);
 	c_delay_sprite(3, su, 631, 0, 0);
 	c_customfunc(function() {
 		snd_play_delay(snd_wing, 3, 0.6, 1.1);
@@ -1035,8 +1035,8 @@ if (con == 51) {
 	c_delaycmd(3, "shakeobj", ra_actor);
 	c_delaycmd(3, "shakeobj", su_actor);
 	c_wait(38);
-	c_sprite_set(su_actor, 7495);
-	c_sprite_set(ra_actor, 6170);
+	c_sprite_set(su_actor, 7509);
+	c_sprite_set(ra_actor, 6182);
 	scr_miniface_init_flowers();
 	c_speaker("aqua");
 	c_msgsetsubloc(0, "~1* Yellow's in jail and tried to~2blow himself up!!!/%", (global.lang == "ja") ? "\\m0\t\t\t" : "\\m0\t\t", (global.lang == "ja") ? "&\t\t\t\t" : "&\t\t", "obj_dw_fcastle_sandtrap_slash_Other_12_gml_1011_0");
@@ -1044,17 +1044,17 @@ if (con == 51) {
 	c_customfunc(function() {
 		scr_shakeobj(blue);
 	});
-	c_sprite_set(blue, 6415);
+	c_sprite_set(blue, 6427);
 	c_wait(30);
 	c_speaker("bluef");
 	c_msgsetloc(0, "\\E2* All of you^1, stay here./%", "obj_dw_fcastle_sandtrap_slash_Other_12_gml_1022_0");
-	c_msgsprite(blue, 6576);
+	c_msgsprite(blue, 6588);
 	c_talk_wait();
 	c_customfunc(function() {
 		with (obj_dw_fcastle_sandtrap_greenaqua)
 			aqua.sprite_index = spr_aqua_wave;
 	});
-	c_delay_sprite(8, su, 1544);
+	c_delay_sprite(8, su, 1546);
 	c_delay_sprite(8, ra, 496);
 	var cam3 = findspriteinfo(spr_debug_cameraregionpreview, "cut_blue", #4977FF, undefined);
 	var blue1 = blue;
@@ -1066,7 +1066,7 @@ if (con == 51) {
 			doClouds();
 	});
 	c_pan_fancy(cam3.x, cam3.y, blwait1);
-	c_sprite_set(blue, 1969, 0, -0.25);
+	c_sprite_set(blue, 1971, 0, -0.25);
 	c_lerp_var_instance(blue, "y", blue1.y, blue2.y, blwait1);
 	c_wait(blwait1);
 	c_lerp_var_instance(blue, "x", blue1.x, blue2.x, blwait2);

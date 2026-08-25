@@ -144,10 +144,10 @@ if (cutscene == 1) {
 	var rapos1, rapos2;
 
 	for (var i = 0; i < array_length(spritesArray); i++) {
-		if (layer_sprite_get_sprite(spritesArray[i]) == 3109)
+		if (layer_sprite_get_sprite(spritesArray[i]) == 3114)
 			rapos1 = scr_assetgetinfo(spritesArray[i]);
 
-		if (layer_sprite_get_sprite(spritesArray[i]) == 7452)
+		if (layer_sprite_get_sprite(spritesArray[i]) == 7466)
 			rapos2 = scr_assetgetinfo(spritesArray[i]);
 	}
 
@@ -259,15 +259,15 @@ if (cutscene == 1) {
 				if (name == "susie") {
 					var count = 0;
 					count += 7;
-					scr_delay_var("sprite_index", 2053, count);
+					scr_delay_var("sprite_index", 2055, count);
 					snd_play_delay(snd_xylophone_blink, count, undefined, 1);
 					count += 7;
 					scr_delay_var("sprite_index", 584, count);
 					count += 7;
-					scr_delay_var("sprite_index", 2053, count);
+					scr_delay_var("sprite_index", 2055, count);
 					snd_play_delay(snd_xylophone_blink, count, undefined, 1);
 					count += 7;
-					scr_delay_var("sprite_index", 2783, count);
+					scr_delay_var("sprite_index", 2785, count);
 				}
 			}
 		});
@@ -850,8 +850,8 @@ if (hatcon == 2) {
 }
 
 var startline = stringsetloc("* (It's a wardrobe of unnecessary things...)/", "obj_dw_garden_ralseicupboard_slash_Step_0_gml_1014_0");
-var dooropensnd = 313;
-var doorclosesnd = 312;
+var dooropensnd = 314;
+var doorclosesnd = 313;
 
 with (cbo1) {
 	if (myinteract == 3) {

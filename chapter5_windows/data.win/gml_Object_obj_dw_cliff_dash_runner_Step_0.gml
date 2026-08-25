@@ -1,5 +1,5 @@
 if (!init) {
-	scr_addtosunshadows(475);
+	scr_addtosunshadows(476);
 	init = 1;
 }
 
@@ -11,12 +11,12 @@ with (obj_plat_player) {
 		y = room_height + 200;
 }
 
-if (scr_trigcheck_ext("disable_control", 910)) {
+if (scr_trigcheck_ext("disable_control", 912)) {
 	if (obj_plat_player.dashing)
 		obj_plat_player.can_jump = false;
 }
 
-if (scr_trigcheck_ext("enable_control", 910))
+if (scr_trigcheck_ext("enable_control", 912))
 	obj_plat_player.can_jump = true;
 
 with (npc_leafling) {
@@ -61,7 +61,7 @@ with (npc_leafling) {
 	}
 }
 
-if (!made_tempsave && global.plot < 320 && scr_trigcheck_ext("tempsave", 910)) {
+if (!made_tempsave && global.plot < 320 && scr_trigcheck_ext("tempsave", 912)) {
 	made_tempsave = true;
 	scr_tempsave();
 }

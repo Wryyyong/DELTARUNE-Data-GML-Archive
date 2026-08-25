@@ -7,7 +7,7 @@ finalY = 0;
 remFinalX = 0;
 remFinalY = 0;
 remCurrentView = 0;
-remTargetObject = 1198;
+remTargetObject = 1200;
 lerpProgress = 0;
 startLerpX = 0;
 startLerpY = 0;
@@ -53,7 +53,7 @@ for (i = 0; i < maxViews; i++) {
 	lerpIgnorePanBounds[i] = false;
 }
 
-targetObject[0] = 1198;
+targetObject[0] = 1200;
 
 if (global.darkzone == 0) {
 	targetObjectCenter[0] = 0;

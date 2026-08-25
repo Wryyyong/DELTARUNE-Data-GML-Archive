@@ -253,7 +253,7 @@ function scr_spell(arg0, arg1) {
 			if (scr_armorcheck_equipped(2, 36))
 				healnum = ceil(scr_heal_amount_modify_by_equipment((((global.battlemag[1] * 5) + 15) * 1.2) + (2 * global.flag[1045])));
 
-			if (global.flag[1569] == 1) {
+			if (global.flag[852] == 1) {
 				healnum = ceil(scr_heal_amount_modify_by_equipment((global.battlemag[1] * 7) + 15 + (2 * global.flag[1045])));
 
 				if (scr_armorcheck_equipped(2, 36))

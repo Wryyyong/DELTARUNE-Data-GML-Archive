@@ -1,4 +1,4 @@
 if (collect_cooldown > 0)
 	exit;
 
-collect(910);
+collect(912);

@@ -76,7 +76,7 @@ if (con == 0) {
 	c_autowalk(0);
 	c_setxy(148, 82);
 	c_customfunc(function() {
-		_anim.init(kr_actor, 1819, _anim_frames, 60);
+		_anim.init(kr_actor, 1821, _anim_frames, 60);
 		_anim.event_connect("anim_end", resume_scene);
 	});
 	c_var_lerp_instance(blackall, "image_alpha", 1, 0, 60);
@@ -179,7 +179,7 @@ if (con == 0) {
 	c_var_instance(_kris_crawl, "visible", 0);
 	c_customfunc(function() {
 		_anim.reset();
-		_anim.init(kr_actor, 8149, _anim_throw_frames, 60);
+		_anim.init(kr_actor, 8164, _anim_throw_frames, 60);
 		_anim.start();
 	});
 	c_wait(1);

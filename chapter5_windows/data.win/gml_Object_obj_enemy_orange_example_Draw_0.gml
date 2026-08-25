@@ -1,6 +1,6 @@
 if (green == 0) {
 	if (i_ex(obj_enemy_green_example))
-		green = 846;
+		green = 848;
 }
 
 draw_sprite(spr_debug_battleDemo, 0, 0, 0);

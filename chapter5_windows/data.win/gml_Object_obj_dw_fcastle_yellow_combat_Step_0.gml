@@ -58,13 +58,13 @@ if (!init) {
 				angle = 90;
 				directional = false;
 				sprite_index = spr_plat_slashpusher;
-				petal_sprite = 2675;
+				petal_sprite = 2677;
 			}
 		}
 	}
 }
 
-if (con == 0 && scr_trigcheck_ext("initiate_combatscene", 910)) {
+if (con == 0 && scr_trigcheck_ext("initiate_combatscene", 912)) {
 	global.interact = 1;
 	con = 1;
 }
@@ -220,10 +220,10 @@ if (con == 1 && instance_exists(obj_plat_player) && obj_plat_player.grounded) {
 	c_msgsetsubloc(0, "~1* Oh^1, howdy^1, y'all^1! Look what Aqua~2helped me do!/", (global.lang == "ja") ? "\\m4\t\t\t" : "\\m4\t\t", (global.lang == "ja") ? "&\t\t\t\t" : "&\t\t", "obj_dw_fcastle_yellow_combat_slash_Step_0_gml_96_0");
 	c_facenext("aqua", 0);
 	c_msgnextsubloc("~1* I helped^1, I helped!/", (global.lang == "ja") ? "\\m0\t\t\t" : "\\m0\t\t", (global.lang == "ja") ? "&\t\t\t\t" : "&\t\t", "obj_dw_fcastle_yellow_combat_slash_Step_0_gml_98_0");
-	c_msgcmd("plat_animate", npc_aqua, 6007);
+	c_msgcmd("plat_animate", npc_aqua, 6019);
 	c_facenext("yellow", 0);
 	c_msgnextsubloc("~1* I'm tied down to this big ol'~2trambampoline.../", (global.lang == "ja") ? "\\m4\t\t\t" : "\\m4\t\t", (global.lang == "ja") ? "&\t\t\t\t" : "&\t\t", "obj_dw_fcastle_yellow_combat_slash_Step_0_gml_101_0");
-	c_msgcmd("plat_animate", npc_aqua, 6119);
+	c_msgcmd("plat_animate", npc_aqua, 6131);
 	c_msgnextsubloc("~1* And I'm gonna use my hidden~2technique.../%", (global.lang == "ja") ? "\\m4\t\t\t" : "\\m4\t\t", (global.lang == "ja") ? "&\t\t\t\t" : "&\t\t", "obj_dw_fcastle_yellow_combat_slash_Step_0_gml_103_0");
 	c_talk_wait();
 	c_customfunc(function(arg0) {
@@ -403,7 +403,7 @@ if (con == 11) {
 			}
 		});
 		c_wait(20);
-		c_plat_animate(npc_yellow, 2778);
+		c_plat_animate(npc_yellow, 2780);
 		c_var_instance(npc_yellow, "image_speed", 0);
 		c_var_instance(npc_yellow, "sprite_image_index", 0);
 		c_plat_goal_reached(kr_actor);
@@ -427,7 +427,7 @@ if (con == 11) {
 		c_msgnextsubloc("\\E7* Yeah^1! It isn't!/", (global.lang == "ja") ? stringset("&\t\t\t") : stringset("&"), "obj_dw_fcastle_yellow_combat_slash_Step_0_gml_298_0");
 		c_facenext("yellow", 0);
 		c_msgnextsubloc("~1* It's about goin' to cartoon jail~2forever.../", (global.lang == "ja") ? "\\m4\t\t\t" : "\\m4\t\t", (global.lang == "ja") ? "&\t\t\t\t" : "&\t\t", "obj_dw_fcastle_yellow_combat_slash_Step_0_gml_300_0");
-		c_spritenext(4169, 0, 0);
+		c_spritenext(4179, 0, 0);
 		c_msgfunc(function() {
 			mus_volume(global.currentsong[1], 0, 1);
 		});
@@ -541,13 +541,13 @@ if (con == 11) {
 		c_customfunc(function(arg0) {
 			with (arg0) {
 				image_xscale *= -1;
-				force_animation(7316);
+				force_animation(7330);
 			}
 		}, npc_aqua);
 		c_wait(30);
 		c_snd_play(snd_won);
 		c_wait(60);
-		c_plat_animate(npc_aqua, 4340);
+		c_plat_animate(npc_aqua, 4350);
 		c_mus2("initloop", "meeting_flower_cowboy.ogg", 1);
 		c_customfunc(function() {
 			with (obj_slashpusher) {
@@ -561,7 +561,7 @@ if (con == 11) {
 		c_msgnextsubloc("\\EQ* Mr. Yellow..^1. hurting yourself isn't right./", (global.lang == "ja") ? stringset("&\t\t\t") : stringset("&"), "obj_dw_fcastle_yellow_combat_slash_Step_0_gml_428_0");
 		c_facenext("aqua", 0);
 		c_msgnextsubloc("~1* Uuuu^1, it isn't?/", (global.lang == "ja") ? "\\m0\t\t\t" : "\\m0\t\t", (global.lang == "ja") ? "&\t\t\t\t" : "&\t\t", "obj_dw_fcastle_yellow_combat_slash_Step_0_gml_430_0");
-		c_msgcmd("plat_animate", npc_aqua, 6746);
+		c_msgcmd("plat_animate", npc_aqua, 6758);
 		c_facenext("susie", "D");
 		c_msgnextsubloc("\\ED* Nah^1. Getting hurt..^1. won't make anything better./%", (global.lang == "ja") ? stringset("&\t\t\t") : stringset("&"), "obj_dw_fcastle_yellow_combat_slash_Step_0_gml_433_0");
 		c_talk_wait();
@@ -587,18 +587,18 @@ if (con == 11) {
 			}
 		});
 		c_wait(20);
-		c_plat_animate(npc_yellow, 5787);
+		c_plat_animate(npc_yellow, 5799);
 		c_var_instance(npc_yellow, "image_speed", 0);
 		c_var_instance(npc_yellow, "sprite_image_index", 0);
 		c_speaker("yellow");
 		c_msgsetsubloc(0, "~1* ..^1. oh^1, y'all are too kind^1, once~2again./", (global.lang == "ja") ? "\\m4\t\t\t" : "\\m4\t\t", (global.lang == "ja") ? "&\t\t\t\t" : "&\t\t", "obj_dw_fcastle_yellow_combat_slash_Step_0_gml_461_0");
 		c_msgnextsubloc("~1* I see the errors of my ways./", (global.lang == "ja") ? "\\m4\t\t\t" : "\\m4\t\t", (global.lang == "ja") ? "&\t\t\t\t" : "&\t\t", "obj_dw_fcastle_yellow_combat_slash_Step_0_gml_462_0");
 		c_sel(ye);
-		c_spritenext(2778);
+		c_spritenext(2780);
 		c_msgnextsubloc("~1* No hurtin' myself no longer.~2Ain't no good./", (global.lang == "ja") ? "\\m4\t\t\t" : "\\m4\t\t", (global.lang == "ja") ? "&\t\t\t\t" : "&\t\t", "obj_dw_fcastle_yellow_combat_slash_Step_0_gml_465_0");
 		c_msgnextsubloc("~1* What's most important^1, is that I~2don't hurt no others./", (global.lang == "ja") ? "\\m4\t\t\t" : "\\m4\t\t", (global.lang == "ja") ? "&\t\t\t\t" : "&\t\t", "obj_dw_fcastle_yellow_combat_slash_Step_0_gml_466_0");
 		c_sel(ye);
-		c_spritenext(5503);
+		c_spritenext(5515);
 		c_facenext("ralsei", "J");
 		c_msgnextsubloc("\\EJ* Exactly!/", (global.lang == "ja") ? stringset("&\t\t\t") : stringset("&"), "obj_dw_fcastle_yellow_combat_slash_Step_0_gml_470_0");
 		c_facenext("yellow", 0);
@@ -609,13 +609,13 @@ if (con == 11) {
 	}
 
 	c_sel(ye);
-	c_spritenext(2082, 0, 0);
+	c_spritenext(2084, 0, 0);
 	c_facenext("susie", "6");
 	c_msgnextsubloc("\\E6* Huh?/%", (global.lang == "ja") ? stringset("&\t\t\t") : stringset("&"), "obj_dw_fcastle_yellow_combat_slash_Step_0_gml_480_0");
 	c_talk_wait();
 	c_var_instance(npc_yellow, "image_speed", 0.4);
 	c_plat_moveto(npc_yellow, "cutykr2", -40);
-	c_plat_animate(npc_aqua, 8298);
+	c_plat_animate(npc_aqua, 8313);
 	c_pannable(true);
 	c_pan(camerax() - 400, cameray(), 90);
 	c_var_instance(npc_aqua, "image_xscale", 2);
@@ -629,7 +629,7 @@ if (con == 11) {
 	c_wait(1);
 	c_customfunc(function(arg0) {
 		with (arg0[0]) {
-			force_animation(7924);
+			force_animation(7939);
 			hspeed = -3.1;
 			vspeed = -15;
 			scr_lerpvar("vspeed", vspeed, 14, 30);
@@ -654,7 +654,7 @@ if (con == 11) {
 		}
 	});
 	c_wait(22);
-	c_plat_animate(npc_aqua, 6119);
+	c_plat_animate(npc_aqua, 6131);
 	c_customfunc(function(arg0) {
 		with (arg0[0]) {
 			scr_lerpvar("aqua_anchor_x", aqua_anchor_x, -130, 30, 2, "inout");
@@ -663,9 +663,9 @@ if (con == 11) {
 	}, [self]);
 	c_var_instance(npc_yellow, "visible", 0);
 	c_customfunc(function() {
-		snd_play_delayed(631, 15, 0.9, 1);
-		snd_play_delayed(631, 45, 0.7, 0.7);
-		snd_play_delayed(631, 100, 0.4, 0.5);
+		snd_play_delayed(632, 15, 0.9, 1);
+		snd_play_delayed(632, 45, 0.7, 0.7);
+		snd_play_delayed(632, 100, 0.4, 0.5);
 
 		with (obj_plat_camera)
 			scr_var_delay("shakex", 8, 15);
@@ -686,7 +686,7 @@ if (con == 11) {
 	c_sprite(spr_ralsei_upleft_hanging);
 	c_imageindex(0);
 	c_imagespeed(0);
-	c_plat_animate(npc_aqua, 7949);
+	c_plat_animate(npc_aqua, 7964);
 	c_wait(20);
 	c_speaker("aqua");
 	c_msgsetsubloc(0, "~1* Uuuu^1, he's having fun on the~2slide!/", (global.lang == "ja") ? "\\m0\t\t\t" : "\\m0\t\t", (global.lang == "ja") ? "&\t\t\t\t" : "&\t\t", "obj_dw_fcastle_yellow_combat_slash_Step_0_gml_562_0");
@@ -694,14 +694,14 @@ if (con == 11) {
 	c_msgnextsubloc("\\EG* ..^1. well^1, uhh.../", (global.lang == "ja") ? stringset("&\t\t\t") : stringset("&"), "obj_dw_fcastle_yellow_combat_slash_Step_0_gml_564_0");
 	c_facenext("ralsei", "U");
 	c_msgnextsubloc("\\EU* At least^1, he's..^1. safe?/", (global.lang == "ja") ? stringset("&\t\t\t") : stringset("&"), "obj_dw_fcastle_yellow_combat_slash_Step_0_gml_566_0");
-	c_spritenext(6920, 1, 0);
+	c_spritenext(6932, 1, 0);
 	c_facenext("aqua", 0);
 	c_msgfunc(function() {
-		npc_aqua.force_animation(6386);
+		npc_aqua.force_animation(6398);
 	});
 	c_msgnextsubloc("~1* Yes!/%", (global.lang == "ja") ? "\\m0\t\t\t" : "\\m0\t\t", (global.lang == "ja") ? "&\t\t\t\t" : "&\t\t", "obj_dw_fcastle_yellow_combat_slash_Step_0_gml_572_0");
 	c_talk_wait();
-	c_plat_animate(npc_aqua, 6119);
+	c_plat_animate(npc_aqua, 6131);
 	c_customfunc(function(arg0) {
 		with (punishgun)
 			instance_destroy();
@@ -859,11 +859,11 @@ with (npc_aqua) {
 	if (animstate == 1)
 		animstatetimer++;
 
-	if (aqua_shoot && sprite_draw != 2005) {
+	if (aqua_shoot && sprite_draw != 2007) {
 		var knife = instance_create(parallax_x, parallax_y, obj_plat_bulletred_rebounding);
 		knife.direction = ((other.con - 5) * 30) + 280;
 		knife.speed = 4;
-		force_animation(2005);
+		force_animation(2007);
 		image_speed = 0;
 		sprite_image_index = 0;
 		scr_lerpvar("sprite_image_index", 3, 5, 3);
@@ -875,7 +875,7 @@ with (npc_aqua) {
 			}
 		}
 
-		force_animation(6119);
+		force_animation(6131);
 		image_speed = 0.25;
 		other.aqua_shoot_state = 0;
 		scr_lerpvar_instance(other.id, "aqua_anchor_x", other.aqua_anchor_x, other.aqua_anchor_x + 160, 30, 2, "in");

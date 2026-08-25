@@ -158,7 +158,7 @@ function scr_plat_draw_dizzy_effects(arg0, arg1) {
 
 function scr_gamepad_get_left_axis() {
 	var _angle = -1;
-	var gc = 1644;
+	var gc = 1646;
 
 	if (instance_exists(gc) && gc.gamepad_active) {
 		var gpid = obj_gamecontroller.gamepad_id;

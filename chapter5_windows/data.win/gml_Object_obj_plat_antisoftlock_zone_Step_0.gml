@@ -4,7 +4,7 @@ if (!i_ex(obj_plat_player))
 if (global.pause_plat)
 	exit;
 
-if (softlock_detected && !place_meeting(x, y, obj_plat_player) && !scr_trigcheck_ext("antisoftlock_stay_active", 910)) {
+if (softlock_detected && !place_meeting(x, y, obj_plat_player) && !scr_trigcheck_ext("antisoftlock_stay_active", 912)) {
 	on_exit_softlock_zone();
 	softlock_detected = false;
 	exit;
@@ -73,7 +73,7 @@ with (obj_plat_player) {
 
 				with (obj_plat_player) {
 					ds_list_clear(_upper_block_list);
-					var _num_upper = instance_place_list(px, py, 1424, _upper_block_list, false);
+					var _num_upper = instance_place_list(px, py, 1426, _upper_block_list, false);
 
 					for (var i = 0; i < _num_upper; i++) {
 						var _bl = ds_list_find_value(_upper_block_list, i);
@@ -101,7 +101,7 @@ with (obj_plat_player) {
 						var ys = image_yscale;
 						image_yscale *= 2;
 						ds_list_clear(_upper_block_list);
-						var _num_upper = instance_place_list(_myx, py + 10, 1424, _upper_block_list, false);
+						var _num_upper = instance_place_list(_myx, py + 10, 1426, _upper_block_list, false);
 
 						for (var i = 0; i < _num_upper; i++) {
 							var _bl = ds_list_find_value(_upper_block_list, i);
@@ -242,7 +242,7 @@ with (obj_plat_player) {
 
 				with (obj_plat_player) {
 					ds_list_clear(_upper_block_list);
-					var _num_upper = instance_place_list(px, py, 1424, _upper_block_list, false);
+					var _num_upper = instance_place_list(px, py, 1426, _upper_block_list, false);
 
 					for (var i = 0; i < _num_upper; i++) {
 						var _bl = ds_list_find_value(_upper_block_list, i);
@@ -270,7 +270,7 @@ with (obj_plat_player) {
 						var ys = image_yscale;
 						image_yscale *= 2;
 						ds_list_clear(_upper_block_list);
-						var _num_upper = instance_place_list(_myx, py + 10, 1424, _upper_block_list, false);
+						var _num_upper = instance_place_list(_myx, py + 10, 1426, _upper_block_list, false);
 
 						for (var i = 0; i < _num_upper; i++) {
 							var _bl = ds_list_find_value(_upper_block_list, i);

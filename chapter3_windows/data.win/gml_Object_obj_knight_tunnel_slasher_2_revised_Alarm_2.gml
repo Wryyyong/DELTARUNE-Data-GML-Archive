@@ -3,19 +3,19 @@ if (next_up != -999) {
 
 	switch (next_up) {
 		case 1:
-			knight = 366;
+			knight = 367;
 			break;
 
 		case 2:
-			knight = 670;
+			knight = 672;
 			break;
 
 		case 4:
-			knight = 631;
+			knight = 633;
 			break;
 
 		case 5:
-			knight = 1174;
+			knight = 1175;
 			break;
 	}
 
@@ -38,7 +38,7 @@ if (next_up != -999) {
 			turn_segment = 2;
 		}
 
-		if (knight == 366 && (turn_type != "short start" || turn_type != "short mid")) {
+		if (knight == 367 && (turn_type != "short start" || turn_type != "short mid")) {
 			knight.local_turntimer -= knight.spawn_speed - knight.timer;
 			knight.timer = knight.spawn_speed;
 		}

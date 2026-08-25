@@ -124,7 +124,7 @@ with (obj_terracotta_overworld) {
 	if (!visible || depth > other.depth)
 		continue;
 
-	if (__silhouette != 5451)
+	if (__silhouette != 5463)
 		draw_sprite_ext(__silhouette, image_index, x - _camerax, y - clip_y, image_xscale, image_yscale, image_angle, c_black, 1);
 	else
 		draw_sprite_ext(sprite_index, image_index, x - _camerax, y - _cameray, image_xscale, image_yscale, image_angle, c_black, 1);
@@ -151,7 +151,7 @@ if (!far_background) {
 					var yyy = y1 + lengthdir_y(i, image_angle);
 
 					if (i < 66)
-						draw_sprite_part_ext_rot(1406, 0, clamp(20 - i, 0, 40), 0, 80, 40, xxx, yyy, 2, 2, image_angle, image_blend, image_alpha);
+						draw_sprite_part_ext_rot(1407, 0, clamp(20 - i, 0, 40), 0, 80, 40, xxx, yyy, 2, 2, image_angle, image_blend, image_alpha);
 					else
 						draw_sprite_ext(spr_faqua_knife_turning, 0, xxx, yyy, 2, -2 * _rs, image_angle + (5 * _rs), image_blend, image_alpha);
 
@@ -273,7 +273,7 @@ with (obj_dw_garden_secretfox) {
 	if (!visible)
 		continue;
 
-	if (__silhouette != 5451) {
+	if (__silhouette != 5463) {
 		__sil_image_index += __sil_image_speed;
 		draw_sprite_ext(__silhouette, __sil_image_index, x - _camerax, y - _cameray, image_xscale, image_yscale, image_angle, c_black, 1);
 	} else {
@@ -285,7 +285,7 @@ with (obj_overworld_foxbullet) {
 	if (!visible)
 		continue;
 
-	if (__silhouette != 5451) {
+	if (__silhouette != 5463) {
 		__sil_image_index += __sil_image_speed;
 		draw_sprite_ext(__silhouette, __sil_image_index, x - _camerax, y - _cameray, image_xscale, image_yscale, image_angle, c_black, 1);
 	} else if (!reveal_fox) {
@@ -299,7 +299,7 @@ with (obj_overworldbulletparent) {
 	if (!visible)
 		continue;
 
-	if (__silhouette != 5451) {
+	if (__silhouette != 5463) {
 		__sil_image_index += __sil_image_speed;
 		draw_sprite_ext(__silhouette, __sil_image_index, ((x - _camerax) + (0.5 * sprite_width)) - (0.5 * (sprite_get_width(__silhouette) - (2 * sprite_get_xoffset(__silhouette))) * image_xscale), bbox_bottom - ((sprite_get_height(__silhouette) - sprite_get_yoffset(__silhouette)) * image_yscale) - clip_y, 2, 2, image_angle, c_black, 1);
 	} else {
@@ -311,7 +311,7 @@ with (obj_terracotta_stationary_overworld) {
 	if (!visible)
 		continue;
 
-	if (__silhouette != 5451)
+	if (__silhouette != 5463)
 		draw_sprite_ext(__silhouette, image_index, ((x - _camerax) + (0.5 * sprite_width)) - (0.5 * (sprite_get_width(__silhouette) - (2 * sprite_get_xoffset(__silhouette))) * image_xscale), bbox_bottom - ((sprite_get_height(__silhouette) - sprite_get_yoffset(__silhouette)) * image_yscale) - clip_y, image_xscale, image_yscale, image_angle, c_black, 1);
 	else
 		draw_sprite_ext(sprite_index, image_index, x - _camerax, y - _cameray, image_xscale, image_yscale, image_angle, c_black, 1);

@@ -205,21 +205,21 @@ datetimeleftmax = datetimeleft;
 stoptimer = true;
 havent_moved_left_or_right = true;
 sprite_set_offset(spr_pinkspeaker_shocked_origin_adjusted, 26, 10);
-pinkportrait = 982;
-pinkportrait2 = 7505;
+pinkportrait = 983;
+pinkportrait2 = 7519;
 
 if (obj_pink_enemy.datecount == 2)
 	pinkportrait = 200;
 
 if (obj_pink_enemy.datecount == 2)
-	pinkportrait2 = 5429;
+	pinkportrait2 = 5441;
 
 if (obj_pink_enemy.datecount == 3)
-	pinkportrait = 1034;
+	pinkportrait = 1035;
 
 if (obj_pink_enemy.datecount > 3) {
-	pinkportrait = 2588;
-	pinkportrait2 = 7275;
+	pinkportrait = 2590;
+	pinkportrait2 = 7289;
 }
 
 sprite_set_offset(spr_pinkspeaker_date4_idle, 2, 0);
@@ -353,8 +353,8 @@ shakeportrait_strength = 0;
 grav = -8;
 
 if (obj_pink_enemy.datecount == 4) {
-	pinkportrait = 2588;
-	pinkportrait2 = 3413;
+	pinkportrait = 2590;
+	pinkportrait2 = 3419;
 	mus_fade(global.batmusic[1], 30);
 	portrait2_xscale = -2;
 	pinkportrait_x = 200;
@@ -402,7 +402,7 @@ invertbgalpha = 0;
 
 if (obj_pink_enemy.datecount == 3) {
 	pinkportrait_x = 230;
-	pinkportrait2 = 5451;
+	pinkportrait2 = 5463;
 	mus_volume(global.batmusic[0], 0, 30);
 	mus_volume(global.batmusic[1], 0, 30);
 }

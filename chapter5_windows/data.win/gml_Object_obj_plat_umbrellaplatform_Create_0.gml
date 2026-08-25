@@ -29,7 +29,7 @@ play_wing_snd = function(arg0) {
 	var r = 2;
 
 	repeat (arg0) {
-		scr_script_delayed(snd_play, r * 2, 300, 1, 2 + (0.1 * r));
+		scr_script_delayed(snd_play, r * 2, 301, 1, 2 + (0.1 * r));
 		r++;
 	}
 };

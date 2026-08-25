@@ -1,6 +1,6 @@
 var _xoff = (xoffset * image_xscale) / 2;
 var _yoff = (yoffset * image_yscale) / 2;
-var _tower = 919;
+var _tower = 921;
 var _tower_loop = abs(height_speed) * 72;
 var _frotation = rotation + _tower.rotation;
 var _xx = (sin(degtorad(_frotation)) * radius) + _tower.x;

@@ -10,7 +10,7 @@ if (!init) {
 			offset = -160;
 
 		with (instance_create(genmarker.x + offset, genmarker.y, obj_flower_spawner)) {
-			obj_index = 981;
+			obj_index = 983;
 			image_blend = c_orange;
 			colored = true;
 			_memory.movepattern = 7;
@@ -21,7 +21,7 @@ if (!init) {
 	}
 }
 
-if (con == 0 && scr_trigcheck_ext("miniboss", 910)) {
+if (con == 0 && scr_trigcheck_ext("miniboss", 912)) {
 	con = 0.5;
 	global.flag[1455] = 11;
 }
@@ -298,7 +298,7 @@ if (con == 0.5) {
 	c_talk_wait();
 	c_speaker("ralsei");
 	c_msgsetsubloc(0, "\\EM* Hmm.../", (global.lang == "ja") ? stringset("&\t\t\t") : stringset("&"), "obj_dw_fcastle_orange_puppet_introduction_slash_Step_0_gml_277_0");
-	c_msgcmd("plat_animate", ra_actor, 8396);
+	c_msgcmd("plat_animate", ra_actor, 8411);
 	c_msgcmd("plat_turn", ra_actor, true);
 	c_msgnextsubloc("\\EL* Sounded like someone was talking behind a paper wall./", (global.lang == "ja") ? stringset("&\t\t\t") : stringset("&"), "obj_dw_fcastle_orange_puppet_introduction_slash_Step_0_gml_280_0");
 	c_msgnextsubloc("\\E2* ..^1. but maybe it was nothing?/%", (global.lang == "ja") ? stringset("&\t\t\t") : stringset("&"), "obj_dw_fcastle_orange_puppet_introduction_slash_Step_0_gml_282_0");
@@ -392,7 +392,7 @@ if (con == 0.5) {
 						_memory.con = -3;
 						_memory.movepattern = 6;
 						image_angle = point_direction(x, y, obj_plat_player.x, obj_plat_player.y);
-						obj_index = 1404;
+						obj_index = 1406;
 						colored = true;
 						image_blend = c_orange;
 						image_xscale = 1;
@@ -413,7 +413,7 @@ if (con == 0.5) {
 	c_plat_turn(ra_actor, "r");
 	c_plat_turn(kr_actor, "r");
 	c_plat_turn(su_actor, "r");
-	c_plat_animate(ra_actor, 1447);
+	c_plat_animate(ra_actor, 1449);
 	c_plat_animate(su_actor, 628);
 	c_speaker("ralsei");
 	c_msgsetsubloc(0, "\\EC* Wait^1! It's an attack!/%", (global.lang == "ja") ? stringset("&\t\t\t") : stringset("&"), "obj_dw_fcastle_orange_puppet_introduction_slash_Step_0_gml_392_0");
@@ -478,14 +478,14 @@ if (con == 2) {
 		c_plat_goal_reached(su_actor);
 		c_plat_goal_reached(ra_actor);
 		c_sndplay(snd_swing);
-		c_plat_animate(su_actor, 8085);
-		c_plat_animate(ra_actor, 2415);
-		c_plat_animate(kr_actor, 5476);
+		c_plat_animate(su_actor, 8100);
+		c_plat_animate(ra_actor, 2417);
+		c_plat_animate(kr_actor, 5488);
 		c_wait(15);
 		c_sndplay(snd_feather_get);
-		c_plat_animate(su_actor, 6036);
-		c_plat_animate(ra_actor, 7809);
-		c_plat_animate(kr_actor, 6177);
+		c_plat_animate(su_actor, 6048);
+		c_plat_animate(ra_actor, 7823);
+		c_plat_animate(kr_actor, 6189);
 		c_wait(45);
 		c_speaker("no_name");
 		c_msgsetsubloc(0, "* Defeated Orange's BULLET PATTERN!/%", (global.lang == "ja") ? stringset("&\t\t\t") : stringset("&"), "obj_dw_fcastle_orange_puppet_introduction_slash_Step_0_gml_467_0");
@@ -585,7 +585,7 @@ if (con == 4) {
 			var genmarker = scr_genmarker("flowerbud");
 
 			with (instance_create(genmarker.x - 160, genmarker.y, obj_flower_spawner)) {
-				obj_index = 981;
+				obj_index = 983;
 				_memory.movepattern = 7;
 				colored = true;
 				image_blend = c_orange;

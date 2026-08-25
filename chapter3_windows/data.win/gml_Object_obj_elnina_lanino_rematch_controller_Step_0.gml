@@ -90,7 +90,7 @@ if (scr_isphase("enemytalk") && talked == 0 && !i_ex(obj_rouxls_ch3_enemy)) {
 			head = 1271;
 
 		with (obj_elnina_rematch_enemy)
-			head = 4845;
+			head = 4846;
 	}
 
 	scr_randomtarget();
@@ -312,7 +312,7 @@ if (scr_isphase("bullets") && attacked == 0) {
 	rtimer += 1;
 
 	if (rtimer == 12) {
-		var _a = 993;
+		var _a = 994;
 
 		if (!i_ex(obj_lanino_rematch_enemy))
 			_a = 1591;
@@ -375,7 +375,7 @@ if (global.mnfight == 2 && global.turntimer <= 1) {
 		instance_destroy();
 
 	if (global.mercymod[obj_lanino_rematch_enemy.myself] == 100) {
-		obj_elnina_rematch_enemy.head = 4435;
+		obj_elnina_rematch_enemy.head = 4436;
 		obj_lanino_rematch_enemy.head = 3264;
 	}
 }

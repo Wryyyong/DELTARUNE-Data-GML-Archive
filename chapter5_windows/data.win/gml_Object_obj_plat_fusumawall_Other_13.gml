@@ -12,7 +12,7 @@ if (parallax > 0.1)
 
 con = 1;
 var li = ds_list_create();
-instance_place_list(x, y, 706, li, false);
+instance_place_list(x, y, 708, li, false);
 
 if (ds_list_size(li) > 0) {
 	var i = ds_list_size(li) - 1;
@@ -26,7 +26,7 @@ if (ds_list_size(li) > 0) {
 }
 
 ds_list_destroy(li);
-scr_delay_var("mask_index", 5034, 2);
+scr_delay_var("mask_index", 5045, 2);
 var cx = bbox_left + (0.5 * (bbox_right - bbox_left));
 var cy = bbox_top + (0.5 * (bbox_bottom - bbox_top));
 

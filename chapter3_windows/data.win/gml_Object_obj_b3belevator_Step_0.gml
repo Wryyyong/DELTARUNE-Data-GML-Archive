@@ -64,7 +64,7 @@ if (active == 1) {
 
 		if (timer == 30) {
 			snd_play_x(snd_impact_bc, 0.8, 0.6);
-			scr_shakeobj_ext(342, 4, 0);
+			scr_shakeobj_ext(343, 4, 0);
 			obj_board_b3b_elevatorbg.rising = true;
 			var elesnd = snd_init("elevator.ogg");
 			elevatorsound = snd_loop(elesnd);

@@ -36,7 +36,7 @@ check_trigger = function() {
 	if (trigger_cooldown > 0)
 		exit;
 
-	if (scr_trigcheck_ext(trig, 1164)) {
+	if (scr_trigcheck_ext(trig, 1166)) {
 		var dotrigger = true;
 
 		switch (trigger_travel_direction) {

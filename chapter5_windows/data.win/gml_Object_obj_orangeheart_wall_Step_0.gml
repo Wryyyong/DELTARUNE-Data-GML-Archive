@@ -3,7 +3,7 @@ if (orangeheartControlled) {
 		exit;
 }
 
-var controller = 743;
+var controller = 745;
 siner++;
 bouncebuffer--;
 

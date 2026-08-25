@@ -1,7 +1,7 @@
 if (wearing_hat == 1) {
 	var krloc = [-2, -16];
 	var suloc = [4, -16];
-	var _kris = 1198;
+	var _kris = 1200;
 	var _susie = susie;
 
 	if (round(_susie.image_index) == 1 || round(_susie.image_index) == 3)

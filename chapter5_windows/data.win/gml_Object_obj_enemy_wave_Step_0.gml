@@ -1,4 +1,4 @@
-if (con == 0 && trigger_activated != "" && scr_trigcheck_ext(trigger_activated, 910))
+if (con == 0 && trigger_activated != "" && scr_trigcheck_ext(trigger_activated, 912))
 	start_wave();
 
 if (con == 1) {

@@ -1,7 +1,7 @@
 scr_bullet_init();
 
 if (i_ex(obj_trashy_trio))
-	scr_bullet_inherit_from(id, 960);
+	scr_bullet_inherit_from(id, 962);
 
 image_angle = 180;
 size = 5;

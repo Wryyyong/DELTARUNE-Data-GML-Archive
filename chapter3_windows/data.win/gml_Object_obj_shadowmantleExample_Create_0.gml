@@ -1,6 +1,6 @@
 mantle = instance_create(320, 192, obj_board_marker);
 mantle.sprite_index = spr_shadow_mantle;
-firesprite = 4299;
+firesprite = 4300;
 timer = 0;
 con = 0;
 fireballtimer = 0;

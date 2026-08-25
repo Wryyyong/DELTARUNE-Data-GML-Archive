@@ -17,12 +17,12 @@ var kris_x_cell = floor((obj_board_controller.kris_object.x + 16) / global.cell_
 var kris_y_cell = floor((obj_board_controller.kris_object.y + 16) / global.cell_size);
 var kris_tile_x = kris_x_cell * global.cell_size;
 var kris_tile_y = kris_y_cell * global.cell_size;
-var collision_obj = 322;
-var collision_chase_obj = 322;
+var collision_obj = 323;
+var collision_chase_obj = 323;
 
 if (room == room_board_1_sword || room == room_board_2_sword) {
-	collision_obj = 1065;
-	collision_chase_obj = 709;
+	collision_obj = 1066;
+	collision_chase_obj = 711;
 }
 
 var aa = 0;

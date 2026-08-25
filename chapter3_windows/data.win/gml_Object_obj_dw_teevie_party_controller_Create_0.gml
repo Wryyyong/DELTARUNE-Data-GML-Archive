@@ -2,7 +2,7 @@ _party_people = [];
 timer = 0;
 
 get_party_list = function(arg0) {
-	var _people_pool = [798, 798, 960];
+	var _people_pool = [801, 801, 961];
 	var _people_list = [];
 
 	for (var i = 0; i < arg0; i++)
@@ -43,7 +43,7 @@ init = function(arg0) {
 
 	if (_random_zapper) {
 		var _rand_row = (irandom(100) < 50) ? _top_row : _bottom_row;
-		_rand_row[array_length_1d(_rand_row)] = 193;
+		_rand_row[array_length_1d(_rand_row)] = 194;
 	}
 
 	var _x_space = arg0 ? 90 : 180;

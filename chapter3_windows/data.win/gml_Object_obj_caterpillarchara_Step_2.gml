@@ -27,7 +27,7 @@ if (!init) {
 	}
 
 	if (name == "ralsei") {
-		climbsprite = 4221;
+		climbsprite = 4222;
 		halign = 2;
 		valign = 12;
 	}

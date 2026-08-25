@@ -29,7 +29,7 @@ if (!init) {
 	with (obj_plat_stringed_object) {
 		if (extflag == "signery") {
 			on_hit = function() {
-				snd_play_flowery(678);
+				snd_play_flowery(679);
 				obj_dw_fcastle_sidepuzzle.signcon = 1;
 				obj_dw_fcastle_sidepuzzle.sign_x = x;
 				obj_dw_fcastle_sidepuzzle.sign_y = y;
@@ -117,7 +117,7 @@ if (signcon == 1) {
 	}
 }
 
-if (ralseicon == 0 && scr_trigcheck_ext("ralseitalk", 910)) {
+if (ralseicon == 0 && scr_trigcheck_ext("ralseitalk", 912)) {
 	ralseicon = 1;
 	scr_flag_set_ext(_ROOM_FLAG, _BIT_RALSEITALK, 1);
 	scr_speaker("ralsei");

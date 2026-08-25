@@ -27,4 +27,4 @@ if (boost_timer <= 0) {
 }
 
 if (windloop_sound == -4)
-	windloop_sound = audio_play_sound_on(emitter, 647, 1, 30, 0);
+	windloop_sound = audio_play_sound_on(emitter, 648, 1, 30, 0);

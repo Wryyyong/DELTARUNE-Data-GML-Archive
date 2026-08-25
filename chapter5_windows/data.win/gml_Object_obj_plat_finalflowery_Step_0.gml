@@ -30,7 +30,7 @@ if (con == __INTRO) {
 	x = scr_approach(x, xstart, 4);
 
 	if (contimer == 80)
-		snd_play_flowery(659);
+		snd_play_flowery(660);
 
 	if (x == xstart) {
 		con = __IDLE;
@@ -50,7 +50,7 @@ if (con == __IDLE) {
 } else if (con == __JARONA) {
 	if (subcon == 0) {
 		if (subcontimer == 20) {
-			snd_play_flowery(613);
+			snd_play_flowery(614);
 			jarona_repeat = 0;
 			jarona_repeat_target = 4;
 			attack_speed = 24;
@@ -120,7 +120,7 @@ if (con == __IDLE) {
 			}
 
 			sprite_index = spr_omegaflowery_powerup;
-			var ronas = [[12, round(9)], [150, round(9)], [752, round(9)], [68, round(9)]];
+			var ronas = [[12, round(9)], [150, round(9)], [753, round(9)], [68, round(9)]];
 			var thisrona = irandom(array_length(ronas) - 1);
 			snd_play_flowery(ronas[thisrona][0]);
 			ronawait = ronas[thisrona][1];
@@ -418,7 +418,7 @@ if (con == __IDLE) {
 				}
 			}
 
-			scr_plat_vfx(3353);
+			scr_plat_vfx(3359);
 			var _pull_a = audio_sound_set_track_position(snd_play(snd_weaponpull, 1, 2), 0.06);
 			var _pull_b = audio_sound_set_track_position(snd_play(snd_weaponpull, 1, 0.8), 0.06);
 

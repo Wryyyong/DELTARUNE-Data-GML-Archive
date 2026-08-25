@@ -7,7 +7,7 @@ strength = 1;
 count = 10;
 newest_first = true;
 init = false;
-sprites = [2618];
+sprites = [2620];
 particle_data = [];
 default_particle_data = {
 	sprite_index: spr_pxwhite,

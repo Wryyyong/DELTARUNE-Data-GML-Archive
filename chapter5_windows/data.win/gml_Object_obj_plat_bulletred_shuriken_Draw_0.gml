@@ -13,7 +13,7 @@ if (visible_outside_fusuma) {
 		var yyy = y + lengthdir_y(i, image_angle);
 
 		if (i < 66)
-			draw_sprite_part_ext_rot(1406, 0, clamp(20 - i, 0, 40), 0, 80, 40, xxx, yyy, 2, 2, image_angle, image_blend, image_alpha);
+			draw_sprite_part_ext_rot(1407, 0, clamp(20 - i, 0, 40), 0, 80, 40, xxx, yyy, 2, 2, image_angle, image_blend, image_alpha);
 		else
 			draw_sprite_ext(spr_faqua_knife_turning, 0, xxx, yyy, 2, -2 * rs, image_angle + (5 * rs), image_blend, image_alpha);
 

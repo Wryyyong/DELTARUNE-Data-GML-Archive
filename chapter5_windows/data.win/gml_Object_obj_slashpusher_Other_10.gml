@@ -35,7 +35,7 @@ if (!yellow_bouncer) {
 		snd_stop(snd_heavyswing);
 		snd_stop(snd_ultraswing);
 		played_impact_sound = true;
-		impact_sfx = 421;
+		impact_sfx = 422;
 		impact_volume = 0.3 * att;
 		do_hbx_hit(-4, 6, 1.5);
 	}
@@ -50,7 +50,7 @@ if (att > 0) {
 	snd_stop(snd_glove_launch);
 	var snd = snd_play(snd_glove_launch, att * 0.87, 1);
 	snd_volume(snd, 0, 25);
-	scr_script_delayed(snd_play, 4, 397, 0.8 * att, pitch).respect_plat_pause = false;
+	scr_script_delayed(snd_play, 4, 398, 0.8 * att, pitch).respect_plat_pause = false;
 }
 
 flash = 8;
@@ -82,7 +82,7 @@ if (!yellow_bouncer) {
 	obj_plat_player.jump_boost = true;
 }
 
-with (scr_plat_vfx(3353)) {
+with (scr_plat_vfx(3359)) {
 	image_xscale = choose(1, -1) * 2;
 	image_yscale = choose(1, -1) * 2;
 	image_angle = irandom(360);

@@ -2,10 +2,10 @@ if (init == 0) {
 	init = 1;
 
 	with (obj_castlereflect_manager) {
-		add_reflection(1245);
-		substitute_sprite(1114, 6815);
-		substitute_sprite(2142, 1487);
-		add_sprite_offset(2142, 2, 0);
+		add_reflection(1247);
+		substitute_sprite(1115, 6827);
+		substitute_sprite(2144, 1489);
+		add_sprite_offset(2144, 2, 0);
 	}
 
 	if (has_yellow) {
@@ -87,7 +87,7 @@ if (con == 1) {
 			if (other.sockspeed < 20)
 				__sil_image_speed += 0.02;
 
-			scr_delay_var("sprite_index", 8076, restoretime - closetime);
+			scr_delay_var("sprite_index", 8091, restoretime - closetime);
 			scr_delay_var("image_index", 0, restoretime - closetime);
 		}
 

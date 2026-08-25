@@ -1,10 +1,10 @@
 if (!init) {
 	init = true;
-	instance_place_list(x, y, 470, grasses, false);
+	instance_place_list(x, y, 471, grasses, false);
 }
 
 if (con == 0 && i_ex(obj_climb_kris)) {
-	if (scr_trigcheck_ext(triggerflag, 1164)) {
+	if (scr_trigcheck_ext(triggerflag, 1166)) {
 		con = 1;
 		timer = 0;
 		snd_play(snd_grab);
@@ -15,7 +15,7 @@ if (con == 0 && i_ex(obj_climb_kris)) {
 }
 
 if (con == 1) {
-	if (!scr_trigcheck_ext(triggerflag, 1164))
+	if (!scr_trigcheck_ext(triggerflag, 1166))
 		con = 2;
 }
 

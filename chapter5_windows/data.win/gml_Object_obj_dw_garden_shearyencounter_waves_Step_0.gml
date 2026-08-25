@@ -2,7 +2,7 @@ if (con == 0) {
 	var dist = 999;
 
 	with (obj_mainchara)
-		dist = distance_to_object_bbox(other, 1198, true);
+		dist = distance_to_object_bbox(other, 1200, true);
 
 	if (dist < 120) {
 		con = 1;

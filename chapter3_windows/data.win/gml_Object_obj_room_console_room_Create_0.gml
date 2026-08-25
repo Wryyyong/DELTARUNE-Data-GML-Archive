@@ -106,7 +106,7 @@ with (obj_border_controller)
 if (global.plot >= 280) {
 	var lay_id = layer_get_id("BGCOLOR");
 	var back_id = layer_background_get_id(lay_id);
-	layer_background_sprite(back_id, 3981);
+	layer_background_sprite(back_id, 3982);
 
 	with (obj_doorAny) {
 		if (y >= 400)

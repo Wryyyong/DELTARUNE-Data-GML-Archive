@@ -1,2 +1,2 @@
 event_inherited();
-startsprite = 3542;
+startsprite = 3548;

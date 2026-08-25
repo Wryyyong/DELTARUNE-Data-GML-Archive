@@ -40,7 +40,7 @@ if (global.turntimer <= 5) {
 					image_yscale = other.image_yscale;
 					myscale = timescale;
 					counter = 1;
-					my_manager = 974;
+					my_manager = 976;
 
 					if (i_ex(senpai))
 						distance = point_distance(senpai.x, senpai.y, x, y);

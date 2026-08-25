@@ -5,7 +5,7 @@ image_alpha = active;
 if (!activetoggle) {
 	if (instance_exists(obj_climb_kris)) {
 		if (y < (cy - 22) && y > (cy - 44)) {
-			if (scr_trigcheck_ext(trig, 1164)) {
+			if (scr_trigcheck_ext(trig, 1166)) {
 				activetoggle = true;
 				active = true;
 				depth = 99001;
@@ -127,7 +127,7 @@ if (damagecon == 1) {
 }
 
 if (damagecon == 2) {
-	with (scr_marker_ext(x, y, 7525, 2, 2, 0, undefined, undefined, undefined, undefined, undefined, undefined, true)) {
+	with (scr_marker_ext(x, y, 7539, 2, 2, 0, undefined, undefined, undefined, undefined, undefined, undefined, true)) {
 		timer = 0;
 
 		step_func = function() {

@@ -89,7 +89,7 @@ makeguns = function() {
 				var gun = instance_create(arg0.x, arg0.y + random_range(80, 100), obj_flower_spawner);
 
 				with (gun) {
-					obj_index = 376;
+					obj_index = 377;
 					_memory.targetindex = floor(arg1 / 2);
 					_memory.aiming = true;
 					_memory.generated = true;

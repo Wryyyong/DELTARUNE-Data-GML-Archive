@@ -32,7 +32,7 @@ if (!init) {
 	}
 }
 
-if (failcounter < 999 && (global.plot >= 295 || scr_trigcheck_ext("stophelpingme", 910)))
+if (failcounter < 999 && (global.plot >= 295 || scr_trigcheck_ext("stophelpingme", 912)))
 	failcounter = 999;
 
 var plat_susie = -4;
@@ -65,17 +65,17 @@ with (obj_plat_pinatabell) {
 		cull_buffer_bottom = abs(y) + 120;
 }
 
-if (con < 206 && scr_trigcheck_ext("xtalktrig3", 910))
+if (con < 206 && scr_trigcheck_ext("xtalktrig3", 912))
 	con = 206;
 
-if (con < 206 && scr_trigcheck_ext("xtalktrig2", 910)) {
+if (con < 206 && scr_trigcheck_ext("xtalktrig2", 912)) {
 	scr_speaker("ralsei");
 	msgsetsubloc(0, "* (Try ACTing on that WARDROBE!)", (global.lang == "ja") ? stringset("&\t\t\t") : stringset("&"), "obj_dw_garden_aquaplatforming_slash_Step_0_gml_59_0");
 	d_make_plat(false, 10);
 	con = 206;
 }
 
-if (global.interact == 0 && !global.pause_plat && con < 207 && scr_trigcheck_ext("xtalktrig4", 910) && obj_plat_player.grounded) {
+if (global.interact == 0 && !global.pause_plat && con < 207 && scr_trigcheck_ext("xtalktrig4", 912) && obj_plat_player.grounded) {
 	scr_tempsave();
 	scr_flag_set_ext(_ROOM_STATE_FLAG, _JUMP_TUTORIAL_BIT, 1);
 	scr_flag_set_ext(_ROOM_STATE_FLAG, _ACT_TUTORIAL_BIT, 1);
@@ -145,7 +145,7 @@ if (global.interact == 0 && !global.pause_plat && con < 207 && scr_trigcheck_ext
 	aqua_time = (-aqua_vspeed / aqua_grav) * 2;
 	c_customfunc(function(arg0) {
 		arg0.image_speed = (5 / aqua_time) * 2;
-		arg0.set_sprite(3477);
+		arg0.set_sprite(3483);
 		snd_play(snd_wing);
 		arg0.vspeed = aqua_vspeed;
 		arg0.entity_gravity = aqua_grav;
@@ -176,7 +176,7 @@ if (con == 208) {
 	c_mus2("volume", 0, 0);
 	c_customfunc(function(arg0) {
 		with (instance_create(arg0.x - 20, arg0.y - 180, obj_flower_spawner)) {
-			obj_index = 569;
+			obj_index = 570;
 			image_blend = c_aqua;
 			colored = true;
 		}
@@ -313,14 +313,14 @@ if (con >= 210.2 && con < 210.5) {
 	c_plat_goal_reached(su_actor);
 	c_plat_goal_reached(ra_actor);
 	c_sndplay(snd_swing);
-	c_plat_animate(su_actor, 8085);
-	c_plat_animate(ra_actor, 2415);
-	c_plat_animate(kr_actor, 5476);
+	c_plat_animate(su_actor, 8100);
+	c_plat_animate(ra_actor, 2417);
+	c_plat_animate(kr_actor, 5488);
 	c_wait(15);
 	c_sndplay(snd_feather_get);
-	c_plat_animate(su_actor, 6036);
-	c_plat_animate(ra_actor, 7397);
-	c_plat_animate(kr_actor, 6177);
+	c_plat_animate(su_actor, 6048);
+	c_plat_animate(ra_actor, 7411);
+	c_plat_animate(kr_actor, 6189);
 	c_wait(45);
 	c_speaker("no_name");
 

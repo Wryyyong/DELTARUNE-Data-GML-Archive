@@ -40,12 +40,12 @@ function scr_plat_encounter(arg0, arg1 = -1, arg2 = false) {
 			var after_sprite = sprite_index;
 
 			if (name == "ralsei") {
-				after_sprite = 4372;
+				after_sprite = 4382;
 				parent = obj_mainchara;
 				target = 24;
 				global.cinstance[1] = id;
 			} else {
-				after_sprite = 8043;
+				after_sprite = 8058;
 				parent = obj_mainchara;
 				global.cinstance[0] = id;
 			}

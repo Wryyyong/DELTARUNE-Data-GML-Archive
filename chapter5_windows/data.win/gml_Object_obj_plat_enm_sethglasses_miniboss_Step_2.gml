@@ -14,6 +14,7 @@ if (con < 100) {
 					with (other) {
 						recovertimer = 0;
 						animate(anim_lefthandle_down);
+						scr_lerpvar("auraalph", auraalph, 0, 15);
 					}
 				}
 			}
@@ -45,6 +46,7 @@ if (con < 100) {
 					with (other) {
 						recovertimer = 0;
 						animate(anim_righthandle_down);
+						scr_lerpvar("auraalph", auraalph, 0, 15);
 					}
 				}
 			}

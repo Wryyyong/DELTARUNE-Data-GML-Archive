@@ -66,14 +66,12 @@ if (scr_debug() && keyboard_check_pressed(ord("E"))) {
 if (image_alpha == 0)
 	exit;
 
-var _refresh = false;
+var _refresh_surface = false;
 
 if (!surface_exists(lyric_surface[0])) {
 	lyric_surface[0] = surface_create(640, 100);
 	lyric_surface[1] = surface_create(640, 100);
-
-	if (strength > 0)
-		_refresh = true;
+	_refresh_surface = true;
 }
 
 if (!surface_exists(render_surf))
@@ -101,16 +99,21 @@ if (current_lyric != "" && lyric_count > 0) {
 	draw_set_valign(fa_middle);
 	draw_set_font(scr_84_get_font("main"));
 
-	if (update_lyrics) {
-		for (var i = lyric_start_index; i < maxnote; i++) {
-			if ((trackpos + 0.03) < noteend[i]) {
-				lyric_start_index = i;
-				break;
+	if (update_lyrics || _refresh_surface) {
+		if (update_lyrics) {
+			var _lyric_start_time = max(0, lyric_time[lyrics_index]);
+
+			for (var i = lyric_start_index; i < maxnote; i++) {
+				if ((_lyric_start_time + 0.03) < noteend[i]) {
+					lyric_start_index = i;
+					break;
+				}
 			}
 		}
 
 		var _hspace = (global.lang == "ja") ? 16 : 8;
 		scr_draw_text_monospace(_textx, _texty, timed_lyric, _hspace, 18, _len, true, 2, 2, _len2);
+		_maxlength = array_length(lyric_end);
 		_current_note = clamp(_current_note, 0, _maxlength - 1);
 		surface_set_target(lyric_surface[0]);
 		draw_clear_alpha(c_black, 0);

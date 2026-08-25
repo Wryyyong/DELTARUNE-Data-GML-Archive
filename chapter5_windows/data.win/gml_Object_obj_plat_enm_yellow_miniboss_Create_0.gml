@@ -117,6 +117,7 @@ on_flower_ruined = function() {
 		var psi = position_index;
 		vspeed = 0;
 		hspeed = 0;
+		paused_spd = 0;
 		snd_play(snd_b);
 		scr_plat_barrier_enable();
 		var nearest = -4;

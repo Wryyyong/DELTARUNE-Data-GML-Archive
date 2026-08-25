@@ -32,6 +32,7 @@ if (init) {
 		clear_targets();
 		hspeed = 0;
 		vspeed = 0;
+		paused_spd = 0;
 		auraalph = 0;
 		flash_hurt(16777215);
 
@@ -123,6 +124,7 @@ if (shaketimer > 0) {
 	shaketimer--;
 	hspeed = 0;
 	vspeed = 0;
+	paused_spd = 0;
 
 	if (shaketimer <= 0)
 		shake = 0;

@@ -249,7 +249,12 @@ if (con == 32 && !d_ex()) {
 	c_sel(no);
 	c_walkdirect(no_x_pos, no_y_pos, no_walktime);
 	c_delayfacing(no_walktime + 1, "d");
-	c_wait(no_walktime + 1);
+	c_wait_if(no_actor, "x", "=", no_x_pos);
+	c_wait_if(no_actor, "y", "=", no_y_pos);
+	c_wait_if(su_actor, "x", "=", su_x_pos);
+	c_wait_if(su_actor, "y", "=", su_y_pos);
+	c_wait_if(kr_actor, "x", "=", kr_x_pos);
+	c_wait_if(kr_actor, "y", "=", kr_y_pos);
 	c_wait(15);
 	c_var_instance(grape_marker, "visible", 0);
 	c_sel(su);

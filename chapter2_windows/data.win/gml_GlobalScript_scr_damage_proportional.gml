@@ -1,5 +1,7 @@
 function scr_damage_proportional() {
 	if (global.inv < 0) {
+		scr_damage_cache();
+
 		if (target == 4) {
 			scr_randomtarget_old();
 			target = mytarget;
@@ -100,6 +102,7 @@ function scr_damage_proportional() {
 		}
 
 		global.inv = global.invc * 40;
+		scr_damage_check();
 		gameover = 1;
 
 		if (global.char[0] != 0 && global.hp[global.char[0]] > 0)

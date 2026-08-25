@@ -1,1 +1,1 @@
-scr_chapterswitch(0);
+exit;

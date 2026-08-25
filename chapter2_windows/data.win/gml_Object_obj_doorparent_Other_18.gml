@@ -32,8 +32,13 @@ if (doorSound != -1)
 	snd_play(doorSound);
 
 if (i_ex(obj_fadeout)) {
+	var off = 0;
+
+	if (os_type == os_macosx)
+		off = 1;
+
 	if (alarm[2] > 0)
-		obj_fadeout.fadespeed = 1 / alarm[2];
+		obj_fadeout.fadespeed = 1 / (alarm[2] - off);
 }
 
 with (obj_overworldbulletparent)

@@ -1,3 +1,8 @@
+enum UnknownEnum {
+	Value_0,
+	Value_13 = 13
+}
+
 EVENT = 0;
 TIMER = 0;
 HEARTMADE = 0;
@@ -22,3 +27,6 @@ if (global.chapter > 1) {
 	with (gameover_bg)
 		scr_depth();
 }
+
+with (obj_event_manager)
+	trigger_event(UnknownEnum.Value_0, UnknownEnum.Value_13);
